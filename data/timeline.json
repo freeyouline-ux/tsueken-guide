@@ -51,7 +51,8 @@
     "type": "ダンジョン",
     "original": 12,
     "provisional": false,
-    "id": 2
+    "id": 2,
+    "officialPostId": "1956143803917852808"
   },
   {
     "season": "S1",
@@ -69,7 +70,8 @@
     "type": "ダンジョン",
     "original": 24,
     "provisional": false,
-    "id": 3
+    "id": 3,
+    "officialPostId": "1955972951838482647"
   },
   {
     "season": "S1",
@@ -105,7 +107,8 @@
     "type": "ダンジョン",
     "original": 33,
     "provisional": false,
-    "id": 5
+    "id": 5,
+    "officialPostId": "1957034677987921920"
   },
   {
     "season": "S2",
@@ -123,7 +126,8 @@
     "type": "ダンジョン",
     "original": 1,
     "provisional": false,
-    "id": 6
+    "id": 6,
+    "officialPostId": "1962780708990247062"
   },
   {
     "season": "S2",
@@ -141,7 +145,8 @@
     "type": "ダンジョン",
     "original": 14,
     "provisional": false,
-    "id": 7
+    "id": 7,
+    "officialPostId": "1965550794872348693"
   },
   {
     "season": "S2",
@@ -177,7 +182,8 @@
     "type": "ダンジョン",
     "original": 27,
     "provisional": false,
-    "id": 9
+    "id": 9,
+    "officialPostId": "1969537053487743159"
   },
   {
     "season": "S2",
@@ -213,7 +219,8 @@
     "type": "ダンジョン",
     "original": 40,
     "provisional": false,
-    "id": 11
+    "id": 11,
+    "officialPostId": "1973523324526301276"
   },
   {
     "season": "S2",
@@ -227,11 +234,12 @@
       null,
       null
     ],
-    "note": "パンダの幻獣",
+    "note": "URの補助タイプ。龍の国のイベント「仙君降臨」で登場。",
     "type": "幻獣追加",
     "original": 46,
     "provisional": false,
-    "id": 12
+    "id": 12,
+    "officialPostId": "1977932374056063450"
   },
   {
     "season": "S2",
@@ -249,7 +257,8 @@
     "type": "ダンジョン",
     "original": 53,
     "provisional": false,
-    "id": 13
+    "id": 13,
+    "officialPostId": "1977509586341855480"
   },
   {
     "season": "S3",
@@ -267,7 +276,8 @@
     "type": "ダンジョン",
     "original": 1,
     "provisional": false,
-    "id": 14
+    "id": 14,
+    "officialPostId": "1986010604918784234"
   },
   {
     "season": "S3",
@@ -285,7 +295,8 @@
     "type": "ダンジョン",
     "original": 14,
     "provisional": false,
-    "id": 15
+    "id": 15,
+    "officialPostId": "1991755434571755709"
   },
   {
     "season": "S3",
@@ -321,7 +332,8 @@
     "type": "ダンジョン",
     "original": 28,
     "provisional": false,
-    "id": 17
+    "id": 17,
+    "officialPostId": "1995991375142105136"
   },
   {
     "season": "S3",
@@ -357,11 +369,12 @@
     "type": "ダンジョン",
     "original": 42,
     "provisional": false,
-    "id": 19
+    "id": 19,
+    "officialPostId": "1998683193998750104"
   },
   {
     "season": "S3",
-    "day": 47,
+    "day": 46,
     "name": "虹彩の星霊",
     "level": null,
     "power": [
@@ -371,11 +384,13 @@
       null,
       null
     ],
-    "note": "キツネの幻獣",
+    "note": "URの補助タイプ。2026年4月29日から絆ショップに登場。羽の国シーズン46日目に到達すると交換できます。",
     "type": "幻獣追加",
     "original": 46,
     "provisional": false,
-    "id": 20
+    "id": 20,
+    "officialPostId": "2049262389862752622",
+    "availableFrom": "2026-04-29"
   },
   {
     "season": "S3",
@@ -393,7 +408,8 @@
     "type": "ダンジョン",
     "original": 56,
     "provisional": false,
-    "id": 21
+    "id": 21,
+    "officialPostId": "2004688678598459646"
   },
   {
     "season": "S3",
@@ -429,7 +445,8 @@
     "type": "ダンジョン",
     "original": 70,
     "provisional": false,
-    "id": 23
+    "id": 23,
+    "officialPostId": "2008312560907620428"
   },
   {
     "season": "S3",
@@ -447,7 +464,8 @@
     "type": "ダンジョン",
     "original": 84,
     "provisional": false,
-    "id": 24
+    "id": 24,
+    "officialPostId": "2014850640388805018"
   },
   {
     "season": "S4",
@@ -465,7 +483,8 @@
     "type": "ダンジョン",
     "original": 1,
     "provisional": false,
-    "id": 25
+    "id": 25,
+    "officialPostId": "2022823170600767920"
   },
   {
     "season": "S4",
@@ -483,7 +502,8 @@
     "type": "ダンジョン",
     "original": 14,
     "provisional": false,
-    "id": 26
+    "id": 26,
+    "officialPostId": "2029693441660039549"
   },
   {
     "season": "S4",
@@ -519,7 +539,8 @@
     "type": "ダンジョン",
     "original": 28,
     "provisional": false,
-    "id": 28
+    "id": 28,
+    "officialPostId": "2032033870015586746"
   },
   {
     "season": "S4",
@@ -555,7 +576,8 @@
     "type": "ダンジョン",
     "original": 42,
     "provisional": false,
-    "id": 30
+    "id": 30,
+    "officialPostId": "2037107301400653932"
   },
   {
     "season": "S4",
@@ -573,7 +595,8 @@
     "type": "ダンジョン",
     "original": 56,
     "provisional": false,
-    "id": 31
+    "id": 31,
+    "officialPostId": "2041825883883806984"
   },
   {
     "season": "S4",
@@ -609,7 +632,8 @@
     "type": "ダンジョン",
     "original": 70,
     "provisional": false,
-    "id": 33
+    "id": 33,
+    "officialPostId": "2047827935789560313"
   },
   {
     "season": "S4",
@@ -627,7 +651,8 @@
     "type": "ダンジョン",
     "original": 84,
     "provisional": false,
-    "id": 34
+    "id": 34,
+    "officialPostId": "2052523878556062003"
   },
   {
     "season": "S5",
@@ -663,7 +688,8 @@
     "type": "ダンジョン",
     "original": 14,
     "provisional": false,
-    "id": 36
+    "id": 36,
+    "officialPostId": "2069193717274071471"
   },
   {
     "season": "S5",
@@ -699,7 +725,8 @@
     "type": "ダンジョン",
     "original": 28,
     "provisional": false,
-    "id": 38
+    "id": 38,
+    "officialPostId": "2073965165465440361"
   },
   {
     "season": "S5",
@@ -735,7 +762,8 @@
     "type": "ダンジョン",
     "original": 42,
     "provisional": false,
-    "id": 40
+    "id": 40,
+    "officialPostId": "2078978196230570381"
   },
   {
     "season": "S5",
@@ -753,7 +781,8 @@
     "type": "ダンジョン",
     "original": 56,
     "provisional": false,
-    "id": 41
+    "id": 41,
+    "officialPostId": "2084202625503723920"
   },
   {
     "season": "S5",
@@ -789,7 +818,8 @@
     "type": "ダンジョン",
     "original": 70,
     "provisional": false,
-    "id": 43
+    "id": 43,
+    "officialPostId": "2089125048439459945"
   },
   {
     "season": "S5",
@@ -807,7 +837,8 @@
     "type": "ダンジョン",
     "original": 84,
     "provisional": false,
-    "id": 44
+    "id": 44,
+    "officialPostId": "2094198479262499044"
   },
   {
     "season": "S6",
@@ -826,7 +857,8 @@
     "original": 1,
     "provisional": true,
     "id": 45,
-    "scheduleStatus": "予測"
+    "scheduleStatus": "予測",
+    "officialPostId": "2106157278118445126"
   },
   {
     "season": "S6",
@@ -845,7 +877,8 @@
     "original": 14,
     "provisional": true,
     "id": 46,
-    "scheduleStatus": "予測"
+    "scheduleStatus": "予測",
+    "officialPostId": "2110868331183984903"
   },
   {
     "season": "S6",
@@ -883,7 +916,8 @@
     "original": 28,
     "provisional": true,
     "id": 48,
-    "scheduleStatus": "予測"
+    "scheduleStatus": "予測",
+    "officialPostId": "2115941761352867869"
   },
   {
     "season": "S6",
@@ -921,7 +955,8 @@
     "original": 42,
     "provisional": true,
     "id": 50,
-    "scheduleStatus": "予測"
+    "scheduleStatus": "予測",
+    "officialPostId": "2120788694189711530"
   },
   {
     "season": "S6",
@@ -940,7 +975,8 @@
     "original": 56,
     "provisional": true,
     "id": 51,
-    "scheduleStatus": "予測"
+    "scheduleStatus": "予測",
+    "officialPostId": "2124699477999006196"
   },
   {
     "season": "S6",
@@ -978,7 +1014,8 @@
     "original": 70,
     "provisional": true,
     "id": 53,
-    "scheduleStatus": "予測"
+    "scheduleStatus": "予測",
+    "officialPostId": "2129486004440412610"
   },
   {
     "season": "S6",
@@ -1153,7 +1190,7 @@
     "name": "2次転職",
     "level": 44,
     "type": "転職・解放",
-    "note": "キャラクターLv44 / 職業Lv20 / 1次職Lv18 / 第5エリア。",
+    "note": "キャラクターLv44 / 職業Lv20 / 1次職Lv18 / マップ解放：山の国五",
     "provisional": false,
     "id": 65
   },
@@ -1190,7 +1227,7 @@
   {
     "season": "S2",
     "day": null,
-    "name": "双影幻境",
+    "name": "二重の影",
     "level": 116,
     "type": "転職・解放",
     "note": "キャラクターLv116 / 職業Lv未記載 / 前職Lv未記載 / エリア未記載。宝石を獲得",
@@ -1280,5 +1317,106 @@
     "scheduleStatus": "予測",
     "power": null,
     "note": "前シーズンと同じ91日目の開放を仮定。正式日程・名称・戦力条件は未発表。"
+  },
+  {
+    "id": 251,
+    "season": "S4",
+    "day": 46,
+    "type": "幻獣追加",
+    "name": "妖術ネコ",
+    "availableFrom": "2026-10-19",
+    "officialPostId": "2110672041053433974",
+    "note": "URの火属性幻獣。2026年10月19日から絆ショップに登場。S4「怪奇劇場」の46日目に到達すると交換できます。",
+    "provisional": false
+  },
+  {
+    "id": 252,
+    "season": "S4",
+    "day": null,
+    "type": "幻獣追加",
+    "name": "巻き巻きカボ",
+    "fixedDate": "2026-10-25",
+    "officialPostId": "2113933526441558459",
+    "note": "SSRの限定幻獣。表示日は「怪奇の夜宴」の開始日です。イベントで14日目にログインすると無料で獲得でき、期間限定の絆結びでも入手できます。",
+    "provisional": false,
+    "limited": true
+  },
+  {
+    "id": 253,
+    "season": "S3",
+    "day": null,
+    "type": "幻獣追加",
+    "name": "千明霊駒",
+    "fixedDate": "2026-02-16",
+    "officialPostId": "2023895241603043830",
+    "note": "SSRの午年限定幻獣。表示日は「千灯祭」の開始日です。期間中に累計14日ログインすると獲得できます。",
+    "provisional": false,
+    "limited": true
+  },
+  {
+    "season": "S0",
+    "day": null,
+    "name": "幻想の階段 / 素材の秘境",
+    "level": null,
+    "type": "転職・解放",
+    "note": "マップ解放：森の国二・月影の森",
+    "provisional": false,
+    "featureUnlock": true,
+    "id": 254
+  },
+  {
+    "season": "S0",
+    "day": null,
+    "name": "ギルド",
+    "level": 15,
+    "type": "転職・解放",
+    "note": "キャラクターLv15",
+    "provisional": false,
+    "featureUnlock": true,
+    "id": 255
+  },
+  {
+    "season": "S0",
+    "day": null,
+    "name": "古代遺物",
+    "level": 30,
+    "type": "転職・解放",
+    "note": "キャラクターLv30",
+    "provisional": false,
+    "featureUnlock": true,
+    "id": 256
+  },
+  {
+    "season": "S0",
+    "day": null,
+    "name": "依頼 / 仲間",
+    "level": 38,
+    "type": "転職・解放",
+    "note": "キャラクターLv38",
+    "provisional": false,
+    "featureUnlock": true,
+    "id": 257
+  },
+  {
+    "season": "S0",
+    "day": null,
+    "name": "取引所 / オークション",
+    "level": 40,
+    "type": "転職・解放",
+    "note": "キャラクターLv40",
+    "provisional": false,
+    "featureUnlock": true,
+    "id": 258
+  },
+  {
+    "season": "S0",
+    "day": null,
+    "name": "幻獣",
+    "level": 50,
+    "type": "転職・解放",
+    "note": "キャラクターLv50",
+    "provisional": false,
+    "featureUnlock": true,
+    "id": 259
   }
 ]
