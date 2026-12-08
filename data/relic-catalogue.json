@@ -18120,7 +18120,7 @@
       "category": "other",
       "rarity": "UR",
       "element": "風親和性",
-      "effect": "運命の果実の成長速度(%)",
+      "effect": "運命の実の成長速度(%)",
       "effectProvisional": true,
       "set": "",
       "detailPath": "content/data/relic_kb_details/687546.json",

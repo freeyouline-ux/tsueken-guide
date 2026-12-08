@@ -335,3 +335,12 @@ main { width: min(100%, 1268px); padding: 21px 24px 48px; }
 
 #timeline-page .recurring-page { margin-top: 16px; }
 #timeline-page .recurring-page > summary { cursor: pointer; font-weight: 700; }
+
+.card[data-recurring-art], .cover[data-recurring-art] { position: relative; isolation: isolate; overflow: hidden; background: #343046; color: white; }
+.recurring-art-image { display: block; width: 100%; height: auto; aspect-ratio: var(--recurring-banner-ratio); object-fit: contain; margin-bottom: 10px; border-radius: 6px; pointer-events: none; }
+[data-recurring-art="bingo"] .recurring-art-image { --recurring-banner-ratio: 349 / 102; object-view-box: inset(4px 8px 146px 8px); }
+[data-recurring-art="treasure"] .recurring-art-image { --recurring-banner-ratio: 349 / 132; object-view-box: inset(99px 8px 21px 8px); }
+@supports not (object-view-box: inset(0)) { .recurring-art-image { display: none; } }
+.card[data-recurring-art] .cardtop, .cover[data-recurring-art] h2 { text-shadow: 0 1px 4px #211926, 0 0 6px #211926; }
+.card[data-recurring-art] .date { color: inherit; }
+.cover[data-recurring-art] { min-height: 110px; }
