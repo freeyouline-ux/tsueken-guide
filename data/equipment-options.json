@@ -1,0 +1,4276 @@
+{
+  "options": [
+    {
+      "id": "NormalProp:S1:MaxHp",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "体力",
+      "values": {
+        "SR": "体力 +30〜17.02K",
+        "SSR": "体力 +30〜17.02K",
+        "UR": "体力 +30〜17.02K"
+      },
+      "maxValues": {
+        "SR": "体力 +2.05K〜41.62K",
+        "SSR": "体力 +2.05K〜41.62K",
+        "UR": "体力 +2.05K〜41.62K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:Attack",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "攻撃力",
+      "values": {
+        "SR": "攻撃力 +6〜3.4K",
+        "SSR": "攻撃力 +6〜3.4K",
+        "UR": "攻撃力 +6〜3.4K"
+      },
+      "maxValues": {
+        "SR": "攻撃力 +2.03K〜28.01K",
+        "SSR": "攻撃力 +2.03K〜28.01K",
+        "UR": "攻撃力 +2.03K〜28.01K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:Defence",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "防御力",
+      "values": {
+        "SR": "防御力 +6〜3.4K",
+        "SSR": "防御力 +6〜3.4K",
+        "UR": "防御力 +6〜3.4K"
+      },
+      "maxValues": {
+        "SR": "防御力 +2.03K〜28.01K",
+        "SSR": "防御力 +2.03K〜28.01K",
+        "UR": "防御力 +2.03K〜28.01K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:Speed",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "速度",
+      "values": {
+        "SR": "速度 +4〜2.72K",
+        "SSR": "速度 +4〜2.72K",
+        "UR": "速度 +4〜2.72K"
+      },
+      "maxValues": {
+        "SR": "速度 +2.03K〜27.33K",
+        "SSR": "速度 +2.03K〜27.33K",
+        "UR": "速度 +2.03K〜27.33K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:EffectDodge",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "効果抵抗",
+      "values": {
+        "SR": "効果抵抗 +6〜3.4K",
+        "SSR": "効果抵抗 +6〜3.4K",
+        "UR": "効果抵抗 +6〜3.4K"
+      },
+      "maxValues": {
+        "SR": "効果抵抗 +2.03K〜28.01K",
+        "SSR": "効果抵抗 +2.03K〜28.01K",
+        "UR": "効果抵抗 +2.03K〜28.01K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:EffectRate",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "効果命中",
+      "values": {
+        "SR": "効果命中 +6〜3.4K",
+        "SSR": "効果命中 +6〜3.4K",
+        "UR": "効果命中 +6〜3.4K"
+      },
+      "maxValues": {
+        "SR": "効果命中 +2.03K〜28.01K",
+        "SSR": "効果命中 +2.03K〜28.01K",
+        "UR": "効果命中 +2.03K〜28.01K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:ElementMaster",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "属性熟知",
+      "values": {
+        "SR": "属性熟知 +6〜3.4K",
+        "SSR": "属性熟知 +6〜3.4K",
+        "UR": "属性熟知 +6〜3.4K"
+      },
+      "maxValues": {
+        "SR": "属性熟知 +2.03K〜28.01K",
+        "SSR": "属性熟知 +2.03K〜28.01K",
+        "UR": "属性熟知 +2.03K〜28.01K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:ElementResistance",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "属性耐性",
+      "values": {
+        "SR": "属性耐性 +6〜3.4K",
+        "SSR": "属性耐性 +6〜3.4K",
+        "UR": "属性耐性 +6〜3.4K"
+      },
+      "maxValues": {
+        "SR": "属性耐性 +2.03K〜28.01K",
+        "SSR": "属性耐性 +2.03K〜28.01K",
+        "UR": "属性耐性 +2.03K〜28.01K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:KongFuMaster",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "物理熟知",
+      "values": {
+        "SR": "物理熟知 +6〜3.4K",
+        "SSR": "物理熟知 +6〜3.4K",
+        "UR": "物理熟知 +6〜3.4K"
+      },
+      "maxValues": {
+        "SR": "物理熟知 +2.03K〜28.01K",
+        "SSR": "物理熟知 +2.03K〜28.01K",
+        "UR": "物理熟知 +2.03K〜28.01K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:KongFuResistance",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "物理耐性",
+      "values": {
+        "SR": "物理耐性 +6〜3.4K",
+        "SSR": "物理耐性 +6〜3.4K",
+        "UR": "物理耐性 +6〜3.4K"
+      },
+      "maxValues": {
+        "SR": "物理耐性 +2.03K〜28.01K",
+        "SSR": "物理耐性 +2.03K〜28.01K",
+        "UR": "物理耐性 +2.03K〜28.01K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:BaseMaxHpPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "体力",
+      "values": {
+        "SR": "体力 +10%",
+        "SSR": "体力 +10%",
+        "UR": "体力 +10%"
+      },
+      "maxValues": {
+        "SR": "体力 +30%〜110%",
+        "SSR": "体力 +30%〜110%",
+        "UR": "体力 +30%〜110%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:BaseAttackPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "攻撃力",
+      "values": {
+        "SR": "攻撃力 +10%",
+        "SSR": "攻撃力 +10%",
+        "UR": "攻撃力 +10%"
+      },
+      "maxValues": {
+        "SR": "攻撃力 +30%〜110%",
+        "SSR": "攻撃力 +30%〜110%",
+        "UR": "攻撃力 +30%〜110%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:BaseDefencePercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "防御力",
+      "values": {
+        "SR": "防御力 +10%",
+        "SSR": "防御力 +10%",
+        "UR": "防御力 +10%"
+      },
+      "maxValues": {
+        "SR": "防御力 +30%〜110%",
+        "SSR": "防御力 +30%〜110%",
+        "UR": "防御力 +30%〜110%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:BaseSpeedPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "速度",
+      "values": {
+        "SR": "速度 +10%",
+        "SSR": "速度 +10%",
+        "UR": "速度 +10%"
+      },
+      "maxValues": {
+        "SR": "速度 +30%〜110%",
+        "SSR": "速度 +30%〜110%",
+        "UR": "速度 +30%〜110%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:CritRatePercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "会心率",
+      "values": {
+        "SR": "会心率 +4%",
+        "SSR": "会心率 +4%",
+        "UR": "会心率 +4%"
+      },
+      "maxValues": {
+        "SR": "会心率 +24%〜104%",
+        "SSR": "会心率 +24%〜104%",
+        "UR": "会心率 +24%〜104%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:CritAvoidPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "会心抵抗",
+      "values": {
+        "SR": "会心抵抗 +4%",
+        "SSR": "会心抵抗 +4%",
+        "UR": "会心抵抗 +4%"
+      },
+      "maxValues": {
+        "SR": "会心抵抗 +24%〜104%",
+        "SSR": "会心抵抗 +24%〜104%",
+        "UR": "会心抵抗 +24%〜104%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:CritPowerPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "会心ダメージ",
+      "values": {
+        "SR": "会心ダメージ +6%",
+        "SSR": "会心ダメージ +6%",
+        "UR": "会心ダメージ +6%"
+      },
+      "maxValues": {
+        "SR": "会心ダメージ +26%〜106%",
+        "SSR": "会心ダメージ +26%〜106%",
+        "UR": "会心ダメージ +26%〜106%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:BlockPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "ガード発動率",
+      "values": {
+        "SR": "ガード発動率 +4%",
+        "SSR": "ガード発動率 +4%",
+        "UR": "ガード発動率 +4%"
+      },
+      "maxValues": {
+        "SR": "ガード発動率 +24%〜104%",
+        "SSR": "ガード発動率 +24%〜104%",
+        "UR": "ガード発動率 +24%〜104%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:BlockAvoidPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "精度",
+      "values": {
+        "SR": "精度 +4%",
+        "SSR": "精度 +4%",
+        "UR": "精度 +4%"
+      },
+      "maxValues": {
+        "SR": "精度 +24%〜104%",
+        "SSR": "精度 +24%〜104%",
+        "UR": "精度 +24%〜104%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S1:CureAddPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "回復量ボーナス",
+      "values": {
+        "SR": "回復量ボーナス +8%",
+        "SSR": "回復量ボーナス +8%",
+        "UR": "回復量ボーナス +8%"
+      },
+      "maxValues": {
+        "SR": "回復量ボーナス +28%〜108%",
+        "SSR": "回復量ボーナス +28%〜108%",
+        "UR": "回復量ボーナス +28%〜108%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "5%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:MaxHp",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "体力",
+      "values": {
+        "SR": "体力 +2.42K〜49.75K",
+        "SSR": "体力 +2.42K〜49.75K",
+        "UR": "体力 +2.42K〜49.75K"
+      },
+      "maxValues": {
+        "SR": "体力 +4.44K〜212.9K",
+        "SSR": "体力 +4.44K〜212.9K",
+        "UR": "体力 +4.44K〜212.9K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:Attack",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "攻撃力",
+      "values": {
+        "SR": "攻撃力 +483〜9.95K",
+        "SSR": "攻撃力 +483〜9.95K",
+        "UR": "攻撃力 +483〜9.95K"
+      },
+      "maxValues": {
+        "SR": "攻撃力 +2.5K〜173.1K",
+        "SSR": "攻撃力 +2.5K〜173.1K",
+        "UR": "攻撃力 +2.5K〜173.1K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:Defence",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "防御力",
+      "values": {
+        "SR": "防御力 +483〜9.95K",
+        "SSR": "防御力 +483〜9.95K",
+        "UR": "防御力 +483〜9.95K"
+      },
+      "maxValues": {
+        "SR": "防御力 +2.5K〜173.1K",
+        "SSR": "防御力 +2.5K〜173.1K",
+        "UR": "防御力 +2.5K〜173.1K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:Speed",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "速度",
+      "values": {
+        "SR": "速度 +386〜7.96K",
+        "SSR": "速度 +386〜7.96K",
+        "UR": "速度 +386〜7.96K"
+      },
+      "maxValues": {
+        "SR": "速度 +2.41K〜171.11K",
+        "SSR": "速度 +2.41K〜171.11K",
+        "UR": "速度 +2.41K〜171.11K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:EffectDodge",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "効果抵抗",
+      "values": {
+        "SR": "効果抵抗 +483〜9.95K",
+        "SSR": "効果抵抗 +483〜9.95K",
+        "UR": "効果抵抗 +483〜9.95K"
+      },
+      "maxValues": {
+        "SR": "効果抵抗 +2.5K〜173.1K",
+        "SSR": "効果抵抗 +2.5K〜173.1K",
+        "UR": "効果抵抗 +2.5K〜173.1K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:EffectRate",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "効果命中",
+      "values": {
+        "SR": "効果命中 +483〜9.95K",
+        "SSR": "効果命中 +483〜9.95K",
+        "UR": "効果命中 +483〜9.95K"
+      },
+      "maxValues": {
+        "SR": "効果命中 +2.5K〜173.1K",
+        "SSR": "効果命中 +2.5K〜173.1K",
+        "UR": "効果命中 +2.5K〜173.1K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:ElementMaster",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "属性熟知",
+      "values": {
+        "SR": "属性熟知 +483〜9.95K",
+        "SSR": "属性熟知 +483〜9.95K",
+        "UR": "属性熟知 +483〜9.95K"
+      },
+      "maxValues": {
+        "SR": "属性熟知 +2.5K〜173.1K",
+        "SSR": "属性熟知 +2.5K〜173.1K",
+        "UR": "属性熟知 +2.5K〜173.1K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:ElementResistance",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "属性耐性",
+      "values": {
+        "SR": "属性耐性 +483〜9.95K",
+        "SSR": "属性耐性 +483〜9.95K",
+        "UR": "属性耐性 +483〜9.95K"
+      },
+      "maxValues": {
+        "SR": "属性耐性 +2.5K〜173.1K",
+        "SSR": "属性耐性 +2.5K〜173.1K",
+        "UR": "属性耐性 +2.5K〜173.1K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:KongFuMaster",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "物理熟知",
+      "values": {
+        "SR": "物理熟知 +483〜9.95K",
+        "SSR": "物理熟知 +483〜9.95K",
+        "UR": "物理熟知 +483〜9.95K"
+      },
+      "maxValues": {
+        "SR": "物理熟知 +2.5K〜173.1K",
+        "SSR": "物理熟知 +2.5K〜173.1K",
+        "UR": "物理熟知 +2.5K〜173.1K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:KongFuResistance",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "物理耐性",
+      "values": {
+        "SR": "物理耐性 +483〜9.95K",
+        "SSR": "物理耐性 +483〜9.95K",
+        "UR": "物理耐性 +483〜9.95K"
+      },
+      "maxValues": {
+        "SR": "物理耐性 +2.5K〜173.1K",
+        "SSR": "物理耐性 +2.5K〜173.1K",
+        "UR": "物理耐性 +2.5K〜173.1K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:BaseMaxHpPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "体力",
+      "values": {
+        "SR": "体力 +10%",
+        "SSR": "体力 +10%",
+        "UR": "体力 +10%"
+      },
+      "maxValues": {
+        "SR": "体力 +30%〜110%",
+        "SSR": "体力 +30%〜110%",
+        "UR": "体力 +30%〜110%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:BaseAttackPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "攻撃力",
+      "values": {
+        "SR": "攻撃力 +10%",
+        "SSR": "攻撃力 +10%",
+        "UR": "攻撃力 +10%"
+      },
+      "maxValues": {
+        "SR": "攻撃力 +30%〜110%",
+        "SSR": "攻撃力 +30%〜110%",
+        "UR": "攻撃力 +30%〜110%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:BaseDefencePercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "防御力",
+      "values": {
+        "SR": "防御力 +10%",
+        "SSR": "防御力 +10%",
+        "UR": "防御力 +10%"
+      },
+      "maxValues": {
+        "SR": "防御力 +30%〜110%",
+        "SSR": "防御力 +30%〜110%",
+        "UR": "防御力 +30%〜110%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:BaseSpeedPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "速度",
+      "values": {
+        "SR": "速度 +10%",
+        "SSR": "速度 +10%",
+        "UR": "速度 +10%"
+      },
+      "maxValues": {
+        "SR": "速度 +30%〜110%",
+        "SSR": "速度 +30%〜110%",
+        "UR": "速度 +30%〜110%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:CritRatePercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "会心率",
+      "values": {
+        "SR": "会心率 +4%",
+        "SSR": "会心率 +4%",
+        "UR": "会心率 +4%"
+      },
+      "maxValues": {
+        "SR": "会心率 +24%〜104%",
+        "SSR": "会心率 +24%〜104%",
+        "UR": "会心率 +24%〜104%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:CritAvoidPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "会心抵抗",
+      "values": {
+        "SR": "会心抵抗 +4%",
+        "SSR": "会心抵抗 +4%",
+        "UR": "会心抵抗 +4%"
+      },
+      "maxValues": {
+        "SR": "会心抵抗 +24%〜104%",
+        "SSR": "会心抵抗 +24%〜104%",
+        "UR": "会心抵抗 +24%〜104%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:CritPowerPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "会心ダメージ",
+      "values": {
+        "SR": "会心ダメージ +6%",
+        "SSR": "会心ダメージ +6%",
+        "UR": "会心ダメージ +6%"
+      },
+      "maxValues": {
+        "SR": "会心ダメージ +26%〜106%",
+        "SSR": "会心ダメージ +26%〜106%",
+        "UR": "会心ダメージ +26%〜106%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:BlockPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "ガード発動率",
+      "values": {
+        "SR": "ガード発動率 +4%",
+        "SSR": "ガード発動率 +4%",
+        "UR": "ガード発動率 +4%"
+      },
+      "maxValues": {
+        "SR": "ガード発動率 +24%〜104%",
+        "SSR": "ガード発動率 +24%〜104%",
+        "UR": "ガード発動率 +24%〜104%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:BlockAvoidPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "精度",
+      "values": {
+        "SR": "精度 +4%",
+        "SSR": "精度 +4%",
+        "UR": "精度 +4%"
+      },
+      "maxValues": {
+        "SR": "精度 +24%〜104%",
+        "SSR": "精度 +24%〜104%",
+        "UR": "精度 +24%〜104%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S2:CureAddPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "回復量ボーナス",
+      "values": {
+        "SR": "回復量ボーナス +8%",
+        "SSR": "回復量ボーナス +8%",
+        "UR": "回復量ボーナス +8%"
+      },
+      "maxValues": {
+        "SR": "回復量ボーナス +28%〜108%",
+        "SSR": "回復量ボーナス +28%〜108%",
+        "UR": "回復量ボーナス +28%〜108%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:MaxHp",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "体力",
+      "values": {
+        "SR": "体力 +5.93K〜1.08M",
+        "SSR": "体力 +5.93K〜1.08M",
+        "UR": "体力 +5.93K〜1.08M"
+      },
+      "maxValues": {
+        "SR": "体力 +6.96K〜1.27M",
+        "SSR": "体力 +6.96K〜1.27M",
+        "UR": "体力 +6.96K〜1.27M"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:Attack",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "攻撃力",
+      "values": {
+        "SR": "攻撃力 +1.19K〜216.51K",
+        "SSR": "攻撃力 +1.19K〜216.51K",
+        "UR": "攻撃力 +1.19K〜216.51K"
+      },
+      "maxValues": {
+        "SR": "攻撃力 +2.21K〜408K",
+        "SSR": "攻撃力 +2.21K〜408K",
+        "UR": "攻撃力 +2.21K〜408K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:Defence",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "防御力",
+      "values": {
+        "SR": "防御力 +1.19K〜216.51K",
+        "SSR": "防御力 +1.19K〜216.51K",
+        "UR": "防御力 +1.19K〜216.51K"
+      },
+      "maxValues": {
+        "SR": "防御力 +2.21K〜408K",
+        "SSR": "防御力 +2.21K〜408K",
+        "UR": "防御力 +2.21K〜408K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:Speed",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "速度",
+      "values": {
+        "SR": "速度 +949〜173.21K",
+        "SSR": "速度 +949〜173.21K",
+        "UR": "速度 +949〜173.21K"
+      },
+      "maxValues": {
+        "SR": "速度 +1.98K〜364.7K",
+        "SSR": "速度 +1.98K〜364.7K",
+        "UR": "速度 +1.98K〜364.7K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:EffectDodge",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "効果抵抗",
+      "values": {
+        "SR": "効果抵抗 +1.19K〜216.51K",
+        "SSR": "効果抵抗 +1.19K〜216.51K",
+        "UR": "効果抵抗 +1.19K〜216.51K"
+      },
+      "maxValues": {
+        "SR": "効果抵抗 +2.21K〜408K",
+        "SSR": "効果抵抗 +2.21K〜408K",
+        "UR": "効果抵抗 +2.21K〜408K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:EffectRate",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "効果命中",
+      "values": {
+        "SR": "効果命中 +1.19K〜216.51K",
+        "SSR": "効果命中 +1.19K〜216.51K",
+        "UR": "効果命中 +1.19K〜216.51K"
+      },
+      "maxValues": {
+        "SR": "効果命中 +2.21K〜408K",
+        "SSR": "効果命中 +2.21K〜408K",
+        "UR": "効果命中 +2.21K〜408K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:ElementMaster",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "属性熟知",
+      "values": {
+        "SR": "属性熟知 +1.19K〜216.51K",
+        "SSR": "属性熟知 +1.19K〜216.51K",
+        "UR": "属性熟知 +1.19K〜216.51K"
+      },
+      "maxValues": {
+        "SR": "属性熟知 +2.21K〜408K",
+        "SSR": "属性熟知 +2.21K〜408K",
+        "UR": "属性熟知 +2.21K〜408K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:ElementResistance",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "属性耐性",
+      "values": {
+        "SR": "属性耐性 +1.19K〜216.51K",
+        "SSR": "属性耐性 +1.19K〜216.51K",
+        "UR": "属性耐性 +1.19K〜216.51K"
+      },
+      "maxValues": {
+        "SR": "属性耐性 +2.21K〜408K",
+        "SSR": "属性耐性 +2.21K〜408K",
+        "UR": "属性耐性 +2.21K〜408K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:KongFuMaster",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "物理熟知",
+      "values": {
+        "SR": "物理熟知 +1.19K〜216.51K",
+        "SSR": "物理熟知 +1.19K〜216.51K",
+        "UR": "物理熟知 +1.19K〜216.51K"
+      },
+      "maxValues": {
+        "SR": "物理熟知 +2.21K〜408K",
+        "SSR": "物理熟知 +2.21K〜408K",
+        "UR": "物理熟知 +2.21K〜408K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:KongFuResistance",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "物理耐性",
+      "values": {
+        "SR": "物理耐性 +1.19K〜216.51K",
+        "SSR": "物理耐性 +1.19K〜216.51K",
+        "UR": "物理耐性 +1.19K〜216.51K"
+      },
+      "maxValues": {
+        "SR": "物理耐性 +2.21K〜408K",
+        "SSR": "物理耐性 +2.21K〜408K",
+        "UR": "物理耐性 +2.21K〜408K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:BaseMaxHpPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "体力",
+      "values": {
+        "SR": "体力 +10%",
+        "SSR": "体力 +10%",
+        "UR": "体力 +10%"
+      },
+      "maxValues": {
+        "SR": "体力 +20%〜180%",
+        "SSR": "体力 +20%〜180%",
+        "UR": "体力 +20%〜180%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:BaseAttackPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "攻撃力",
+      "values": {
+        "SR": "攻撃力 +10%",
+        "SSR": "攻撃力 +10%",
+        "UR": "攻撃力 +10%"
+      },
+      "maxValues": {
+        "SR": "攻撃力 +20%〜180%",
+        "SSR": "攻撃力 +20%〜180%",
+        "UR": "攻撃力 +20%〜180%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:BaseDefencePercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "防御力",
+      "values": {
+        "SR": "防御力 +10%",
+        "SSR": "防御力 +10%",
+        "UR": "防御力 +10%"
+      },
+      "maxValues": {
+        "SR": "防御力 +20%〜180%",
+        "SSR": "防御力 +20%〜180%",
+        "UR": "防御力 +20%〜180%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:BaseSpeedPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "速度",
+      "values": {
+        "SR": "速度 +10%",
+        "SSR": "速度 +10%",
+        "UR": "速度 +10%"
+      },
+      "maxValues": {
+        "SR": "速度 +20%〜180%",
+        "SSR": "速度 +20%〜180%",
+        "UR": "速度 +20%〜180%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:CritRatePercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "会心率",
+      "values": {
+        "SR": "会心率 +4%",
+        "SSR": "会心率 +4%",
+        "UR": "会心率 +4%"
+      },
+      "maxValues": {
+        "SR": "会心率 +14%〜104%",
+        "SSR": "会心率 +14%〜104%",
+        "UR": "会心率 +14%〜104%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:CritAvoidPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "会心抵抗",
+      "values": {
+        "SR": "会心抵抗 +4%",
+        "SSR": "会心抵抗 +4%",
+        "UR": "会心抵抗 +4%"
+      },
+      "maxValues": {
+        "SR": "会心抵抗 +14%〜104%",
+        "SSR": "会心抵抗 +14%〜104%",
+        "UR": "会心抵抗 +14%〜104%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:CritPowerPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "会心ダメージ",
+      "values": {
+        "SR": "会心ダメージ +6%",
+        "SSR": "会心ダメージ +6%",
+        "UR": "会心ダメージ +6%"
+      },
+      "maxValues": {
+        "SR": "会心ダメージ +16%〜106%",
+        "SSR": "会心ダメージ +16%〜106%",
+        "UR": "会心ダメージ +16%〜106%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:BlockPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "ガード発動率",
+      "values": {
+        "SR": "ガード発動率 +4%",
+        "SSR": "ガード発動率 +4%",
+        "UR": "ガード発動率 +4%"
+      },
+      "maxValues": {
+        "SR": "ガード発動率 +14%〜104%",
+        "SSR": "ガード発動率 +14%〜104%",
+        "UR": "ガード発動率 +14%〜104%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:BlockAvoidPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "精度",
+      "values": {
+        "SR": "精度 +4%",
+        "SSR": "精度 +4%",
+        "UR": "精度 +4%"
+      },
+      "maxValues": {
+        "SR": "精度 +14%〜104%",
+        "SSR": "精度 +14%〜104%",
+        "UR": "精度 +14%〜104%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S3:CureAddPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "回復量ボーナス",
+      "values": {
+        "SR": "回復量ボーナス +8%",
+        "SSR": "回復量ボーナス +8%",
+        "UR": "回復量ボーナス +8%"
+      },
+      "maxValues": {
+        "SR": "回復量ボーナス +18%〜108%",
+        "SSR": "回復量ボーナス +18%〜108%",
+        "UR": "回復量ボーナス +18%〜108%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:MaxHp",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "体力",
+      "values": {
+        "SR": "体力 +25.96K〜108.8K",
+        "SSR": "体力 +25.96K〜108.8K",
+        "UR": "体力 +25.96K〜108.8K"
+      },
+      "maxValues": {
+        "SR": "体力 +27.01K〜205.89K",
+        "SSR": "体力 +27.01K〜205.89K",
+        "UR": "体力 +27.01K〜205.89K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:Attack",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "攻撃力",
+      "values": {
+        "SR": "攻撃力 +5.19K〜21.76K",
+        "SSR": "攻撃力 +5.19K〜21.76K",
+        "UR": "攻撃力 +5.19K〜21.76K"
+      },
+      "maxValues": {
+        "SR": "攻撃力 +6.24K〜118.85K",
+        "SSR": "攻撃力 +6.24K〜118.85K",
+        "UR": "攻撃力 +6.24K〜118.85K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:Defence",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "防御力",
+      "values": {
+        "SR": "防御力 +5.19K〜21.76K",
+        "SSR": "防御力 +5.19K〜21.76K",
+        "UR": "防御力 +5.19K〜21.76K"
+      },
+      "maxValues": {
+        "SR": "防御力 +6.24K〜118.85K",
+        "SSR": "防御力 +6.24K〜118.85K",
+        "UR": "防御力 +6.24K〜118.85K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:Speed",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "速度",
+      "values": {
+        "SR": "速度 +4.15K〜17.41K",
+        "SSR": "速度 +4.15K〜17.41K",
+        "UR": "速度 +4.15K〜17.41K"
+      },
+      "maxValues": {
+        "SR": "速度 +5.2K〜114.5K",
+        "SSR": "速度 +5.2K〜114.5K",
+        "UR": "速度 +5.2K〜114.5K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:EffectDodge",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "効果抵抗",
+      "values": {
+        "SR": "効果抵抗 +5.19K〜21.76K",
+        "SSR": "効果抵抗 +5.19K〜21.76K",
+        "UR": "効果抵抗 +5.19K〜21.76K"
+      },
+      "maxValues": {
+        "SR": "効果抵抗 +6.24K〜118.85K",
+        "SSR": "効果抵抗 +6.24K〜118.85K",
+        "UR": "効果抵抗 +6.24K〜118.85K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:EffectRate",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "効果命中",
+      "values": {
+        "SR": "効果命中 +5.19K〜21.76K",
+        "SSR": "効果命中 +5.19K〜21.76K",
+        "UR": "効果命中 +5.19K〜21.76K"
+      },
+      "maxValues": {
+        "SR": "効果命中 +6.24K〜118.85K",
+        "SSR": "効果命中 +6.24K〜118.85K",
+        "UR": "効果命中 +6.24K〜118.85K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:ElementMaster",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "属性熟知",
+      "values": {
+        "SR": "属性熟知 +5.19K〜21.76K",
+        "SSR": "属性熟知 +5.19K〜21.76K",
+        "UR": "属性熟知 +5.19K〜21.76K"
+      },
+      "maxValues": {
+        "SR": "属性熟知 +6.24K〜118.85K",
+        "SSR": "属性熟知 +6.24K〜118.85K",
+        "UR": "属性熟知 +6.24K〜118.85K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:ElementResistance",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "属性耐性",
+      "values": {
+        "SR": "属性耐性 +5.19K〜21.76K",
+        "SSR": "属性耐性 +5.19K〜21.76K",
+        "UR": "属性耐性 +5.19K〜21.76K"
+      },
+      "maxValues": {
+        "SR": "属性耐性 +6.24K〜118.85K",
+        "SSR": "属性耐性 +6.24K〜118.85K",
+        "UR": "属性耐性 +6.24K〜118.85K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:KongFuMaster",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "物理熟知",
+      "values": {
+        "SR": "物理熟知 +5.19K〜21.76K",
+        "SSR": "物理熟知 +5.19K〜21.76K",
+        "UR": "物理熟知 +5.19K〜21.76K"
+      },
+      "maxValues": {
+        "SR": "物理熟知 +6.24K〜118.85K",
+        "SSR": "物理熟知 +6.24K〜118.85K",
+        "UR": "物理熟知 +6.24K〜118.85K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:KongFuResistance",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "物理耐性",
+      "values": {
+        "SR": "物理耐性 +5.19K〜21.76K",
+        "SSR": "物理耐性 +5.19K〜21.76K",
+        "UR": "物理耐性 +5.19K〜21.76K"
+      },
+      "maxValues": {
+        "SR": "物理耐性 +6.24K〜118.85K",
+        "SSR": "物理耐性 +6.24K〜118.85K",
+        "UR": "物理耐性 +6.24K〜118.85K"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:BaseMaxHpPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "体力",
+      "values": {
+        "SR": "体力 +10%",
+        "SSR": "体力 +10%",
+        "UR": "体力 +10%"
+      },
+      "maxValues": {
+        "SR": "体力 +40%〜160%",
+        "SSR": "体力 +40%〜160%",
+        "UR": "体力 +40%〜160%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:BaseAttackPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "攻撃力",
+      "values": {
+        "SR": "攻撃力 +10%",
+        "SSR": "攻撃力 +10%",
+        "UR": "攻撃力 +10%"
+      },
+      "maxValues": {
+        "SR": "攻撃力 +40%〜160%",
+        "SSR": "攻撃力 +40%〜160%",
+        "UR": "攻撃力 +40%〜160%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:BaseDefencePercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "防御力",
+      "values": {
+        "SR": "防御力 +10%",
+        "SSR": "防御力 +10%",
+        "UR": "防御力 +10%"
+      },
+      "maxValues": {
+        "SR": "防御力 +40%〜160%",
+        "SSR": "防御力 +40%〜160%",
+        "UR": "防御力 +40%〜160%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:BaseSpeedPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "速度",
+      "values": {
+        "SR": "速度 +10%",
+        "SSR": "速度 +10%",
+        "UR": "速度 +10%"
+      },
+      "maxValues": {
+        "SR": "速度 +40%〜160%",
+        "SSR": "速度 +40%〜160%",
+        "UR": "速度 +40%〜160%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:CritRatePercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "会心率",
+      "values": {
+        "SR": "会心率 +4%",
+        "SSR": "会心率 +4%",
+        "UR": "会心率 +4%"
+      },
+      "maxValues": {
+        "SR": "会心率 +14%〜104%",
+        "SSR": "会心率 +14%〜104%",
+        "UR": "会心率 +14%〜104%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:CritAvoidPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "会心抵抗",
+      "values": {
+        "SR": "会心抵抗 +4%",
+        "SSR": "会心抵抗 +4%",
+        "UR": "会心抵抗 +4%"
+      },
+      "maxValues": {
+        "SR": "会心抵抗 +14%〜104%",
+        "SSR": "会心抵抗 +14%〜104%",
+        "UR": "会心抵抗 +14%〜104%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:CritPowerPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "会心ダメージ",
+      "values": {
+        "SR": "会心ダメージ +6%",
+        "SSR": "会心ダメージ +6%",
+        "UR": "会心ダメージ +6%"
+      },
+      "maxValues": {
+        "SR": "会心ダメージ +16%〜106%",
+        "SSR": "会心ダメージ +16%〜106%",
+        "UR": "会心ダメージ +16%〜106%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:BlockPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "ガード発動率",
+      "values": {
+        "SR": "ガード発動率 +4%",
+        "SSR": "ガード発動率 +4%",
+        "UR": "ガード発動率 +4%"
+      },
+      "maxValues": {
+        "SR": "ガード発動率 +14%〜104%",
+        "SSR": "ガード発動率 +14%〜104%",
+        "UR": "ガード発動率 +14%〜104%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:BlockAvoidPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "精度",
+      "values": {
+        "SR": "精度 +4%",
+        "SSR": "精度 +4%",
+        "UR": "精度 +4%"
+      },
+      "maxValues": {
+        "SR": "精度 +14%〜104%",
+        "SSR": "精度 +14%〜104%",
+        "UR": "精度 +14%〜104%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "NormalProp:S4:CureAddPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "回復量ボーナス",
+      "values": {
+        "SR": "回復量ボーナス +8%",
+        "SSR": "回復量ボーナス +8%",
+        "UR": "回復量ボーナス +8%"
+      },
+      "maxValues": {
+        "SR": "回復量ボーナス +18%〜108%",
+        "SSR": "回復量ボーナス +18%〜108%",
+        "UR": "回復量ボーナス +18%〜108%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "4.75%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "20000",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "会心率 + 会心ダメージ",
+      "values": {
+        "SR": "会心率 +3.2% + 会心ダメージ +4.8%",
+        "SSR": "会心率 +4.16% + 会心ダメージ +6.24%",
+        "UR": "会心率 +5.12% + 会心ダメージ +7.68%"
+      },
+      "maxValues": {
+        "SR": "会心率 +9.6% + 会心ダメージ +14.4%",
+        "SSR": "会心率 +12.48% + 会心ダメージ +18.72%",
+        "UR": "会心率 +15.36% + 会心ダメージ +23.04%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.222%",
+        "S2": "0.343%",
+        "S3": "0.343%",
+        "S4": "0.343%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "20001",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "ガード発動率 + ガード効果",
+      "values": {
+        "SR": "ガード発動率 +3.2% + ガード効果 +4.8%",
+        "SSR": "ガード発動率 +4.16% + ガード効果 +6.24%",
+        "UR": "ガード発動率 +5.12% + ガード効果 +7.68%"
+      },
+      "maxValues": {
+        "SR": "ガード発動率 +9.6% + ガード効果 +14.4%",
+        "SSR": "ガード発動率 +12.48% + ガード効果 +18.72%",
+        "UR": "ガード発動率 +15.36% + ガード効果 +23.04%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.222%",
+        "S2": "0.343%",
+        "S3": "0.343%",
+        "S4": "0.343%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "20002",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "会心率 + 精度",
+      "values": {
+        "SR": "会心率 +3.2% + 精度 +3.2%",
+        "SSR": "会心率 +4.16% + 精度 +4.16%",
+        "UR": "会心率 +5.12% + 精度 +5.12%"
+      },
+      "maxValues": {
+        "SR": "会心率 +9.6% + 精度 +9.6%",
+        "SSR": "会心率 +12.48% + 精度 +12.48%",
+        "UR": "会心率 +15.36% + 精度 +15.36%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.222%",
+        "S2": "0.343%",
+        "S3": "0.343%",
+        "S4": "0.343%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "20003",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "会心抵抗 + ガード発動率",
+      "values": {
+        "SR": "会心抵抗 +3.2% + ガード発動率 +3.2%",
+        "SSR": "会心抵抗 +4.16% + ガード発動率 +4.16%",
+        "UR": "会心抵抗 +5.12% + ガード発動率 +5.12%"
+      },
+      "maxValues": {
+        "SR": "会心抵抗 +9.6% + ガード発動率 +9.6%",
+        "SSR": "会心抵抗 +12.48% + ガード発動率 +12.48%",
+        "UR": "会心抵抗 +15.36% + ガード発動率 +15.36%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.222%",
+        "S2": "0.343%",
+        "S3": "0.343%",
+        "S4": "0.343%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "20004",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "ダメージ抵抗 + 回復量ボーナス",
+      "values": {
+        "SR": "ダメージ抵抗 +1.6% + 回復量ボーナス +6.4%",
+        "SSR": "ダメージ抵抗 +2.08% + 回復量ボーナス +8.32%",
+        "UR": "ダメージ抵抗 +2.56% + 回復量ボーナス +10.24%"
+      },
+      "maxValues": {
+        "SR": "ダメージ抵抗 +4.8% + 回復量ボーナス +19.2%",
+        "SSR": "ダメージ抵抗 +6.24% + 回復量ボーナス +24.96%",
+        "UR": "ダメージ抵抗 +7.68% + 回復量ボーナス +30.72%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.222%",
+        "S2": "0.343%",
+        "S3": "0.343%",
+        "S4": "0.343%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "20005",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "プレイヤーへの与ダメージ増加 + プレイヤーからの被ダメージ減少",
+      "values": {
+        "SR": "プレイヤーへの与ダメージ増加 +3.2% + プレイヤーからの被ダメージ減少 +3.2%",
+        "SSR": "プレイヤーへの与ダメージ増加 +4.16% + プレイヤーからの被ダメージ減少 +4.16%",
+        "UR": "プレイヤーへの与ダメージ増加 +5.12% + プレイヤーからの被ダメージ減少 +5.12%"
+      },
+      "maxValues": {
+        "SR": "プレイヤーへの与ダメージ増加 +9.6% + プレイヤーからの被ダメージ減少 +9.6%",
+        "SSR": "プレイヤーへの与ダメージ増加 +12.48% + プレイヤーからの被ダメージ減少 +12.48%",
+        "UR": "プレイヤーへの与ダメージ増加 +15.36% + プレイヤーからの被ダメージ減少 +15.36%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.222%",
+        "S2": "0.343%",
+        "S3": "0.343%",
+        "S4": "0.343%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "20006",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "魔物への与ダメージ増加 + 魔物からの被ダメージ減少",
+      "values": {
+        "SR": "魔物への与ダメージ増加 +3.2% + 魔物からの被ダメージ減少 +3.2%",
+        "SSR": "魔物への与ダメージ増加 +4.16% + 魔物からの被ダメージ減少 +4.16%",
+        "UR": "魔物への与ダメージ増加 +5.12% + 魔物からの被ダメージ減少 +5.12%"
+      },
+      "maxValues": {
+        "SR": "魔物への与ダメージ増加 +9.6% + 魔物からの被ダメージ減少 +9.6%",
+        "SSR": "魔物への与ダメージ増加 +12.48% + 魔物からの被ダメージ減少 +12.48%",
+        "UR": "魔物への与ダメージ増加 +15.36% + 魔物からの被ダメージ減少 +15.36%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.222%",
+        "S2": "0.343%",
+        "S3": "0.343%",
+        "S4": "0.343%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "20019",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "森の国のダンジョンドロップ昇華確率",
+      "values": {
+        "SR": "森の国のダンジョンドロップ昇華確率 +10%",
+        "SSR": "森の国のダンジョンドロップ昇華確率 +10%",
+        "UR": "森の国のダンジョンドロップ昇華確率 +10%"
+      },
+      "maxValues": {
+        "SR": "森の国のダンジョンドロップ昇華確率 +10%",
+        "SSR": "森の国のダンジョンドロップ昇華確率 +10%",
+        "UR": "森の国のダンジョンドロップ昇華確率 +10%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "0.067%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "20020",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "森の国のダンジョン評価報酬が倍になる確率",
+      "values": {
+        "SR": "森の国のダンジョン評価報酬が倍になる確率 +5%",
+        "SSR": "森の国のダンジョン評価報酬が倍になる確率 +5%",
+        "UR": "森の国のダンジョン評価報酬が倍になる確率 +5%"
+      },
+      "maxValues": {
+        "SR": "森の国のダンジョン評価報酬が倍になる確率 +5%",
+        "SSR": "森の国のダンジョン評価報酬が倍になる確率 +5%",
+        "UR": "森の国のダンジョン評価報酬が倍になる確率 +5%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "0.067%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "20021",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "山の国のダンジョンドロップ昇華確率",
+      "values": {
+        "SR": "山の国のダンジョンドロップ昇華確率 +10%",
+        "SSR": "山の国のダンジョンドロップ昇華確率 +10%",
+        "UR": "山の国のダンジョンドロップ昇華確率 +10%"
+      },
+      "maxValues": {
+        "SR": "山の国のダンジョンドロップ昇華確率 +10%",
+        "SSR": "山の国のダンジョンドロップ昇華確率 +10%",
+        "UR": "山の国のダンジョンドロップ昇華確率 +10%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "0.222%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "20022",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "山の国のダンジョン評価報酬が倍になる確率",
+      "values": {
+        "SR": "山の国のダンジョン評価報酬が倍になる確率 +5%",
+        "SSR": "山の国のダンジョン評価報酬が倍になる確率 +5%",
+        "UR": "山の国のダンジョン評価報酬が倍になる確率 +5%"
+      },
+      "maxValues": {
+        "SR": "山の国のダンジョン評価報酬が倍になる確率 +5%",
+        "SSR": "山の国のダンジョン評価報酬が倍になる確率 +5%",
+        "UR": "山の国のダンジョン評価報酬が倍になる確率 +5%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "0.222%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "20023",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "水の国のダンジョンドロップ昇華確率",
+      "values": {
+        "SR": "水の国のダンジョンドロップ昇華確率 +10%",
+        "SSR": "水の国のダンジョンドロップ昇華確率 +10%",
+        "UR": "水の国のダンジョンドロップ昇華確率 +10%"
+      },
+      "maxValues": {
+        "SR": "水の国のダンジョンドロップ昇華確率 +10%",
+        "SSR": "水の国のダンジョンドロップ昇華確率 +10%",
+        "UR": "水の国のダンジョンドロップ昇華確率 +10%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "0.244%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "20024",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "水の国のダンジョン評価報酬が倍になる確率",
+      "values": {
+        "SR": "水の国のダンジョン評価報酬が倍になる確率 +5%",
+        "SSR": "水の国のダンジョン評価報酬が倍になる確率 +5%",
+        "UR": "水の国のダンジョン評価報酬が倍になる確率 +5%"
+      },
+      "maxValues": {
+        "SR": "水の国のダンジョン評価報酬が倍になる確率 +5%",
+        "SSR": "水の国のダンジョン評価報酬が倍になる確率 +5%",
+        "UR": "水の国のダンジョン評価報酬が倍になる確率 +5%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "0.244%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "20025",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "龍の国のダンジョンドロップ昇華確率",
+      "values": {
+        "SR": "龍の国のダンジョンドロップ昇華確率 +20%",
+        "SSR": "龍の国のダンジョンドロップ昇華確率 +20%",
+        "UR": "龍の国のダンジョンドロップ昇華確率 +20%"
+      },
+      "maxValues": {
+        "SR": "龍の国のダンジョンドロップ昇華確率 +20%",
+        "SSR": "龍の国のダンジョンドロップ昇華確率 +20%",
+        "UR": "龍の国のダンジョンドロップ昇華確率 +20%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "0.267%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "20026",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "龍の国のダンジョン評価報酬が倍になる確率",
+      "values": {
+        "SR": "龍の国のダンジョン評価報酬が倍になる確率 +10%",
+        "SSR": "龍の国のダンジョン評価報酬が倍になる確率 +10%",
+        "UR": "龍の国のダンジョン評価報酬が倍になる確率 +10%"
+      },
+      "maxValues": {
+        "SR": "龍の国のダンジョン評価報酬が倍になる確率 +10%",
+        "SSR": "龍の国のダンジョン評価報酬が倍になる確率 +10%",
+        "UR": "龍の国のダンジョン評価報酬が倍になる確率 +10%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S2"
+      ],
+      "probabilities": {
+        "S2": "0.267%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "20027",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "羽の国のダンジョンドロップ昇華確率",
+      "values": {
+        "SR": "羽の国のダンジョンドロップ昇華確率 +20%",
+        "SSR": "羽の国のダンジョンドロップ昇華確率 +20%",
+        "UR": "羽の国のダンジョンドロップ昇華確率 +20%"
+      },
+      "maxValues": {
+        "SR": "羽の国のダンジョンドロップ昇華確率 +20%",
+        "SSR": "羽の国のダンジョンドロップ昇華確率 +20%",
+        "UR": "羽の国のダンジョンドロップ昇華確率 +20%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "0.267%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "20028",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "羽の国のダンジョン評価報酬が倍になる確率",
+      "values": {
+        "SR": "羽の国のダンジョン評価報酬が倍になる確率 +10%",
+        "SSR": "羽の国のダンジョン評価報酬が倍になる確率 +10%",
+        "UR": "羽の国のダンジョン評価報酬が倍になる確率 +10%"
+      },
+      "maxValues": {
+        "SR": "羽の国のダンジョン評価報酬が倍になる確率 +10%",
+        "SSR": "羽の国のダンジョン評価報酬が倍になる確率 +10%",
+        "UR": "羽の国のダンジョン評価報酬が倍になる確率 +10%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S3"
+      ],
+      "probabilities": {
+        "S3": "0.267%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "20029",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "ハーパディのダンジョンドロップ昇華確率",
+      "values": {
+        "SR": "ハーパディのダンジョンドロップ昇華確率 +20%",
+        "SSR": "ハーパディのダンジョンドロップ昇華確率 +20%",
+        "UR": "ハーパディのダンジョンドロップ昇華確率 +20%"
+      },
+      "maxValues": {
+        "SR": "ハーパディのダンジョンドロップ昇華確率 +20%",
+        "SSR": "ハーパディのダンジョンドロップ昇華確率 +20%",
+        "UR": "ハーパディのダンジョンドロップ昇華確率 +20%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "0.267%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "20030",
+      "type": "MultipleProp",
+      "typeLabel": "複合ステータス",
+      "name": "ハーパディのダンジョン評価報酬が倍になる確率",
+      "values": {
+        "SR": "ハーパディのダンジョン評価報酬が倍になる確率 +10%",
+        "SSR": "ハーパディのダンジョン評価報酬が倍になる確率 +10%",
+        "UR": "ハーパディのダンジョン評価報酬が倍になる確率 +10%"
+      },
+      "maxValues": {
+        "SR": "ハーパディのダンジョン評価報酬が倍になる確率 +10%",
+        "SSR": "ハーパディのダンジョン評価報酬が倍になる確率 +10%",
+        "UR": "ハーパディのダンジョン評価報酬が倍になる確率 +10%"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S4"
+      ],
+      "probabilities": {
+        "S4": "0.267%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "30000",
+      "type": "SpecialProp",
+      "typeLabel": "特殊ステータス",
+      "name": "シールドを所持している間、受ける戦技ダメージ減少",
+      "values": {
+        "SR": "シールドを所持している間、受ける戦技ダメージ減少4.8%",
+        "SSR": "シールドを所持している間、受ける戦技ダメージ減少6%",
+        "UR": "シールドを所持している間、受ける戦技ダメージ減少7.2%"
+      },
+      "maxValues": {
+        "SR": "シールドを所持している間、受ける戦技ダメージ減少14.4%",
+        "SSR": "シールドを所持している間、受ける戦技ダメージ減少18%",
+        "UR": "シールドを所持している間、受ける戦技ダメージ減少21.6%"
+      },
+      "effect": "シールドを所持している間、戦技ダメージを軽減する",
+      "slots": "全て",
+      "seasons": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S2": "0.12%",
+        "S3": "0.12%",
+        "S4": "0.12%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "30001",
+      "type": "SpecialProp",
+      "typeLabel": "特殊ステータス",
+      "name": "シールドを持った敵への戦技ダメージ増加",
+      "values": {
+        "SR": "シールドを持った敵への戦技ダメージ増加4.8%",
+        "SSR": "シールドを持った敵への戦技ダメージ増加6%",
+        "UR": "シールドを持った敵への戦技ダメージ増加7.2%"
+      },
+      "maxValues": {
+        "SR": "シールドを持った敵への戦技ダメージ増加14.4%",
+        "SSR": "シールドを持った敵への戦技ダメージ増加18%",
+        "UR": "シールドを持った敵への戦技ダメージ増加21.6%"
+      },
+      "effect": "シールドを持つ敵への与戦技ダメージが増加する",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.077%",
+        "S2": "0.12%",
+        "S3": "0.12%",
+        "S4": "0.12%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "30002",
+      "type": "SpecialProp",
+      "typeLabel": "特殊ステータス",
+      "name": "敵の使い魔への与ダメージが増加する",
+      "values": {
+        "SR": "敵の使い魔への与ダメージが4.8%増加する",
+        "SSR": "敵の使い魔への与ダメージが6%増加する",
+        "UR": "敵の使い魔への与ダメージが7.2%増加する"
+      },
+      "maxValues": {
+        "SR": "敵の使い魔への与ダメージが14.4%増加する",
+        "SSR": "敵の使い魔への与ダメージが18%増加する",
+        "UR": "敵の使い魔への与ダメージが21.6%増加する"
+      },
+      "effect": "敵の使い魔への与ダメージが増加する。",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.077%",
+        "S2": "0.12%",
+        "S3": "0.12%",
+        "S4": "0.12%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "30003",
+      "type": "SpecialProp",
+      "typeLabel": "特殊ステータス",
+      "name": "使い魔の被ダメージを軽減する",
+      "values": {
+        "SR": "使い魔の被ダメージを4.8%軽減する",
+        "SSR": "使い魔の被ダメージを6%軽減する",
+        "UR": "使い魔の被ダメージを7.2%軽減する"
+      },
+      "maxValues": {
+        "SR": "使い魔の被ダメージを14.4%軽減する",
+        "SSR": "使い魔の被ダメージを18%軽減する",
+        "UR": "使い魔の被ダメージを21.6%軽減する"
+      },
+      "effect": "使い魔の被ダメージを軽減する。",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.077%",
+        "S2": "0.12%",
+        "S3": "0.12%",
+        "S4": "0.12%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "30004",
+      "type": "SpecialProp",
+      "typeLabel": "特殊ステータス",
+      "name": "使い魔の与ダメージが増加する",
+      "values": {
+        "SR": "使い魔の与ダメージが4.8%増加する",
+        "SSR": "使い魔の与ダメージが6%増加する",
+        "UR": "使い魔の与ダメージが7.2%増加する"
+      },
+      "maxValues": {
+        "SR": "使い魔の与ダメージが14.4%増加する",
+        "SSR": "使い魔の与ダメージが18%増加する",
+        "UR": "使い魔の与ダメージが21.6%増加する"
+      },
+      "effect": "使い魔の与ダメージが増加する。",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.077%",
+        "S2": "0.12%",
+        "S3": "0.12%",
+        "S4": "0.12%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "30005",
+      "type": "SpecialProp",
+      "typeLabel": "特殊ステータス",
+      "name": "反撃系スキルによる与ダメージが増加",
+      "values": {
+        "SR": "反撃系スキルによる与ダメージが4.2%増加",
+        "SSR": "反撃系スキルによる与ダメージが5.25%増加",
+        "UR": "反撃系スキルによる与ダメージが6.3%増加"
+      },
+      "maxValues": {
+        "SR": "反撃系スキルによる与ダメージが12.6%増加",
+        "SSR": "反撃系スキルによる与ダメージが15.75%増加",
+        "UR": "反撃系スキルによる与ダメージが18.9%増加"
+      },
+      "effect": "反撃系スキルによる与ダメージが増加する。",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.077%",
+        "S2": "0.12%",
+        "S3": "0.12%",
+        "S4": "0.12%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "30006",
+      "type": "SpecialProp",
+      "typeLabel": "特殊ステータス",
+      "name": "凍結、気絶中の敵への戦技ダメージ増加",
+      "values": {
+        "SR": "凍結、気絶中の敵への戦技ダメージ増加5%",
+        "SSR": "凍結、気絶中の敵への戦技ダメージ増加6.25%",
+        "UR": "凍結、気絶中の敵への戦技ダメージ増加7.5%"
+      },
+      "maxValues": {
+        "SR": "凍結、気絶中の敵への戦技ダメージ増加15%",
+        "SSR": "凍結、気絶中の敵への戦技ダメージ増加18.75%",
+        "UR": "凍結、気絶中の敵への戦技ダメージ増加22.5%"
+      },
+      "effect": "凍結または気絶状態の敵への与戦技ダメージが増加する。",
+      "slots": "全て",
+      "seasons": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S2": "0.12%",
+        "S3": "0.12%",
+        "S4": "0.12%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "30007",
+      "type": "SpecialProp",
+      "typeLabel": "特殊ステータス",
+      "name": "デバフを持った敵への戦技ダメージ増加",
+      "values": {
+        "SR": "デバフを持った敵への戦技ダメージ増加5%",
+        "SSR": "デバフを持った敵への戦技ダメージ増加6.25%",
+        "UR": "デバフを持った敵への戦技ダメージ増加7.5%"
+      },
+      "maxValues": {
+        "SR": "デバフを持った敵への戦技ダメージ増加15%",
+        "SSR": "デバフを持った敵への戦技ダメージ増加18.75%",
+        "UR": "デバフを持った敵への戦技ダメージ増加22.5%"
+      },
+      "effect": "デバフ持ちの敵に与戦技ダメージが増加する。",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.077%",
+        "S2": "0.12%",
+        "S3": "0.12%",
+        "S4": "0.12%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "30008",
+      "type": "SpecialProp",
+      "typeLabel": "特殊ステータス",
+      "name": "衝突ダメージが増加する",
+      "values": {
+        "SR": "衝突ダメージが4%増加する",
+        "SSR": "衝突ダメージが5%増加する",
+        "UR": "衝突ダメージが6%増加する"
+      },
+      "maxValues": {
+        "SR": "衝突ダメージが12%増加する",
+        "SSR": "衝突ダメージが15%増加する",
+        "UR": "衝突ダメージが18%増加する"
+      },
+      "effect": "衝突ダメージが増加する。",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.077%",
+        "S2": "0.12%",
+        "S3": "0.12%",
+        "S4": "0.12%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "30009",
+      "type": "SpecialProp",
+      "typeLabel": "特殊ステータス",
+      "name": "打ち上げ状態の敵への戦技ダメージ増加",
+      "values": {
+        "SR": "打ち上げ状態の敵への戦技ダメージ増加5%",
+        "SSR": "打ち上げ状態の敵への戦技ダメージ増加6.25%",
+        "UR": "打ち上げ状態の敵への戦技ダメージ増加7.5%"
+      },
+      "maxValues": {
+        "SR": "打ち上げ状態の敵への戦技ダメージ増加15%",
+        "SSR": "打ち上げ状態の敵への戦技ダメージ増加18.75%",
+        "UR": "打ち上げ状態の敵への戦技ダメージ増加22.5%"
+      },
+      "effect": "空中の敵への与戦技ダメージが増加する。",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.077%",
+        "S2": "0.12%",
+        "S3": "0.12%",
+        "S4": "0.12%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "30010",
+      "type": "SpecialProp",
+      "typeLabel": "特殊ステータス",
+      "name": "防御力を攻撃力に変換",
+      "values": {
+        "SR": "防御力の2.5%を攻撃力に加算する",
+        "SSR": "防御力の3.12%を攻撃力に加算する",
+        "UR": "防御力の3.75%を攻撃力に加算する"
+      },
+      "maxValues": {
+        "SR": "防御力の7.5%を攻撃力に加算する",
+        "SSR": "防御力の9.36%を攻撃力に加算する",
+        "UR": "防御力の11.25%を攻撃力に加算する"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.077%",
+        "S2": "0.12%",
+        "S3": "0.12%",
+        "S4": "0.12%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "30011",
+      "type": "SpecialProp",
+      "typeLabel": "特殊ステータス",
+      "name": "速度を攻撃力に変換",
+      "values": {
+        "SR": "速度の3.2%を攻撃力に加算する",
+        "SSR": "速度の4%を攻撃力に加算する",
+        "UR": "速度の4.8%を攻撃力に加算する"
+      },
+      "maxValues": {
+        "SR": "速度の9.6%を攻撃力に加算する",
+        "SSR": "速度の12%を攻撃力に加算する",
+        "UR": "速度の14.4%を攻撃力に加算する"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.077%",
+        "S2": "0.12%",
+        "S3": "0.12%",
+        "S4": "0.12%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "30012",
+      "type": "SpecialProp",
+      "typeLabel": "特殊ステータス",
+      "name": "体力を攻撃力に変換",
+      "values": {
+        "SR": "体力の0.5%を攻撃力に加算する",
+        "SSR": "体力の0.62%を攻撃力に加算する",
+        "UR": "体力の0.75%を攻撃力に加算する"
+      },
+      "maxValues": {
+        "SR": "体力の1.5%を攻撃力に加算する",
+        "SSR": "体力の1.86%を攻撃力に加算する",
+        "UR": "体力の2.25%を攻撃力に加算する"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.077%",
+        "S2": "0.12%",
+        "S3": "0.12%",
+        "S4": "0.12%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "30013",
+      "type": "SpecialProp",
+      "typeLabel": "特殊ステータス",
+      "name": "効果命中を攻撃力に変換",
+      "values": {
+        "SR": "効果命中の2.5%を攻撃力に加算する",
+        "SSR": "効果命中の3.12%を攻撃力に加算する",
+        "UR": "効果命中の3.75%を攻撃力に加算する"
+      },
+      "maxValues": {
+        "SR": "効果命中の7.5%を攻撃力に加算する",
+        "SSR": "効果命中の9.36%を攻撃力に加算する",
+        "UR": "効果命中の11.25%を攻撃力に加算する"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.077%",
+        "S2": "0.12%",
+        "S3": "0.12%",
+        "S4": "0.12%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "30014",
+      "type": "SpecialProp",
+      "typeLabel": "特殊ステータス",
+      "name": "効果抵抗を防御力に変換",
+      "values": {
+        "SR": "効果抵抗の2.5%を防御力に加算する",
+        "SSR": "効果抵抗の3.12%を防御力に加算する",
+        "UR": "効果抵抗の3.75%を防御力に加算する"
+      },
+      "maxValues": {
+        "SR": "効果抵抗の7.5%を防御力に加算する",
+        "SSR": "効果抵抗の9.36%を防御力に加算する",
+        "UR": "効果抵抗の11.25%を防御力に加算する"
+      },
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.077%",
+        "S2": "0.12%",
+        "S3": "0.12%",
+        "S4": "0.12%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40000",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "火環",
+      "values": {
+        "SR": "戦技ダメージを受けた際、1.65%の確率で火環を発動する",
+        "SSR": "戦技ダメージを受けた際、2.1%の確率で火環を発動する",
+        "UR": "戦技ダメージを受けた際、2.5%の確率で火環を発動する"
+      },
+      "maxValues": {
+        "SR": "戦技ダメージを受けた際、4.95%の確率で火環を発動する",
+        "SSR": "戦技ダメージを受けた際、6.3%の確率で火環を発動する",
+        "UR": "戦技ダメージを受けた際、7.5%の確率で火環を発動する"
+      },
+      "effect": "自身から2マス範囲内の敵全員に火属性ダメージを1回与える。",
+      "slots": "兜・鎧",
+      "seasons": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S2": "0.062%",
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40001",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "戦技ダメージを受けた際、の確率で攻撃した敵を凍結状態にする。1ターン持続",
+      "values": {
+        "UR": "戦技ダメージを受けた際、4%の確率で攻撃した敵を凍結状態にする。1ターン持続"
+      },
+      "maxValues": {
+        "UR": "戦技ダメージを受けた際、4%の確率で攻撃した敵を凍結状態にする。1ターン持続"
+      },
+      "effect": "戦技ダメージを受けた際、一定の確率で攻撃してきた敵を凍結状態にする。1ターン持続。",
+      "slots": "なし",
+      "seasons": [
+        "S3",
+        "S4"
+      ],
+      "probabilities": {},
+      "source": "日本語データ"
+    },
+    {
+      "id": "40002",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "スパーク",
+      "values": {
+        "SR": "戦技による会心ダメージを受けた際、5%の確率でスパークを発動する",
+        "SSR": "戦技による会心ダメージを受けた際、6.25%の確率でスパークを発動する",
+        "UR": "戦技による会心ダメージを受けた際、7.5%の確率でスパークを発動する"
+      },
+      "maxValues": {
+        "SR": "戦技による会心ダメージを受けた際、15%の確率でスパークを発動する",
+        "SSR": "戦技による会心ダメージを受けた際、18.75%の確率でスパークを発動する",
+        "UR": "戦技による会心ダメージを受けた際、22.5%の確率でスパークを発動する"
+      },
+      "effect": "攻撃してきた敵に光属性ダメージを1回与え、4マス範囲内のランダムな敵単体に連鎖する。最大9回連鎖し、同じ敵には1回のみ。",
+      "slots": "鎧",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.04%",
+        "S2": "0.062%",
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40003",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "自動防御",
+      "values": {
+        "UR": "戦技ダメージを受けた際、12.5%の確率で自動防御を発動する"
+      },
+      "maxValues": {
+        "UR": "戦技ダメージを受けた際、37.5%の確率で自動防御を発動する"
+      },
+      "effect": "自身に最大体力を基準としたシールドを1つ付与する。2ターン持続。",
+      "slots": "兜",
+      "seasons": [
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40004",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "震爆",
+      "values": {
+        "SR": "戦技攻撃をガードした際、5%の確率で震爆を発動する",
+        "SSR": "戦技攻撃をガードした際、6.25%の確率で震爆を発動する",
+        "UR": "戦技攻撃をガードした際、7.5%の確率で震爆を発動する"
+      },
+      "maxValues": {
+        "SR": "戦技攻撃をガードした際、15%の確率で震爆を発動する",
+        "SSR": "戦技攻撃をガードした際、18.75%の確率で震爆を発動する",
+        "UR": "戦技攻撃をガードした際、22.5%の確率で震爆を発動する"
+      },
+      "effect": "自身から1マス四角範囲内の敵全員に風属性ダメージを1回与え、100%の基準確率で1マスノックバックさせる。",
+      "slots": "鎧",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.04%",
+        "S2": "0.062%",
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40006",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "地火",
+      "values": {
+        "UR": "移動後、22.5%の確率で地火を発動する"
+      },
+      "maxValues": {
+        "UR": "移動後、67.5%の確率で地火を発動する"
+      },
+      "effect": "自身から1マス範囲内の地形に燃焼を付与する。",
+      "slots": "靴",
+      "seasons": [
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40007",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "急襲",
+      "values": {
+        "UR": "移動後の着地時、22.5%の確率で急襲を発動する"
+      },
+      "maxValues": {
+        "UR": "移動後の着地時、67.5%の確率で急襲を発動する"
+      },
+      "effect": "自身から1マス範囲内の敵全員に物理ダメージを1回与える。",
+      "slots": "靴",
+      "seasons": [
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40008",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "戦技ダメージを受けた際、の確率で2マス以内の任意の空いているマスへ瞬間移動する",
+      "values": {
+        "UR": "戦技ダメージを受けた際、4%の確率で2マス以内の任意の空いているマスへ瞬間移動する"
+      },
+      "maxValues": {
+        "UR": "戦技ダメージを受けた際、4%の確率で2マス以内の任意の空いているマスへ瞬間移動する"
+      },
+      "effect": "戦技ダメージを受けた際、一定の確率で2マス以内の任意の空いているマスへ瞬間移動する。",
+      "slots": "なし",
+      "seasons": [
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40009",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "ダメージを受けると、の確率でそのダメージを回避し、1回の戦闘で回まで発動可能",
+      "values": {
+        "UR": "ダメージを受けると、2.8%の確率でそのダメージを回避し、1回の戦闘で6回まで発動可能"
+      },
+      "maxValues": {
+        "UR": "ダメージを受けると、8.4%の確率でそのダメージを回避し、1回の戦闘で6回まで発動可能"
+      },
+      "effect": "ダメージを受けると、一定の確率でそのダメージを回避する。1回の戦闘での発動回数には制限がある。",
+      "slots": "靴",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.04%",
+        "S2": "0.062%",
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40010",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "連閃",
+      "values": {
+        "SR": "単体戦技で敵にダメージを与えた際、6.7%の確率で連閃を発動する",
+        "SSR": "単体戦技で敵にダメージを与えた際、8.33%の確率で連閃を発動する",
+        "UR": "単体戦技で敵にダメージを与えた際、10%の確率で連閃を発動する"
+      },
+      "maxValues": {
+        "SR": "単体戦技で敵にダメージを与えた際、20.1%の確率で連閃を発動する",
+        "SSR": "単体戦技で敵にダメージを与えた際、24.99%の確率で連閃を発動する",
+        "UR": "単体戦技で敵にダメージを与えた際、30%の確率で連閃を発動する"
+      },
+      "effect": "戦技攻撃を受けた敵に追加で光属性ダメージを1回与える。",
+      "slots": "剣・杖",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.04%",
+        "S2": "0.062%",
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40011",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "破気勁",
+      "values": {
+        "UR": "戦技で敵にダメージを与えた際、11.25%の確率で破気勁を発動する"
+      },
+      "maxValues": {
+        "UR": "戦技で敵にダメージを与えた際、33.75%の確率で破気勁を発動する"
+      },
+      "effect": "戦技攻撃を受けた敵に追加で風属性ダメージを1回与える。",
+      "slots": "剣・杖",
+      "seasons": [
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40012",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "爆炎勁",
+      "values": {
+        "SR": "戦技で敵に会心ダメージを与えた際、10%の確率で爆炎勁を発動する",
+        "SSR": "戦技で敵に会心ダメージを与えた際、12.5%の確率で爆炎勁を発動する",
+        "UR": "戦技で敵に会心ダメージを与えた際、15%の確率で爆炎勁を発動する"
+      },
+      "maxValues": {
+        "SR": "戦技で敵に会心ダメージを与えた際、30%の確率で爆炎勁を発動する",
+        "SSR": "戦技で敵に会心ダメージを与えた際、37.5%の確率で爆炎勁を発動する",
+        "UR": "戦技で敵に会心ダメージを与えた際、45%の確率で爆炎勁を発動する"
+      },
+      "effect": "戦技攻撃を受けた敵およびそこから1マス範囲内の敵全員に追加で火属性ダメージを1回与える。",
+      "slots": "剣・杖",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.04%",
+        "S2": "0.062%",
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40013",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "超過ダメージ爆破",
+      "values": {
+        "SR": "敵を撃破すると、10%の確率で超過ダメージ爆破が発動する",
+        "SSR": "敵を撃破すると、12.5%の確率で超過ダメージ爆破が発動する",
+        "UR": "敵を撃破すると、15%の確率で超過ダメージ爆破が発動する"
+      },
+      "maxValues": {
+        "SR": "敵を撃破すると、30%の確率で超過ダメージ爆破が発動する",
+        "SSR": "敵を撃破すると、37.5%の確率で超過ダメージ爆破が発動する",
+        "UR": "敵を撃破すると、45%の確率で超過ダメージ爆破が発動する"
+      },
+      "effect": "撃破された敵の周囲2マス範囲内の敵全員に火属性固定ダメージを1回与える。ダメージ量は超過ダメージの一定割合となる。",
+      "slots": "剣・杖",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.04%",
+        "S2": "0.062%",
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40014",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "追加防護",
+      "values": {
+        "SR": "戦技で味方を回復した際、10%の確率で追加防護を発動する",
+        "SSR": "戦技で味方を回復した際、12.5%の確率で追加防護を発動する",
+        "UR": "戦技で味方を回復した際、15%の確率で追加防護を発動する"
+      },
+      "maxValues": {
+        "SR": "戦技で味方を回復した際、30%の確率で追加防護を発動する",
+        "SSR": "戦技で味方を回復した際、37.5%の確率で追加防護を発動する",
+        "UR": "戦技で味方を回復した際、45%の確率で追加防護を発動する"
+      },
+      "effect": "回復を受けた味方に、自身の最大体力を基準としたシールドを1つ付与する。2ターン持続。",
+      "slots": "杖・魔導水晶・法書",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.04%",
+        "S2": "0.062%",
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40015",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "戦技を発動した後、の確率でその戦技のクールタイムを即座にリセットし再び発動する。毎ターン回まで発動可能",
+      "values": {
+        "UR": "戦技を発動した後、8%の確率でその戦技のクールタイムを即座にリセットし再び発動する。毎ターン1回まで発動可能"
+      },
+      "maxValues": {
+        "UR": "戦技を発動した後、8%の確率でその戦技のクールタイムを即座にリセットし再び発動する。毎ターン1回まで発動可能"
+      },
+      "effect": "戦技を発動した後、一定の確率でその戦技のクールタイムを即座にリセットし再び発動する。毎ターンの発動回数には制限がある。",
+      "slots": "なし",
+      "seasons": [
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S3": "0.053%",
+        "S4": "0.047%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40016",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "現在のプランの中で最もクールタイムが長い戦技のクールタイムを1ターン短縮する",
+      "values": {
+        "UR": "現在のプランの中で最もクールタイムが長い戦技のクールタイムを1ターン短縮する"
+      },
+      "maxValues": {
+        "UR": "現在のプランの中で最もクールタイムが長い戦技のクールタイムを1ターン短縮する"
+      },
+      "effect": "現在のプランの中で最もクールタイムが長い戦技のクールタイムを1ターン短縮する。",
+      "slots": "なし",
+      "seasons": [
+        "S3",
+        "S4"
+      ],
+      "probabilities": {},
+      "source": "日本語データ"
+    },
+    {
+      "id": "40017",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "隕石術",
+      "values": {
+        "SR": "自身のターン開始時、10%の確率で隕石術を発動する",
+        "SSR": "自身のターン開始時、12.5%の確率で隕石術を発動する",
+        "UR": "自身のターン開始時、15%の確率で隕石術を発動する"
+      },
+      "maxValues": {
+        "SR": "自身のターン開始時、30%の確率で隕石術を発動する",
+        "SSR": "自身のターン開始時、37.5%の確率で隕石術を発動する",
+        "UR": "自身のターン開始時、45%の確率で隕石術を発動する"
+      },
+      "effect": "自身から5マス以内の目標を1体選択し、目標の1マス四角範囲内の敵全員に火属性ダメージを1回与える。",
+      "slots": "全て",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.04%",
+        "S2": "0.062%",
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40018",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "落雷",
+      "values": {
+        "SR": "自身から3マス以内にいる敵が移動した際、7.7%の確率で落雷を発動する",
+        "SSR": "自身から3マス以内にいる敵が移動した際、9.62%の確率で落雷を発動する",
+        "UR": "自身から3マス以内にいる敵が移動した際、11.5%の確率で落雷を発動する"
+      },
+      "maxValues": {
+        "SR": "自身から3マス以内にいる敵が移動した際、23.1%の確率で落雷を発動する",
+        "SSR": "自身から3マス以内にいる敵が移動した際、28.86%の確率で落雷を発動する",
+        "UR": "自身から3マス以内にいる敵が移動した際、34.5%の確率で落雷を発動する"
+      },
+      "effect": "敵単体に光属性ダメージを1回与える。",
+      "slots": "盾・バトルグローブ・法書・魔導水晶",
+      "seasons": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S2": "0.062%",
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40019",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "風盾",
+      "values": {
+        "SR": "戦闘開始と同時に風盾を発動する",
+        "SSR": "戦闘開始と同時に風盾を発動する",
+        "UR": "戦闘開始と同時に風盾を発動する"
+      },
+      "maxValues": {
+        "SR": "戦闘開始と同時に風盾を発動する",
+        "SSR": "戦闘開始と同時に風盾を発動する",
+        "UR": "戦闘開始と同時に風盾を発動する"
+      },
+      "effect": "自身に最大体力を基準としたシールドを1つ付与する。",
+      "slots": "なし",
+      "seasons": [
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S2": "0.062%",
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40020",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "召喚：ノール戦士",
+      "values": {
+        "SR": "戦闘ターン開始前に召喚：ノール戦士を発動する",
+        "SSR": "戦闘ターン開始前に召喚：ノール戦士を発動する",
+        "UR": "戦闘ターン開始前に召喚：ノール戦士を発動する"
+      },
+      "maxValues": {
+        "SR": "戦闘ターン開始前に召喚：ノール戦士を発動する",
+        "SSR": "戦闘ターン開始前に召喚：ノール戦士を発動する",
+        "UR": "戦闘ターン開始前に召喚：ノール戦士を発動する"
+      },
+      "effect": "前方にノール戦士を1体召喚し、即座に行動させる。使い魔は一定割合でキャラクターのステータスを継承し、最大5ターンまで戦場に存在する。",
+      "slots": "なし",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "0.02%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "40021",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "召喚：ノール投擲兵",
+      "values": {
+        "SR": "戦闘ターン開始前に召喚：ノール投擲兵を発動する",
+        "SSR": "戦闘ターン開始前に召喚：ノール投擲兵を発動する",
+        "UR": "戦闘ターン開始前に召喚：ノール投擲兵を発動する"
+      },
+      "maxValues": {
+        "SR": "戦闘ターン開始前に召喚：ノール投擲兵を発動する",
+        "SSR": "戦闘ターン開始前に召喚：ノール投擲兵を発動する",
+        "UR": "戦闘ターン開始前に召喚：ノール投擲兵を発動する"
+      },
+      "effect": "背後にノール投擲兵を1体召喚し、即座に行動させる。使い魔は一定割合でキャラクターのステータスを継承し、最大5ターンまで戦場に存在する。",
+      "slots": "なし",
+      "seasons": [
+        "S1"
+      ],
+      "probabilities": {
+        "S1": "0.02%"
+      },
+      "source": "日本語データ"
+    },
+    {
+      "id": "40022",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "召喚：ノール戦士",
+      "values": {
+        "SR": "戦闘ターン開始前に召喚：ノール戦士を発動する",
+        "SSR": "戦闘ターン開始前に召喚：ノール戦士を発動する",
+        "UR": "戦闘ターン開始前に召喚：ノール戦士を発動する"
+      },
+      "maxValues": {
+        "SR": "戦闘ターン開始前に召喚：ノール戦士を発動する",
+        "SSR": "戦闘ターン開始前に召喚：ノール戦士を発動する",
+        "UR": "戦闘ターン開始前に召喚：ノール戦士を発動する"
+      },
+      "effect": "前方にノール戦士を1体召喚し、即座に行動させる。使い魔は一定割合でキャラクターのステータスを継承し、最大5ターンまで戦場に存在する。",
+      "slots": "なし",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.08%",
+        "S2": "0.062%",
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40023",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "召喚：ノール投擲兵",
+      "values": {
+        "SR": "戦闘ターン開始前に召喚：ノール投擲兵を発動する",
+        "SSR": "戦闘ターン開始前に召喚：ノール投擲兵を発動する",
+        "UR": "戦闘ターン開始前に召喚：ノール投擲兵を発動する"
+      },
+      "maxValues": {
+        "SR": "戦闘ターン開始前に召喚：ノール投擲兵を発動する",
+        "SSR": "戦闘ターン開始前に召喚：ノール投擲兵を発動する",
+        "UR": "戦闘ターン開始前に召喚：ノール投擲兵を発動する"
+      },
+      "effect": "背後にノール投擲兵を1体召喚し、即座に行動させる。使い魔は一定割合でキャラクターのステータスを継承し、最大5ターンまで戦場に存在する。",
+      "slots": "なし",
+      "seasons": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S1": "0.08%",
+        "S2": "0.062%",
+        "S3": "0.044%",
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40028",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "浄化",
+      "values": {
+        "UR": "自身のターン開始時、20%の確率で浄化を発動する"
+      },
+      "maxValues": {
+        "UR": "自身のターン開始時、20%の確率で浄化を発動する"
+      },
+      "effect": "自身に付与された状態異常またはデバフを1つ解除する。",
+      "slots": "全て",
+      "seasons": [
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40031",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "魂喰い",
+      "values": {
+        "SR": "敵を撃破した際、40%の確率で魂喰いを発動し、毎ターン1回まで発動可能",
+        "SSR": "敵を撃破した際、50%の確率で魂喰いを発動し、毎ターン2回まで発動可能",
+        "UR": "敵を撃破した際、60%の確率で魂喰いを発動し、毎ターン2回まで発動可能"
+      },
+      "maxValues": {
+        "SR": "敵を撃破した際、40%の確率で魂喰いを発動し、毎ターン1回まで発動可能",
+        "SSR": "敵を撃破した際、50%の確率で魂喰いを発動し、毎ターン2回まで発動可能",
+        "UR": "敵を撃破した際、60%の確率で魂喰いを発動し、毎ターン2回まで発動可能"
+      },
+      "effect": "自身を1回回復する。",
+      "slots": "全て",
+      "seasons": [
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S4": "0.04%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40034",
+      "type": "PassiveSkill",
+      "typeLabel": "秘法ステータス",
+      "name": "水爆術",
+      "values": {
+        "SR": "自身のターン開始時、30%の確率で水爆術を発動する",
+        "SSR": "自身のターン開始時、37.5%の確率で水爆術を発動する",
+        "UR": "自身のターン開始時、45%の確率で水爆術を発動する"
+      },
+      "maxValues": {
+        "SR": "自身のターン開始時、30%の確率で水爆術を発動する",
+        "SSR": "自身のターン開始時、37.5%の確率で水爆術を発動する",
+        "UR": "自身のターン開始時、45%の確率で水爆術を発動する"
+      },
+      "effect": "自身から1マス四角範囲内の敵全員に水属性ダメージを1回与える。",
+      "slots": "全て",
+      "seasons": [
+        "S4",
+        "S5"
+      ],
+      "probabilities": {
+        "S4": "0.053%"
+      },
+      "source": "日本語データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40042",
+      "type": "PassiveSkill",
+      "name": "旋風",
+      "values": {
+        "SR": "戦技被ダメージ時、10%で旋風を発動。1ターン4回まで",
+        "SSR": "戦技被ダメージ時、12.5%で旋風を発動。1ターン4回まで",
+        "UR": "戦技被ダメージ時、15%で旋風を発動。1ターン4回まで"
+      },
+      "typeLabel": "秘法ステータス",
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40039",
+      "type": "PassiveSkill",
+      "name": "看破",
+      "values": {
+        "SR": "戦技ダメージをガードされると、10%で看破を発動",
+        "SSR": "戦技ダメージをガードされると、12.5%で看破を発動",
+        "UR": "戦技ダメージをガードされると、15%で看破を発動"
+      },
+      "typeLabel": "秘法ステータス",
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "20032",
+      "type": "MultipleProp",
+      "name": "イグニスの評価報酬",
+      "values": {
+        "SR": "評価報酬2倍の確率 ＋10%",
+        "SSR": "評価報酬2倍の確率 ＋10%",
+        "UR": "評価報酬2倍の確率 ＋10%"
+      },
+      "typeLabel": "複合ステータス",
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "20031",
+      "type": "MultipleProp",
+      "name": "イグニスの装備昇華",
+      "values": {
+        "SR": "装備ドロップの品質昇華率 ＋20%",
+        "SSR": "装備ドロップの品質昇華率 ＋20%",
+        "UR": "装備ドロップの品質昇華率 ＋20%"
+      },
+      "typeLabel": "複合ステータス",
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "40040",
+      "type": "PassiveSkill",
+      "name": "強靭",
+      "values": {
+        "SR": "戦技の会心ダメージを受けると、10%で強靭を発動",
+        "SSR": "戦技の会心ダメージを受けると、12.5%で強靭を発動",
+        "UR": "戦技の会心ダメージを受けると、15%で強靭を発動"
+      },
+      "typeLabel": "秘法ステータス",
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:MaxHp",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "体力",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:Attack",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "攻撃力",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:Defence",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "防御力",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:Speed",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "速度",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:EffectDodge",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "効果抵抗",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:EffectRate",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "効果命中",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:ElementMaster",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "属性熟知",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:ElementResistance",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "属性耐性",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:KongFuMaster",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "物理熟知",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:KongFuResistance",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "物理耐性",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:BaseMaxHpPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "体力",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:BaseAttackPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "攻撃力",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:BaseDefencePercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "防御力",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:BaseSpeedPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "速度",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:CritRatePercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "会心率",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:CritAvoidPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "会心抵抗",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:CritPowerPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "会心ダメージ",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:BlockPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "ガード発動率",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:BlockAvoidPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "精度",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    },
+    {
+      "id": "NormalProp:S5:CureAddPercent",
+      "type": "NormalProp",
+      "typeLabel": "単一ステータス",
+      "name": "回復量ボーナス",
+      "values": {
+        "SR": "装備Lv・品質により変動",
+        "SSR": "装備Lv・品質により変動",
+        "UR": "装備Lv・品質により変動"
+      },
+      "maxValues": {},
+      "effect": "",
+      "slots": "全て",
+      "seasons": [
+        "S5"
+      ],
+      "probabilities": {},
+      "source": "海外データ",
+      "overseasS5": true
+    }
+  ],
+  "seasonNames": {
+    "S0": "非シーズン",
+    "S1": "水の国",
+    "S2": "龍の国",
+    "S3": "羽の国",
+    "S4": "ハーパディ",
+    "S5": "イグニス",
+    "S6": "エポルシ",
+    "S7": "ノヴァ"
+  },
+  "sources": {
+    "sub": "https://tsueken.com/pages/kb/equipment_options.html?v=20260703-equipment-affix-conversion-1",
+    "sets": "https://www.purrwikimania.com/ja/equipment"
+  }
+}

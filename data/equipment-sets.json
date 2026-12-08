@@ -1,0 +1,991 @@
+[
+  {
+    "id": "1",
+    "name": "反発",
+    "original": "Repulsion",
+    "tentativeName": true,
+    "seasons": [
+      "S1"
+    ],
+    "levels": [
+      100
+    ],
+    "two": "攻撃力 +20%, 防御力 +20%",
+    "four": "シールド中、戦技による被ダメージを軽減。軽減率は個別スキル側の設定。",
+    "referenceEffects": {
+      "name": "防御",
+      "two": "防御力 +30%、攻撃力 +30%",
+      "four": "シールド所持中、受ける戦技ダメージが36%減少。"
+    }
+  },
+  {
+    "id": "2",
+    "name": "障壁",
+    "original": "Barrier",
+    "tentativeName": true,
+    "seasons": [
+      "S1"
+    ],
+    "levels": [
+      100
+    ],
+    "two": "HP +20%, 速度 +20%",
+    "four": "戦闘開始前に風盾を発動。",
+    "referenceEffects": {
+      "name": "障壁",
+      "two": "体力 +30%、速度 +30%",
+      "four": "戦闘開始と同時に風盾を発動。風盾は自身の最大体力の25%に相当するシールドを1つ付与。"
+    }
+  },
+  {
+    "id": "3",
+    "name": "制圧",
+    "original": "Repression",
+    "tentativeName": true,
+    "seasons": [
+      "S1"
+    ],
+    "levels": [
+      100
+    ],
+    "two": "与ダメージ増加 +4%, 攻撃力 +20%",
+    "four": "凍結・気絶状態の敵への戦技ダメージが増加。増加率は個別スキル側の設定。",
+    "referenceEffects": {
+      "name": "制圧",
+      "two": "ダメージ増加 +6%、攻撃力 +30%",
+      "four": "凍結・気絶中の敵への戦技ダメージが36%増加。"
+    }
+  },
+  {
+    "id": "4",
+    "name": "灼心",
+    "original": "Heartsear",
+    "tentativeName": true,
+    "seasons": [
+      "S1"
+    ],
+    "levels": [
+      100
+    ],
+    "two": "会心率 +8%, 攻撃力 +20%",
+    "four": "戦技被ダメージ時、15%で火環を発動。",
+    "referenceEffects": {
+      "name": "灼心",
+      "two": "会心率 +12%、攻撃力 +30%",
+      "four": "戦技ダメージを受けた際、15%の確率で火環を発動。自身から2マス以内の敵全員に火属性ダメージを1回与える。"
+    }
+  },
+  {
+    "id": "5",
+    "name": "天雷の裁き",
+    "original": "Thunder Wrath",
+    "tentativeName": false,
+    "seasons": [
+      "S1"
+    ],
+    "levels": [
+      100
+    ],
+    "two": "会心率 +8%, 会心ダメージ +12%",
+    "four": "3マス以内の敵が移動した際、34%で落雷を発動。",
+    "referenceEffects": {
+      "name": "天雷の裁き",
+      "two": "会心率 +12%、会心ダメージ +18%",
+      "four": "自身から3マス以内の敵が移動した際、34%の確率で落雷を発動。敵単体に光属性ダメージを1回与える。"
+    }
+  },
+  {
+    "id": "6",
+    "name": "均衡",
+    "original": "Balanced",
+    "tentativeName": true,
+    "seasons": [],
+    "levels": [],
+    "two": "攻撃力 +20%, 防御力 +20%",
+    "four": "会心率＋8%、ガード発動率＋8%。"
+  },
+  {
+    "id": "11",
+    "name": "同化",
+    "original": "Assimilation",
+    "tentativeName": true,
+    "seasons": [
+      "S2"
+    ],
+    "levels": [
+      130
+    ],
+    "two": "被ダメージ軽減 +4%, 防御力 +20%",
+    "four": "戦技被ダメージ時、25%で自動防御を発動。"
+  },
+  {
+    "id": "12",
+    "name": "不屈",
+    "original": "Indomitable",
+    "tentativeName": true,
+    "seasons": [
+      "S2"
+    ],
+    "levels": [
+      130
+    ],
+    "two": "与ダメージ増加 +4%, 攻撃力 +20%",
+    "four": "初めて致死ダメージを受けた際、応急保護を発動。"
+  },
+  {
+    "id": "13",
+    "name": "落撃",
+    "original": "Cratering",
+    "tentativeName": true,
+    "seasons": [
+      "S2"
+    ],
+    "levels": [
+      130
+    ],
+    "two": "攻撃力 +20%, 速度 +20%",
+    "four": "着地時、45%で急襲を発動。"
+  },
+  {
+    "id": "14",
+    "name": "幻影",
+    "original": "Ephemeral",
+    "tentativeName": true,
+    "seasons": [
+      "S2"
+    ],
+    "levels": [
+      130
+    ],
+    "two": "防御力 +20%, HP +20%",
+    "four": "戦技被ダメージ時、12%で周囲2マス以内の空きマスへ転移。"
+  },
+  {
+    "id": "15",
+    "name": "追撃",
+    "original": "Pursuit",
+    "tentativeName": true,
+    "seasons": [
+      "S2"
+    ],
+    "levels": [
+      130
+    ],
+    "two": "精度 +8%, 速度 +20%",
+    "four": "戦技でダメージを与えると、22.5%で破気勁を発動。"
+  },
+  {
+    "id": "16",
+    "name": "熟練",
+    "original": "Masterful",
+    "tentativeName": true,
+    "seasons": [
+      "S2"
+    ],
+    "levels": [
+      130
+    ],
+    "two": "会心率 +8%, 速度 +20%",
+    "four": "戦技使用後、23%でクールタイムをリセットして再使用。1ターン1回まで。"
+  },
+  {
+    "id": "17",
+    "name": "火炙り",
+    "original": "Immolation",
+    "tentativeName": false,
+    "seasons": [
+      "S2"
+    ],
+    "levels": [
+      130
+    ],
+    "two": "ガード発動率 +8%, 速度 +20%",
+    "four": "移動後、45%で地火を発動。"
+  },
+  {
+    "id": "18",
+    "name": "冷気",
+    "original": "Cold",
+    "tentativeName": true,
+    "seasons": [
+      "S2"
+    ],
+    "levels": [
+      130
+    ],
+    "two": "ガード発動率 +8%, HP +20%",
+    "four": "戦技被ダメージ時、16%で攻撃者を1ターン凍結。"
+  },
+  {
+    "id": "19",
+    "name": "事前詠唱",
+    "original": "Chanting Prelude",
+    "tentativeName": false,
+    "seasons": [
+      "S2"
+    ],
+    "levels": [
+      130
+    ],
+    "two": "会心率 +8%, 会心ダメージ +12%",
+    "four": "編成中でクールタイムが最長の戦技1個のクールタイムを1ターン短縮。"
+  },
+  {
+    "id": "21",
+    "name": "城塞",
+    "original": "Bulwark",
+    "tentativeName": true,
+    "seasons": [
+      "S3"
+    ],
+    "levels": [
+      160
+    ],
+    "two": "ガード発動率 +10%, 防御力 +25%",
+    "four": "戦技攻撃をガードすると、30%でエネルギー吸収を発動。1ターン5回まで。"
+  },
+  {
+    "id": "22",
+    "name": "幻霊",
+    "original": "Eidolon",
+    "tentativeName": true,
+    "seasons": [
+      "S3"
+    ],
+    "levels": [
+      160
+    ],
+    "two": "HP +25%, 速度 +25%",
+    "four": "戦闘開始前に牙雷獣を召喚。"
+  },
+  {
+    "id": "23",
+    "name": "凶猛",
+    "original": "Ferocity",
+    "tentativeName": true,
+    "seasons": [
+      "S3"
+    ],
+    "levels": [
+      160
+    ],
+    "two": "会心率 +10%, 攻撃力 +25%",
+    "four": "致死ダメージを受けるたび、執念を発動。"
+  },
+  {
+    "id": "24",
+    "name": "不動",
+    "original": "Anchor",
+    "tentativeName": true,
+    "seasons": [
+      "S3"
+    ],
+    "levels": [
+      160
+    ],
+    "two": "攻撃力 +25%, 防御力 +25%",
+    "four": "自ターン開始時、100%で不動如山を発動。"
+  },
+  {
+    "id": "25",
+    "name": "浄化",
+    "original": "Purify",
+    "tentativeName": false,
+    "seasons": [
+      "S3"
+    ],
+    "levels": [
+      160
+    ],
+    "two": "精度 +10%, HP +25%",
+    "four": "自ターン開始時、40%で浄化を発動。"
+  },
+  {
+    "id": "26",
+    "name": "神行",
+    "original": "Divine Step",
+    "tentativeName": false,
+    "seasons": [
+      "S3",
+      "S5"
+    ],
+    "levels": [
+      160,
+      220
+    ],
+    "two": "会心率 +10%、速度 +25%",
+    "four": "戦闘ターン開始前に〈神行〉を発動する。",
+    "triggeredEffect": {
+      "name": "神行",
+      "description": "移動力が上昇する。解除不可。"
+    }
+  },
+  {
+    "id": "27",
+    "name": "奮起",
+    "original": "Fervor",
+    "tentativeName": false,
+    "seasons": [
+      "S3"
+    ],
+    "levels": [
+      160
+    ],
+    "two": "HP +25%, 速度 +25%",
+    "four": "戦技で味方を回復した際、30%でその味方の行動ゲージを20%進める。"
+  },
+  {
+    "id": "28",
+    "name": "魂喰い",
+    "original": "Soul Devour",
+    "tentativeName": false,
+    "seasons": [
+      "S3"
+    ],
+    "levels": [
+      160
+    ],
+    "two": "会心率 +10%, 攻撃力 +25%",
+    "four": "敵撃破時に魂喰いを発動。1ターン2回まで。"
+  },
+  {
+    "id": "29",
+    "name": "先行",
+    "original": "Antecedent",
+    "tentativeName": false,
+    "seasons": [
+      "S3",
+      "S5"
+    ],
+    "levels": [
+      160,
+      220
+    ],
+    "two": "防御力 +25%、速度 +25%",
+    "four": "自身のターン開始時に30%の確率で〈先制攻撃〉を発動する。1戦闘につき最大2回。",
+    "triggeredEffect": {
+      "name": "先制攻撃",
+      "description": "攻撃力が最も高い味方の行動順が20%進む。"
+    }
+  },
+  {
+    "id": "30",
+    "name": "反響",
+    "original": "Echo",
+    "tentativeName": true,
+    "seasons": [
+      "S3"
+    ],
+    "levels": [
+      160
+    ],
+    "two": "被ダメージ軽減 +5%, HP +25%",
+    "four": "使い魔の死亡・消滅時、75%で霊契の反響を発動。1ターン2回まで。"
+  },
+  {
+    "id": "31",
+    "name": "波紋",
+    "original": "Ripple",
+    "tentativeName": true,
+    "seasons": [
+      "S3"
+    ],
+    "levels": [
+      160
+    ],
+    "two": "攻撃力 +25%, 速度 +25%",
+    "four": "自ターン開始時、30%で水爆術を発動。"
+  },
+  {
+    "id": "32",
+    "name": "統御",
+    "original": "Reign",
+    "tentativeName": true,
+    "seasons": [
+      "S3"
+    ],
+    "levels": [
+      160
+    ],
+    "two": "ガード発動率 +10%, HP +25%",
+    "four": "戦闘開始前にかかしを発動。"
+  },
+  {
+    "id": "33",
+    "name": "狂乱",
+    "original": "Rampage",
+    "tentativeName": true,
+    "seasons": [
+      "S3"
+    ],
+    "levels": [
+      160
+    ],
+    "two": "与ダメージ増加 +5%, 被ダメージ軽減 +5%",
+    "four": "戦技でダメージを与えると、60%で狂鮫の暴食を発動。2ターンにつき2回まで。"
+  },
+  {
+    "id": "41",
+    "name": "占い",
+    "original": "Divination",
+    "tentativeName": false,
+    "seasons": [
+      "S4"
+    ],
+    "levels": [
+      190
+    ],
+    "two": "攻撃力 +25%, 速度 +25%",
+    "four": "戦闘開始前に占いを発動。"
+  },
+  {
+    "id": "42",
+    "name": "藤棘",
+    "original": "Thorn Lash",
+    "tentativeName": false,
+    "seasons": [
+      "S4"
+    ],
+    "levels": [
+      190
+    ],
+    "two": "ガード発動率 +10%, 防御力 +25%",
+    "four": "周囲1マス四方で敵のターンが終了すると、100%で藤棘を発動。"
+  },
+  {
+    "id": "43",
+    "name": "看破",
+    "original": "Insight",
+    "tentativeName": false,
+    "seasons": [
+      "S4"
+    ],
+    "levels": [
+      190
+    ],
+    "two": "会心率 +10%, 攻撃力 +25%",
+    "four": "自身の戦技ダメージを敵にガードされると、80%で看破を発動。"
+  },
+  {
+    "id": "44",
+    "name": "強靭",
+    "original": "Fortitude",
+    "tentativeName": false,
+    "seasons": [
+      "S4"
+    ],
+    "levels": [
+      190
+    ],
+    "two": "ガード発動率 +10%, HP +25%",
+    "four": "戦技の会心ダメージを受けると、80%で強靭を発動。"
+  },
+  {
+    "id": "45",
+    "name": "共鳴",
+    "original": "Resonance",
+    "tentativeName": false,
+    "seasons": [
+      "S4"
+    ],
+    "levels": [
+      190
+    ],
+    "two": "HP +25%, 速度 +25%",
+    "four": "自身の使い魔が戦場にいる間、共鳴を発動。"
+  },
+  {
+    "id": "46",
+    "name": "旋風",
+    "original": "Wind Slash",
+    "tentativeName": false,
+    "seasons": [
+      "S4"
+    ],
+    "levels": [
+      190
+    ],
+    "two": "精度 +10%, 防御力 +25%",
+    "four": "戦技被ダメージ時、40%で旋風を発動。1ターン3回まで。"
+  },
+  {
+    "id": "47",
+    "name": "反動",
+    "original": "Backlash",
+    "tentativeName": false,
+    "seasons": [
+      "S4"
+    ],
+    "levels": [
+      190
+    ],
+    "two": "会心抵抗率 +10%、速度 +25%",
+    "four": "状態異常またはデバフを付与された際、80%の確率で〈反動〉を発動する。毎ターン最大5回。",
+    "triggeredEffect": {
+      "name": "反動",
+      "description": "状態異常またはデバフを付与した敵に闇属性ダメージを1回与える。"
+    }
+  },
+  {
+    "id": "48",
+    "name": "奮起",
+    "original": "Fervor",
+    "tentativeName": false,
+    "seasons": [
+      "S4"
+    ],
+    "levels": [
+      190
+    ],
+    "two": "体力 +25%、速度 +25%",
+    "four": "敵撃破時に〈奮起〉を発動する。毎ターン最大1回。",
+    "triggeredEffect": {
+      "name": "奮起",
+      "description": "自身から3マス以内の味方全員の攻撃力を2ターン上げる。同種の効果は効果量が最も高いものだけが有効。"
+    }
+  },
+  {
+    "id": "49",
+    "name": "幽火咲",
+    "original": "Ghostfire Bloom",
+    "tentativeName": false,
+    "seasons": [
+      "S4"
+    ],
+    "levels": [
+      190
+    ],
+    "two": "会心率 +10%、攻撃力 +25%",
+    "four": "初めて致命ダメージを受けた際に〈幽火咲〉を発動する。",
+    "triggeredEffect": {
+      "name": "幽火咲",
+      "description": "自身から2マス以内の敵全員に闇属性ダメージを1回与える。"
+    }
+  },
+  {
+    "id": "50",
+    "name": "灼熱",
+    "original": "Scorch",
+    "tentativeName": false,
+    "seasons": [
+      "S4"
+    ],
+    "levels": [
+      190
+    ],
+    "two": "精度 +10%、速度 +25%",
+    "four": "自身が〈灼熱〉形態に入る。",
+    "triggeredEffect": {
+      "name": "灼熱",
+      "description": "状態獲得時、自身のターン開始時、自身の移動終了時、または敵が範囲内に入った時に、周囲1マス四方にいる敵全員へ火属性ダメージを1回与える。"
+    }
+  },
+  {
+    "id": "51",
+    "name": "わきあがる戦意",
+    "original": "Battle Zeal Surge",
+    "tentativeName": false,
+    "seasons": [
+      "S4"
+    ],
+    "levels": [
+      190
+    ],
+    "two": "攻撃力 +25%, 防御力 +25%",
+    "four": "初めて致死ダメージを受けた際、わきあがる戦意を発動。"
+  },
+  {
+    "id": "52",
+    "name": "動的衝撃",
+    "original": "Kinetic Strike",
+    "tentativeName": false,
+    "seasons": [
+      "S4"
+    ],
+    "levels": [
+      190
+    ],
+    "two": "会心抵抗 +10%, 速度 +25%",
+    "four": "着地時、100%で動的衝撃を発動。"
+  },
+  {
+    "id": "53",
+    "name": "免疫",
+    "original": "Immunity",
+    "tentativeName": true,
+    "seasons": [
+      "S4"
+    ],
+    "levels": [
+      190
+    ],
+    "two": "与ダメージ増加 +5%, 被ダメージ軽減 +5%",
+    "four": "敵が付与する最初の3個の状態異常・デバフを無効化。"
+  },
+  {
+    "id": "59",
+    "name": "闘魂",
+    "original": "Ferocity",
+    "tentativeName": false,
+    "seasons": [
+      "S5"
+    ],
+    "levels": [
+      220
+    ],
+    "two": "会心率 +10%、攻撃力 +25%",
+    "four": "致命ダメージを受けるたびに〈執念〉を発動する。",
+    "triggeredEffect": {
+      "name": "執念",
+      "description": "攻撃してきた相手に闇属性ダメージを3回与える。"
+    }
+  },
+  {
+    "id": "60",
+    "name": "盾兵",
+    "original": "Shielder",
+    "tentativeName": false,
+    "seasons": [
+      "S5"
+    ],
+    "levels": [
+      220
+    ],
+    "two": "ガード発動率 +10%、体力 +25%",
+    "four": "戦闘ターン開始前に〈召喚：森狼の盾兵士〉を発動する。",
+    "triggeredEffect": {
+      "name": "召喚：森狼の盾兵士",
+      "description": "前方に森狼の盾兵士を1体召喚し、すぐに行動させる。召喚した使い魔はキャラクターのステータスを一定割合で引き継ぎ、最大5ターン残る。"
+    }
+  },
+  {
+    "id": "61",
+    "name": "幽火",
+    "original": "Phantom Blaze",
+    "tentativeName": false,
+    "seasons": [
+      "S5"
+    ],
+    "levels": [
+      220
+    ],
+    "two": "会心率 +10%、攻撃力 +25%",
+    "four": "戦技で敵に会心ダメージを与えた際、20%の確率で〈幽火〉を発動する。",
+    "triggeredEffect": {
+      "name": "幽火",
+      "description": "その戦技を受けた敵に闇属性ダメージを追加で1回与える。"
+    }
+  },
+  {
+    "id": "62",
+    "name": "闇火",
+    "original": "Umbral Blaze",
+    "tentativeName": false,
+    "seasons": [
+      "S5"
+    ],
+    "levels": [
+      220
+    ],
+    "two": "攻撃力 +25%、速度 +25%",
+    "four": "自身から2マス以内の敵がターンを終えた際、80%の確率で〈闇火〉を発動する。",
+    "triggeredEffect": {
+      "name": "闇火",
+      "description": "対象の敵がいるマスの地形に燃焼を付与する。"
+    }
+  },
+  {
+    "id": "63",
+    "name": "応急処置",
+    "original": "Emergency Triage",
+    "tentativeName": false,
+    "seasons": [
+      "S5"
+    ],
+    "levels": [
+      220
+    ],
+    "two": "会心抵抗 +10%、速度 +25%",
+    "four": "自身の体力が15%減るたびに〈応急処置〉を発動する。",
+    "triggeredEffect": {
+      "name": "応急処置",
+      "description": "自身の被ダメージが減り、自身が与える回復効果が上がる。最大5スタック。解除不可。"
+    }
+  },
+  {
+    "id": "64",
+    "name": "飛刺",
+    "original": "Thornstrike",
+    "tentativeName": false,
+    "seasons": [
+      "S5"
+    ],
+    "levels": [
+      220
+    ],
+    "two": "精度 +10%、速度 +25%",
+    "four": "移動後の着地時に〈飛刺〉を発動する。",
+    "triggeredEffect": {
+      "name": "飛刺",
+      "description": "自身から3マス以内の敵1体に物理ダメージを1回与える。"
+    }
+  },
+  {
+    "id": "65",
+    "name": "守護霊",
+    "original": "Patronus",
+    "tentativeName": false,
+    "seasons": [
+      "S5"
+    ],
+    "levels": [
+      220
+    ],
+    "two": "ガード発動率 +10%、防御力 +25%",
+    "four": "自身から2マス以内の敵から戦技ダメージを受けた際、30%の確率で〈守護霊〉を発動する。",
+    "triggeredEffect": {
+      "name": "守護霊",
+      "description": "攻撃してきた敵と、その敵から1マス以内にいる敵全員に物理ダメージを1回与える。"
+    }
+  },
+  {
+    "id": "66",
+    "name": "以戦養戦",
+    "original": "Spoils of War",
+    "tentativeName": false,
+    "seasons": [
+      "S5"
+    ],
+    "levels": [
+      220
+    ],
+    "two": "会心率 +10%、攻撃力 +25%",
+    "four": "自身の体力が初めて50%以下になった際に〈以戦養戦〉を発動する。",
+    "triggeredEffect": {
+      "name": "以戦養戦",
+      "description": "ダメージを与える戦技を使うと体力吸収効果が付く。2ターン持続し、解除不可。"
+    }
+  },
+  {
+    "id": "67",
+    "name": "力溜め",
+    "original": "Energy Surge",
+    "tentativeName": false,
+    "seasons": [
+      "S5"
+    ],
+    "levels": [
+      220
+    ],
+    "two": "精度 +10%、攻撃力 +25%",
+    "four": "戦技ダメージを受けた際に〈力溜め〉を発動する。",
+    "triggeredEffect": {
+      "name": "力溜め",
+      "description": "次にダメージを与える戦技を発動するときに会心率が上がる。最大10スタック。"
+    }
+  },
+  {
+    "id": "68",
+    "name": "浄化",
+    "original": "Purify",
+    "tentativeName": false,
+    "seasons": [
+      "S5"
+    ],
+    "levels": [
+      220
+    ],
+    "two": "会心抵抗 +10%、体力 +25%",
+    "four": "戦技攻撃をガードした際、50%の確率で〈浄化〉を発動する。毎ターン最大1回。",
+    "triggeredEffect": {
+      "name": "浄化",
+      "description": "自身の状態異常またはデバフをランダムに1つ解除する。"
+    }
+  },
+  {
+    "id": "69",
+    "name": "聖療術",
+    "original": "Benediction",
+    "tentativeName": false,
+    "seasons": [
+      "S5"
+    ],
+    "levels": [
+      220
+    ],
+    "two": "ダメージ増加 +5%、ダメージ抵抗 +5%",
+    "four": "自身のターン開始時に〈聖療術〉を発動する。",
+    "triggeredEffect": {
+      "name": "聖療術",
+      "description": "自身を1回回復する。回復量は失った体力の6%。"
+    }
+  },
+  {
+    "id": "70",
+    "name": "黄昏の帷幕",
+    "original": "Duskveil",
+    "tentativeName": false,
+    "seasons": [
+      "S6"
+    ],
+    "levels": [],
+    "two": "ガード発動率 +10%、体力 +25%",
+    "four": "戦闘ターン開始前に〈黄昏の帷幕〉を発動する",
+    "triggeredEffect": {
+      "name": "黄昏の帷幕",
+      "description": "被ダメージを軽減する。初期スタックは5で、自身のターン終了ごとに1減る。解除不可。"
+    }
+  },
+  {
+    "id": "71",
+    "name": "風渡り",
+    "original": "Windstride",
+    "tentativeName": false,
+    "seasons": [
+      "S6"
+    ],
+    "levels": [],
+    "two": "精度率 +10%、速度 +25%",
+    "four": "自身のターン開始時、50%の確率で〈風渡り〉を発動する",
+    "triggeredEffect": {
+      "name": "風渡り",
+      "description": "移動力が上昇し、自身のターン終了まで持続する。"
+    }
+  },
+  {
+    "id": "72",
+    "name": "逆潮",
+    "original": "Tidebreak",
+    "tentativeName": false,
+    "seasons": [
+      "S6"
+    ],
+    "levels": [],
+    "two": "攻撃力 +25%、速度 +25%",
+    "four": "自身のターン終了時、20%の確率で〈逆潮〉を発動する。現在の体力が30%未満の場合、発動確率が100%増加する",
+    "triggeredEffect": {
+      "name": "逆潮",
+      "description": "クールタイム中の戦技をランダムに1つ選び、残りクールタイムを1ターン短縮する。"
+    }
+  },
+  {
+    "id": "73",
+    "name": "溶岩",
+    "original": "Magmaheart",
+    "tentativeName": false,
+    "seasons": [
+      "S6"
+    ],
+    "levels": [],
+    "two": "会心抵抗 +10%、速度 +25%",
+    "four": "自身のターン終了時、100%の確率で〈溶岩〉を発動する",
+    "triggeredEffect": {
+      "name": "溶岩",
+      "description": "20%の確率で、自身から3マス以内のマスに燃焼を付与する。"
+    }
+  },
+  {
+    "id": "74",
+    "name": "鋭刃",
+    "original": "Keen Edge",
+    "tentativeName": true,
+    "seasons": [],
+    "levels": [],
+    "two": "会心抵抗 +10%, 速度 +25%",
+    "four": "単発の戦技を使用した後、30%で鋭刃を発動。"
+  },
+  {
+    "id": "75",
+    "name": "逆刃",
+    "original": "Counterblade",
+    "tentativeName": false,
+    "seasons": [
+      "S6"
+    ],
+    "levels": [],
+    "two": "ガード発動率 +10%、防御力 +25%",
+    "four": "戦技攻撃をガードした際に〈逆刃〉を発動する。2ターンごとに最大12回",
+    "triggeredEffect": {
+      "name": "逆刃",
+      "description": "攻撃してきた相手に物理ダメージを1回与える。"
+    }
+  },
+  {
+    "id": "76",
+    "name": "熱狂",
+    "original": "Mania",
+    "tentativeName": false,
+    "seasons": [
+      "S6"
+    ],
+    "levels": [],
+    "two": "会心率 +10%、攻撃力 +25%",
+    "four": "戦技を発動後、〈熱狂〉を発動する",
+    "triggeredEffect": {
+      "name": "熱狂",
+      "description": "与ダメージが増加する。最大20スタック。"
+    }
+  },
+  {
+    "id": "77",
+    "name": "破竹の勢い",
+    "original": "Unstoppable",
+    "tentativeName": false,
+    "seasons": [
+      "S6"
+    ],
+    "levels": [],
+    "two": "会心率 +10%、攻撃力 +25%",
+    "four": "敵を撃破後、〈破竹の勢い〉を発動する",
+    "triggeredEffect": {
+      "name": "破竹の勢い",
+      "description": "自身の攻撃力、防御力、速度を増加させる。自身の次のターン開始まで持続する。"
+    }
+  },
+  {
+    "id": "78",
+    "name": "鋼鱗",
+    "original": "Steel Scales",
+    "tentativeName": false,
+    "seasons": [
+      "S6"
+    ],
+    "levels": [],
+    "two": "会心抵抗率 +10%、体力 +25%",
+    "four": "戦闘ターン開始前に〈鋼鱗〉を発動する",
+    "triggeredEffect": {
+      "name": "鋼鱗",
+      "description": "被ダメージを軽減する。1ターン内に自身が戦技ダメージを4回受けた場合、効果がさらに50%上昇する。解除不可。"
+    }
+  },
+  {
+    "id": "79",
+    "name": "闇の鎖",
+    "original": "Umbral Chain",
+    "tentativeName": true,
+    "seasons": [],
+    "levels": [],
+    "two": "精度 +10%, 攻撃力 +25%",
+    "four": "戦技の会心ダメージを受けると、100%で闇の鎖を発動。1ターン2回まで。"
+  },
+  {
+    "id": "80",
+    "name": "守護",
+    "original": "Sentinel",
+    "tentativeName": false,
+    "seasons": [],
+    "levels": [],
+    "two": "与ダメージ増加 +5%, 被ダメージ軽減 +5%",
+    "four": "戦闘開始前に森狼の歩哨を召喚。"
+  },
+  {
+    "id": "81",
+    "name": "血燃",
+    "original": "Bloodburn",
+    "tentativeName": true,
+    "seasons": [],
+    "levels": [],
+    "two": "与ダメージ増加 +5%, 被ダメージ軽減 +5%",
+    "four": "効果文未掲載。"
+  }
+]

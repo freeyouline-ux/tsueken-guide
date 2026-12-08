@@ -1,0 +1,1548 @@
+{
+  "Zhanshi": {
+    "name": "戦士",
+    "tier": 1,
+    "pre": "None",
+    "icon": "350",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10009",
+          "10011",
+          "10014",
+          "10052"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10012",
+          "10013",
+          "10024",
+          "10051",
+          "10054"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10008",
+          "10015",
+          "10018",
+          "10043"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10500",
+          "10537",
+          "10544",
+          "10571"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10507",
+          "10535",
+          "10539",
+          "10546"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10501",
+          "10505",
+          "10510",
+          "10524",
+          "10562"
+        ]
+      ]
+    ],
+    "originalName": "Warrior"
+  },
+  "Fashi": {
+    "name": "メイジ",
+    "tier": 1,
+    "pre": "None",
+    "icon": "351",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10003",
+          "10031",
+          "10036",
+          "10060"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10001",
+          "10006",
+          "10019",
+          "10020",
+          "10028"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10000",
+          "10005",
+          "10035",
+          "10072"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10513",
+          "10554",
+          "10560",
+          "10561"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10550",
+          "10559",
+          "10578",
+          "10583"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10512",
+          "10520",
+          "10521",
+          "10522",
+          "10555"
+        ]
+      ]
+    ],
+    "originalName": "Mage"
+  },
+  "Huwei": {
+    "name": "騎士",
+    "tier": 2,
+    "pre": "Zhanshi",
+    "icon": "352",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10048",
+          "10066"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10010",
+          "10049"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10044",
+          "10046"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10516",
+          "10541"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10509",
+          "10563"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10540"
+        ]
+      ]
+    ],
+    "originalName": "Knight"
+  },
+  "Doushi": {
+    "name": "剣闘士",
+    "tier": 2,
+    "pre": "Zhanshi",
+    "icon": "353",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10053",
+          "10055"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10016",
+          "10042"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10026",
+          "10061"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10518",
+          "10582"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10564",
+          "10588"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10589"
+        ]
+      ]
+    ],
+    "originalName": "Duelist"
+  },
+  "Shushi": {
+    "name": "ソーサラー",
+    "tier": 2,
+    "pre": "Fashi",
+    "icon": "354",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10034",
+          "10075"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10030",
+          "10041"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10004",
+          "10038"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10556",
+          "10576"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10569",
+          "10602"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10502"
+        ]
+      ]
+    ],
+    "originalName": "Sorcerer"
+  },
+  "Xianzhe": {
+    "name": "賢者",
+    "tier": 2,
+    "pre": "Fashi",
+    "icon": "355",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10025",
+          "10076"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10058",
+          "10081"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10021",
+          "10029"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10530",
+          "10531"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10565",
+          "10603"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10514"
+        ]
+      ]
+    ],
+    "originalName": "Sage"
+  },
+  "Dunjiashi": {
+    "name": "聖騎士",
+    "tier": 3,
+    "pre": "Huwei",
+    "icon": "356",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10039",
+          "10079"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10032",
+          "10073"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10017"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10572",
+          "10581"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10567"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10542",
+          "10587"
+        ]
+      ]
+    ],
+    "originalName": "Paladin"
+  },
+  "Kuangzhanshi": {
+    "name": "バーサーカー",
+    "tier": 3,
+    "pre": "Doushi",
+    "icon": "357",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10065",
+          "10069"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10063",
+          "10074"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10086"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10545",
+          "10574"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10590"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10519",
+          "10547"
+        ]
+      ]
+    ],
+    "originalName": "Berserker"
+  },
+  "Modaoshi": {
+    "name": "大魔導士",
+    "tier": 3,
+    "pre": "Shushi",
+    "icon": "358",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10037",
+          "10057"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10070",
+          "10098"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10062"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10604",
+          "10605"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10577"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10525",
+          "10566"
+        ]
+      ]
+    ],
+    "originalName": "Archmage"
+  },
+  "Mishushi": {
+    "name": "エンチャンター",
+    "tier": 3,
+    "pre": "Xianzhe",
+    "icon": "359",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10078",
+          "10080"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10064",
+          "10071"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10040"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10585",
+          "10586"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10570"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10527",
+          "10528"
+        ]
+      ]
+    ],
+    "originalName": "Arcanist"
+  },
+  "Shouhuzhe": {
+    "name": "守護者",
+    "tier": 4,
+    "pre": "Dunjiashi",
+    "icon": "360",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10082",
+          "10085"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10047",
+          "10083"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10084",
+          "10099"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10580",
+          "10607"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10575",
+          "10606"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10592",
+          "10593"
+        ]
+      ]
+    ],
+    "originalName": "Guardian"
+  },
+  "Zhengfuzhe": {
+    "name": "征服者",
+    "tier": 4,
+    "pre": "Kuangzhanshi",
+    "icon": "361",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10089",
+          "10100"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10088",
+          "10101"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10068",
+          "10104"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10568",
+          "10595"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10594",
+          "10609"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10543",
+          "10608"
+        ]
+      ]
+    ],
+    "originalName": "Conqueror"
+  },
+  "Huimiezhe": {
+    "name": "破壊者",
+    "tier": 4,
+    "pre": "Modaoshi",
+    "icon": "362",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10056",
+          "10093"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10002",
+          "10102"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10091",
+          "10092"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10503",
+          "10598"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10597",
+          "10599"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10557",
+          "10573"
+        ]
+      ]
+    ],
+    "originalName": "Destroyer"
+  },
+  "Zhangkongzhe": {
+    "name": "掌握者",
+    "tier": 4,
+    "pre": "Mishushi",
+    "icon": "363",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10095",
+          "10097"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10096",
+          "10103"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10059",
+          "10077"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10601",
+          "10610"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10591",
+          "10611"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10579",
+          "10600"
+        ]
+      ]
+    ],
+    "originalName": "Dominator"
+  },
+  "LegendShouhuzhe": {
+    "name": "神誓騎士",
+    "tier": 5,
+    "pre": "Shouhuzhe",
+    "icon": "364",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10106",
+          "10108"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10067",
+          "10105"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10107",
+          "10109"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10613",
+          "10615"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10616",
+          "10617"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10612",
+          "10614"
+        ]
+      ]
+    ],
+    "originalName": "Templar"
+  },
+  "LegendZhengfuzhe": {
+    "name": "覇天闘士",
+    "tier": 5,
+    "pre": "Zhengfuzhe",
+    "icon": "365",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10090",
+          "10111"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10110",
+          "10113"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10087",
+          "10112"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10621",
+          "10623"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10618",
+          "10619"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10620",
+          "10622"
+        ]
+      ]
+    ],
+    "originalName": "Ravager"
+  },
+  "LegendHuimiezhe": {
+    "name": "天魔導士",
+    "tier": 5,
+    "pre": "Huimiezhe",
+    "icon": "366",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10094",
+          "10115"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10116",
+          "10117"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10114",
+          "10118"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10626",
+          "10628"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10596",
+          "10625"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10624",
+          "10627"
+        ]
+      ]
+    ],
+    "originalName": "Magister"
+  },
+  "LegendZhangkongzhe": {
+    "name": "天啓賢者",
+    "tier": 5,
+    "pre": "Zhangkongzhe",
+    "icon": "367",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10123",
+          "10124"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10119",
+          "10122"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10120",
+          "10121"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10629",
+          "10632"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10584",
+          "10630"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10631",
+          "10633"
+        ]
+      ]
+    ],
+    "originalName": "Prophet"
+  },
+  "Shouhuzhe6": {
+    "name": "聖羽騎士",
+    "tier": 6,
+    "pre": "LegendShouhuzhe",
+    "icon": "368",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10137",
+          "10139"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10135",
+          "10140"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10136",
+          "10138"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10634",
+          "10637"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10635",
+          "10638"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10636",
+          "10639"
+        ]
+      ]
+    ],
+    "originalName": "Justicar"
+  },
+  "Zhengfuzhe6": {
+    "name": "天獄闘士",
+    "tier": 6,
+    "pre": "LegendZhengfuzhe",
+    "icon": "369",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10154",
+          "10158"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10153",
+          "10156"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10157",
+          "10159"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10655",
+          "10656"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10652",
+          "10653"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10654",
+          "10657"
+        ]
+      ]
+    ],
+    "originalName": "Marauder"
+  },
+  "Huimiezhe6": {
+    "name": "万象魔導",
+    "tier": 6,
+    "pre": "LegendHuimiezhe",
+    "icon": "370",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10151",
+          "10152"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10148",
+          "10149"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10147",
+          "10150"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10647",
+          "10648"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10646",
+          "10650"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10649",
+          "10651"
+        ]
+      ]
+    ],
+    "originalName": "Arcanarch"
+  },
+  "Zhangkongzhe6": {
+    "name": "幻月賢者",
+    "tier": 6,
+    "pre": "LegendZhangkongzhe",
+    "icon": "371",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10141",
+          "10144"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10142",
+          "10143"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10145",
+          "10146"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10644",
+          "10645"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10640",
+          "10643"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10641",
+          "10642"
+        ]
+      ]
+    ],
+    "originalName": "Hierarch"
+  },
+  "Shouhuzhe7": {
+    "name": "極光聖騎",
+    "tier": 7,
+    "pre": "Shouhuzhe6",
+    "icon": "372",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10161",
+          "10163"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10160",
+          "10164"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10162",
+          "10165"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10661",
+          "10663"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10660",
+          "10662"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10658",
+          "10659"
+        ]
+      ]
+    ],
+    "originalName": "Vindicator"
+  },
+  "Zhengfuzhe7": {
+    "name": "隕星闘士",
+    "tier": 7,
+    "pre": "Zhengfuzhe6",
+    "icon": "373",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10174",
+          "10177"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10172",
+          "10175"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10173",
+          "10176"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10670",
+          "10673"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10671",
+          "10675"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10672",
+          "10674"
+        ]
+      ]
+    ],
+    "originalName": "Doomreaver"
+  },
+  "Huimiezhe7": {
+    "name": "流光魔導",
+    "tier": 7,
+    "pre": "Huimiezhe6",
+    "icon": "374",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10180",
+          "10183"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10179",
+          "10182"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10178",
+          "10181"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10676",
+          "10677"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10679",
+          "10681"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10678",
+          "10680"
+        ]
+      ]
+    ],
+    "originalName": "Thaumaturge"
+  },
+  "Zhangkongzhe7": {
+    "name": "霊星賢者",
+    "tier": 7,
+    "pre": "Zhangkongzhe6",
+    "icon": "375",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10166",
+          "10169"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10167",
+          "10168"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10170",
+          "10171"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10666",
+          "10669"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10665",
+          "10668"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10664",
+          "10667"
+        ]
+      ]
+    ],
+    "originalName": "Demiurge"
+  },
+  "Shouhuzhe8": {
+    "name": "熾天騎士",
+    "tier": 8,
+    "pre": "Shouhuzhe7",
+    "icon": "376",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10196",
+          "10201"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10198",
+          "10200"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10197",
+          "10199"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10696",
+          "10697"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10694",
+          "10698"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10695",
+          "10699"
+        ]
+      ]
+    ],
+    "originalName": "Caelifer"
+  },
+  "Zhengfuzhe8": {
+    "name": "獄炎闘士",
+    "tier": 8,
+    "pre": "Zhengfuzhe7",
+    "icon": "377",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10206",
+          "10210"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10208",
+          "10211"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10207",
+          "10209"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10702",
+          "10704"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10701",
+          "10705"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10700",
+          "10703"
+        ]
+      ]
+    ],
+    "originalName": "Infernifer"
+  },
+  "Huimiezhe8": {
+    "name": "祈星魔導",
+    "tier": 8,
+    "pre": "Huimiezhe7",
+    "icon": "378",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10193",
+          "10195"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10190",
+          "10194"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10191",
+          "10192"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10688",
+          "10692"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10689",
+          "10690"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10691",
+          "10693"
+        ]
+      ]
+    ],
+    "originalName": "Entropist"
+  },
+  "Zhangkongzhe8": {
+    "name": "蒼星賢者",
+    "tier": 8,
+    "pre": "Zhangkongzhe7",
+    "icon": "379",
+    "groups": [
+      [
+        "Technique|Legendary",
+        [
+          "10189",
+          "10202"
+        ]
+      ],
+      [
+        "Technique|Epic",
+        [
+          "10188",
+          "10205"
+        ]
+      ],
+      [
+        "Technique|Rare",
+        [
+          "10203",
+          "10204"
+        ]
+      ],
+      [
+        "Charm|Legendary",
+        [
+          "10683",
+          "10684"
+        ]
+      ],
+      [
+        "Charm|Epic",
+        [
+          "10682",
+          "10687"
+        ]
+      ],
+      [
+        "Charm|Rare",
+        [
+          "10685",
+          "10686"
+        ]
+      ]
+    ],
+    "originalName": "Omnifex"
+  }
+}

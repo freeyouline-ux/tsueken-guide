@@ -1,0 +1,9 @@
+{
+  "name": "hanataba-season-note",
+  "private": true,
+  "version": "1.0.0",
+  "description": "花束サーバーの攻略データビューア",
+  "scripts": {
+    "check": "node validate-data.cjs"
+  }
+}

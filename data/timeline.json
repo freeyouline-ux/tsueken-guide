@@ -1,0 +1,1284 @@
+[
+  {
+    "season": "S0",
+    "day": 1,
+    "name": "世界樹",
+    "level": null,
+    "power": [
+      "－",
+      36000,
+      "X",
+      "X",
+      "X"
+    ],
+    "note": "探索アイテム：通行キー×3、枯らし薬×5、魔能ドリル×3",
+    "type": "ダンジョン",
+    "original": 1,
+    "provisional": false,
+    "id": 0
+  },
+  {
+    "season": "S0",
+    "day": 4,
+    "name": "機神山",
+    "level": null,
+    "power": [
+      "－",
+      180000,
+      "X",
+      "X",
+      "X"
+    ],
+    "note": "探索アイテム：通行キー×4、枯らし薬×3、魔能ドリル×5、発破魚雷×3",
+    "type": "ダンジョン",
+    "original": 4,
+    "provisional": false,
+    "id": 1
+  },
+  {
+    "season": "S1",
+    "day": 12,
+    "name": "海の宮殿遺跡",
+    "level": null,
+    "power": [
+      "－",
+      580000,
+      "X",
+      "X",
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 12,
+    "provisional": false,
+    "id": 2
+  },
+  {
+    "season": "S1",
+    "day": 24,
+    "name": "原水大社",
+    "level": 100,
+    "power": [
+      930000,
+      1450000,
+      2050000,
+      "X",
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 24,
+    "provisional": false,
+    "id": 3
+  },
+  {
+    "season": "S1",
+    "day": 29,
+    "name": "クジラ島",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "シーズンマップ。キャラクターLv100でシーズンレベル解放",
+    "type": "マップ",
+    "original": 26,
+    "provisional": false,
+    "id": 4
+  },
+  {
+    "season": "S1",
+    "day": 33,
+    "name": "黄泉閣",
+    "level": null,
+    "power": [
+      2250000,
+      2750000,
+      3900000,
+      6200000,
+      "X"
+    ],
+    "note": "開催期間は約2週間。サーバー統合により龍の国への移行日が変わる場合あり",
+    "type": "ダンジョン",
+    "original": 33,
+    "provisional": false,
+    "id": 5
+  },
+  {
+    "season": "S2",
+    "day": 1,
+    "name": "封魔峡",
+    "level": 100,
+    "power": [
+      "－",
+      2350000,
+      "X",
+      "X",
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 1,
+    "provisional": false,
+    "id": 6
+  },
+  {
+    "season": "S2",
+    "day": 14,
+    "name": "将軍嶺",
+    "level": 130,
+    "power": [
+      3550000,
+      5000000,
+      6000000,
+      "X",
+      "X"
+    ],
+    "note": "キャラクターLv130でシーズンレベル解放",
+    "type": "ダンジョン",
+    "original": 14,
+    "provisional": false,
+    "id": 7
+  },
+  {
+    "season": "S2",
+    "day": 18,
+    "name": "通天塔",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "シーズンマップ",
+    "type": "マップ",
+    "original": 25,
+    "provisional": false,
+    "id": 8
+  },
+  {
+    "season": "S2",
+    "day": 27,
+    "name": "青雲観",
+    "level": null,
+    "power": [
+      6200000,
+      7700000,
+      9800000,
+      "X",
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 27,
+    "provisional": false,
+    "id": 9
+  },
+  {
+    "season": "S2",
+    "day": 32,
+    "name": "開闢",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "龍の国ガチャ第2弾",
+    "type": "ガチャ",
+    "original": 32,
+    "provisional": false,
+    "id": 10
+  },
+  {
+    "season": "S2",
+    "day": 40,
+    "name": "古剣城",
+    "level": null,
+    "power": [
+      10000000,
+      12500000,
+      15800000,
+      "X",
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 40,
+    "provisional": false,
+    "id": 11
+  },
+  {
+    "season": "S2",
+    "day": 46,
+    "name": "竹林仙君",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "パンダの幻獣",
+    "type": "機能",
+    "original": 46,
+    "provisional": false,
+    "id": 12
+  },
+  {
+    "season": "S2",
+    "day": 53,
+    "name": "仙海雲舟",
+    "level": null,
+    "power": [
+      16500000,
+      20000000,
+      24500000,
+      40000000,
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 53,
+    "provisional": false,
+    "id": 13
+  },
+  {
+    "season": "S3",
+    "day": 1,
+    "name": "結晶螺旋樹",
+    "level": 130,
+    "power": [
+      "－",
+      9000000,
+      "X",
+      "X",
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 1,
+    "provisional": false,
+    "id": 14
+  },
+  {
+    "season": "S3",
+    "day": 14,
+    "name": "永遠の花園",
+    "level": 160,
+    "power": [
+      12500000,
+      15000000,
+      18000000,
+      28500000,
+      "X"
+    ],
+    "note": "キャラクターLv160でシーズンレベル解放",
+    "type": "ダンジョン",
+    "original": 14,
+    "provisional": false,
+    "id": 15
+  },
+  {
+    "season": "S3",
+    "day": 15,
+    "name": "星海の巡行",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "シーズンマップ",
+    "type": "マップ",
+    "original": 15,
+    "provisional": false,
+    "id": 16
+  },
+  {
+    "season": "S3",
+    "day": 28,
+    "name": "アビスフォート",
+    "level": null,
+    "power": [
+      20000000,
+      26000000,
+      30000000,
+      46000000,
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 28,
+    "provisional": false,
+    "id": 17
+  },
+  {
+    "season": "S3",
+    "day": 31,
+    "name": "天穹の聖約",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "羽の国ガチャ第2弾",
+    "type": "ガチャ",
+    "original": 31,
+    "provisional": false,
+    "id": 18
+  },
+  {
+    "season": "S3",
+    "day": 42,
+    "name": "浄化の庭",
+    "level": null,
+    "power": [
+      32500000,
+      43000000,
+      50500000,
+      75000000,
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 42,
+    "provisional": false,
+    "id": 19
+  },
+  {
+    "season": "S3",
+    "day": 47,
+    "name": "虹彩の星霊",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "キツネの幻獣",
+    "type": "機能",
+    "original": 46,
+    "provisional": false,
+    "id": 20
+  },
+  {
+    "season": "S3",
+    "day": 56,
+    "name": "秩序の神殿",
+    "level": null,
+    "power": [
+      55000000,
+      65000000,
+      82000000,
+      115000000,
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 56,
+    "provisional": false,
+    "id": 21
+  },
+  {
+    "season": "S3",
+    "day": 61,
+    "name": "蒼輝古律",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "羽の国ガチャ第3弾",
+    "type": "ガチャ",
+    "original": 61,
+    "provisional": false,
+    "id": 22
+  },
+  {
+    "season": "S3",
+    "day": 70,
+    "name": "炎陽の尖塔",
+    "level": null,
+    "power": [
+      84500000,
+      100000000,
+      120000000,
+      180000000,
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 70,
+    "provisional": false,
+    "id": 23
+  },
+  {
+    "season": "S3",
+    "day": 84,
+    "name": "君臨の巣",
+    "level": null,
+    "power": [
+      125000000,
+      145000000,
+      180000000,
+      250000000,
+      350000000
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 84,
+    "provisional": false,
+    "id": 24
+  },
+  {
+    "season": "S4",
+    "day": 1,
+    "name": "からくり時計塔",
+    "level": 160,
+    "power": [
+      "－",
+      27000000,
+      "X",
+      "X",
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 1,
+    "provisional": false,
+    "id": 25
+  },
+  {
+    "season": "S4",
+    "day": 14,
+    "name": "楽園の海賊船",
+    "level": 190,
+    "power": [
+      35000000,
+      48000000,
+      57000000,
+      84000000,
+      "X"
+    ],
+    "note": "キャラクターLv190でシーズンレベル解放",
+    "type": "ダンジョン",
+    "original": 14,
+    "provisional": false,
+    "id": 26
+  },
+  {
+    "season": "S4",
+    "day": 15,
+    "name": "不条理ランド",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "シーズンマップ",
+    "type": "マップ",
+    "original": 15,
+    "provisional": false,
+    "id": 27
+  },
+  {
+    "season": "S4",
+    "day": 28,
+    "name": "海皇の潜水艦",
+    "level": null,
+    "power": [
+      62000000,
+      72000000,
+      87000000,
+      130000000,
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 28,
+    "provisional": false,
+    "id": 28
+  },
+  {
+    "season": "S4",
+    "day": 31,
+    "name": "滑稽な喜劇",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "ハーパディガチャ第2弾",
+    "type": "ガチャ",
+    "original": 31,
+    "provisional": false,
+    "id": 29
+  },
+  {
+    "season": "S4",
+    "day": 42,
+    "name": "ぜんまい要塞",
+    "level": null,
+    "power": [
+      91000000,
+      110000000,
+      135000000,
+      190000000,
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 42,
+    "provisional": false,
+    "id": 30
+  },
+  {
+    "season": "S4",
+    "day": 56,
+    "name": "天体観測所",
+    "level": null,
+    "power": [
+      145000000,
+      175000000,
+      210000000,
+      305000000,
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 56,
+    "provisional": false,
+    "id": 31
+  },
+  {
+    "season": "S4",
+    "day": 61,
+    "name": "幻想の境界",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "ハーパディガチャ第3弾",
+    "type": "ガチャ",
+    "original": 61,
+    "provisional": false,
+    "id": 32
+  },
+  {
+    "season": "S4",
+    "day": 70,
+    "name": "タイタンバルーン",
+    "level": null,
+    "power": [
+      220000000,
+      256000000,
+      300000000,
+      460000000,
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 70,
+    "provisional": false,
+    "id": 33
+  },
+  {
+    "season": "S4",
+    "day": 84,
+    "name": "星空の城",
+    "level": null,
+    "power": [
+      315000000,
+      365000000,
+      435000000,
+      630000000,
+      880000000
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 84,
+    "provisional": false,
+    "id": 34
+  },
+  {
+    "season": "S5",
+    "day": 1,
+    "name": "氷柱の尖塔",
+    "level": 190,
+    "power": [
+      "－",
+      82000000,
+      "X",
+      "X",
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 1,
+    "provisional": false,
+    "id": 35
+  },
+  {
+    "season": "S5",
+    "day": 14,
+    "name": "黒岩遺跡",
+    "level": 220,
+    "power": [
+      110000000,
+      130000000,
+      156000000,
+      230000000,
+      "X"
+    ],
+    "note": "キャラクターLv220でシーズンレベル解放",
+    "type": "ダンジョン",
+    "original": 14,
+    "provisional": false,
+    "id": 36
+  },
+  {
+    "season": "S5",
+    "day": 15,
+    "name": "霜と炎の旅",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "シーズンマップ",
+    "type": "マップ",
+    "original": 15,
+    "provisional": false,
+    "id": 37
+  },
+  {
+    "season": "S5",
+    "day": 28,
+    "name": "永霜の聖堂",
+    "level": null,
+    "power": [
+      166000000,
+      192000000,
+      230000000,
+      350000000,
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 28,
+    "provisional": false,
+    "id": 38
+  },
+  {
+    "season": "S5",
+    "day": 31,
+    "name": "氷焔の幻歌",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "イグニスガチャ第2弾",
+    "type": "ガチャ",
+    "original": 31,
+    "provisional": false,
+    "id": 39
+  },
+  {
+    "season": "S5",
+    "day": 42,
+    "name": "炎獄の玉座",
+    "level": null,
+    "power": [
+      240000000,
+      280000000,
+      340000000,
+      500000000,
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 42,
+    "provisional": false,
+    "id": 40
+  },
+  {
+    "season": "S5",
+    "day": 56,
+    "name": "月の宮殿",
+    "level": null,
+    "power": [
+      358000000,
+      415000000,
+      500000000,
+      750000000,
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 56,
+    "provisional": false,
+    "id": 41
+  },
+  {
+    "season": "S5",
+    "day": 61,
+    "name": "均衡の聖律",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "イグニスガチャ第3弾",
+    "type": "ガチャ",
+    "original": 61,
+    "provisional": false,
+    "id": 42
+  },
+  {
+    "season": "S5",
+    "day": 70,
+    "name": "赤炎の楔",
+    "level": null,
+    "power": [
+      514000000,
+      588000000,
+      720000000,
+      1080000000,
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 70,
+    "provisional": false,
+    "id": 43
+  },
+  {
+    "season": "S5",
+    "day": 84,
+    "name": "起源の門",
+    "level": null,
+    "power": [
+      680000000,
+      780000000,
+      950000000,
+      1360000000,
+      1800000000
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 84,
+    "provisional": false,
+    "id": 44
+  },
+  {
+    "season": "S6",
+    "day": 1,
+    "name": "暴風の柱",
+    "level": 220,
+    "power": [
+      "－",
+      220000000,
+      "X",
+      "X",
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 1,
+    "provisional": true,
+    "id": 45,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S6",
+    "day": 14,
+    "name": "潮汐殿",
+    "level": 250,
+    "power": [
+      290000000,
+      350000000,
+      420000000,
+      620000000,
+      "X"
+    ],
+    "note": "シーズンレベル解放はLv251と原文に記載（レベル欄は250）",
+    "type": "ダンジョン",
+    "original": 14,
+    "provisional": true,
+    "id": 46,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S6",
+    "day": 15,
+    "name": "裏世界",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "シーズンマップ",
+    "type": "マップ",
+    "original": 15,
+    "provisional": true,
+    "id": 47,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S6",
+    "day": 28,
+    "name": "灼溶城",
+    "level": null,
+    "power": [
+      420000000,
+      510000000,
+      610000000,
+      900000000,
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 28,
+    "provisional": true,
+    "id": 48,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S6",
+    "day": 31,
+    "name": "瓊華の古契",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "エポルシガチャ第2弾",
+    "type": "ガチャ",
+    "original": 31,
+    "provisional": true,
+    "id": 49,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S6",
+    "day": 42,
+    "name": "磐岩の門陣",
+    "level": null,
+    "power": [
+      660000000,
+      820000000,
+      970000000,
+      1400000000,
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 42,
+    "provisional": true,
+    "id": 50,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S6",
+    "day": 56,
+    "name": "曙光聖庭",
+    "level": null,
+    "power": [
+      1000000000,
+      1200000000,
+      1450000000,
+      2150000000,
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 56,
+    "provisional": true,
+    "id": 51,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S6",
+    "day": 61,
+    "name": "名称未記載",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "エポルシガチャ第3弾",
+    "type": "ガチャ",
+    "original": 61,
+    "provisional": true,
+    "id": 52,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S6",
+    "day": 70,
+    "name": "幽蝕深淵",
+    "level": null,
+    "power": [
+      1500000000,
+      1800000000,
+      2170000000,
+      3220000000,
+      "X"
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 70,
+    "provisional": true,
+    "id": 53,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S6",
+    "day": 84,
+    "name": "天隕の雲台",
+    "level": null,
+    "power": [
+      2200000000,
+      2500000000,
+      3100000000,
+      4400000000,
+      6000000000
+    ],
+    "note": "",
+    "type": "ダンジョン",
+    "original": 84,
+    "provisional": true,
+    "id": 54,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S7",
+    "day": 1,
+    "name": "ノヴァ 第1ダンジョン",
+    "level": 250,
+    "power": null,
+    "note": "前シーズンと同じ開放間隔を仮定。正式名称・戦力条件は未発表。",
+    "type": "ダンジョン",
+    "original": 1,
+    "provisional": true,
+    "id": 55,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S7",
+    "day": 14,
+    "name": "ノヴァ 第2ダンジョン",
+    "level": null,
+    "power": null,
+    "note": "前シーズンと同じ開放間隔を仮定。正式名称・戦力条件は未発表。",
+    "type": "ダンジョン",
+    "original": 14,
+    "provisional": true,
+    "id": 56,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S7",
+    "day": 15,
+    "name": "ノヴァ シーズンマップ",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "前シーズンと同じ15日目の開放を仮定。正式名称は未発表。",
+    "type": "マップ",
+    "original": 15,
+    "provisional": true,
+    "id": 57,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S7",
+    "day": 28,
+    "name": "ノヴァ 第3ダンジョン",
+    "level": null,
+    "power": null,
+    "note": "前シーズンと同じ開放間隔を仮定。正式名称・戦力条件は未発表。",
+    "type": "ダンジョン",
+    "original": 28,
+    "provisional": true,
+    "id": 58,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S7",
+    "day": 31,
+    "name": "ノヴァ 古代遺物ガチャ第2弾",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "前シーズンと同じ開放間隔を仮定。正式名称は未発表。",
+    "type": "ガチャ",
+    "original": 31,
+    "provisional": true,
+    "id": 59,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S7",
+    "day": 42,
+    "name": "ノヴァ 第4ダンジョン",
+    "level": null,
+    "power": null,
+    "note": "前シーズンと同じ開放間隔を仮定。正式名称・戦力条件は未発表。",
+    "type": "ダンジョン",
+    "original": 42,
+    "provisional": true,
+    "id": 60,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S7",
+    "day": 56,
+    "name": "ノヴァ 第5ダンジョン",
+    "level": null,
+    "power": null,
+    "note": "前シーズンと同じ開放間隔を仮定。正式名称・戦力条件は未発表。",
+    "type": "ダンジョン",
+    "original": 56,
+    "provisional": true,
+    "id": 61,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S7",
+    "day": 61,
+    "name": "ノヴァ 古代遺物ガチャ第3弾",
+    "level": null,
+    "power": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "note": "前シーズンと同じ開放間隔を仮定。正式名称は未発表。",
+    "type": "ガチャ",
+    "original": 61,
+    "provisional": true,
+    "id": 62,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S7",
+    "day": 70,
+    "name": "ノヴァ 第6ダンジョン",
+    "level": null,
+    "power": null,
+    "note": "前シーズンと同じ開放間隔を仮定。正式名称・戦力条件は未発表。",
+    "type": "ダンジョン",
+    "original": 70,
+    "provisional": true,
+    "id": 63,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S7",
+    "day": 84,
+    "name": "ノヴァ 第7ダンジョン",
+    "level": null,
+    "power": null,
+    "note": "前シーズンと同じ開放間隔を仮定。正式名称・戦力条件は未発表。",
+    "type": "ダンジョン",
+    "original": 84,
+    "provisional": true,
+    "id": 64,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S0",
+    "day": null,
+    "name": "2次転職",
+    "level": 44,
+    "type": "転職・解放",
+    "note": "キャラクターLv44 / 職業Lv20 / 1次職Lv18 / 第5エリア。",
+    "provisional": false,
+    "id": 65
+  },
+  {
+    "season": "S1",
+    "day": null,
+    "name": "3次転職",
+    "level": 82,
+    "type": "転職・解放",
+    "note": "キャラクターLv82 / 職業Lv48 / 2次職Lv16 / 第9エリア。通行キー×5、枯らし薬×2、魔能ドリル×3、発破魚雷×6",
+    "provisional": false,
+    "id": 66
+  },
+  {
+    "season": "S2",
+    "day": null,
+    "name": "4次転職",
+    "level": 106,
+    "type": "転職・解放",
+    "note": "キャラクターLv106 / 職業Lv89 / 3次職Lv19 / 第5エリア。通行キー×5、枯らし薬×1、魔能ドリル×1、発破魚雷×2、雲の碧玉×7",
+    "provisional": false,
+    "id": 67
+  },
+  {
+    "season": "S2",
+    "day": null,
+    "name": "幻獣実体化",
+    "level": 108,
+    "type": "転職・解放",
+    "note": "キャラクターLv108 / 職業Lv未記載 / 前職Lv未記載 / エリア未記載。",
+    "provisional": false,
+    "id": 68
+  },
+  {
+    "season": "S2",
+    "day": null,
+    "name": "双影幻境",
+    "level": 116,
+    "type": "転職・解放",
+    "note": "キャラクターLv116 / 職業Lv未記載 / 前職Lv未記載 / エリア未記載。宝石を獲得",
+    "provisional": false,
+    "id": 69
+  },
+  {
+    "season": "S3",
+    "day": null,
+    "name": "5次転職",
+    "level": 136,
+    "type": "転職・解放",
+    "note": "キャラクターLv136 / 職業Lv180 / 4次職Lv40 / 第5エリア。通行キー×5、枯らし薬×0、魔能ドリル×2、発破魚雷×2、雲の碧玉×2、浄化の錘×5",
+    "provisional": false,
+    "id": 70
+  },
+  {
+    "season": "S4",
+    "day": null,
+    "name": "6次転職",
+    "level": 172,
+    "type": "転職・解放",
+    "note": "キャラクターLv172 / 職業Lv280 / 5次職Lv50 / 第9エリア。通行キー×5、枯らし薬×0、魔能ドリル×2、発破魚雷×2、雲の碧玉×0、浄化の錘×0、積み木のスイッチ×5",
+    "provisional": false,
+    "id": 71
+  },
+  {
+    "season": "S4",
+    "day": null,
+    "name": "幻獣同調",
+    "level": 180,
+    "type": "転職・解放",
+    "note": "キャラクターLv180 / 職業Lv未記載 / 前職Lv未記載 / エリア未記載。",
+    "provisional": false,
+    "id": 72
+  },
+  {
+    "season": "S5",
+    "day": null,
+    "name": "7次転職",
+    "level": 198,
+    "type": "転職・解放",
+    "note": "キャラクターLv198 / 職業Lv380 / 6次職Lv55 / 第6エリア。探索アイテム：通行キー×5、氷のハンマー×3、炎のハンマー×3（原文では国の開始行に記載）",
+    "provisional": false,
+    "id": 73
+  },
+  {
+    "season": "S6",
+    "day": null,
+    "name": "8次転職",
+    "level": 230,
+    "type": "転職・解放",
+    "note": "キャラクターLv230 / 職業Lv480 / 7次職Lv55 / 第7エリア。探索アイテム：通行キー×5、幻楽のトランペット×3、宝石ハンマー×3（原文では国の開始行に記載）",
+    "provisional": true,
+    "id": 74,
+    "scheduleStatus": "予測"
+  },
+  {
+    "season": "S7",
+    "day": null,
+    "name": "9次転職",
+    "level": null,
+    "type": "転職・解放",
+    "note": "キャラクターLv未記載 / 職業Lv580 / 8次職Lv未記載 / 未記載。キャラクターLv・8次職Lv・対象エリアは未記載",
+    "provisional": true,
+    "id": 75,
+    "scheduleStatus": "予測"
+  },
+  {
+    "id": 249,
+    "season": "S6",
+    "day": 91,
+    "name": "天隕の雲台：アビス解放",
+    "type": "ダンジョン",
+    "provisional": true,
+    "scheduleStatus": "予測",
+    "power": null,
+    "note": "海外版の91日目開放を基にした予測。日本版の正式日程待ち。"
+  },
+  {
+    "id": 250,
+    "season": "S7",
+    "day": 91,
+    "name": "ノヴァ 第7ダンジョン：アビス解放",
+    "type": "ダンジョン",
+    "provisional": true,
+    "scheduleStatus": "予測",
+    "power": null,
+    "note": "前シーズンと同じ91日目の開放を仮定。正式日程・名称・戦力条件は未発表。"
+  }
+]
