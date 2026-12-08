@@ -346,3 +346,20 @@ main { width: min(100%, 1268px); padding: 21px 24px 48px; }
 
 .cardtop[data-timeline-art] { padding: 10px 12px; min-height: 52px; border-radius: 8px; }
 .cardtop[data-timeline-art] .date { color: inherit; }
+
+#timeline-page .cardtop {
+ align-items: flex-start;
+ flex-wrap: wrap;
+}
+#timeline-page .cardtop .date {
+ display: inline-block;
+ flex: none;
+ padding: 2px 8px;
+ border: 1px solid var(--line);
+ border-radius: 6px;
+ background: #fff;
+ color: var(--ink);
+ font-size: 13px;
+ font-weight: 700;
+ font-variant-numeric: tabular-nums;
+}

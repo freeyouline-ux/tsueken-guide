@@ -1192,7 +1192,8 @@
     "type": "転職・解放",
     "note": "キャラクターLv44 / 職業Lv20 / 1次職Lv18 / マップ解放：山の国五",
     "provisional": false,
-    "id": 65
+    "id": 65,
+    "displayAfterId": 1
   },
   {
     "season": "S1",
@@ -1417,6 +1418,7 @@
     "note": "キャラクターLv50",
     "provisional": false,
     "featureUnlock": true,
-    "id": 259
+    "id": 259,
+    "displayAfterId": 1
   }
 ]
