@@ -228,7 +228,7 @@
       null
     ],
     "note": "パンダの幻獣",
-    "type": "機能",
+    "type": "幻獣追加",
     "original": 46,
     "provisional": false,
     "id": 12
@@ -372,7 +372,7 @@
       null
     ],
     "note": "キツネの幻獣",
-    "type": "機能",
+    "type": "幻獣追加",
     "original": 46,
     "provisional": false,
     "id": 20

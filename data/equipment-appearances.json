@@ -1,0 +1,328 @@
+[
+  {
+    "season": "S1",
+    "name": "海の宮",
+    "image": "GyUDUnQaAAAXukM.jpg",
+    "postId": "1956143803917852808",
+    "setIds": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "season": "S1",
+    "name": "源水大社",
+    "image": "GyUCcOFacAAJeCh.jpg",
+    "postId": "1955972951838482647",
+    "setIds": [
+      "3",
+      "4"
+    ]
+  },
+  {
+    "season": "S1",
+    "name": "黄泉閣",
+    "image": "GyUEBaHa4AQ5B1x.jpg",
+    "postId": "1957034677987921920",
+    "setIds": [
+      "5"
+    ]
+  },
+  {
+    "season": "S2",
+    "name": "封魔の渓谷",
+    "image": "Gz0yoBEbUAAyiCO.jpg",
+    "postId": "1962780708990247062",
+    "setIds": []
+  },
+  {
+    "season": "S2",
+    "name": "将軍陵",
+    "image": "Gz42U9sa8AAVDg7.jpg",
+    "postId": "1965550794872348693",
+    "setIds": [
+      "11",
+      "12"
+    ]
+  },
+  {
+    "season": "S2",
+    "name": "青雲観",
+    "image": "Gz4xjbVbAAElcrW.jpg",
+    "postId": "1969537053487743159",
+    "setIds": [
+      "13",
+      "14"
+    ]
+  },
+  {
+    "season": "S2",
+    "name": "古剣城",
+    "image": "G1wU0JIbIAAfUkm.jpg",
+    "postId": "1973523324526301276",
+    "setIds": [
+      "15",
+      "16"
+    ]
+  },
+  {
+    "season": "S2",
+    "name": "仙海の神船",
+    "image": "G243Q9fakAAqqFd.jpg",
+    "postId": "1977509586341855480",
+    "setIds": [
+      "17",
+      "18",
+      "19"
+    ]
+  },
+  {
+    "season": "S3",
+    "name": "結晶螺旋樹",
+    "image": "G45kh1abQAEOva6.jpg",
+    "postId": "1986010604918784234",
+    "setIds": []
+  },
+  {
+    "season": "S3",
+    "name": "永遠の花園",
+    "image": "G6Qi9MIakAA4fMR.jpg",
+    "postId": "1991755434571755709",
+    "setIds": [
+      "21",
+      "22"
+    ]
+  },
+  {
+    "season": "S3",
+    "name": "アビスフォート",
+    "image": "G7KA2j_acAAtGIN.jpg",
+    "postId": "1995991375142105136",
+    "setIds": [
+      "23",
+      "24"
+    ]
+  },
+  {
+    "season": "S3",
+    "name": "浄化の庭",
+    "image": "G7y_opPbcAAfpr_.jpg",
+    "postId": "1998683193998750104",
+    "setIds": [
+      "25",
+      "26"
+    ]
+  },
+  {
+    "season": "S3",
+    "name": "秩序の神殿",
+    "image": "G8_7tOWb0Ac7jZc.jpg",
+    "postId": "2004688678598459646",
+    "setIds": [
+      "27",
+      "28"
+    ]
+  },
+  {
+    "season": "S3",
+    "name": "炎陽の尖塔",
+    "image": "G90D9_obYAINcqY.jpg",
+    "postId": "2008312560907620428",
+    "setIds": [
+      "29",
+      "30"
+    ]
+  },
+  {
+    "season": "S3",
+    "name": "君臨の巣窟",
+    "image": "G_GkY5_W0AAg5Qd.jpg",
+    "postId": "2014850640388805018",
+    "setIds": [
+      "33"
+    ]
+  },
+  {
+    "season": "S4",
+    "name": "不思議な時計塔",
+    "image": "HBB1st6bsAI5tVQ.jpg",
+    "postId": "2022823170600767920",
+    "setIds": []
+  },
+  {
+    "season": "S4",
+    "name": "楽園の海賊船",
+    "image": "HCpYWj9bAAAwAwP.jpg",
+    "postId": "2029693441660039549",
+    "setIds": [
+      "41",
+      "42"
+    ]
+  },
+  {
+    "season": "S4",
+    "name": "海皇潜水艦",
+    "image": "HDLU1zkakAATHoj.jpg",
+    "postId": "2032033870015586746",
+    "setIds": [
+      "43",
+      "44"
+    ]
+  },
+  {
+    "season": "S4",
+    "name": "ゼンマイ要塞",
+    "image": "HEUOREkbYAAG3H7.jpg",
+    "postId": "2037107301400653932",
+    "setIds": [
+      "45",
+      "46"
+    ]
+  },
+  {
+    "season": "S4",
+    "name": "天文観測所",
+    "image": "HFYEnXMa8AEO-Ek.jpg",
+    "postId": "2041825883883806984",
+    "setIds": [
+      "47",
+      "48"
+    ]
+  },
+  {
+    "season": "S4",
+    "name": "タイタンバルーン",
+    "image": "HGrmzbNbkAA-1ba.jpg",
+    "postId": "2047827935789560313",
+    "setIds": [
+      "49",
+      "50"
+    ]
+  },
+  {
+    "season": "S4",
+    "name": "星空の城",
+    "image": "HHtPRKebMAAlvYS.jpg",
+    "postId": "2052523878556062003",
+    "setIds": [
+      "51",
+      "52",
+      "53"
+    ]
+  },
+  {
+    "season": "S5",
+    "name": "黒岩の遺跡",
+    "image": "HLa4ZjoaYAAgxvH.jpg",
+    "postId": "2069193717274071471",
+    "setIds": [
+      "59",
+      "60"
+    ]
+  },
+  {
+    "season": "S5",
+    "name": "永霜聖堂",
+    "image": "HMgkN-nasAAHgQw.jpg",
+    "postId": "2073965165465440361",
+    "setIds": [
+      "29",
+      "61"
+    ]
+  },
+  {
+    "season": "S5",
+    "name": "炎獄の玉座",
+    "image": "HNb5UHPaYAA3BpW.jpg",
+    "postId": "2078978196230570381",
+    "setIds": [
+      "62",
+      "63"
+    ]
+  },
+  {
+    "season": "S5",
+    "name": "月の宮殿",
+    "image": "HOyHuD1aoAAkd-X.jpg",
+    "postId": "2084202625503723920",
+    "setIds": [
+      "26",
+      "64"
+    ]
+  },
+  {
+    "season": "S5",
+    "name": "赤炎の楔",
+    "image": "HPgkdcNaYAAwgj_.jpg",
+    "postId": "2089125048439459945",
+    "setIds": [
+      "65",
+      "66"
+    ]
+  },
+  {
+    "season": "S5",
+    "name": "起源の門",
+    "image": "HPgkqifaAAEbLss.jpg",
+    "postId": "2094198479262499044",
+    "setIds": [
+      "67",
+      "68",
+      "69"
+    ]
+  },
+  {
+    "season": "S6",
+    "name": "ハリケーンの柱",
+    "image": "HTmqY2QaoAAwkmN.jpg",
+    "postId": "2106157278118445126",
+    "setIds": []
+  },
+  {
+    "season": "S6",
+    "name": "潮汐殿",
+    "image": "HUk85YaaYAAwjet.jpg",
+    "postId": "2110868331183984903",
+    "setIds": [
+      "70",
+      "71"
+    ]
+  },
+  {
+    "season": "S6",
+    "name": "灼溶城",
+    "image": "HVypLV4bgAAbOMu.jpg",
+    "postId": "2115941761352867869",
+    "setIds": [
+      "72",
+      "73"
+    ]
+  },
+  {
+    "season": "S6",
+    "name": "磐岩闘場",
+    "image": "HW6J5H_aEAA7tVc.jpg",
+    "postId": "2120788694189711530",
+    "setIds": []
+  },
+  {
+    "season": "S6",
+    "name": "曙光聖庭",
+    "image": "HXxmr_Za0AAk0J3.jpg",
+    "postId": "2124699477999006196",
+    "setIds": [
+      "75",
+      "76"
+    ]
+  },
+  {
+    "season": "S6",
+    "name": "幽蝕深淵",
+    "image": "HY1Mq7abYAASPpw.jpg",
+    "postId": "2129486004440412610",
+    "setIds": [
+      "77",
+      "78"
+    ]
+  }
+]
