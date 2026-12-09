@@ -70,7 +70,7 @@ function updateServerSchedule() {
   });
   if (!isHanataba) starts.S7 = seasonStarts.S7 || add(starts.S6, estimateOffsets.S7);
   phaseStarts = { ...starts, S1: isHanataba ? add(starts.S1, 11) : seasonStarts.S1 };
-  const forecast = ['S6', 'S7'].filter(season => seasonIsVisible(season) && (isHanataba ? DATA.forecastSeasons[season] : !seasonStarts[season]));
+  const forecast = ['S7'].filter(season => seasonIsVisible(season) && (isHanataba ? DATA.forecastSeasons[season] : !seasonStarts[season]));
   serverSelect.value = id;
   $('#site-realm').textContent = realm;
   $('#server-open-date').textContent = openDate.replaceAll('-', '/') + (openTime ? ' ' + openTime : '');
