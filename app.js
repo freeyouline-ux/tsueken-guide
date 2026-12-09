@@ -12,7 +12,8 @@ async function loadSiteData(){
   "equipmentOptions": "equipment-options.json",
   "equipmentSets": "equipment-sets.json",
   "equipmentAppearances": "equipment-appearances.json",
-  "destiny": "destiny.json"
+  "destiny": "destiny.json",
+  "monsters": "monsters.json"
 };
  const results=await Promise.all(Object.entries(paths).map(async([key,name])=>{
   let response;try{response=await fetch(new URL('data/'+name,document.baseURI),{cache:'no-store'});}catch{throw new Error(name+' を読み込めません。ZIPを展開し、start-local.bat で起動するか、フォルダー一式をWebサーバーに配置してください。');}
@@ -377,10 +378,37 @@ function loadOfficialFeed() {
   document.head.append(widget);
 }
 
+function renderMonsterList(){
+ const {monsters,countries}=files.monsters;
+ const list=$('#monster-list');
+ const countryFilter=$('#monster-country');
+ if(!list.hasChildNodes()){
+  for(const country of new Set(Object.values(countries))) countryFilter.add(new Option(country,country));
+  list.innerHTML=monsters.map(({name,dungeons}) =>
+   `<details class="monster-entry"><summary>${esc(name)}</summary><div class="monster-locations"><strong>出現ダンジョン</strong><ul>${dungeons.map(dungeon => `<li>${esc(countries[dungeon])} · ${esc(dungeon)}</li>`).join("")}</ul></div></details>`
+  ).join('');
+ }
+ const query=normalizeMonsterName($('#monster-search').value.trim());
+ const country=countryFilter.value;
+ let count=0;
+ monsters.forEach(({name,dungeons},index)=>{
+  const matches=normalizeMonsterName(name).includes(query)&&(!country||dungeons.some(dungeon=>countries[dungeon]===country));
+  list.children[index].hidden=!matches;
+  if(matches)count++;
+ });
+ $('#monster-count').textContent=count?`${count}件`:"該当する魔物はいません。";
+}
+function normalizeMonsterName(name){
+ return name.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,kana=>String.fromCharCode(kana.charCodeAt(0)-0x60));
+}
+$('#monster-search').addEventListener('input',renderMonsterList);
+$('#monster-country').addEventListener('change',renderMonsterList);
 function setMainTab(mode){
  const officialPage = document.querySelector('#official-page');
  officialPage.hidden = mode !== 'official';
  if (mode === 'official') loadOfficialFeed();
+ $('#monster-page').hidden=mode!=='monster';
+ if(mode==='monster')renderMonsterList();
  const timeline=mode==='timeline';document.querySelector('#timeline-page').hidden=!timeline;
  document.querySelector('#destiny-page').hidden=mode!=='destiny';
  document.querySelector('#equipment-page').hidden=mode!=='equipment';
