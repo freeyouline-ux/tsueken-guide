@@ -131,8 +131,13 @@ function timelineArtwork(e){
  const folder=e.type==='ダンジョン'&&dungeonArtworkIds.has(e.id)?'dungeons':e.type==='マップ'&&mapArtworkIds.has(e.id)?'maps':e.type==='幻獣追加'&&e.officialPostId?'beasts':'';
  return folder?` data-timeline-art style="--timeline-art: url(assets/${folder}/${e.id}.jpg)"`:'';
 }
+const recurringArtworkByName = new Map([
+ ['ビンゴ抽選会', 'bingo'],
+ ['フィネックの謎かけ', 'fineck'],
+ ['ラッキースクラッチ', 'lucky-scratch'],
+]);
 function recurringArtwork(e){
- return e.type==='秘宝'?'treasure':e.name==='ビンゴ抽選会'?'bingo':'';
+ return e.type==='秘宝'?'treasure':recurringArtworkByName.get(e.name)||'';
 }
 function timelineArtworkAttribute(e){
  const art=recurringArtwork(e);
@@ -210,7 +215,7 @@ function openCombatFromTimeline(mode,tier){
  document.querySelector('#combat-tier').value=String(tier);refillCombatClasses();document.querySelector('#combat-search').value='';document.querySelector('#combat-kind').value='all';combatSkills();
  document.querySelector('#change-tier').value=String(tier);refillChange();
  document.querySelector('#detail').classList.remove('open');setMainTab(mode);
- document.querySelector('#combat-page-title').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
+ document.querySelector('#combat-page').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
 }
 function combatOptions(){document.querySelector('#combat-tier').innerHTML=Array.from({length:9},(_,i)=>'<option value="'+(i+1)+'">'+(i+1)+'次職</option>').join('');refillCombatClasses();document.querySelector('#combat-rank').innerHTML=Object.entries(COMBAT.ranks).map(([id,n])=>'<option value="'+id+'">'+esc(n.replace(/Rare|Epic|Legendary|Mythic|Divine|Immortal/g,x=>rankText[x]))+'</option>').join('');document.querySelector('#change-tier').innerHTML=Array.from({length:9},(_,i)=>'<option>'+ (i+1)+'</option>').join('');document.querySelector('#change-tier').value='4';}
 function classSkillIds(id){const out=[];for(let n=0;id&&combatClasses[id]&&n<10;n++){const c=combatClasses[id];for(const [g,ids] of c.groups)out.push(...ids);id=c.pre;}return [...new Set(out)];}
@@ -382,10 +387,18 @@ function setMainTab(mode){
  document.querySelector('#relic-page').hidden=mode!=='relic';
  if(mode==='relic')loadRelicCatalogue();
  document.querySelector('#combat-page').hidden=mode!=='skills'&&mode!=='change';document.querySelector('#skill-tool').hidden=mode!=='skills';document.querySelector('#change-tool').hidden=mode!=='change';
- document.querySelector('#combat-page-title').textContent=mode==='change'?'職業変更':'スキル一覧';
- document.querySelectorAll('[data-main-tab]').forEach(b=>{const on=b.dataset.mainTab===mode;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
+ document.querySelectorAll('[data-skill-view]').forEach(button=>{
+  const active=button.dataset.skillView===mode;
+  button.classList.toggle('active',active);
+  button.setAttribute('aria-pressed',String(active));
+ });
+ document.querySelectorAll('[data-main-tab]').forEach(b=>{const on=b.dataset.mainTab===(mode==='change'?'skills':mode);b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
 }
 document.querySelector('.main-tabs').addEventListener('click',e=>{const b=e.target.closest('[data-main-tab]');if(b)setMainTab(b.dataset.mainTab);});
+document.querySelector('#skill-nav').addEventListener('click',event=>{
+ const button=event.target.closest('[data-skill-view]');
+ if(button)setMainTab(button.dataset.skillView);
+});
 document.querySelector('#detail').addEventListener('click',e=>{const button=e.target.closest('[data-open-combat]');if(button)openCombatFromTimeline(button.dataset.openCombat,button.dataset.combatTier);});
 setMainTab('timeline');
 
