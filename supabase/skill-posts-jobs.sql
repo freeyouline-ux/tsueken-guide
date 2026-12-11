@@ -114,4 +114,40 @@ grant execute on function public.community_skill_list_jobs(text,int,int,text), p
 revoke all on function public.community_skill_publish_job(text,text,text[],text[],text,text) from public,anon;
 grant execute on function public.community_skill_publish_job(text,text,text[],text[],text,text) to authenticated;
 revoke execute on function public.community_skill_publish(text,text,text[],text[],text) from public,anon,authenticated;
+create or replace function public.community_skill_explanations(builds uuid[])
+returns table(build_id uuid, explanation_id uuid, body text)
+language sql stable security definer set search_path = '' as $$
+ select c.build_id,c.id,c.body
+ from public.community_skill_comments c join public.community_skill_builds b on b.id=c.build_id
+ where c.build_id=any(builds[1:20]) and (c.is_explanation or c.author_id=b.author_id)
+   and btrim(c.body)<>''
+ order by c.build_id,c.created_at,c.id;
+$$;
+revoke all on function public.community_skill_explanations(uuid[]) from public;
+grant execute on function public.community_skill_explanations(uuid[]) to anon,authenticated;
+create or replace function public.community_skill_delete_build_post(build uuid)
+returns boolean language plpgsql security definer set search_path = '' as $$
+declare actor uuid:=auth.uid(); owner uuid; successor uuid;
+begin
+ if actor is null then raise exception 'Anonymous session required'; end if;
+ select author_id into owner from public.community_skill_builds where id=build for update;
+ if not found then raise exception '編成が見つかりません。'; end if;
+ if owner<>actor then raise exception '自分の編成のみ削除できます。'; end if;
+ select c.author_id into successor from public.community_skill_comments c
+ where c.build_id=build and c.author_id<>actor and c.is_explanation
+ order by c.created_at,c.id limit 1;
+ if successor is null then
+   if exists(select 1 from public.community_skill_comments where build_id=build and author_id<>actor) then
+     raise exception '他の人の旧コメントが残っているため削除できません。';
+   end if;
+   delete from public.community_skill_builds where id=build;
+   return false;
+ end if;
+ delete from public.community_skill_comments where build_id=build and author_id=actor;
+ update public.community_skill_builds set author_id=successor where id=build;
+ return true;
+end;
+$$;
+revoke all on function public.community_skill_delete_build_post(uuid) from public,anon;
+grant execute on function public.community_skill_delete_build_post(uuid) to authenticated;
 commit;

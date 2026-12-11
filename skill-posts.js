@@ -24,7 +24,7 @@ export async function initSkillPosts(panel, { getBuild, previewBuild, onPosted, 
 
   async function rpc(name, args) {
     const { data, error } = await db.rpc('community_skill_'+name, args);
-    if (error?.code==='PGRST202'&&(name==='list_jobs'||name==='publish_job')) throw new Error('Supabaseで職業フィルタ用のSQLを実行してください。');
+    if (error?.code==='PGRST202'&&(name==='list_jobs'||name==='publish_job'||name==='explanations')) throw new Error('Supabaseで最新の skill-posts-jobs.sql を実行してください。');
     if (error) throw error;
     return data;
   }
@@ -56,7 +56,7 @@ export async function initSkillPosts(panel, { getBuild, previewBuild, onPosted, 
     await ensureSession();
     await rpc('write', { build, action, ...fields });
   }
-  function renderBuild(row, opened) {
+  function renderBuild(row, explanations) {
     const item = document.createElement('article');
     item.className='skill-post-card';
     const main=document.createElement('div');
@@ -83,47 +83,76 @@ export async function initSkillPosts(panel, { getBuild, previewBuild, onPosted, 
       vote.setAttribute('aria-pressed',String(row.my_vote===value));
       actions.append(vote);
     }
-    if (row.mine) actions.append(button('編成を削除', () => run(async () => {
-      if (!window.confirm('この編成を削除しますか？')) return;
-      await write(row.id,'delete_build');
-      await refresh();
-      status.textContent='編成を削除しました。';
-    })));
-    const details = document.createElement('details');
-    details.className='skill-post-explanation';
-    details.dataset.build = row.id;
-    details.innerHTML='<summary>編成解説</summary><p></p>';
-    const explanation=details.querySelector('p');
-    details.addEventListener('toggle',async ()=>{
-      if(!details.open)return;
-      try {
-        explanation.textContent=await rpc('explanation',{build:row.id})||'編成解説はありません。';
-      } catch {
-        explanation.textContent='編成解説を読み込めません。';
-      }
+    if (row.mine) {
+      const confirmation=document.createElement('div');
+      confirmation.className='skill-delete-confirmation';
+      confirmation.hidden=true;
+      const message=document.createElement('p');
+      message.setAttribute('role','status');
+      message.textContent='自分の投稿を削除しますか？ 他の人の編成解説は残ります。';
+      const open=button('編成を削除',()=>{confirmation.hidden=false;confirm.focus();});
+      const cancel=button('キャンセル',()=>{confirmation.hidden=true;open.focus();});
+      const confirm=button('削除する',()=>run(async()=>{
+        try {
+          await ensureSession();
+          let remaining=false;
+          try {remaining=await rpc('delete_build_post',{build:row.id});}
+          catch(error){
+            if(error.code!=='PGRST202')throw error;
+            try {await rpc('write',{build:row.id,action:'delete_build'});}
+            catch(legacyError){
+              if(!legacyError.message?.includes('既存コメント'))throw legacyError;
+              throw new Error('共有編成の削除を有効にするには、Supabaseで最新の skill-posts-jobs.sql を実行してください。');
+            }
+          }
+          status.textContent=remaining?'自分の投稿を削除しました。他の人の解説は残っています。':'編成を削除しました。';
+          await refresh();
+        } catch(error) {
+          message.textContent=error.code==='PGRST202'?'削除を有効にするには、Supabaseで最新の skill-posts-jobs.sql を実行してください。':error.message;
+        }
+      }));
+      confirmation.append(message,confirm,cancel);
+      actions.append(open,confirmation);
+    }
+    const section=document.createElement('section');
+    section.className='skill-post-explanation';
+    const heading=document.createElement('h4');
+    heading.textContent='編成解説';
+    section.append(heading);
+    explanations.forEach((entry,index)=>{
+      const card=document.createElement('div');
+      card.className='skill-explanation-entry';
+      const label=document.createElement('h5');
+      label.textContent='投稿 '+(index+1);
+      const body=document.createElement('p');
+      body.textContent=entry.body;
+      card.append(label,body);
+      section.append(card);
     });
-    details.open = opened.has(row.id);
+    if(!explanations.length){
+      const empty=document.createElement('p');
+      empty.textContent='編成解説はありません。';
+      section.append(empty);
+    }
     main.append(actions);
-    item.append(main,details);
+    item.append(main,section);
     return item;
   }
   async function refresh() {
     const current = ++generation;
     const rows = await rpc('list_jobs', {order_by:sort.value,page_offset:offset,filter_tier:Number(tier.value)||null,filter_job:job.value||null});
+    const visible=rows.slice(0,pageLength);
+    const grouped=new Map(visible.map(row=>[row.id,[]]));
+    const explanations=visible.length?await rpc('explanations',{builds:[...grouped.keys()]}):[];
     if(current!==generation)return;
-    const opened = new Set([...list.querySelectorAll('details[open]')].map(x=>x.dataset.build));
-    list.replaceChildren(...rows.slice(0,pageLength).map(row=>renderBuild(row,opened)));
+    for(const entry of explanations)grouped.get(entry.build_id)?.push(entry);
+    list.replaceChildren(...visible.map(row=>renderBuild(row,grouped.get(row.id))));
     panel.querySelector('[data-post-empty]').hidden = rows.length>0;
     next.disabled = rows.length<=pageLength;
     previous.disabled = offset===0;
   }
   await refresh();
-  try {
-    await rpc('explanation',{build:null});
   panel.querySelector('[data-build-submit]').disabled=false;
-  } catch {
-    status.textContent='編成解説を有効にするため、SupabaseのSQLを更新してください。';
-  }
   form.addEventListener('submit',event=>{
     event.preventDefault();
     run(async ()=>{

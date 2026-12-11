@@ -53,11 +53,11 @@ language sql stable security definer set search_path = '' as $$
 $$;
 
 create or replace function public.community_skill_explanation(build uuid)
-returns text language sql stable security definer set search_path = '' as $
+returns text language sql stable security definer set search_path = '' as $$
  select string_agg(c.body, chr(10)||chr(10) order by c.created_at,c.id)
  from public.community_skill_comments c join public.community_skill_builds b on b.id=c.build_id
  where c.build_id=build and c.author_id=b.author_id;
-$;
+$$;
 
 revoke all on function public.community_skill_explanation(uuid) from public;
 grant execute on function public.community_skill_explanation(uuid) to anon,authenticated;

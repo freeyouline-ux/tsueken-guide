@@ -422,6 +422,12 @@ main { width: min(100%, 1268px); padding: 21px 24px 48px; }
 .skill-post-meta { color: var(--accent-ink); }
 .skill-post-actions button:last-child:not([aria-pressed]) { margin-inline-start: auto; }
 .skill-post-explanation { padding: 5px 8px; }
-.skill-post-explanation summary { cursor: pointer; color: var(--accent-ink); }
-.skill-post-explanation p { background: var(--sky-soft); border: 1px solid var(--line); border-radius: 8px; padding: 10px; margin-block: 8px; }
+.skill-post-explanation h4 { margin: 0 0 8px; color: var(--accent-ink); }
+.skill-explanation-entry { margin-block: 8px; padding: 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); }
+.skill-explanation-entry h5 { color: var(--accent-ink); font-size: inherit; margin: 0 0 6px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.skill-post-explanation p { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
 @media(max-width: 700px){.skill-post-card{grid-template-columns:minmax(0,1fr);}.skill-post-explanation{padding:0;}}
+
+.skill-delete-confirmation { flex-basis: 100%; padding: 8px; border: 1px solid var(--line); border-radius: 8px; }
+.skill-delete-confirmation p { margin: 0 0 8px; }
+.skill-delete-confirmation button + button { margin-inline-start: 6px; }
