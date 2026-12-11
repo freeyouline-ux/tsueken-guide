@@ -1,4 +1,4 @@
-export async function initSkillPosts(panel, { getBuild, previewBuild, onPosted, jobNames, shareImage }) {
+export async function initSkillPosts(panel, { getBuild, previewBuild, onPosted, jobNames, shareImage, skillDetails }) {
   const status = panel.querySelector('[role=status]');
   const response = await fetch('data/skill-posts-config.json', { cache:'no-store' });
   if (!response.ok) throw new Error('投稿機能の設定を読み込めません。');
@@ -56,6 +56,51 @@ export async function initSkillPosts(panel, { getBuild, previewBuild, onPosted, 
     await ensureSession();
     await rpc('write', { build, action, ...fields });
   }
+  function attachSkillDetails(preview,rowId){
+    const popup=document.createElement('div');
+    popup.className='skill-post-tooltip';
+    popup.id='skill-post-tooltip-'+rowId;
+    popup.role='tooltip';
+    let active,pinned=false;
+    function hide(){
+      active?.removeAttribute('aria-describedby');
+      active=null;
+      pinned=false;
+      popup.remove();
+    }
+    function show(trigger){
+      if(active===trigger)return;
+      hide();
+      active=trigger;
+      popup.innerHTML=skillDetails(trigger.dataset.postSkill);
+      trigger.closest('.skill-build-slots').append(popup);
+      trigger.setAttribute('aria-describedby',popup.id);
+    }
+    preview.addEventListener('pointerover',event=>{
+      const trigger=event.target.closest('[data-post-skill]');
+      if(event.pointerType==='mouse'&&trigger&&!pinned)show(trigger);
+    });
+    preview.addEventListener('pointerout',event=>{
+      if(event.pointerType==='mouse'&&!pinned&&active&&!popup.parentElement?.contains(event.relatedTarget)&&document.activeElement!==active)hide();
+    });
+    preview.addEventListener('focusin',event=>{
+      const trigger=event.target.closest('[data-post-skill]');
+      if(trigger)show(trigger);
+    });
+    preview.addEventListener('focusout',event=>{
+      if(active&&!preview.contains(event.relatedTarget))hide();
+    });
+    preview.addEventListener('click',event=>{
+      const trigger=event.target.closest('[data-post-skill]');
+      if(!trigger)return;
+      if(active===trigger&&pinned){hide();return;}
+      show(trigger);
+      pinned=true;
+    });
+    preview.addEventListener('keydown',event=>{
+      if(event.key==='Escape'&&active){hide();event.stopPropagation();}
+    });
+  }
   function renderBuild(row, explanations) {
     const item = document.createElement('article');
     item.className='skill-post-card';
@@ -66,6 +111,7 @@ export async function initSkillPosts(panel, { getBuild, previewBuild, onPosted, 
     const preview=document.createElement('div');
     preview.className='skill-build-preview';
     preview.innerHTML=previewBuild(row.share_code);
+    attachSkillDetails(preview,row.id);
     main.append(title);
     const meta=document.createElement('div');
     meta.className='skill-post-meta';

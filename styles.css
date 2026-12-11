@@ -431,3 +431,14 @@ main { width: min(100%, 1268px); padding: 21px 24px 48px; }
 .skill-delete-confirmation { flex-basis: 100%; padding: 8px; border: 1px solid var(--line); border-radius: 8px; }
 .skill-delete-confirmation p { margin: 0 0 8px; }
 .skill-delete-confirmation button + button { margin-inline-start: 6px; }
+
+.skill-build-preview .skill-build-slots { position: relative; }
+.skill-build-preview [data-post-skill] { cursor: pointer; }
+.skill-post-tooltip { position: absolute; z-index: 3; inset-inline: 0; top: 100%; width: min(100%, 420px); box-sizing: border-box; padding: 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); box-shadow: 0 6px 18px rgb(21 46 59 / 20%); max-height: min(48dvh, 360px); overflow: auto; }
+.skill-post-tooltip p { margin: 4px 0; overflow-wrap: anywhere; }
+.skill-post-tooltip .combat-area { margin-top: 8px; }
+
+.skill-post-toolbar { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; }
+.skill-post-toolbar .skill-picker-filters { margin-bottom: 0; }
+.skill-post-toolbar [data-build-open] { margin-inline-start: auto; }
+#skill-posts > [role="status"]:empty { display: none; }

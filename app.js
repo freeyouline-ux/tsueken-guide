@@ -221,7 +221,16 @@ function openCombatFromTimeline(mode,tier){
 }
 function combatOptions(){document.querySelector('#combat-tier').innerHTML=Array.from({length:9},(_,i)=>'<option value="'+(i+1)+'">'+(i+1)+'次職</option>').join('');refillCombatClasses();document.querySelector('#combat-rank').innerHTML=Object.entries(COMBAT.ranks).map(([id,n])=>'<option value="'+id+'">'+esc(n.replace(/Rare|Epic|Legendary|Mythic|Divine|Immortal/g,x=>rankText[x]))+'</option>').join('');document.querySelector('#change-tier').innerHTML=Array.from({length:9},(_,i)=>'<option>'+ (i+1)+'</option>').join('');document.querySelector('#change-tier').value='4';}
 function classSkillIds(id){const out=[];for(let n=0;id&&combatClasses[id]&&n<10;n++){const c=combatClasses[id];for(const [g,ids] of c.groups)out.push(...ids);id=c.pre;}return [...new Set(out)];}
-function combatNumber(n,percent=false){if(!Number.isFinite(n))return '—';return Number(n.toFixed(2)).toLocaleString('ja-JP')+(percent?'%':'');}
+const combatDecimal=new Intl.NumberFormat("ja-JP",{maximumFractionDigits:1,roundingMode:"trunc"});
+function combatNumber(n,percent=false){
+ if(!Number.isFinite(n))return '—';
+ if(percent)return combatDecimal.format(n)+'%';
+ const magnitude=Math.abs(n);
+ for(const [scale,unit] of [[1e9,'B'],[1e6,'M'],[1e3,'K']]){
+  if(magnitude>=scale)return (Math.trunc(n/(scale/10))/10).toFixed(1)+unit;
+ }
+ return combatDecimal.format(n);
+}
 function combatScaledValue(f,key,rank,level,character){
  if(f.vals?.[rank]?.[key]!==undefined)return f.vals[rank][key];
  const factor=f.lmult?.[rank]?.[key],group=f.lgroup?.[key],curve=COMBAT.levelMap[group]?.[character],column=COMBAT.curves[curve]?.[f.lkey?.[key]||key];
@@ -249,16 +258,16 @@ function combatAreaGeometry(area,aim){
  for(const [pool,fromCaster,shape]of area.p||[]){const origin=fromCaster?[0,0]:aim;for(const p of combatShape(pool))for(const c of combatShape(shape)){const [x,y]=rotate([p[0]+c[0],p[1]+c[1]]);random.push([origin[0]+x,origin[1]+y]);}}
  return {range,hit,random,land};
 }
-function combatAreaHtml(s){
- if(!s.area)return '<p class="combat-muted">'+(s.kind==='秘術'?'範囲図なし。対象・発動条件は効果欄を確認できます。':'範囲図は未掲載です。対象・射程は効果欄を確認できます。')+'</p>';
- const a=s.area,range=a.static?a.range:combatShape(a.r),aim=combatAim[s.id]||range.find(([x,y])=>x===0&&y>0)||range[0]||[0,0],g=combatAreaGeometry(a,aim),all=[[0,0],...g.range,...g.hit,...g.random,...(g.land?[g.land]:[])];
+function combatAreaHtml(s,interactive=true){
+ if(!s.area)return s.kind==='秘術'?'':'<p class="combat-muted">範囲図は未掲載です。対象・射程は効果欄を確認できます。</p>';
+ const a=s.area,range=a.static?a.range:combatShape(a.r),aim=(interactive&&combatAim[s.id])||range.find(([x,y])=>x===0&&y>0)||range[0]||[0,0],g=combatAreaGeometry(a,aim),all=[[0,0],...g.range,...g.hit,...g.random,...(g.land?[g.land]:[])];
  const half=Math.max(2,...all.map(([x,y])=>Math.max(Math.abs(x),Math.abs(y)))),size=half*2+1,cell=20,rangeSet=new Set(g.range.map(p=>p.join(','))),hitSet=new Set(g.hit.map(p=>p.join(','))),randomSet=new Set(g.random.map(p=>p.join(',')));let cells='';
- for(let y=half;y>=-half;y--)for(let x=-half;x<=half;x++){const key=x+','+y,isAimable=!a.static&&rangeSet.has(key),fill=hitSet.has(key)?'#ef8354':randomSet.has(key)?'#d7b549':rangeSet.has(key)?'#79b6d5':'#edf1f4';cells+='<rect x="'+((x+half)*cell+1)+'" y="'+((half-y)*cell+1)+'" width="18" height="18" rx="2" fill="'+fill+'"'+(isAimable?' data-aim="'+key+'" tabindex="0" role="button" aria-label="狙う位置 '+key+'"':'')+'>'+ '<title>'+key+(hitSet.has(key)?' 命中範囲':rangeSet.has(key)?' 射程':'')+'</title></rect>';}
+ for(let y=half;y>=-half;y--)for(let x=-half;x<=half;x++){const key=x+','+y,isAimable=interactive&&!a.static&&rangeSet.has(key),fill=hitSet.has(key)?'#ef8354':randomSet.has(key)?'#d7b549':rangeSet.has(key)?'#79b6d5':'#edf1f4';cells+='<rect x="'+((x+half)*cell+1)+'" y="'+((half-y)*cell+1)+'" width="18" height="18" rx="2" fill="'+fill+'"'+(isAimable?' data-aim="'+key+'" tabindex="0" role="button" aria-label="狙う位置 '+key+'"':'')+'>'+ '<title>'+key+(hitSet.has(key)?' 命中範囲':rangeSet.has(key)?' 射程':'')+'</title></rect>';}
  const center=([x,y])=>[(x+half)*cell+10,(half-y)*cell+10],caster=center([0,0]),target=center(aim);
  cells+='<circle cx="'+caster[0]+'" cy="'+caster[1]+'" r="6" fill="#23394d" stroke="white" stroke-width="2"/>';
  if(!a.static)cells+='<rect x="'+(target[0]-8)+'" y="'+(target[1]-8)+'" width="16" height="16" fill="none" stroke="#202d42" stroke-width="2"/>';
  if(g.land){const p=center(g.land);cells+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="5" fill="#8a57ae"/>';}
- return '<div class="combat-area" data-area-id="'+s.id+'"><h4>射程・命中範囲</h4><svg viewBox="0 0 '+size*cell+' '+size*cell+'" aria-label="'+esc(s.name)+'の範囲図" style="max-width:'+Math.min(340,size*22)+'px">'+cells+'</svg><p class="combat-legend"><i style="background:#23394d"></i>自身 <i style="background:#79b6d5"></i>射程 <i style="background:#ef8354"></i>命中 '+(g.random.length?'<i style="background:#d7b549"></i>ランダム候補 ':'')+(g.land?'<i style="background:#8a57ae"></i>移動先':'')+'</p><small>'+(!a.static?'青いマスを押すと狙う位置を変更できます。':a.inferred?'効果説明から推定した範囲。':'基準位置で表示。')+'</small></div>';
+ return '<div class="combat-area" data-area-id="'+s.id+'"><h4>射程・命中範囲</h4><svg viewBox="0 0 '+size*cell+' '+size*cell+'" aria-label="'+esc(s.name)+'の範囲図" style="max-width:'+Math.min(340,size*22)+'px">'+cells+'</svg><p class="combat-legend"><i style="background:#23394d"></i>自身 <i style="background:#79b6d5"></i>射程 <i style="background:#ef8354"></i>命中 '+(g.random.length?'<i style="background:#d7b549"></i>ランダム候補 ':'')+(g.land?'<i style="background:#8a57ae"></i>移動先':'')+'</p><small>'+(!a.static&&interactive?'青いマスを押すと狙う位置を変更できます。':a.inferred?'効果説明から推定した範囲。':'基準位置で表示。')+'</small></div>';
 }
 function skillShareEncode(payload){const bytes=new TextEncoder().encode(JSON.stringify(payload));return 'HTSK1.'+btoa(Array.from(bytes,b=>String.fromCharCode(b)).join('')).replaceAll('+','-').replaceAll('/','_').replace(/=+$/,'');}
 function skillShareDecode(input){
@@ -438,13 +447,17 @@ function loadSkillPosts(){
   },
   jobNames(ids){return ids.map(id=>combatClasses[id]?.name).filter(Boolean).join(' / ');},
   shareImage:shareSkillBuildImage,
+  skillDetails(id){
+   const skill=skillById[id];
+   return '<strong>'+esc(skill.name)+'</strong><p>'+esc(skill.effect||'効果説明は未確認です。')+'</p>'+combatAreaHtml(skill,false);
+  },
   previewBuild(code){
    try {
     const build=skillShareDecode(code);
     return [['戦技',build.t],['秘術',build.p]].map(([kind,slots])=>
      `<fieldset><legend>${kind}</legend><div class="skill-build-slots">${Array.from({length:4},(_,index)=>{
       const skill=skillById[slots[index]];
-      return `<div class="skill-build-slot"><span class="skill-build-icon">${skill?skillIconHtml(skill.id):"—"}</span><span>${skill?esc(skill.name):"未選択"}</span></div>`;
+      return `<div class="skill-build-slot">${skill?`<button type="button" class="skill-build-icon" data-post-skill="${esc(skill.id)}" aria-label="${esc(skill.name)}の説明と範囲">${skillIconHtml(skill.id)}</button>`:'<span class="skill-build-icon">—</span>'}<span>${skill?esc(skill.name):"未選択"}</span></div>`;
      }).join("")}</div></fieldset>`
     ).join("");
    } catch {return "<p>この編成のスキルを表示できません。</p>";}
