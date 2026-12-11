@@ -1,0 +1,41 @@
+name: Collect official X announcements
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+concurrency:
+  group: official-x-candidates
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch and save candidate updates
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+        run: |
+          set -euo pipefail
+          branch=official-x-candidates
+          state="$RUNNER_TEMP/official-x-candidates.json"
+          if git show-ref --verify --quiet "refs/remotes/origin/$branch"; then
+            git show "origin/$branch:official-x-candidates.json" > "$state"
+          fi
+          node admin/collect-official-x.mjs "$state"
+          if git show-ref --verify --quiet "refs/remotes/origin/$branch"; then
+            if [ "$(git rev-parse "origin/$branch:official-x-candidates.json")" = "$(git hash-object "$state")" ]; then exit 0; fi
+            git switch -c "$branch" --track "origin/$branch"
+          else
+            git switch -c "$branch"
+          fi
+          cp "$state" official-x-candidates.json
+          git add official-x-candidates.json
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Update official X candidates"
+          git push origin "HEAD:refs/heads/$branch"

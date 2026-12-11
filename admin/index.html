@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>タイムライン管理</title>
+<link rel="stylesheet" href="../styles.css">
+<main class="equipment-page">
+  <h1>タイムライン管理</h1>
+  <p>告知を確認し、選択中のサーバーに合わせて計算する場合はシーズン内の日数を、全サーバーで共通の日付なら固定日を入力してください。</p>
+  <p>確認した候補を追加したら、保存したファイルを <code>apply-timeline.bat</code> にドラッグして適用し、サイト更新用BATで公開します。適用前のファイルは自動でバックアップされます。</p>
+  <form id="candidate-url-form" class="announcement-form" hidden>
+    <label>公式Xの投稿URL <input name="postUrl" type="url" required placeholder="https://x.com/tsueken_JP/status/…"></label>
+    <button type="submit">候補を追加</button>
+    <p id="candidate-url-status" role="status"></p>
+  </form>
+  <button id="export" type="button" disabled>確認済みの timeline.json を保存</button>
+  <p id="status" role="status"></p>
+  <div id="candidates"></div>
+</main>
+<script src="review.js" defer></script>
+</html>

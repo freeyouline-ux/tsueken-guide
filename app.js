@@ -128,8 +128,9 @@ function eventDisplayNote(value){return String(value||'').replace(/[（(]原文[
 const hasPowerRequirement=value=>value!=null&&value!=='X';
 const dungeonArtworkIds=new Set([0,1,2,3,5,6,7,9,11,13,14,15,17,19,21,23,24,25,26,28,30,31,33,34,36,38,40,41,43,44,45,46,48,50,51,53]);
 const mapArtworkIds=new Set([4,8]);
+const beastArtworkIds=new Set([12,20,251,252,253]);
 function timelineArtwork(e){
- const folder=e.type==='ダンジョン'&&dungeonArtworkIds.has(e.id)?'dungeons':e.type==='マップ'&&mapArtworkIds.has(e.id)?'maps':e.type==='幻獣追加'&&e.officialPostId?'beasts':'';
+ const folder=e.type==='ダンジョン'&&dungeonArtworkIds.has(e.id)?'dungeons':e.type==='マップ'&&mapArtworkIds.has(e.id)?'maps':e.type==='幻獣追加'&&beastArtworkIds.has(e.id)?'beasts':'';
  return folder?` data-timeline-art style="--timeline-art: url(assets/${folder}/${e.id}.jpg)"`:'';
 }
 const recurringArtworkByName = new Map([
@@ -150,7 +151,7 @@ function timelineArtworkImage(e){
 }
 function officialEventLink(e){
  if(!/^\d{19}$/.test(e.officialPostId||''))return '';
- const label=e.type==='ダンジョン'?'公式Xでダンジョン情報を見る':'公式Xで幻獣情報を見る';
+ const label=e.type==='ダンジョン'?'公式Xでダンジョン情報を見る':e.type==='幻獣追加'?'公式Xで幻獣情報を見る':'公式Xでシーズン情報を見る';
  return '<p class="official-event-link"><a href="https://x.com/tsueken_JP/status/'+e.officialPostId+'" target="_blank" rel="noopener noreferrer">'+label+'</a></p>';
 }
 function detail(id){selected=id;const e=events.find(e=>e.id===id);if(!e){$('#detail').innerHTML='<div class="content">表示条件に合う予定がありません。</div>';return;}$('#detail').innerHTML=`<div class="cover"${timelineArtworkAttribute(e)}>${timelineArtworkImage(e)}<button class="close" aria-label="閉じる">×</button><span class="tag">${e.season} · ${esc(DATA.names[e.season])}</span><h2>${esc(timelineEventName(e))}${scheduleLabel(e)?'（'+scheduleLabel(e)+'）':''}</h2>${tags(e)}</div><div class="content">${officialEventLink(e)}${e.type==='転職・解放'&&!e.date?'':`<section><h3>時間位置</h3><div class="value">${e.day?e.season+'シーズン '+e.day+'日目<br>':''}<b>${pretty(e.date)}</b></div></section>`}${timelineEventReward(e)?`<section><h3>${e.type==='秘宝'?'5級報酬':'報酬'}</h3><div class="reward">${esc(timelineEventReward(e))}</div><p class="note">${esc(e.kind)}</p></section>`:''}${e.type==='ダンジョン'&&e.power?.some(hasPowerRequirement)?`<section><h3>戦力条件</h3><table>${labels.map((n,i)=>hasPowerRequirement(e.power[i])?`<tr><td>${n}</td><td>${power(e.power[i])}</td></tr>`:'').join('')}</table></section>`:''}${e.level?`<section><h3>キャラクターレベル</h3><div class="value">Lv${e.level}</div></section>`:''}${e.type==='転職・解放'&&!e.featureUnlock?`<section><h3>スキル・職業変更を確認</h3><div class="reference-links"><button type="button" data-open-combat="skills" data-combat-tier="${eventCombatTier(e)}">スキル一覧を開く</button><button type="button" data-open-combat="change" data-combat-tier="${eventCombatTier(e)}">職業変更の対応表を開く</button></div></section>`:''}${e.type!=='秘宝'&&eventDisplayNote(e.note)?`<section>${!showEventNoteHeading(e)?'':'<h3>条件・備考</h3>'}<div class="value">${esc(eventDisplayNote(e.note))}</div></section>`:''}</div>`;document.querySelectorAll('[data-event]').forEach(b=>b.classList.toggle('selected',+b.dataset.event===id));}
@@ -259,15 +260,6 @@ function combatAreaHtml(s){
  if(g.land){const p=center(g.land);cells+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="5" fill="#8a57ae"/>';}
  return '<div class="combat-area" data-area-id="'+s.id+'"><h4>射程・命中範囲</h4><svg viewBox="0 0 '+size*cell+' '+size*cell+'" aria-label="'+esc(s.name)+'の範囲図" style="max-width:'+Math.min(340,size*22)+'px">'+cells+'</svg><p class="combat-legend"><i style="background:#23394d"></i>自身 <i style="background:#79b6d5"></i>射程 <i style="background:#ef8354"></i>命中 '+(g.random.length?'<i style="background:#d7b549"></i>ランダム候補 ':'')+(g.land?'<i style="background:#8a57ae"></i>移動先':'')+'</p><small>'+(!a.static?'青いマスを押すと狙う位置を変更できます。':a.inferred?'効果説明から推定した範囲。':'基準位置で表示。')+'</small></div>';
 }
-const skillShare={active:false,tech:[],passive:[]};
-function skillShareSelected(id){return skillShare.tech.includes(id)||skillShare.passive.includes(id);}
-function skillShareNotice(message){document.querySelector('#skill-share-status').textContent=message;}
-function skillShareToggle(id){
- const skill=skillById[id];if(!skill)return false;const key=skill.kind==='戦技'?'tech':'passive',list=skillShare[key],i=list.indexOf(id);
- if(i>=0)list.splice(i,1);else{if(list.length>=4){skillShareNotice(skill.kind+'は4つまで選べます。選択中のスキルを外してから追加してください。');return false;}list.push(id);}
- skillShareNotice('');renderSkillShare();combatSkills();return true;
-}
-function skillSharePayload(){return {v:1,title:document.querySelector('#skill-share-title').value.trim().slice(0,40),t:[...skillShare.tech],p:[...skillShare.passive],f:{tier:document.querySelector('#combat-tier').value,job:document.querySelector('#combat-class').value,rank:document.querySelector('#combat-rank').value,level:document.querySelector('#combat-level').value,character:document.querySelector('#combat-character').value}};}
 function skillShareEncode(payload){const bytes=new TextEncoder().encode(JSON.stringify(payload));return 'HTSK1.'+btoa(Array.from(bytes,b=>String.fromCharCode(b)).join('')).replaceAll('+','-').replaceAll('/','_').replace(/=+$/,'');}
 function skillShareDecode(input){
  let code=String(input||'').trim();if(code.length>12000)throw Error('共有内容が長すぎます。');
@@ -279,33 +271,6 @@ function skillShareDecode(input){
  if(!data.t.length&&!data.p.length)throw Error('スキルが選択されていません。');
  return {v:1,title:typeof data.title==='string'?data.title.slice(0,40):'',t:data.t,p:data.p,f:data.f&&typeof data.f==='object'?data.f:{}};
 }
-function renderSkillShare(){
- document.querySelector('#skill-share-panel').hidden=!skillShare.active;document.querySelector('#skill-share-open').setAttribute('aria-expanded',String(skillShare.active));document.querySelector('#skill-share-open').textContent=skillShare.active?'スキル共有を閉じる':'スキル共有';
- for(const [key,label]of [['tech','戦技'],['passive','秘術']])document.querySelector('#skill-share-'+key).innerHTML='<h4>'+label+' <span>'+skillShare[key].length+'/4</span></h4><ol>'+Array.from({length:4},(_,i)=>{const id=skillShare[key][i],s=skillById[id];return '<li>'+(s?'<span>'+esc(s.name)+'</span><button type="button" data-share-remove="'+id+'" aria-label="'+esc(s.name)+'を外す">×</button>':'<span class="share-empty">未選択</span>')+'</li>';}).join('')+'</ol>';
- document.querySelector('#skill-share-copy-url').disabled=!/^https?:$/.test(location.protocol);
- document.querySelector('#skill-share-local-note').hidden=/^https?:$/.test(location.protocol);
-}
-function skillShareUrl(payload){const url=new URL(location.href);url.hash=new URLSearchParams({skills:skillShareEncode(payload)}).toString();return url.href;}
-async function skillShareCopy(mode){
- const payload=skillSharePayload();if(!payload.t.length&&!payload.p.length){skillShareNotice('共有するスキルを1つ以上選んでください。');return;}
- const code=skillShareEncode(payload),url=skillShareUrl(payload);let value=mode==='url'?url:mode==='code'?code:(payload.title||'スキル編成')+'\n戦技：'+(payload.t.map(id=>skillById[id].name).join(' ／ ')||'未選択')+'\n秘術：'+(payload.p.map(id=>skillById[id].name).join(' ／ ')||'未選択')+'\n\n'+(/^https?:$/.test(location.protocol)?url:'共有コード：'+code);
- document.querySelector('#skill-share-output').value=value;
- try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(value);skillShareNotice('コピーしました。');return;}}catch{}
- const area=document.querySelector('#skill-share-output');area.focus();area.select();try{if(document.execCommand('copy')){skillShareNotice('コピーしました。');return;}}catch{}
- skillShareNotice('下の共有内容を選択しました。コピーして送ってください。');
-}
-function skillShareApply(data){
- skillShare.tech=[...data.t];skillShare.passive=[...data.p];skillShare.active=true;document.querySelector('#skill-share-title').value=data.title;
- const f=data.f,tier=String(f.tier||'1');if(/^[1-9]$/.test(tier))document.querySelector('#combat-tier').value=tier;
- refillCombatClasses();const job=String(f.job||'all');if(job==='all'||combatClasses[job]?.tier===Number(document.querySelector('#combat-tier').value))document.querySelector('#combat-class').value=job;
- if(COMBAT.ranks[String(f.rank)])document.querySelector('#combat-rank').value=String(f.rank);
- if(Number.isFinite(Number(f.level)))document.querySelector('#combat-level').value=String(Math.max(1,Math.min(COMBAT.maxLevel,Math.trunc(Number(f.level)))));
- if(COMBAT.levelMap[1]?.[String(f.character)])document.querySelector('#combat-character').value=String(f.character);
- document.querySelector('#combat-kind').value='all';document.querySelector('#combat-search').value='';document.querySelector('#skill-share-only').checked=true;
- renderSkillShare();combatSkills();setMainTab('skills');skillShareNotice('共有されたスキル編成を読み込みました。');
-}
-function skillShareImport(input){try{skillShareApply(skillShareDecode(input));return true;}catch(error){skillShare.active=true;renderSkillShare();skillShareNotice(error.message);return false;}}
-
 function skillIconHtml(id){
  const skillId=String(id);
  if(!/^\d+$/.test(skillId)||!Object.hasOwn(skillById,skillId))return '';
@@ -317,9 +282,9 @@ function skillNameWithIcon(id){
 function combatSkills(){
  const id=document.querySelector('#combat-class').value,rank=document.querySelector('#combat-rank').value,q=document.querySelector('#combat-search').value.trim().toLowerCase(),level=Math.max(1,Math.min(COMBAT.maxLevel,Math.trunc(Number(document.querySelector('#combat-level').value)||1))),character=document.querySelector('#combat-character').value;
  const kind=document.querySelector('#combat-kind').value;
- const skillIds=skillShare.active&&document.querySelector('#skill-share-only').checked?[...skillShare.tech,...skillShare.passive]:(id==='all'?[...new Set(Object.entries(combatClasses).filter(([,c])=>c.tier===Number(document.querySelector('#combat-tier').value)).flatMap(([classId])=>classSkillIds(classId)))]:classSkillIds(id));
+ const skillIds=(id==='all'?[...new Set(Object.entries(combatClasses).filter(([,c])=>c.tier===Number(document.querySelector('#combat-tier').value)).flatMap(([classId])=>classSkillIds(classId)))]:classSkillIds(id));
  const list=skillIds.map(i=>skillById[i]).filter(s=>s&&(kind==='all'||s.kind===kind)&&(!q||(s.name+' '+s.id+' '+s.effect).toLowerCase().includes(q)));
- document.querySelector('#skill-results').innerHTML=list.map(s=>{const rows=combatValueRows(s,rank,level,character);return '<article class="combat-skill"><div class="combat-card-heading"><h3 class="game-icon-label">'+skillIconHtml(s.id)+esc(s.name)+'</h3><span>'+esc(s.kind)+' · #'+s.id+'</span>'+(skillShare.active?'<button type="button" class="share-pick '+(skillShareSelected(s.id)?'chosen':'')+'" data-share-pick="'+s.id+'" aria-pressed="'+skillShareSelected(s.id)+'">'+(skillShareSelected(s.id)?'選択済み ✓':'選択')+'</button>':'')+'</div><p class="combat-effect">'+esc(s.effect||'効果説明は未確認です。')+'</p>'+(s.foreign?'<small class="combat-foreign">海外版の効果を要約</small>':'')+(rows.length?'<table class="combat-values"><tbody>'+rows.map(([label,v,important])=>'<tr'+(important?' class="combat-main-value"':'')+'><th>'+esc(label)+'</th><td>'+esc(v)+'</td></tr>').join('')+'</tbody></table>':'<p class="combat-muted">'+(s.noRankValues?'召喚・特殊効果。戦技／秘術本体のランク別数値は設定されていません。':'このランクの数値データは未掲載です。')+'</p>')+combatAreaHtml(s)+'</article>';}).join('')||(id?'<p>該当するスキルはありません。</p>':'<p>この次数のスキルデータは未掲載です。</p>');
+ document.querySelector('#skill-results').innerHTML=list.map(s=>{const rows=combatValueRows(s,rank,level,character);return '<article class="combat-skill"><div class="combat-card-heading"><h3 class="game-icon-label">'+skillIconHtml(s.id)+esc(s.name)+'</h3><span>'+esc(s.kind)+' · #'+s.id+'</span>'+'</div><p class="combat-effect">'+esc(s.effect||'効果説明は未確認です。')+'</p>'+(s.foreign?'<small class="combat-foreign">海外版の効果を要約</small>':'')+(rows.length?'<table class="combat-values"><tbody>'+rows.map(([label,v,important])=>'<tr'+(important?' class="combat-main-value"':'')+'><th>'+esc(label)+'</th><td>'+esc(v)+'</td></tr>').join('')+'</tbody></table>':'<p class="combat-muted">'+(s.noRankValues?'召喚・特殊効果。戦技／秘術本体のランク別数値は設定されていません。':'このランクの数値データは未掲載です。')+'</p>')+combatAreaHtml(s)+'</article>';}).join('')||(id?'<p>該当するスキルはありません。</p>':'<p>この次数のスキルデータは未掲載です。</p>');
  document.querySelector('#combat-count').textContent=list.length+'件';
 }
 document.querySelector('#combat-level').oninput=combatSkills;
@@ -333,51 +298,6 @@ function combatChange(){let a=document.querySelector('#change-from').value,b=doc
 combatOptions();combatSkills();refillChange();
 document.querySelector('#combat-tier').onchange=()=>{refillCombatClasses();combatSkills();};
 document.querySelector('#combat-class').onchange=combatSkills;document.querySelector('#combat-rank').onchange=combatSkills;document.querySelector('#combat-search').oninput=combatSkills;document.querySelector('#change-tier').onchange=refillChange;document.querySelector('#change-from').onchange=combatChange;document.querySelector('#change-to').onchange=combatChange;
-function loadOfficialFeed() {
-  const feed = document.querySelector('#official-feed');
-  if (feed.dataset.started) return;
-  feed.dataset.started = 'true';
-  const status = document.querySelector('#official-feed-status');
-  status.textContent = '公式Xの投稿を読み込んでいます…';
-  const fallback = '投稿が表示されない場合は「公式Xを開く」からご確認ください。';
-  const timer = setTimeout(() => { status.textContent = fallback; }, 8000);
-  const sizeObserver = new ResizeObserver(entries => {
-    const { height } = entries[0].contentRect;
-    if (height < 80) return;
-    clearTimeout(timer);
-    status.textContent = '';
-    sizeObserver.disconnect();
-  });
-  const observer = new MutationObserver(() => {
-    const frame = feed.querySelector('iframe');
-    if (!frame) return;
-    sizeObserver.observe(frame);
-    observer.disconnect();
-  });
-  observer.observe(feed, { childList: true, subtree: true });
-
-  const link = document.createElement('a');
-  link.className = 'twitter-timeline';
-  link.href = 'https://twitter.com/tsueken_JP';
-  link.dataset.lang = 'ja';
-  link.dataset.height = '650';
-  link.dataset.dnt = 'true';
-  link.textContent = '杖と剣の伝説の公式X投稿';
-  feed.append(link);
-
-  const widget = document.createElement('script');
-  widget.src = 'https://platform.twitter.com/widgets.js';
-  widget.async = true;
-  widget.addEventListener('error', () => {
-    clearTimeout(timer);
-    observer.disconnect();
-    sizeObserver.disconnect();
-    link.remove();
-    status.textContent = fallback;
-  }, { once: true });
-  document.head.append(widget);
-}
-
 function renderMonsterList(){
  const {monsters,countries}=files.monsters;
  const list=$('#monster-list');
@@ -388,17 +308,17 @@ function renderMonsterList(){
    `<details class="monster-entry"><summary>${esc(name)}</summary><div class="monster-locations"><strong>出現ダンジョン</strong><ul>${dungeons.map(dungeon => `<li>${esc(countries[dungeon])} · ${esc(dungeon)}</li>`).join("")}</ul></div></details>`
   ).join('');
  }
- const query=normalizeMonsterName($('#monster-search').value.trim());
+ const query=normalizeJapaneseSearch($('#monster-search').value.trim());
  const country=countryFilter.value;
  let count=0;
  monsters.forEach(({name,dungeons},index)=>{
-  const matches=normalizeMonsterName(name).includes(query)&&(!country||dungeons.some(dungeon=>countries[dungeon]===country));
+  const matches=normalizeJapaneseSearch(name).includes(query)&&(!country||dungeons.some(dungeon=>countries[dungeon]===country));
   list.children[index].hidden=!matches;
   if(matches)count++;
  });
  $('#monster-count').textContent=count?`${count}件`:"該当する魔物はいません。";
 }
-function normalizeMonsterName(name){
+function normalizeJapaneseSearch(name){
  return name.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,kana=>String.fromCharCode(kana.charCodeAt(0)-0x60));
 }
 $('#monster-search').addEventListener('input',renderMonsterList);
@@ -406,7 +326,6 @@ $('#monster-country').addEventListener('change',renderMonsterList);
 function setMainTab(mode){
  const officialPage = document.querySelector('#official-page');
  officialPage.hidden = mode !== 'official';
- if (mode === 'official') loadOfficialFeed();
  $('#monster-page').hidden=mode!=='monster';
  if(mode==='monster')renderMonsterList();
  const timeline=mode==='timeline';document.querySelector('#timeline-page').hidden=!timeline;
@@ -414,13 +333,15 @@ function setMainTab(mode){
  document.querySelector('#equipment-page').hidden=mode!=='equipment';
  document.querySelector('#relic-page').hidden=mode!=='relic';
  if(mode==='relic')loadRelicCatalogue();
- document.querySelector('#combat-page').hidden=mode!=='skills'&&mode!=='change';document.querySelector('#skill-tool').hidden=mode!=='skills';document.querySelector('#change-tool').hidden=mode!=='change';
+ document.querySelector('#combat-page').hidden=!['skills','change','posts'].includes(mode);document.querySelector('#skill-tool').hidden=mode!=='skills';document.querySelector('#change-tool').hidden=mode!=='change';
+ $('#skill-posts').hidden=mode!=='posts';
+ if(mode==='posts')loadSkillPosts();
  document.querySelectorAll('[data-skill-view]').forEach(button=>{
   const active=button.dataset.skillView===mode;
   button.classList.toggle('active',active);
   button.setAttribute('aria-pressed',String(active));
  });
- document.querySelectorAll('[data-main-tab]').forEach(b=>{const on=b.dataset.mainTab===(mode==='change'?'skills':mode);b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
+ document.querySelectorAll('[data-main-tab]').forEach(b=>{const on=b.dataset.mainTab===(['change','posts'].includes(mode)?'skills':mode);b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
 }
 document.querySelector('.main-tabs').addEventListener('click',e=>{const b=e.target.closest('[data-main-tab]');if(b)setMainTab(b.dataset.mainTab);});
 document.querySelector('#skill-nav').addEventListener('click',event=>{
@@ -490,17 +411,52 @@ document.querySelector('#equipment-query').addEventListener('input',equipmentRen
 document.querySelector('#equipment-nav').addEventListener('click',event=>{const button=event.target.closest('[data-equipment-view]');if(button){equipmentView=button.dataset.equipmentView;equipmentRender();}});
 equipmentRender();
 
-document.querySelector('#skill-share-open').addEventListener('click',()=>{skillShare.active=!skillShare.active;renderSkillShare();combatSkills();});
-document.querySelector('#skill-results').addEventListener('click',event=>{const button=event.target.closest('[data-share-pick]');if(button)skillShareToggle(button.dataset.sharePick);});
-document.querySelector('#skill-share-panel').addEventListener('click',event=>{const button=event.target.closest('[data-share-remove]');if(button)skillShareToggle(button.dataset.shareRemove);});
-document.querySelector('#skill-share-only').addEventListener('change',combatSkills);
-document.querySelector('#skill-share-copy-url').addEventListener('click',()=>skillShareCopy('url'));
-document.querySelector('#skill-share-copy-text').addEventListener('click',()=>skillShareCopy('text'));
-document.querySelector('#skill-share-copy-code').addEventListener('click',()=>skillShareCopy('code'));
-document.querySelector('#skill-share-load').addEventListener('click',()=>skillShareImport(document.querySelector('#skill-share-input').value));
-document.querySelector('#skill-share-clear').addEventListener('click',()=>{skillShare.tech=[];skillShare.passive=[];document.querySelector('#skill-share-output').value='';skillShareNotice('選択をクリアしました。');renderSkillShare();combatSkills();});
-function skillShareReadHash(){const code=new URLSearchParams(location.hash.slice(1)).get('skills');if(code)skillShareImport(code);}
-window.addEventListener('hashchange',skillShareReadHash);renderSkillShare();skillShareReadHash();
+const skillEditor=createSkillBuildEditor({dialog:$('#skill-build-dialog'),picker:$('#skill-build-picker'),skills:skillById,classes:combatClasses,skillsForClass:classSkillIds,icon:skillIconHtml,escape:esc,normalize:normalizeJapaneseSearch});
+const communityTier=$('[data-post-tier]'), communityJob=$('[data-post-job]');
+createSkillJobFilters(combatClasses,communityTier,communityJob,'すべて');
+$('[data-build-open]').addEventListener('click',()=>skillEditor.open());
+function openSharedSkillBuild(code){
+ setMainTab('posts');
+ try{const build=skillShareDecode(code);skillEditor.open(build);}
+ catch(error){skillEditor.open();skillEditor.status.textContent=error.message;}
+}
+function skillShareReadHash(){
+ const code=new URLSearchParams(location.hash.slice(1)).get('skills');
+ if(code)openSharedSkillBuild(code);
+}
+window.addEventListener('hashchange',skillShareReadHash);
+const skillPosts=$('#skill-posts');
+let skillPostsLoading;
+function loadSkillPosts(){
+ if(skillPostsLoading)return;
+ skillPostsLoading=import('./skill-posts.js').then(({initSkillPosts})=>initSkillPosts(skillPosts,{
+  getBuild(){
+   const payload=skillEditor.payload();
+   if(!payload.f.job)throw new Error('編成を作る職業を選んでください。');
+   if([...payload.t,...payload.p].some(id=>!id))throw new Error('投稿するには戦技と秘術をそれぞれ4つ選んでください。');
+   return {selected_job:payload.f.job,post_title:payload.title||'スキル編成',code:skillShareEncode(payload),tech:payload.t,secret:payload.p};
+  },
+  jobNames(ids){return ids.map(id=>combatClasses[id]?.name).filter(Boolean).join(' / ');},
+  shareImage:shareSkillBuildImage,
+  previewBuild(code){
+   try {
+    const build=skillShareDecode(code);
+    return [['戦技',build.t],['秘術',build.p]].map(([kind,slots])=>
+     `<fieldset><legend>${kind}</legend><div class="skill-build-slots">${Array.from({length:4},(_,index)=>{
+      const skill=skillById[slots[index]];
+      return `<div class="skill-build-slot"><span class="skill-build-icon">${skill?skillIconHtml(skill.id):"—"}</span><span>${skill?esc(skill.name):"未選択"}</span></div>`;
+     }).join("")}</div></fieldset>`
+    ).join("");
+   } catch {return "<p>この編成のスキルを表示できません。</p>";}
+  },
+  onPosted:skillEditor.posted,
+ })).catch(error=>{
+  skillPosts.querySelector('[role=status]').textContent=error.message||'編成投稿を読み込めません。';
+  skillPostsLoading=null;
+ });
+}
+
+skillShareReadHash();
 
 const DESTINY=files.destiny;
 let destinyView='odds';
