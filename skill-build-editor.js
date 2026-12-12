@@ -39,7 +39,7 @@ function createSkillBuildEditor({dialog, picker, skills, classes, skillsForClass
           const disabled = index+step < 0 || index+step >= slots.length;
           return '<button type="button" data-move="'+slot+'" data-step="'+step+'" aria-label="'+name+'を'+label+'" '+(disabled?'disabled':'')+'>'+(step<0?'←':'→')+'</button>';
         }).join('')+'</div>' : '';
-        return '<div class="skill-build-slot"><button class="skill-build-icon" type="button" data-slot="'+slot+'" draggable="'+Boolean(skill)+'" aria-label="'+name+'">'+(skill?icon(id):'＋')+'</button><span>'+(skill?name:'未選択')+'</span>'+moves+'</div>';
+        return '<div class="skill-build-slot"><button class="skill-build-icon" type="button" data-slot="'+slot+'" draggable="'+Boolean(skill)+'" aria-label="'+name+'">'+(skill?icon(id):'＋')+'</button><span class="skill-build-slot-name">'+(skill?name:'未選択')+'</span>'+moves+'</div>';
       }).join('');
     }
   }

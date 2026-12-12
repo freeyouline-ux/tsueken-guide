@@ -424,6 +424,16 @@ const skillEditor=createSkillBuildEditor({dialog:$('#skill-build-dialog'),picker
 const communityTier=$('[data-post-tier]'), communityJob=$('[data-post-job]');
 createSkillJobFilters(combatClasses,communityTier,communityJob,'すべて');
 $('[data-build-open]').addEventListener('click',()=>skillEditor.open());
+const draftShare=$('[data-build-share]');
+draftShare.addEventListener('click',async()=>{
+ const build=skillEditor.payload();
+ if(![...build.t,...build.p].some(Boolean)){skillEditor.status.textContent='共有するスキルを1つ以上選んでください。';return;}
+ draftShare.disabled=true;
+ skillEditor.status.textContent='';
+ try{await shareSkillBuildImage(build.title||'スキル編成',$('#skill-build-dialog'),combatClasses[build.f.job]?.name||'');}
+ catch(error){skillEditor.status.textContent=error.message||'編成を画像で共有できませんでした。';}
+ finally{draftShare.disabled=false;}
+});
 function openSharedSkillBuild(code){
  setMainTab('posts');
  try{const build=skillShareDecode(code);skillEditor.open(build);}
@@ -457,7 +467,7 @@ function loadSkillPosts(){
     return [['戦技',build.t],['秘術',build.p]].map(([kind,slots])=>
      `<fieldset><legend>${kind}</legend><div class="skill-build-slots">${Array.from({length:4},(_,index)=>{
       const skill=skillById[slots[index]];
-      return `<div class="skill-build-slot">${skill?`<button type="button" class="skill-build-icon" data-post-skill="${esc(skill.id)}" aria-label="${esc(skill.name)}の説明と範囲">${skillIconHtml(skill.id)}</button>`:'<span class="skill-build-icon">—</span>'}<span>${skill?esc(skill.name):"未選択"}</span></div>`;
+      return `<div class="skill-build-slot">${skill?`<button type="button" class="skill-build-icon" data-post-skill="${esc(skill.id)}" aria-label="${esc(skill.name)}の説明と範囲">${skillIconHtml(skill.id)}</button>`:'<span class="skill-build-icon">—</span>'}<span class="skill-build-slot-name">${skill?esc(skill.name):"未選択"}</span></div>`;
      }).join("")}</div></fieldset>`
     ).join("");
    } catch {return "<p>この編成のスキルを表示できません。</p>";}

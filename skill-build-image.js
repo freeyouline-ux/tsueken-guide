@@ -36,7 +36,7 @@ async function shareSkillBuildImage(title, preview, jobNames) {
       ctx.fillStyle='#123d50';
       ctx.font='18px sans-serif';
       ctx.textAlign='center';
-      ctx.fillText(slot.lastElementChild.textContent,x,y+130,150);
+      ctx.fillText(slot.querySelector('.skill-build-slot-name').textContent,x,y+130,150);
       ctx.textAlign='start';
     }));
   }
