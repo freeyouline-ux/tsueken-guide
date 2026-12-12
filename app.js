@@ -74,7 +74,7 @@ function updateServerSchedule() {
   serverSelect.value = id;
   $('#site-realm').textContent = realm;
   $('#server-open-date').textContent = openDate.replaceAll('-', '/') + (openTime ? ' ' + openTime : '');
-  $('#server-schedule-note').textContent = forecast.length ? forecast.join('・') + 'の開始日は推定です。' : '';
+  $('#server-schedule-note').textContent = currentServer.realmOnly ? 'シーズン日程は開放日を基にした推定です。' : forecast.length ? forecast.join('・') + 'の開始日は推定です。' : '';
 }
 
 const serverGroups = new Map();
@@ -85,7 +85,7 @@ for (const server of servers.values()) {
     serverGroups.set(server.realm, group);
     serverSelect.append(group);
   }
-  serverGroups.get(server.realm).append(new Option(server.name + ' · ' + server.id, server.id));
+  serverGroups.get(server.realm).append(new Option(server.realmOnly ? server.name : server.name + ' · ' + server.id, server.id));
 }
 updateServerSchedule();
 
@@ -181,7 +181,7 @@ const WEB_NAMES={'虹彩の星霊':'幻獣-虹彩の星霊','跋淵の砦':'羽�
 const CYCLE_REWARDS=files.recurring.definitions.rewards;
 function weeklyName(e){if(e.type==='秘宝')return '秘宝大作戦-第'+e.period+'期';if(e.type==='イベント'&&e.period<=32){const n=e.name==='フィネックの謎かけ'?(e.period-1)/3:e.name==='ビンゴ抽選会'?(e.period+1)/3:e.period/3;return e.name+'-第'+Math.round(n)+'期';}return WEB_NAMES[e.name]||e.name;}
 function weeklyInfo(e){if(e.type==='秘宝')return '秘宝：'+(e.reward||'未記載');if(e.type==='イベント')return CYCLE_REWARDS[e.name]?'報酬：'+CYCLE_REWARDS[e.name]:'';if(e.type==='ダンジョン'&&e.power)return '戦力条件：'+e.power.map((v,i)=>!hasPowerRequirement(v)?'':labels[i]+' '+power(v)).filter(Boolean).join('／');return '';}
-function drawWeekly(){const ref=$('#reference').value;if(!ref)return;const weekday=new Date(stamp(ref)).getUTCDay(),monday=add(ref,-((weekday+6)%7));const md=s=>s.slice(5).replace('-','/');let result='<h2>'+esc(currentServer.name)+'（'+esc(currentServer.id)+'）の週間予定</h2><div class="week-grid">';for(let i=0;i<2;i++){const first=add(monday,i*7),last=add(first,6),items=events.filter(e=>e.date&&e.date>=first&&e.date<=last&&e.type!=='転職・解放').sort((a,b)=>a.date.localeCompare(b.date)||a.id-b.id);result+='<section class="week-col"><h3>'+(i?'来週':'今週')+'（'+md(first)+'〜'+md(last)+'）</h3>'+(items.length?'<ul>'+items.map(e=>'<li><strong>'+md(e.date)+' '+esc(weeklyName(e))+(scheduleLabel(e)?'（'+scheduleLabel(e)+'）':'')+'</strong>'+(weeklyInfo(e)?'<small>'+esc(weeklyInfo(e))+'</small>':'')+'</li>').join('')+'</ul>':'<p class="note">この週に始まる掲載済みの予定はありません。</p>')+'</section>';}$('#weekly').innerHTML=result+'</div>';}
+function drawWeekly(){const ref=$('#reference').value;if(!ref)return;const weekday=new Date(stamp(ref)).getUTCDay(),monday=add(ref,-((weekday+6)%7));const md=s=>s.slice(5).replace('-','/');let result='<h2>'+esc(currentServer.name)+(currentServer.realmOnly?'':'（'+esc(currentServer.id)+'）')+'の週間予定</h2><div class="week-grid">';for(let i=0;i<2;i++){const first=add(monday,i*7),last=add(first,6),items=events.filter(e=>e.date&&e.date>=first&&e.date<=last&&e.type!=='転職・解放').sort((a,b)=>a.date.localeCompare(b.date)||a.id-b.id);result+='<section class="week-col"><h3>'+(i?'来週':'今週')+'（'+md(first)+'〜'+md(last)+'）</h3>'+(items.length?'<ul>'+items.map(e=>'<li><strong>'+md(e.date)+' '+esc(weeklyName(e))+(scheduleLabel(e)?'（'+scheduleLabel(e)+'）':'')+'</strong>'+(weeklyInfo(e)?'<small>'+esc(weeklyInfo(e))+'</small>':'')+'</li>').join('')+'</ul>':'<p class="note">この週に始まる掲載済みの予定はありません。</p>')+'</section>';}$('#weekly').innerHTML=result+'</div>';}
 
 document.querySelector('#list').addEventListener('toggle',e=>{const target=e.target;if(!target.matches('details[data-fold-season]'))return;const season=target.dataset.foldSeason;if(target.open)foldedSeasons.delete(season);else foldedSeasons.add(season);},true);
 
