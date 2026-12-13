@@ -106,7 +106,25 @@ const loadRelicCatalogue = (() => {
           button.addEventListener('click', () => openDetail(member));
           line.append(button);
         });
-        detailSection('入手方法', detail.sources);
+        const sources = detail.sources || [];
+        const methods = [];
+        if (sources.some(source => /国別ガチャ|時空ガチャ|^イグニス[·・]/.test(source))) {
+          const category = item.category === 'other' ? '' : item.categoryName;
+          methods.push(category ? category + 'ガチャ' : 'ガチャ');
+        }
+        if (sources.includes('属性ガチャ')) methods.push('属性ガチャ');
+        if (sources.some(source => /運命探し|運命の実/.test(source))) {
+          const digits = '〇一二三四五六七八九';
+          const areas = item.acquisitionAreas.map(area => area.replace(/([一二三四五六七八九]?)(十?)([一二三四五六七八九]?)$/, (suffix, tens, ten, ones) => {
+            if (!suffix) return suffix;
+            if (ten) return String((tens ? digits.indexOf(tens) : 1) * 10 + digits.indexOf(ones || '〇'));
+            return String(digits.indexOf(tens || ones));
+          }));
+          methods.push(...(areas.length ? new Set(areas) : ['運命の実']));
+        }
+        if (sources.some(source => /イベント|秘宝大作戦/.test(source))) methods.push('イベント');
+        if (!methods.length && sources.includes('入手方法未確認')) methods.push('入手方法未確認');
+        detailSection('入手方法', methods);
       }
       if (!detail?.setEffects?.length) detailSection('セット効果', detail?.purr?.bonuses);
     } catch (error) {
