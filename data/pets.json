@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1600,
+    "name": "ハヤブサ",
+    "type": "攻撃",
+    "description": "キャラがダメージ効果のある戦技を発動するたびに、敵に突撃する。クールタイムが短く、攻撃型の戦技との相性が良い。",
+    "icon": "assets/pets/1600.webp",
+    "appearance": "assets/pets/1600-appearance.webp",
+    "materializedPortrait": "assets/pets/1600-materialized.webp",
+    "portrait": "assets/pets/1600-portrait.webp"
+  },
+  {
+    "id": 1601,
+    "name": "イノシシ",
+    "type": "防御",
+    "description": "キャラが一定量のダメージを受けるとシールドを展開してキャラを守る。",
+    "icon": "assets/pets/1601.webp",
+    "appearance": "assets/pets/1601-appearance.webp",
+    "materializedPortrait": "assets/pets/1601-materialized.webp",
+    "portrait": "assets/pets/1601-portrait.webp"
+  },
+  {
+    "id": 1602,
+    "name": "マンドラゴラ",
+    "type": "補助",
+    "description": "キャラがバフや回復系の戦技を発動するたびに、味方を追加で回復する。非攻撃型の戦技に適している。",
+    "icon": "assets/pets/1602.webp",
+    "appearance": "assets/pets/1602-appearance.webp",
+    "portrait": "assets/pets/1602-portrait.webp",
+    "materializedPortrait": "assets/pets/1602-materialized.webp"
+  },
+  {
+    "id": 1603,
+    "name": "紫雲",
+    "type": "攻撃",
+    "description": "キャラが毎ターン初めてダメージ効果のある戦技を発動すると、広範囲にダメージと打ち上げ効果を与え、打ち上げできない大型目標に追加ダメージを与える。",
+    "icon": "assets/pets/1603.webp",
+    "appearance": "assets/pets/1603-appearance.webp",
+    "portrait": "assets/pets/1603-portrait.webp",
+    "materializedPortrait": "assets/pets/1603-materialized.webp"
+  },
+  {
+    "id": 1604,
+    "name": "岩飛龍",
+    "type": "防御",
+    "description": "キャラが毎ターン初めてダメージ効果のある戦技を発動すると、敵ユニット1体の攻撃力を低下させる。",
+    "icon": "assets/pets/1604.webp",
+    "appearance": "assets/pets/1604-appearance.webp",
+    "portrait": "assets/pets/1604-portrait.webp",
+    "materializedPortrait": "assets/pets/1604-materialized.webp"
+  },
+  {
+    "id": 1605,
+    "name": "森の妖精",
+    "type": "補助",
+    "description": "キャラのターン終了ごとに、次の行動を早め、攻撃力をわずかに増加させる。",
+    "icon": "assets/pets/1605.webp",
+    "appearance": "assets/pets/1605-appearance.webp",
+    "portrait": "assets/pets/1605-portrait.webp",
+    "materializedPortrait": "assets/pets/1605-materialized.webp"
+  },
+  {
+    "id": 1606,
+    "name": "ケルス",
+    "type": "攻撃",
+    "description": "キャラが毎ターン初めてダメージ効果のある戦技を発動すると、敵1体のステータス強化状態を解除する。",
+    "icon": "assets/pets/1606.webp",
+    "appearance": "assets/pets/1606-appearance.webp",
+    "portrait": "assets/pets/1606-portrait.webp",
+    "materializedPortrait": "assets/pets/1606-materialized.webp"
+  },
+  {
+    "id": 1607,
+    "name": "重装ハービー",
+    "type": "防御",
+    "description": "キャラのターン終了ごとに、防御力を上昇させる。一定回数に達するとシールドに変換される。",
+    "icon": "assets/pets/1607.webp",
+    "appearance": "assets/pets/1607-appearance.webp",
+    "materializedPortrait": "assets/pets/1607-materialized.webp",
+    "portrait": "assets/pets/1607-portrait.webp"
+  },
+  {
+    "id": 1608,
+    "name": "薬師カワウソ",
+    "type": "補助",
+    "description": "キャラのターン開始時、体力が低い場合、自身を回復し、一定確率でデバフ効果を解除する。",
+    "icon": "assets/pets/1608.webp",
+    "appearance": "assets/pets/1608-appearance.webp",
+    "portrait": "assets/pets/1608-portrait.webp",
+    "materializedPortrait": "assets/pets/1608-materialized.webp"
+  },
+  {
+    "id": 1609,
+    "name": "闇夜の帝王",
+    "type": "攻撃",
+    "description": "キャラが毎ターンダメージ効果のある戦技を発動すると、1回限定で防御力減少効果付きの広範囲攻撃となり、大型目標に複数回のダメージを与えることができる。",
+    "icon": "assets/pets/1609.webp",
+    "appearance": "assets/pets/1609-appearance.webp",
+    "portrait": "assets/pets/1609-portrait.webp",
+    "materializedPortrait": "assets/pets/1609-materialized.webp"
+  },
+  {
+    "id": 1610,
+    "name": "曙光の天使",
+    "type": "防御",
+    "description": "キャラへの致命ダメージを無効化させ、残り体力に応じて回復する。",
+    "icon": "assets/pets/1610.webp",
+    "appearance": "assets/pets/1610-appearance.webp",
+    "portrait": "assets/pets/1610-portrait.webp",
+    "materializedPortrait": "assets/pets/1610-materialized.webp"
+  },
+  {
+    "id": 1611,
+    "name": "竹林仙君",
+    "type": "補助",
+    "description": "戦技のクールタイムを短縮させる。",
+    "icon": "assets/pets/1611.webp",
+    "appearance": "assets/pets/1611-appearance.webp",
+    "portrait": "assets/pets/1611-portrait.webp",
+    "materializedPortrait": "assets/pets/1611-materialized.webp"
+  },
+  {
+    "id": 1612,
+    "name": "ちょむすけ",
+    "type": "補助",
+    "description": "異世界から訪れし不思議な生物。翼と額の奇妙な紋様が特徴的だが、行動は普通の猫。",
+    "icon": "assets/pets/1612.webp",
+    "appearance": "assets/pets/1612-appearance.webp",
+    "portrait": "assets/pets/1612-portrait.webp"
+  },
+  {
+    "id": 1613,
+    "name": "ハクサイヌ",
+    "type": "防御",
+    "description": "異世界からやってきた不思議な生物。犬であるのに、見た目は白菜にそっくり。",
+    "icon": "assets/pets/1613.webp",
+    "appearance": "assets/pets/1613-appearance.webp",
+    "portrait": "assets/pets/1613-portrait.webp",
+    "materializedPortrait": "assets/pets/1613-materialized.webp"
+  },
+  {
+    "id": 1614,
+    "name": "虹彩の星霊",
+    "type": "補助",
+    "description": "キャラに状態異常無効と生存能力の向上を付与する。",
+    "icon": "assets/pets/1614.webp",
+    "appearance": "assets/pets/1614-appearance.webp",
+    "portrait": "assets/pets/1614-portrait.webp",
+    "materializedPortrait": "assets/pets/1614-materialized.webp"
+  },
+  {
+    "id": 1615,
+    "name": "千明霊駒",
+    "type": "防御",
+    "description": "バトル序盤のターンにおいて、生存能力を大幅に増加させる。",
+    "icon": "assets/pets/1615.webp",
+    "appearance": "assets/pets/1615-appearance.webp",
+    "portrait": "assets/pets/1615-portrait.webp",
+    "materializedPortrait": "assets/pets/1615-materialized.webp"
+  },
+  {
+    "id": 1616,
+    "name": "ニワトリ小飛",
+    "type": "攻撃",
+    "description": "キャラクターの攻撃力が増加する",
+    "icon": "assets/pets/1616.webp",
+    "appearance": "assets/pets/1616-appearance.webp",
+    "portrait": "assets/pets/1616-portrait.webp",
+    "materializedPortrait": "assets/pets/1616-materialized.webp",
+    "japanReleased": false
+  },
+  {
+    "id": 1617,
+    "name": "冒険ダック",
+    "type": "防御",
+    "description": "キャラが毎ターン初めてダメージ効果のある戦技を発動すると、広範囲攻撃を発動し、敵の攻撃力＆防御力を低下させる。",
+    "icon": "assets/pets/1617.webp",
+    "appearance": "assets/pets/1617-appearance.webp",
+    "materializedPortrait": "assets/pets/1617-materialized.webp",
+    "portrait": "assets/pets/1617-portrait.webp"
+  },
+  {
+    "id": 1620,
+    "name": "妖術ネコ",
+    "type": "攻撃",
+    "description": "キャラクターのターン開始時に自動で攻撃し、戦闘が長引くほど強くなる。",
+    "icon": "assets/pets/1620.webp",
+    "appearance": "assets/pets/1620-appearance.webp",
+    "portrait": "assets/pets/1620-portrait.webp",
+    "materializedPortrait": "assets/pets/1620-materialized.webp"
+  },
+  {
+    "id": 1622,
+    "name": "巻き巻きカボ",
+    "type": "攻撃",
+    "description": "攻撃と回復の効果を同時に発揮する。",
+    "icon": "assets/pets/1622.webp",
+    "appearance": "assets/pets/1622-appearance.webp",
+    "portrait": "assets/pets/1622-portrait.webp",
+    "materializedPortrait": "assets/pets/1622-materialized.webp"
+  }
+]

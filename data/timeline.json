@@ -38,7 +38,7 @@
   {
     "season": "S1",
     "day": 12,
-    "name": "海の宮殿遺跡",
+    "name": "海の宮遺跡",
     "level": null,
     "power": [
       "－",
@@ -57,7 +57,7 @@
   {
     "season": "S1",
     "day": 24,
-    "name": "原水大社",
+    "name": "源水大社",
     "level": 100,
     "power": [
       930000,
@@ -113,7 +113,7 @@
   {
     "season": "S2",
     "day": 1,
-    "name": "封魔峡",
+    "name": "封魔の渓谷",
     "level": 100,
     "power": [
       "－",
@@ -132,7 +132,7 @@
   {
     "season": "S2",
     "day": 14,
-    "name": "将軍嶺",
+    "name": "将軍陵",
     "level": 130,
     "power": [
       3550000,
@@ -451,7 +451,7 @@
   {
     "season": "S3",
     "day": 84,
-    "name": "君臨の巣",
+    "name": "君臨の巣窟",
     "level": null,
     "power": [
       125000000,
@@ -470,7 +470,7 @@
   {
     "season": "S4",
     "day": 1,
-    "name": "からくり時計塔",
+    "name": "不思議な時計塔",
     "level": 160,
     "power": [
       "－",
@@ -526,7 +526,7 @@
   {
     "season": "S4",
     "day": 28,
-    "name": "海皇の潜水艦",
+    "name": "海皇潜水艦",
     "level": null,
     "power": [
       62000000,
@@ -563,7 +563,7 @@
   {
     "season": "S4",
     "day": 42,
-    "name": "ぜんまい要塞",
+    "name": "ゼンマイ要塞",
     "level": null,
     "power": [
       91000000,
