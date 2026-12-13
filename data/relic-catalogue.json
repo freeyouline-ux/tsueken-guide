@@ -11709,7 +11709,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "攻撃力",
-      "set": "Witch's Primer",
+      "set": "魔女見習いの必需品",
       "detailPath": "content/data/relic_kb_details/74630.json",
       "acquisitionAreas": [],
       "setId": "69238"
@@ -11722,7 +11722,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "速度",
-      "set": "Witch's Primer",
+      "set": "魔女見習いの必需品",
       "detailPath": "content/data/relic_kb_details/74629.json",
       "acquisitionAreas": [],
       "setId": "69238"
@@ -11735,7 +11735,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "体力",
-      "set": "Spring's Blossom",
+      "set": "花咲く季節のように",
       "detailPath": "content/data/relic_kb_details/74431.json",
       "acquisitionAreas": [],
       "setId": "69237"
@@ -11748,7 +11748,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "体力",
-      "set": "Penal Toil",
+      "set": "獄中作業",
       "detailPath": "content/data/relic_kb_details/74228.json",
       "acquisitionAreas": [],
       "setId": "69236"
@@ -11761,7 +11761,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "攻撃力",
-      "set": "Barkeep's Stash",
+      "set": "酒場の主人のとっておき",
       "detailPath": "content/data/relic_kb_details/74029.json",
       "acquisitionAreas": [],
       "setId": "69235"
@@ -11774,7 +11774,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "防御力",
-      "set": "Witch's Primer",
+      "set": "魔女見習いの必需品",
       "detailPath": "content/data/relic_kb_details/74631.json",
       "acquisitionAreas": [],
       "setId": "69238"
@@ -11787,7 +11787,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "速度",
-      "set": "Spark of Hope",
+      "set": "小さな火に託す願い",
       "detailPath": "content/data/relic_kb_details/74830.json",
       "acquisitionAreas": [],
       "setId": "69239"
@@ -11800,7 +11800,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "体力",
-      "set": "Spark of Hope",
+      "set": "小さな火に託す願い",
       "detailPath": "content/data/relic_kb_details/74831.json",
       "acquisitionAreas": [],
       "setId": "69239"
@@ -11813,7 +11813,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "体力",
-      "set": "Spark of Hope",
+      "set": "小さな火に託す願い",
       "detailPath": "content/data/relic_kb_details/74829.json",
       "acquisitionAreas": [],
       "setId": "69239"
@@ -11826,7 +11826,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "体力",
-      "set": "Barkeep's Stash",
+      "set": "酒場の主人のとっておき",
       "detailPath": "content/data/relic_kb_details/74028.json",
       "acquisitionAreas": [],
       "setId": "69235"
@@ -11839,7 +11839,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "体力",
-      "set": "Penal Toil",
+      "set": "獄中作業",
       "detailPath": "content/data/relic_kb_details/74231.json",
       "acquisitionAreas": [],
       "setId": "69236"
@@ -11852,7 +11852,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "防御力",
-      "set": "Spring's Blossom",
+      "set": "花咲く季節のように",
       "detailPath": "content/data/relic_kb_details/74429.json",
       "acquisitionAreas": [],
       "setId": "69237"
@@ -11865,7 +11865,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "防御力",
-      "set": "Penal Toil",
+      "set": "獄中作業",
       "detailPath": "content/data/relic_kb_details/74229.json",
       "acquisitionAreas": [],
       "setId": "69236"
@@ -11878,7 +11878,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "速度",
-      "set": "Barkeep's Stash",
+      "set": "酒場の主人のとっておき",
       "detailPath": "content/data/relic_kb_details/74030.json",
       "acquisitionAreas": [],
       "setId": "69235"
@@ -11891,7 +11891,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "防御力",
-      "set": "Barkeep's Stash",
+      "set": "酒場の主人のとっておき",
       "detailPath": "content/data/relic_kb_details/74031.json",
       "acquisitionAreas": [],
       "setId": "69235"
@@ -11904,7 +11904,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "速度",
-      "set": "Penal Toil",
+      "set": "獄中作業",
       "detailPath": "content/data/relic_kb_details/74230.json",
       "acquisitionAreas": [],
       "setId": "69236"
@@ -11917,7 +11917,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "防御力",
-      "set": "Witch's Primer",
+      "set": "魔女見習いの必需品",
       "detailPath": "content/data/relic_kb_details/74628.json",
       "acquisitionAreas": [],
       "setId": "69238"
@@ -11930,7 +11930,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "攻撃力",
-      "set": "Spring's Blossom",
+      "set": "花咲く季節のように",
       "detailPath": "content/data/relic_kb_details/74430.json",
       "acquisitionAreas": [],
       "setId": "69237"
@@ -11943,7 +11943,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "速度",
-      "set": "Spring's Blossom",
+      "set": "花咲く季節のように",
       "detailPath": "content/data/relic_kb_details/74428.json",
       "acquisitionAreas": [],
       "setId": "69237"
@@ -11956,7 +11956,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "攻撃力",
-      "set": "Spark of Hope",
+      "set": "小さな火に託す願い",
       "detailPath": "content/data/relic_kb_details/74828.json",
       "acquisitionAreas": [],
       "setId": "69239"
@@ -11969,7 +11969,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "攻撃力",
-      "set": "Glacial Sorrow",
+      "set": "極寒の悲しみ",
       "detailPath": "content/data/relic_kb_details/73629.json",
       "acquisitionAreas": [],
       "setId": "68938"
@@ -11982,7 +11982,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "速度",
-      "set": "Glacial Sorrow",
+      "set": "極寒の悲しみ",
       "detailPath": "content/data/relic_kb_details/73630.json",
       "acquisitionAreas": [],
       "setId": "68938"
@@ -11995,7 +11995,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "物理熟知",
-      "set": "Bitter Penance",
+      "set": "懲戒の苦しみ",
       "detailPath": "content/data/relic_kb_details/73229.json",
       "acquisitionAreas": [],
       "setId": "68936"
@@ -12008,7 +12008,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "攻撃力",
-      "set": "Faithful Bliss",
+      "set": "信仰の喜び",
       "detailPath": "content/data/relic_kb_details/73030.json",
       "acquisitionAreas": [],
       "setId": "68935"
@@ -12021,7 +12021,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "攻撃力",
-      "set": "Bitter Penance",
+      "set": "懲戒の苦しみ",
       "detailPath": "content/data/relic_kb_details/73228.json",
       "acquisitionAreas": [],
       "setId": "68936"
@@ -12034,7 +12034,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "効果抵抗",
-      "set": "Faithful Bliss",
+      "set": "信仰の喜び",
       "detailPath": "content/data/relic_kb_details/73028.json",
       "acquisitionAreas": [],
       "setId": "68935"
@@ -12047,7 +12047,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "防御力",
-      "set": "Airy Delight",
+      "set": "軽やかな喜び",
       "detailPath": "content/data/relic_kb_details/73429.json",
       "acquisitionAreas": [],
       "setId": "68937"
@@ -12060,7 +12060,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "防御力",
-      "set": "Bitter Penance",
+      "set": "懲戒の苦しみ",
       "detailPath": "content/data/relic_kb_details/73230.json",
       "acquisitionAreas": [],
       "setId": "68936"
@@ -12073,7 +12073,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "速度",
-      "set": "Glacial Sorrow",
+      "set": "極寒の悲しみ",
       "detailPath": "content/data/relic_kb_details/73631.json",
       "acquisitionAreas": [],
       "setId": "68938"
@@ -12086,7 +12086,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "体力",
-      "set": "Blazing Resolve",
+      "set": "燃え盛る想い",
       "detailPath": "content/data/relic_kb_details/73828.json",
       "acquisitionAreas": [],
       "setId": "68939"
@@ -12099,7 +12099,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "防御力",
-      "set": "Blazing Resolve",
+      "set": "燃え盛る想い",
       "detailPath": "content/data/relic_kb_details/73829.json",
       "acquisitionAreas": [],
       "setId": "68939"
@@ -12112,7 +12112,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "攻撃力",
-      "set": "Blazing Resolve",
+      "set": "燃え盛る想い",
       "detailPath": "content/data/relic_kb_details/73831.json",
       "acquisitionAreas": [],
       "setId": "68939"
@@ -12125,7 +12125,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "速度",
-      "set": "Faithful Bliss",
+      "set": "信仰の喜び",
       "detailPath": "content/data/relic_kb_details/73029.json",
       "acquisitionAreas": [],
       "setId": "68935"
@@ -12138,7 +12138,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "体力",
-      "set": "Airy Delight",
+      "set": "軽やかな喜び",
       "detailPath": "content/data/relic_kb_details/73431.json",
       "acquisitionAreas": [],
       "setId": "68937"
@@ -12151,7 +12151,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "速度",
-      "set": "Faithful Bliss",
+      "set": "信仰の喜び",
       "detailPath": "content/data/relic_kb_details/73031.json",
       "acquisitionAreas": [],
       "setId": "68935"
@@ -12164,7 +12164,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "攻撃力",
-      "set": "Bitter Penance",
+      "set": "懲戒の苦しみ",
       "detailPath": "content/data/relic_kb_details/73231.json",
       "acquisitionAreas": [],
       "setId": "68936"
@@ -12177,7 +12177,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "ダメージ増加(%)",
-      "set": "Airy Delight",
+      "set": "軽やかな喜び",
       "detailPath": "content/data/relic_kb_details/73428.json",
       "acquisitionAreas": [],
       "setId": "68937"
@@ -12190,7 +12190,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "速度",
-      "set": "Blazing Resolve",
+      "set": "燃え盛る想い",
       "detailPath": "content/data/relic_kb_details/73830.json",
       "acquisitionAreas": [],
       "setId": "68939"
@@ -12203,7 +12203,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "攻撃力",
-      "set": "Glacial Sorrow",
+      "set": "極寒の悲しみ",
       "detailPath": "content/data/relic_kb_details/73628.json",
       "acquisitionAreas": [],
       "setId": "68938"
@@ -12216,7 +12216,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "攻撃力",
-      "set": "Airy Delight",
+      "set": "軽やかな喜び",
       "detailPath": "content/data/relic_kb_details/73430.json",
       "acquisitionAreas": [],
       "setId": "68937"
@@ -12229,7 +12229,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "攻撃力",
-      "set": "Glacial Undertow",
+      "set": "凍てつく海流",
       "detailPath": "content/data/relic_kb_details/72629.json",
       "acquisitionAreas": [],
       "setId": "68638"
@@ -12243,7 +12243,7 @@
       "element": "光親和性",
       "effect": "基礎防御力(%)",
       "effectProvisional": true,
-      "set": "Heavenly Ward",
+      "set": "神の加護を願う祈り",
       "detailPath": "content/data/relic_kb_details/72029.json",
       "acquisitionAreas": [],
       "setId": "68635"
@@ -12256,7 +12256,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "会心抵抗(%)",
-      "set": "King's Demise",
+      "set": "王の末路",
       "detailPath": "content/data/relic_kb_details/72229.json",
       "acquisitionAreas": [],
       "setId": "68636"
@@ -12269,7 +12269,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "ダメージ増加(%)",
-      "set": "Rebirth's Promise",
+      "set": "新生への願い",
       "detailPath": "content/data/relic_kb_details/72428.json",
       "acquisitionAreas": [],
       "setId": "68637"
@@ -12282,7 +12282,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "物理耐性",
-      "set": "Glacial Undertow",
+      "set": "凍てつく海流",
       "detailPath": "content/data/relic_kb_details/72631.json",
       "acquisitionAreas": [],
       "setId": "68638"
@@ -12295,7 +12295,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "ガード率(%)",
-      "set": "King's Demise",
+      "set": "王の末路",
       "detailPath": "content/data/relic_kb_details/72231.json",
       "acquisitionAreas": [],
       "setId": "68636"
@@ -12308,7 +12308,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "効果抵抗",
-      "set": "King's Demise",
+      "set": "王の末路",
       "detailPath": "content/data/relic_kb_details/72228.json",
       "acquisitionAreas": [],
       "setId": "68636"
@@ -12321,7 +12321,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "速度",
-      "set": "King's Demise",
+      "set": "王の末路",
       "detailPath": "content/data/relic_kb_details/72230.json",
       "acquisitionAreas": [],
       "setId": "68636"
@@ -12334,7 +12334,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "効果命中",
-      "set": "Thunderous Forge",
+      "set": "響く槌の音",
       "detailPath": "content/data/relic_kb_details/72831.json",
       "acquisitionAreas": [],
       "setId": "68639"
@@ -12347,7 +12347,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "攻撃力",
-      "set": "Thunderous Forge",
+      "set": "響く槌の音",
       "detailPath": "content/data/relic_kb_details/72830.json",
       "acquisitionAreas": [],
       "setId": "68639"
@@ -12360,7 +12360,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "速度",
-      "set": "Thunderous Forge",
+      "set": "響く槌の音",
       "detailPath": "content/data/relic_kb_details/72828.json",
       "acquisitionAreas": [],
       "setId": "68639"
@@ -12373,7 +12373,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "会心抵抗(%)",
-      "set": "Rebirth's Promise",
+      "set": "新生への願い",
       "detailPath": "content/data/relic_kb_details/72431.json",
       "acquisitionAreas": [],
       "setId": "68637"
@@ -12386,7 +12386,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "属性熟知",
-      "set": "Thunderous Forge",
+      "set": "響く槌の音",
       "detailPath": "content/data/relic_kb_details/72829.json",
       "acquisitionAreas": [],
       "setId": "68639"
@@ -12399,7 +12399,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "速度",
-      "set": "Rebirth's Promise",
+      "set": "新生への願い",
       "detailPath": "content/data/relic_kb_details/72430.json",
       "acquisitionAreas": [],
       "setId": "68637"
@@ -12412,7 +12412,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "物理耐性",
-      "set": "Heavenly Ward",
+      "set": "神の加護を願う祈り",
       "detailPath": "content/data/relic_kb_details/72030.json",
       "acquisitionAreas": [],
       "setId": "68635"
@@ -12425,7 +12425,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "体力",
-      "set": "Rebirth's Promise",
+      "set": "新生への願い",
       "detailPath": "content/data/relic_kb_details/72429.json",
       "acquisitionAreas": [],
       "setId": "68637"
@@ -12438,7 +12438,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "属性熟知",
-      "set": "Heavenly Ward",
+      "set": "神の加護を願う祈り",
       "detailPath": "content/data/relic_kb_details/72031.json",
       "acquisitionAreas": [],
       "setId": "68635"
@@ -12451,7 +12451,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "属性耐性",
-      "set": "Glacial Undertow",
+      "set": "凍てつく海流",
       "detailPath": "content/data/relic_kb_details/72628.json",
       "acquisitionAreas": [],
       "setId": "68638"
@@ -12464,7 +12464,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "会心抵抗(%)",
-      "set": "Heavenly Ward",
+      "set": "神の加護を願う祈り",
       "detailPath": "content/data/relic_kb_details/72028.json",
       "acquisitionAreas": [],
       "setId": "68635"
@@ -12477,7 +12477,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "効果抵抗",
-      "set": "Glacial Undertow",
+      "set": "凍てつく海流",
       "detailPath": "content/data/relic_kb_details/72630.json",
       "acquisitionAreas": [],
       "setId": "68638"
@@ -12490,7 +12490,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "会心率(%)",
-      "set": "Dawn's Absolution",
+      "set": "夜明けの清めの儀式",
       "detailPath": "content/data/relic_kb_details/71031.json",
       "acquisitionAreas": [],
       "setId": "68335"
@@ -12503,7 +12503,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "防御力",
-      "set": "Frostwyrm Aegis",
+      "set": "冬の聖竜の加護",
       "detailPath": "content/data/relic_kb_details/71630.json",
       "acquisitionAreas": [],
       "setId": "68338"
@@ -12516,7 +12516,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "防御力",
-      "set": "Vernal Anthem",
+      "set": "春風の讃歌",
       "detailPath": "content/data/relic_kb_details/71428.json",
       "acquisitionAreas": [],
       "setId": "68337"
@@ -12530,7 +12530,7 @@
       "element": "光親和性",
       "effect": "基礎速度(%)",
       "effectProvisional": true,
-      "set": "Dawn's Absolution",
+      "set": "夜明けの清めの儀式",
       "detailPath": "content/data/relic_kb_details/71029.json",
       "acquisitionAreas": [],
       "setId": "68335"
@@ -12543,7 +12543,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "体力",
-      "set": "Eternal Damnation",
+      "set": "永遠に許されぬ掟",
       "detailPath": "content/data/relic_kb_details/71228.json",
       "acquisitionAreas": [],
       "setId": "68336"
@@ -12557,7 +12557,7 @@
       "element": "光親和性",
       "effect": "基礎攻撃力(%)",
       "effectProvisional": true,
-      "set": "Dawn's Absolution",
+      "set": "夜明けの清めの儀式",
       "detailPath": "content/data/relic_kb_details/71028.json",
       "acquisitionAreas": [],
       "setId": "68335"
@@ -12570,7 +12570,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "攻撃力",
-      "set": "Frostwyrm Aegis",
+      "set": "冬の聖竜の加護",
       "detailPath": "content/data/relic_kb_details/71629.json",
       "acquisitionAreas": [],
       "setId": "68338"
@@ -12584,7 +12584,7 @@
       "element": "闇親和性",
       "effect": "基礎攻撃力(%)",
       "effectProvisional": true,
-      "set": "Eternal Damnation",
+      "set": "永遠に許されぬ掟",
       "detailPath": "content/data/relic_kb_details/71229.json",
       "acquisitionAreas": [],
       "setId": "68336"
@@ -12597,7 +12597,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "速度",
-      "set": "Eternal Damnation",
+      "set": "永遠に許されぬ掟",
       "detailPath": "content/data/relic_kb_details/71230.json",
       "acquisitionAreas": [],
       "setId": "68336"
@@ -12610,7 +12610,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "体力",
-      "set": "Vernal Anthem",
+      "set": "春風の讃歌",
       "detailPath": "content/data/relic_kb_details/71431.json",
       "acquisitionAreas": [],
       "setId": "68337"
@@ -12623,7 +12623,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "速度",
-      "set": "Heartfire Banquet",
+      "set": "灼心の宴",
       "detailPath": "content/data/relic_kb_details/71830.json",
       "acquisitionAreas": [],
       "setId": "68339"
@@ -12636,7 +12636,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "速度",
-      "set": "Heartfire Banquet",
+      "set": "灼心の宴",
       "detailPath": "content/data/relic_kb_details/71829.json",
       "acquisitionAreas": [],
       "setId": "68339"
@@ -12649,7 +12649,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "体力",
-      "set": "Heartfire Banquet",
+      "set": "灼心の宴",
       "detailPath": "content/data/relic_kb_details/71828.json",
       "acquisitionAreas": [],
       "setId": "68339"
@@ -12662,7 +12662,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "体力",
-      "set": "Dawn's Absolution",
+      "set": "夜明けの清めの儀式",
       "detailPath": "content/data/relic_kb_details/71030.json",
       "acquisitionAreas": [],
       "setId": "68335"
@@ -12675,7 +12675,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "ガード率(%)",
-      "set": "Vernal Anthem",
+      "set": "春風の讃歌",
       "detailPath": "content/data/relic_kb_details/71430.json",
       "acquisitionAreas": [],
       "setId": "68337"
@@ -12688,7 +12688,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "ダメージ増加(%)",
-      "set": "Eternal Damnation",
+      "set": "永遠に許されぬ掟",
       "detailPath": "content/data/relic_kb_details/71231.json",
       "acquisitionAreas": [],
       "setId": "68336"
@@ -12701,7 +12701,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "ガード率(%)",
-      "set": "Heartfire Banquet",
+      "set": "灼心の宴",
       "detailPath": "content/data/relic_kb_details/71831.json",
       "acquisitionAreas": [],
       "setId": "68339"
@@ -12715,7 +12715,7 @@
       "element": "水親和性",
       "effect": "命中率(%)",
       "effectProvisional": true,
-      "set": "Frostwyrm Aegis",
+      "set": "冬の聖竜の加護",
       "detailPath": "content/data/relic_kb_details/71628.json",
       "acquisitionAreas": [],
       "setId": "68338"
@@ -12728,7 +12728,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "ダメージ抵抗(%)",
-      "set": "Frostwyrm Aegis",
+      "set": "冬の聖竜の加護",
       "detailPath": "content/data/relic_kb_details/71631.json",
       "acquisitionAreas": [],
       "setId": "68338"
@@ -12742,7 +12742,7 @@
       "element": "風親和性",
       "effect": "基礎速度(%)",
       "effectProvisional": true,
-      "set": "Vernal Anthem",
+      "set": "春風の讃歌",
       "detailPath": "content/data/relic_kb_details/71429.json",
       "acquisitionAreas": [],
       "setId": "68337"
@@ -12755,7 +12755,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "体力",
-      "set": "Ancestral Heirloom",
+      "set": "受け継がれた宝",
       "detailPath": "content/data/relic_kb_details/74032.json",
       "acquisitionAreas": [],
       "setId": "69240"
@@ -12768,7 +12768,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "速度",
-      "set": "Ancestral Heirloom",
+      "set": "受け継がれた宝",
       "detailPath": "content/data/relic_kb_details/74033.json",
       "acquisitionAreas": [],
       "setId": "69240"
@@ -12781,7 +12781,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "攻撃力",
-      "set": "Ancestral Heirloom",
+      "set": "受け継がれた宝",
       "detailPath": "content/data/relic_kb_details/74034.json",
       "acquisitionAreas": [],
       "setId": "69240"
@@ -12794,7 +12794,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "防御力",
-      "set": "Ancestral Heirloom",
+      "set": "受け継がれた宝",
       "detailPath": "content/data/relic_kb_details/74035.json",
       "acquisitionAreas": [],
       "setId": "69240"
@@ -12807,7 +12807,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "防御力",
-      "set": "Arcane Curio",
+      "set": "謎めいた秘蔵品",
       "detailPath": "content/data/relic_kb_details/74232.json",
       "acquisitionAreas": [],
       "setId": "69241"
@@ -12820,7 +12820,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "速度",
-      "set": "Arcane Curio",
+      "set": "謎めいた秘蔵品",
       "detailPath": "content/data/relic_kb_details/74233.json",
       "acquisitionAreas": [],
       "setId": "69241"
@@ -12833,7 +12833,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "防御力",
-      "set": "Arcane Curio",
+      "set": "謎めいた秘蔵品",
       "detailPath": "content/data/relic_kb_details/74234.json",
       "acquisitionAreas": [],
       "setId": "69241"
@@ -12846,7 +12846,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "攻撃力",
-      "set": "Arcane Curio",
+      "set": "謎めいた秘蔵品",
       "detailPath": "content/data/relic_kb_details/74235.json",
       "acquisitionAreas": [],
       "setId": "69241"
@@ -12859,7 +12859,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "体力",
-      "set": "Ocean's Boon",
+      "set": "海の祝福",
       "detailPath": "content/data/relic_kb_details/74632.json",
       "acquisitionAreas": [],
       "setId": "69243"
@@ -12872,7 +12872,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "体力",
-      "set": "Ocean's Boon",
+      "set": "海の祝福",
       "detailPath": "content/data/relic_kb_details/74633.json",
       "acquisitionAreas": [],
       "setId": "69243"
@@ -12885,7 +12885,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "攻撃力",
-      "set": "Ocean's Boon",
+      "set": "海の祝福",
       "detailPath": "content/data/relic_kb_details/74634.json",
       "acquisitionAreas": [],
       "setId": "69243"
@@ -12898,7 +12898,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "防御力",
-      "set": "Ocean's Boon",
+      "set": "海の祝福",
       "detailPath": "content/data/relic_kb_details/74635.json",
       "acquisitionAreas": [],
       "setId": "69243"
@@ -12911,7 +12911,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "速度",
-      "set": "Oracle's Collection",
+      "set": "預言者のコレクション",
       "detailPath": "content/data/relic_kb_details/74832.json",
       "acquisitionAreas": [],
       "setId": "69244"
@@ -12924,7 +12924,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "防御力",
-      "set": "Oracle's Collection",
+      "set": "預言者のコレクション",
       "detailPath": "content/data/relic_kb_details/74833.json",
       "acquisitionAreas": [],
       "setId": "69244"
@@ -12937,7 +12937,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "攻撃力",
-      "set": "Oracle's Collection",
+      "set": "預言者のコレクション",
       "detailPath": "content/data/relic_kb_details/74834.json",
       "acquisitionAreas": [],
       "setId": "69244"
@@ -12950,7 +12950,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "速度",
-      "set": "Oracle's Collection",
+      "set": "預言者のコレクション",
       "detailPath": "content/data/relic_kb_details/74835.json",
       "acquisitionAreas": [],
       "setId": "69244"
@@ -12963,7 +12963,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "速度",
-      "set": "Forgotten Garden",
+      "set": "忘れられた庭",
       "detailPath": "content/data/relic_kb_details/74432.json",
       "acquisitionAreas": [],
       "setId": "69242"
@@ -12976,7 +12976,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "防御力",
-      "set": "Forgotten Garden",
+      "set": "忘れられた庭",
       "detailPath": "content/data/relic_kb_details/74433.json",
       "acquisitionAreas": [],
       "setId": "69242"
@@ -12989,7 +12989,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "体力",
-      "set": "Forgotten Garden",
+      "set": "忘れられた庭",
       "detailPath": "content/data/relic_kb_details/74434.json",
       "acquisitionAreas": [],
       "setId": "69242"
@@ -13002,7 +13002,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "攻撃力",
-      "set": "Forgotten Garden",
+      "set": "忘れられた庭",
       "detailPath": "content/data/relic_kb_details/74435.json",
       "acquisitionAreas": [],
       "setId": "69242"
@@ -13015,7 +13015,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "防御力",
-      "set": "Solar Boon",
+      "set": "日光の贈り物",
       "detailPath": "content/data/relic_kb_details/73032.json",
       "acquisitionAreas": [],
       "setId": "68940"
@@ -13028,7 +13028,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "速度",
-      "set": "Solar Boon",
+      "set": "日光の贈り物",
       "detailPath": "content/data/relic_kb_details/73033.json",
       "acquisitionAreas": [],
       "setId": "68940"
@@ -13042,7 +13042,7 @@
       "element": "光親和性",
       "effect": "基礎体力(%)",
       "effectProvisional": true,
-      "set": "Solar Boon",
+      "set": "日光の贈り物",
       "detailPath": "content/data/relic_kb_details/73034.json",
       "acquisitionAreas": [],
       "setId": "68940"
@@ -13056,7 +13056,7 @@
       "element": "光親和性",
       "effect": "基礎攻撃力(%)",
       "effectProvisional": true,
-      "set": "Solar Boon",
+      "set": "日光の贈り物",
       "detailPath": "content/data/relic_kb_details/73035.json",
       "acquisitionAreas": [],
       "setId": "68940"
@@ -13069,7 +13069,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "効果命中",
-      "set": "Profound Path",
+      "set": "深遠なる道",
       "detailPath": "content/data/relic_kb_details/73232.json",
       "acquisitionAreas": [],
       "setId": "68941"
@@ -13082,7 +13082,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "防御力",
-      "set": "Profound Path",
+      "set": "深遠なる道",
       "detailPath": "content/data/relic_kb_details/73233.json",
       "acquisitionAreas": [],
       "setId": "68941"
@@ -13095,7 +13095,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "速度",
-      "set": "Profound Path",
+      "set": "深遠なる道",
       "detailPath": "content/data/relic_kb_details/73234.json",
       "acquisitionAreas": [],
       "setId": "68941"
@@ -13108,7 +13108,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "体力",
-      "set": "Profound Path",
+      "set": "深遠なる道",
       "detailPath": "content/data/relic_kb_details/73235.json",
       "acquisitionAreas": [],
       "setId": "68941"
@@ -13121,7 +13121,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "攻撃力",
-      "set": "Nomadic Winds",
+      "set": "波と風の旅路",
       "detailPath": "content/data/relic_kb_details/73632.json",
       "acquisitionAreas": [],
       "setId": "68943"
@@ -13135,7 +13135,7 @@
       "element": "水親和性",
       "effect": "基礎速度(%)",
       "effectProvisional": true,
-      "set": "Nomadic Winds",
+      "set": "波と風の旅路",
       "detailPath": "content/data/relic_kb_details/73633.json",
       "acquisitionAreas": [],
       "setId": "68943"
@@ -13148,7 +13148,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "防御力",
-      "set": "Nomadic Winds",
+      "set": "波と風の旅路",
       "detailPath": "content/data/relic_kb_details/73634.json",
       "acquisitionAreas": [],
       "setId": "68943"
@@ -13161,7 +13161,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "攻撃力",
-      "set": "Nomadic Winds",
+      "set": "波と風の旅路",
       "detailPath": "content/data/relic_kb_details/73635.json",
       "acquisitionAreas": [],
       "setId": "68943"
@@ -13174,7 +13174,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "防御力",
-      "set": "Forgemark",
+      "set": "炎の刻印",
       "detailPath": "content/data/relic_kb_details/73832.json",
       "acquisitionAreas": [],
       "setId": "68944"
@@ -13187,7 +13187,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "攻撃力",
-      "set": "Forgemark",
+      "set": "炎の刻印",
       "detailPath": "content/data/relic_kb_details/73833.json",
       "acquisitionAreas": [],
       "setId": "68944"
@@ -13201,7 +13201,7 @@
       "element": "火親和性",
       "effect": "基礎速度(%)",
       "effectProvisional": true,
-      "set": "Forgemark",
+      "set": "炎の刻印",
       "detailPath": "content/data/relic_kb_details/73834.json",
       "acquisitionAreas": [],
       "setId": "68944"
@@ -13214,7 +13214,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "攻撃力",
-      "set": "Forgemark",
+      "set": "炎の刻印",
       "detailPath": "content/data/relic_kb_details/73835.json",
       "acquisitionAreas": [],
       "setId": "68944"
@@ -13227,7 +13227,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "速度",
-      "set": "Zephyr Plume",
+      "set": "風追いの羽",
       "detailPath": "content/data/relic_kb_details/73432.json",
       "acquisitionAreas": [],
       "setId": "68942"
@@ -13240,7 +13240,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "防御力",
-      "set": "Zephyr Plume",
+      "set": "風追いの羽",
       "detailPath": "content/data/relic_kb_details/73433.json",
       "acquisitionAreas": [],
       "setId": "68942"
@@ -13253,7 +13253,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "速度",
-      "set": "Zephyr Plume",
+      "set": "風追いの羽",
       "detailPath": "content/data/relic_kb_details/73434.json",
       "acquisitionAreas": [],
       "setId": "68942"
@@ -13267,7 +13267,7 @@
       "element": "風親和性",
       "effect": "基礎体力(%)",
       "effectProvisional": true,
-      "set": "Zephyr Plume",
+      "set": "風追いの羽",
       "detailPath": "content/data/relic_kb_details/73435.json",
       "acquisitionAreas": [],
       "setId": "68942"
@@ -13280,7 +13280,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "物理熟知",
-      "set": "Festive Hymns",
+      "set": "祝宴と祈りの歌",
       "detailPath": "content/data/relic_kb_details/72032.json",
       "acquisitionAreas": [],
       "setId": "68640"
@@ -13293,7 +13293,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "物理耐性",
-      "set": "Festive Hymns",
+      "set": "祝宴と祈りの歌",
       "detailPath": "content/data/relic_kb_details/72033.json",
       "acquisitionAreas": [],
       "setId": "68640"
@@ -13307,7 +13307,7 @@
       "element": "光親和性",
       "effect": "基礎速度(%)",
       "effectProvisional": true,
-      "set": "Festive Hymns",
+      "set": "祝宴と祈りの歌",
       "detailPath": "content/data/relic_kb_details/72034.json",
       "acquisitionAreas": [],
       "setId": "68640"
@@ -13320,7 +13320,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "ガード効果(%)",
-      "set": "Festive Hymns",
+      "set": "祝宴と祈りの歌",
       "detailPath": "content/data/relic_kb_details/72035.json",
       "acquisitionAreas": [],
       "setId": "68640"
@@ -13333,7 +13333,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "体力",
-      "set": "Nocturnal Thorns",
+      "set": "夜に潜む荊棘",
       "detailPath": "content/data/relic_kb_details/72232.json",
       "acquisitionAreas": [],
       "setId": "68641"
@@ -13346,7 +13346,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "ダメージ増加(%)",
-      "set": "Nocturnal Thorns",
+      "set": "夜に潜む荊棘",
       "detailPath": "content/data/relic_kb_details/72233.json",
       "acquisitionAreas": [],
       "setId": "68641"
@@ -13360,7 +13360,7 @@
       "element": "闇親和性",
       "effect": "基礎速度(%)",
       "effectProvisional": true,
-      "set": "Nocturnal Thorns",
+      "set": "夜に潜む荊棘",
       "detailPath": "content/data/relic_kb_details/72234.json",
       "acquisitionAreas": [],
       "setId": "68641"
@@ -13373,7 +13373,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "速度",
-      "set": "Nocturnal Thorns",
+      "set": "夜に潜む荊棘",
       "detailPath": "content/data/relic_kb_details/72235.json",
       "acquisitionAreas": [],
       "setId": "68641"
@@ -13387,7 +13387,7 @@
       "element": "水親和性",
       "effect": "基礎攻撃力(%)",
       "effectProvisional": true,
-      "set": "Frostbound Shadows",
+      "set": "寒夜の残影",
       "detailPath": "content/data/relic_kb_details/72632.json",
       "acquisitionAreas": [],
       "setId": "68643"
@@ -13400,7 +13400,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "属性耐性",
-      "set": "Frostbound Shadows",
+      "set": "寒夜の残影",
       "detailPath": "content/data/relic_kb_details/72633.json",
       "acquisitionAreas": [],
       "setId": "68643"
@@ -13413,7 +13413,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "防御力",
-      "set": "Frostbound Shadows",
+      "set": "寒夜の残影",
       "detailPath": "content/data/relic_kb_details/72634.json",
       "acquisitionAreas": [],
       "setId": "68643"
@@ -13426,7 +13426,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "物理耐性",
-      "set": "Frostbound Shadows",
+      "set": "寒夜の残影",
       "detailPath": "content/data/relic_kb_details/72635.json",
       "acquisitionAreas": [],
       "setId": "68643"
@@ -13439,7 +13439,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "属性耐性",
-      "set": "Molten Creation",
+      "set": "溶けゆく造物",
       "detailPath": "content/data/relic_kb_details/72832.json",
       "acquisitionAreas": [],
       "setId": "68644"
@@ -13452,7 +13452,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "物理熟知",
-      "set": "Molten Creation",
+      "set": "溶けゆく造物",
       "detailPath": "content/data/relic_kb_details/72833.json",
       "acquisitionAreas": [],
       "setId": "68644"
@@ -13465,7 +13465,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "体力",
-      "set": "Molten Creation",
+      "set": "溶けゆく造物",
       "detailPath": "content/data/relic_kb_details/72834.json",
       "acquisitionAreas": [],
       "setId": "68644"
@@ -13478,7 +13478,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "会心ダメージ(%)",
-      "set": "Molten Creation",
+      "set": "溶けゆく造物",
       "detailPath": "content/data/relic_kb_details/72835.json",
       "acquisitionAreas": [],
       "setId": "68644"
@@ -13491,7 +13491,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "効果抵抗",
-      "set": "Howling Tempest",
+      "set": "吠え荒れる嵐",
       "detailPath": "content/data/relic_kb_details/72432.json",
       "acquisitionAreas": [],
       "setId": "68642"
@@ -13504,7 +13504,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "会心率(%)",
-      "set": "Howling Tempest",
+      "set": "吠え荒れる嵐",
       "detailPath": "content/data/relic_kb_details/72433.json",
       "acquisitionAreas": [],
       "setId": "68642"
@@ -13517,7 +13517,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "属性耐性",
-      "set": "Howling Tempest",
+      "set": "吠え荒れる嵐",
       "detailPath": "content/data/relic_kb_details/72434.json",
       "acquisitionAreas": [],
       "setId": "68642"
@@ -13531,7 +13531,7 @@
       "element": "風親和性",
       "effect": "基礎体力(%)",
       "effectProvisional": true,
-      "set": "Howling Tempest",
+      "set": "吠え荒れる嵐",
       "detailPath": "content/data/relic_kb_details/72435.json",
       "acquisitionAreas": [],
       "setId": "68642"
@@ -13544,7 +13544,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "体力",
-      "set": "Temporal Grace",
+      "set": "時の神の祝福",
       "detailPath": "content/data/relic_kb_details/71032.json",
       "acquisitionAreas": [],
       "setId": "68340"
@@ -13557,7 +13557,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "速度",
-      "set": "Temporal Grace",
+      "set": "時の神の祝福",
       "detailPath": "content/data/relic_kb_details/71033.json",
       "acquisitionAreas": [],
       "setId": "68340"
@@ -13570,7 +13570,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "攻撃力",
-      "set": "Temporal Grace",
+      "set": "時の神の祝福",
       "detailPath": "content/data/relic_kb_details/71034.json",
       "acquisitionAreas": [],
       "setId": "68340"
@@ -13583,7 +13583,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "ガード効果(%)",
-      "set": "Temporal Grace",
+      "set": "時の神の祝福",
       "detailPath": "content/data/relic_kb_details/71035.json",
       "acquisitionAreas": [],
       "setId": "68340"
@@ -13596,7 +13596,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "会心率(%)",
-      "set": "Underlord's Favor",
+      "set": "冥王神の加護",
       "detailPath": "content/data/relic_kb_details/71232.json",
       "acquisitionAreas": [],
       "setId": "68341"
@@ -13609,7 +13609,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "攻撃力",
-      "set": "Underlord's Favor",
+      "set": "冥王神の加護",
       "detailPath": "content/data/relic_kb_details/71233.json",
       "acquisitionAreas": [],
       "setId": "68341"
@@ -13622,7 +13622,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "速度",
-      "set": "Underlord's Favor",
+      "set": "冥王神の加護",
       "detailPath": "content/data/relic_kb_details/71234.json",
       "acquisitionAreas": [],
       "setId": "68341"
@@ -13635,7 +13635,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "防御力",
-      "set": "Underlord's Favor",
+      "set": "冥王神の加護",
       "detailPath": "content/data/relic_kb_details/71235.json",
       "acquisitionAreas": [],
       "setId": "68341"
@@ -13648,7 +13648,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "ガード効果(%)",
-      "set": "Frostnight Dream",
+      "set": "冬の神の夢",
       "detailPath": "content/data/relic_kb_details/71632.json",
       "acquisitionAreas": [],
       "setId": "68343"
@@ -13661,7 +13661,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "速度",
-      "set": "Frostnight Dream",
+      "set": "冬の神の夢",
       "detailPath": "content/data/relic_kb_details/71633.json",
       "acquisitionAreas": [],
       "setId": "68343"
@@ -13674,7 +13674,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "ダメージ増加(%)",
-      "set": "Frostnight Dream",
+      "set": "冬の神の夢",
       "detailPath": "content/data/relic_kb_details/71634.json",
       "acquisitionAreas": [],
       "setId": "68343"
@@ -13688,7 +13688,7 @@
       "element": "水親和性",
       "effect": "基礎防御力(%)",
       "effectProvisional": true,
-      "set": "Frostnight Dream",
+      "set": "冬の神の夢",
       "detailPath": "content/data/relic_kb_details/71635.json",
       "acquisitionAreas": [],
       "setId": "68343"
@@ -13701,7 +13701,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "攻撃力",
-      "set": "Infernal Trove",
+      "set": "獄炎の秘宝",
       "detailPath": "content/data/relic_kb_details/71832.json",
       "acquisitionAreas": [],
       "setId": "68344"
@@ -13715,7 +13715,7 @@
       "element": "火親和性",
       "effect": "基礎速度(%)",
       "effectProvisional": true,
-      "set": "Infernal Trove",
+      "set": "獄炎の秘宝",
       "detailPath": "content/data/relic_kb_details/71833.json",
       "acquisitionAreas": [],
       "setId": "68344"
@@ -13728,7 +13728,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "会心抵抗(%)",
-      "set": "Infernal Trove",
+      "set": "獄炎の秘宝",
       "detailPath": "content/data/relic_kb_details/71834.json",
       "acquisitionAreas": [],
       "setId": "68344"
@@ -13741,7 +13741,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "ダメージ増加(%)",
-      "set": "Infernal Trove",
+      "set": "獄炎の秘宝",
       "detailPath": "content/data/relic_kb_details/71835.json",
       "acquisitionAreas": [],
       "setId": "68344"
@@ -13754,7 +13754,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "ダメージ抵抗(%)",
-      "set": "Zephyr's Relic",
+      "set": "風神の緑の秘宝",
       "detailPath": "content/data/relic_kb_details/71432.json",
       "acquisitionAreas": [],
       "setId": "68342"
@@ -13767,7 +13767,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "ダメージ増加(%)",
-      "set": "Zephyr's Relic",
+      "set": "風神の緑の秘宝",
       "detailPath": "content/data/relic_kb_details/71433.json",
       "acquisitionAreas": [],
       "setId": "68342"
@@ -13780,7 +13780,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "速度",
-      "set": "Zephyr's Relic",
+      "set": "風神の緑の秘宝",
       "detailPath": "content/data/relic_kb_details/71434.json",
       "acquisitionAreas": [],
       "setId": "68342"
@@ -13793,7 +13793,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "攻撃力",
-      "set": "Zephyr's Relic",
+      "set": "風神の緑の秘宝",
       "detailPath": "content/data/relic_kb_details/71435.json",
       "acquisitionAreas": [],
       "setId": "68342"
@@ -13806,7 +13806,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "体力",
-      "set": "Valor's Reward",
+      "set": "戦功の報酬",
       "detailPath": "content/data/relic_kb_details/74036.json",
       "acquisitionAreas": [],
       "setId": "69245"
@@ -13819,7 +13819,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "攻撃力",
-      "set": "Valor's Reward",
+      "set": "戦功の報酬",
       "detailPath": "content/data/relic_kb_details/74037.json",
       "acquisitionAreas": [],
       "setId": "69245"
@@ -13832,7 +13832,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "防御力",
-      "set": "Valor's Reward",
+      "set": "戦功の報酬",
       "detailPath": "content/data/relic_kb_details/74038.json",
       "acquisitionAreas": [],
       "setId": "69245"
@@ -13845,7 +13845,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "速度",
-      "set": "Valor's Reward",
+      "set": "戦功の報酬",
       "detailPath": "content/data/relic_kb_details/74039.json",
       "acquisitionAreas": [],
       "setId": "69245"
@@ -13858,7 +13858,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "体力",
-      "set": "Campfire Tales",
+      "set": "野営地の語らい",
       "detailPath": "content/data/relic_kb_details/74236.json",
       "acquisitionAreas": [],
       "setId": "69246"
@@ -13871,7 +13871,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "攻撃力",
-      "set": "Campfire Tales",
+      "set": "野営地の語らい",
       "detailPath": "content/data/relic_kb_details/74237.json",
       "acquisitionAreas": [],
       "setId": "69246"
@@ -13884,7 +13884,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "速度",
-      "set": "Campfire Tales",
+      "set": "野営地の語らい",
       "detailPath": "content/data/relic_kb_details/74238.json",
       "acquisitionAreas": [],
       "setId": "69246"
@@ -13897,7 +13897,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "攻撃力",
-      "set": "Campfire Tales",
+      "set": "野営地の語らい",
       "detailPath": "content/data/relic_kb_details/74239.json",
       "acquisitionAreas": [],
       "setId": "69246"
@@ -13910,7 +13910,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "攻撃力",
-      "set": "Bard's Melody",
+      "set": "吟遊の調べ",
       "detailPath": "content/data/relic_kb_details/74636.json",
       "acquisitionAreas": [],
       "setId": "69248"
@@ -13923,7 +13923,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "速度",
-      "set": "Bard's Melody",
+      "set": "吟遊の調べ",
       "detailPath": "content/data/relic_kb_details/74637.json",
       "acquisitionAreas": [],
       "setId": "69248"
@@ -13936,7 +13936,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "速度",
-      "set": "Bard's Melody",
+      "set": "吟遊の調べ",
       "detailPath": "content/data/relic_kb_details/74638.json",
       "acquisitionAreas": [],
       "setId": "69248"
@@ -13949,7 +13949,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "体力",
-      "set": "Bard's Melody",
+      "set": "吟遊の調べ",
       "detailPath": "content/data/relic_kb_details/74639.json",
       "acquisitionAreas": [],
       "setId": "69248"
@@ -13962,7 +13962,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "防御力",
-      "set": "Embers of War",
+      "set": "戦火の名残",
       "detailPath": "content/data/relic_kb_details/74836.json",
       "acquisitionAreas": [],
       "setId": "69249"
@@ -13975,7 +13975,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "攻撃力",
-      "set": "Embers of War",
+      "set": "戦火の名残",
       "detailPath": "content/data/relic_kb_details/74837.json",
       "acquisitionAreas": [],
       "setId": "69249"
@@ -13988,7 +13988,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "体力",
-      "set": "Embers of War",
+      "set": "戦火の名残",
       "detailPath": "content/data/relic_kb_details/74838.json",
       "acquisitionAreas": [],
       "setId": "69249"
@@ -14001,7 +14001,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "防御力",
-      "set": "Embers of War",
+      "set": "戦火の名残",
       "detailPath": "content/data/relic_kb_details/74839.json",
       "acquisitionAreas": [],
       "setId": "69249"
@@ -14014,7 +14014,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "防御力",
-      "set": "Scholar's Crest",
+      "set": "学士の証",
       "detailPath": "content/data/relic_kb_details/74436.json",
       "acquisitionAreas": [],
       "setId": "69247"
@@ -14027,7 +14027,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "速度",
-      "set": "Scholar's Crest",
+      "set": "学士の証",
       "detailPath": "content/data/relic_kb_details/74437.json",
       "acquisitionAreas": [],
       "setId": "69247"
@@ -14040,7 +14040,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "体力",
-      "set": "Scholar's Crest",
+      "set": "学士の証",
       "detailPath": "content/data/relic_kb_details/74438.json",
       "acquisitionAreas": [],
       "setId": "69247"
@@ -14053,7 +14053,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "攻撃力",
-      "set": "Scholar's Crest",
+      "set": "学士の証",
       "detailPath": "content/data/relic_kb_details/74439.json",
       "acquisitionAreas": [],
       "setId": "69247"
@@ -14066,7 +14066,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "速度",
-      "set": "Radiant Epiphany",
+      "set": "聖光の導き",
       "detailPath": "content/data/relic_kb_details/73036.json",
       "acquisitionAreas": [],
       "setId": "68945"
@@ -14079,7 +14079,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "体力",
-      "set": "Radiant Epiphany",
+      "set": "聖光の導き",
       "detailPath": "content/data/relic_kb_details/73037.json",
       "acquisitionAreas": [],
       "setId": "68945"
@@ -14092,7 +14092,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "属性耐性",
-      "set": "Radiant Epiphany",
+      "set": "聖光の導き",
       "detailPath": "content/data/relic_kb_details/73038.json",
       "acquisitionAreas": [],
       "setId": "68945"
@@ -14105,7 +14105,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "体力",
-      "set": "Radiant Epiphany",
+      "set": "聖光の導き",
       "detailPath": "content/data/relic_kb_details/73039.json",
       "acquisitionAreas": [],
       "setId": "68945"
@@ -14118,7 +14118,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "体力",
-      "set": "Inverted Enigma",
+      "set": "吊るされた者の秘密",
       "detailPath": "content/data/relic_kb_details/73236.json",
       "acquisitionAreas": [],
       "setId": "68946"
@@ -14131,7 +14131,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "防御力",
-      "set": "Inverted Enigma",
+      "set": "吊るされた者の秘密",
       "detailPath": "content/data/relic_kb_details/73237.json",
       "acquisitionAreas": [],
       "setId": "68946"
@@ -14144,7 +14144,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "速度",
-      "set": "Inverted Enigma",
+      "set": "吊るされた者の秘密",
       "detailPath": "content/data/relic_kb_details/73238.json",
       "acquisitionAreas": [],
       "setId": "68946"
@@ -14157,7 +14157,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "属性熟知",
-      "set": "Inverted Enigma",
+      "set": "吊るされた者の秘密",
       "detailPath": "content/data/relic_kb_details/73239.json",
       "acquisitionAreas": [],
       "setId": "68946"
@@ -14170,7 +14170,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "体力",
-      "set": "Expedition Overture",
+      "set": "旅路の序曲",
       "detailPath": "content/data/relic_kb_details/73636.json",
       "acquisitionAreas": [],
       "setId": "68948"
@@ -14183,7 +14183,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "防御力",
-      "set": "Expedition Overture",
+      "set": "旅路の序曲",
       "detailPath": "content/data/relic_kb_details/73637.json",
       "acquisitionAreas": [],
       "setId": "68948"
@@ -14197,7 +14197,7 @@
       "element": "水親和性",
       "effect": "基礎攻撃力(%)",
       "effectProvisional": true,
-      "set": "Expedition Overture",
+      "set": "旅路の序曲",
       "detailPath": "content/data/relic_kb_details/73638.json",
       "acquisitionAreas": [],
       "setId": "68948"
@@ -14210,7 +14210,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "防御力",
-      "set": "Expedition Overture",
+      "set": "旅路の序曲",
       "detailPath": "content/data/relic_kb_details/73639.json",
       "acquisitionAreas": [],
       "setId": "68948"
@@ -14223,7 +14223,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "体力",
-      "set": "Ash Rebirth",
+      "set": "炎の中の変容",
       "detailPath": "content/data/relic_kb_details/73836.json",
       "acquisitionAreas": [],
       "setId": "68949"
@@ -14237,7 +14237,7 @@
       "element": "火親和性",
       "effect": "基礎防御力(%)",
       "effectProvisional": true,
-      "set": "Ash Rebirth",
+      "set": "炎の中の変容",
       "detailPath": "content/data/relic_kb_details/73837.json",
       "acquisitionAreas": [],
       "setId": "68949"
@@ -14250,7 +14250,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "物理耐性",
-      "set": "Ash Rebirth",
+      "set": "炎の中の変容",
       "detailPath": "content/data/relic_kb_details/73838.json",
       "acquisitionAreas": [],
       "setId": "68949"
@@ -14263,7 +14263,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "体力",
-      "set": "Ash Rebirth",
+      "set": "炎の中の変容",
       "detailPath": "content/data/relic_kb_details/73839.json",
       "acquisitionAreas": [],
       "setId": "68949"
@@ -14276,7 +14276,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "体力",
-      "set": "Vigil of Life",
+      "set": "生命の守り",
       "detailPath": "content/data/relic_kb_details/73436.json",
       "acquisitionAreas": [],
       "setId": "68947"
@@ -14290,7 +14290,7 @@
       "element": "風親和性",
       "effect": "基礎防御力(%)",
       "effectProvisional": true,
-      "set": "Vigil of Life",
+      "set": "生命の守り",
       "detailPath": "content/data/relic_kb_details/73437.json",
       "acquisitionAreas": [],
       "setId": "68947"
@@ -14303,7 +14303,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "ダメージ抵抗(%)",
-      "set": "Vigil of Life",
+      "set": "生命の守り",
       "detailPath": "content/data/relic_kb_details/73438.json",
       "acquisitionAreas": [],
       "setId": "68947"
@@ -14316,7 +14316,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "体力",
-      "set": "Vigil of Life",
+      "set": "生命の守り",
       "detailPath": "content/data/relic_kb_details/73439.json",
       "acquisitionAreas": [],
       "setId": "68947"
@@ -14329,7 +14329,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "効果命中",
-      "set": "Astral Pride",
+      "set": "星の獅子の栄光",
       "detailPath": "content/data/relic_kb_details/72036.json",
       "acquisitionAreas": [],
       "setId": "68645"
@@ -14342,7 +14342,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "物理熟知",
-      "set": "Astral Pride",
+      "set": "星の獅子の栄光",
       "detailPath": "content/data/relic_kb_details/72037.json",
       "acquisitionAreas": [],
       "setId": "68645"
@@ -14355,7 +14355,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "攻撃力",
-      "set": "Astral Pride",
+      "set": "星の獅子の栄光",
       "detailPath": "content/data/relic_kb_details/72038.json",
       "acquisitionAreas": [],
       "setId": "68645"
@@ -14368,7 +14368,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "属性熟知",
-      "set": "Astral Pride",
+      "set": "星の獅子の栄光",
       "detailPath": "content/data/relic_kb_details/72039.json",
       "acquisitionAreas": [],
       "setId": "68645"
@@ -14382,7 +14382,7 @@
       "element": "闇親和性",
       "effect": "基礎攻撃力(%)",
       "effectProvisional": true,
-      "set": "Abyssal Offering",
+      "set": "深淵の祭典",
       "detailPath": "content/data/relic_kb_details/72236.json",
       "acquisitionAreas": [],
       "setId": "68646"
@@ -14396,7 +14396,7 @@
       "element": "闇親和性",
       "effect": "基礎体力(%)",
       "effectProvisional": true,
-      "set": "Abyssal Offering",
+      "set": "深淵の祭典",
       "detailPath": "content/data/relic_kb_details/72237.json",
       "acquisitionAreas": [],
       "setId": "68646"
@@ -14410,7 +14410,7 @@
       "element": "闇親和性",
       "effect": "命中率(%)",
       "effectProvisional": true,
-      "set": "Abyssal Offering",
+      "set": "深淵の祭典",
       "detailPath": "content/data/relic_kb_details/72238.json",
       "acquisitionAreas": [],
       "setId": "68646"
@@ -14423,7 +14423,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "防御力",
-      "set": "Abyssal Offering",
+      "set": "深淵の祭典",
       "detailPath": "content/data/relic_kb_details/72239.json",
       "acquisitionAreas": [],
       "setId": "68646"
@@ -14436,7 +14436,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "ダメージ抵抗(%)",
-      "set": "Abyssal Surge",
+      "set": "淵海の胎動",
       "detailPath": "content/data/relic_kb_details/72636.json",
       "acquisitionAreas": [],
       "setId": "68648"
@@ -14449,7 +14449,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "体力",
-      "set": "Abyssal Surge",
+      "set": "淵海の胎動",
       "detailPath": "content/data/relic_kb_details/72637.json",
       "acquisitionAreas": [],
       "setId": "68648"
@@ -14462,7 +14462,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "物理熟知",
-      "set": "Abyssal Surge",
+      "set": "淵海の胎動",
       "detailPath": "content/data/relic_kb_details/72638.json",
       "acquisitionAreas": [],
       "setId": "68648"
@@ -14476,7 +14476,7 @@
       "element": "水親和性",
       "effect": "基礎防御力(%)",
       "effectProvisional": true,
-      "set": "Abyssal Surge",
+      "set": "淵海の胎動",
       "detailPath": "content/data/relic_kb_details/72639.json",
       "acquisitionAreas": [],
       "setId": "68648"
@@ -14489,7 +14489,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "効果抵抗",
-      "set": "Divine Transmutation",
+      "set": "変容の啓示",
       "detailPath": "content/data/relic_kb_details/72836.json",
       "acquisitionAreas": [],
       "setId": "68649"
@@ -14502,7 +14502,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "属性熟知",
-      "set": "Divine Transmutation",
+      "set": "変容の啓示",
       "detailPath": "content/data/relic_kb_details/72837.json",
       "acquisitionAreas": [],
       "setId": "68649"
@@ -14515,7 +14515,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "会心率(%)",
-      "set": "Divine Transmutation",
+      "set": "変容の啓示",
       "detailPath": "content/data/relic_kb_details/72838.json",
       "acquisitionAreas": [],
       "setId": "68649"
@@ -14528,7 +14528,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "防御力",
-      "set": "Divine Transmutation",
+      "set": "変容の啓示",
       "detailPath": "content/data/relic_kb_details/72839.json",
       "acquisitionAreas": [],
       "setId": "68649"
@@ -14541,7 +14541,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "防御力",
-      "set": "Tempest's Call",
+      "set": "扉を叩く嵐",
       "detailPath": "content/data/relic_kb_details/72436.json",
       "acquisitionAreas": [],
       "setId": "68647"
@@ -14554,7 +14554,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "攻撃力",
-      "set": "Tempest's Call",
+      "set": "扉を叩く嵐",
       "detailPath": "content/data/relic_kb_details/72437.json",
       "acquisitionAreas": [],
       "setId": "68647"
@@ -14567,7 +14567,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "効果命中",
-      "set": "Tempest's Call",
+      "set": "扉を叩く嵐",
       "detailPath": "content/data/relic_kb_details/72438.json",
       "acquisitionAreas": [],
       "setId": "68647"
@@ -14580,7 +14580,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "ダメージ抵抗(%)",
-      "set": "Tempest's Call",
+      "set": "扉を叩く嵐",
       "detailPath": "content/data/relic_kb_details/72439.json",
       "acquisitionAreas": [],
       "setId": "68647"
@@ -14593,7 +14593,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "防御力",
-      "set": "Radiant Vow",
+      "set": "聖光の誓い",
       "detailPath": "content/data/relic_kb_details/71036.json",
       "acquisitionAreas": [],
       "setId": "68345"
@@ -14606,7 +14606,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "会心抵抗(%)",
-      "set": "Radiant Vow",
+      "set": "聖光の誓い",
       "detailPath": "content/data/relic_kb_details/71037.json",
       "acquisitionAreas": [],
       "setId": "68345"
@@ -14620,7 +14620,7 @@
       "element": "光親和性",
       "effect": "基礎防御力(%)",
       "effectProvisional": true,
-      "set": "Radiant Vow",
+      "set": "聖光の誓い",
       "detailPath": "content/data/relic_kb_details/71038.json",
       "acquisitionAreas": [],
       "setId": "68345"
@@ -14633,7 +14633,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "攻撃力",
-      "set": "Radiant Vow",
+      "set": "聖光の誓い",
       "detailPath": "content/data/relic_kb_details/71039.json",
       "acquisitionAreas": [],
       "setId": "68345"
@@ -14647,7 +14647,7 @@
       "element": "闇親和性",
       "effect": "基礎防御力(%)",
       "effectProvisional": true,
-      "set": "Final Revelry",
+      "set": "真宵の喜び",
       "detailPath": "content/data/relic_kb_details/71236.json",
       "acquisitionAreas": [],
       "setId": "68346"
@@ -14660,7 +14660,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "攻撃力",
-      "set": "Final Revelry",
+      "set": "真宵の喜び",
       "detailPath": "content/data/relic_kb_details/71237.json",
       "acquisitionAreas": [],
       "setId": "68346"
@@ -14674,7 +14674,7 @@
       "element": "闇親和性",
       "effect": "基礎体力(%)",
       "effectProvisional": true,
-      "set": "Final Revelry",
+      "set": "真宵の喜び",
       "detailPath": "content/data/relic_kb_details/71238.json",
       "acquisitionAreas": [],
       "setId": "68346"
@@ -14688,7 +14688,7 @@
       "element": "闇親和性",
       "effect": "命中率(%)",
       "effectProvisional": true,
-      "set": "Final Revelry",
+      "set": "真宵の喜び",
       "detailPath": "content/data/relic_kb_details/71239.json",
       "acquisitionAreas": [],
       "setId": "68346"
@@ -14701,7 +14701,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "ガード率(%)",
-      "set": "Absolute Stillness",
+      "set": "万物の静寂",
       "detailPath": "content/data/relic_kb_details/71636.json",
       "acquisitionAreas": [],
       "setId": "68348"
@@ -14714,7 +14714,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "体力",
-      "set": "Absolute Stillness",
+      "set": "万物の静寂",
       "detailPath": "content/data/relic_kb_details/71637.json",
       "acquisitionAreas": [],
       "setId": "68348"
@@ -14728,7 +14728,7 @@
       "element": "水親和性",
       "effect": "基礎攻撃力(%)",
       "effectProvisional": true,
-      "set": "Absolute Stillness",
+      "set": "万物の静寂",
       "detailPath": "content/data/relic_kb_details/71638.json",
       "acquisitionAreas": [],
       "setId": "68348"
@@ -14741,7 +14741,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "防御力",
-      "set": "Absolute Stillness",
+      "set": "万物の静寂",
       "detailPath": "content/data/relic_kb_details/71639.json",
       "acquisitionAreas": [],
       "setId": "68348"
@@ -14754,7 +14754,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "防御力",
-      "set": "Infernal Abyss",
+      "set": "灼熱の魔界",
       "detailPath": "content/data/relic_kb_details/71836.json",
       "acquisitionAreas": [],
       "setId": "68349"
@@ -14767,7 +14767,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "防御力",
-      "set": "Infernal Abyss",
+      "set": "灼熱の魔界",
       "detailPath": "content/data/relic_kb_details/71837.json",
       "acquisitionAreas": [],
       "setId": "68349"
@@ -14780,7 +14780,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "ダメージ抵抗(%)",
-      "set": "Infernal Abyss",
+      "set": "灼熱の魔界",
       "detailPath": "content/data/relic_kb_details/71838.json",
       "acquisitionAreas": [],
       "setId": "68349"
@@ -14794,7 +14794,7 @@
       "element": "火親和性",
       "effect": "基礎体力(%)",
       "effectProvisional": true,
-      "set": "Infernal Abyss",
+      "set": "灼熱の魔界",
       "detailPath": "content/data/relic_kb_details/71839.json",
       "acquisitionAreas": [],
       "setId": "68349"
@@ -14807,7 +14807,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "会心率(%)",
-      "set": "Dawn's Revival",
+      "set": "黎明蘇生",
       "detailPath": "content/data/relic_kb_details/71436.json",
       "acquisitionAreas": [],
       "setId": "68347"
@@ -14821,7 +14821,7 @@
       "element": "風親和性",
       "effect": "基礎体力(%)",
       "effectProvisional": true,
-      "set": "Dawn's Revival",
+      "set": "黎明蘇生",
       "detailPath": "content/data/relic_kb_details/71437.json",
       "acquisitionAreas": [],
       "setId": "68347"
@@ -14834,7 +14834,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "会心ダメージ(%)",
-      "set": "Dawn's Revival",
+      "set": "黎明蘇生",
       "detailPath": "content/data/relic_kb_details/71438.json",
       "acquisitionAreas": [],
       "setId": "68347"
@@ -14847,7 +14847,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "体力",
-      "set": "Dawn's Revival",
+      "set": "黎明蘇生",
       "detailPath": "content/data/relic_kb_details/71439.json",
       "acquisitionAreas": [],
       "setId": "68347"
@@ -14860,7 +14860,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "攻撃力",
-      "set": "Prismatic Legacy",
+      "set": "煌めきの遺物",
       "acquisitionAreas": [],
       "setId": "68350"
     },
@@ -14872,7 +14872,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "基礎速度(%)",
-      "set": "Prismatic Legacy",
+      "set": "煌めきの遺物",
       "acquisitionAreas": [],
       "setId": "68350"
     },
@@ -14884,7 +14884,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "防御力",
-      "set": "Prismatic Legacy",
+      "set": "煌めきの遺物",
       "acquisitionAreas": [],
       "setId": "68350"
     },
@@ -14896,7 +14896,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "ダメージ増加(%)",
-      "set": "Prismatic Legacy",
+      "set": "煌めきの遺物",
       "acquisitionAreas": [],
       "setId": "68350"
     },
@@ -14908,7 +14908,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "攻撃力",
-      "set": "Evernight Dominion",
+      "set": "闇を統べる王権",
       "acquisitionAreas": [],
       "setId": "68351"
     },
@@ -14920,7 +14920,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "ダメージ増加(%)",
-      "set": "Evernight Dominion",
+      "set": "闇を統べる王権",
       "acquisitionAreas": [],
       "setId": "68351"
     },
@@ -14932,7 +14932,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "基礎速度(%)",
-      "set": "Evernight Dominion",
+      "set": "闇を統べる王権",
       "acquisitionAreas": [],
       "setId": "68351"
     },
@@ -14944,7 +14944,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "防御力",
-      "set": "Evernight Dominion",
+      "set": "闇を統べる王権",
       "acquisitionAreas": [],
       "setId": "68351"
     },
@@ -14956,7 +14956,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "基礎攻撃力(%)",
-      "set": "Dawnwind Aegis",
+      "set": "夜明けの風の加護",
       "acquisitionAreas": [],
       "setId": "68352"
     },
@@ -14968,7 +14968,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "基礎防御力(%)",
-      "set": "Dawnwind Aegis",
+      "set": "夜明けの風の加護",
       "acquisitionAreas": [],
       "setId": "68352"
     },
@@ -14980,7 +14980,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "速度",
-      "set": "Dawnwind Aegis",
+      "set": "夜明けの風の加護",
       "acquisitionAreas": [],
       "setId": "68352"
     },
@@ -14992,7 +14992,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "体力",
-      "set": "Dawnwind Aegis",
+      "set": "夜明けの風の加護",
       "acquisitionAreas": [],
       "setId": "68352"
     },
@@ -15004,7 +15004,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "ガード抵抗(%)",
-      "set": "Abyssal Reign",
+      "set": "深海の権能",
       "acquisitionAreas": [],
       "setId": "68353"
     },
@@ -15016,7 +15016,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "基礎体力(%)",
-      "set": "Abyssal Reign",
+      "set": "深海の権能",
       "acquisitionAreas": [],
       "setId": "68353"
     },
@@ -15028,7 +15028,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "体力",
-      "set": "Abyssal Reign",
+      "set": "深海の権能",
       "acquisitionAreas": [],
       "setId": "68353"
     },
@@ -15040,7 +15040,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "速度",
-      "set": "Abyssal Reign",
+      "set": "深海の権能",
       "acquisitionAreas": [],
       "setId": "68353"
     },
@@ -15052,7 +15052,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "ガード効果(%)",
-      "set": "Hellfire Conquest",
+      "set": "煉獄の征伐",
       "acquisitionAreas": [],
       "setId": "68354"
     },
@@ -15064,7 +15064,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "会心抵抗(%)",
-      "set": "Hellfire Conquest",
+      "set": "煉獄の征伐",
       "acquisitionAreas": [],
       "setId": "68354"
     },
@@ -15076,7 +15076,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "会心率(%)",
-      "set": "Hellfire Conquest",
+      "set": "煉獄の征伐",
       "acquisitionAreas": [],
       "setId": "68354"
     },
@@ -15088,7 +15088,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "ダメージ抵抗(%)",
-      "set": "Hellfire Conquest",
+      "set": "煉獄の征伐",
       "acquisitionAreas": [],
       "setId": "68354"
     },
@@ -15100,7 +15100,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "攻撃力",
-      "set": "Masterwork Gleam",
+      "set": "神匠の輝き",
       "acquisitionAreas": [],
       "setId": "68650"
     },
@@ -15112,7 +15112,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "会心率(%)",
-      "set": "Masterwork Gleam",
+      "set": "神匠の輝き",
       "acquisitionAreas": [],
       "setId": "68650"
     },
@@ -15124,7 +15124,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "効果命中",
-      "set": "Masterwork Gleam",
+      "set": "神匠の輝き",
       "acquisitionAreas": [],
       "setId": "68650"
     },
@@ -15136,7 +15136,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "属性熟知",
-      "set": "Masterwork Gleam",
+      "set": "神匠の輝き",
       "acquisitionAreas": [],
       "setId": "68650"
     },
@@ -15148,7 +15148,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "基礎防御力(%)",
-      "set": "Silent Fade",
+      "set": "静寂に逝く命",
       "acquisitionAreas": [],
       "setId": "68651"
     },
@@ -15160,7 +15160,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "ダメージ増加(%)",
-      "set": "Silent Fade",
+      "set": "静寂に逝く命",
       "acquisitionAreas": [],
       "setId": "68651"
     },
@@ -15172,7 +15172,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "効果命中",
-      "set": "Silent Fade",
+      "set": "静寂に逝く命",
       "acquisitionAreas": [],
       "setId": "68651"
     },
@@ -15184,7 +15184,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "属性熟知",
-      "set": "Silent Fade",
+      "set": "静寂に逝く命",
       "acquisitionAreas": [],
       "setId": "68651"
     },
@@ -15196,7 +15196,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "ガード率(%)",
-      "set": "Dreamwind Flight",
+      "set": "夢渡りの風",
       "acquisitionAreas": [],
       "setId": "68652"
     },
@@ -15208,7 +15208,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "ダメージ抵抗(%)",
-      "set": "Dreamwind Flight",
+      "set": "夢渡りの風",
       "acquisitionAreas": [],
       "setId": "68652"
     },
@@ -15220,7 +15220,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "防御力",
-      "set": "Dreamwind Flight",
+      "set": "夢渡りの風",
       "acquisitionAreas": [],
       "setId": "68652"
     },
@@ -15232,7 +15232,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "会心抵抗(%)",
-      "set": "Dreamwind Flight",
+      "set": "夢渡りの風",
       "acquisitionAreas": [],
       "setId": "68652"
     },
@@ -15244,7 +15244,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "属性耐性",
-      "set": "Sevensea Sovereign",
+      "set": "七海の主",
       "acquisitionAreas": [],
       "setId": "68653"
     },
@@ -15256,7 +15256,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "基礎攻撃力(%)",
-      "set": "Sevensea Sovereign",
+      "set": "七海の主",
       "acquisitionAreas": [],
       "setId": "68653"
     },
@@ -15268,7 +15268,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "効果抵抗",
-      "set": "Sevensea Sovereign",
+      "set": "七海の主",
       "acquisitionAreas": [],
       "setId": "68653"
     },
@@ -15280,7 +15280,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "基礎体力(%)",
-      "set": "Sevensea Sovereign",
+      "set": "七海の主",
       "acquisitionAreas": [],
       "setId": "68653"
     },
@@ -15292,7 +15292,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "速度",
-      "set": "Flamechaser Creed",
+      "set": "火の信仰",
       "acquisitionAreas": [],
       "setId": "68654"
     },
@@ -15304,7 +15304,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "物理熟知",
-      "set": "Flamechaser Creed",
+      "set": "火の信仰",
       "acquisitionAreas": [],
       "setId": "68654"
     },
@@ -15316,7 +15316,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "物理耐性",
-      "set": "Flamechaser Creed",
+      "set": "火の信仰",
       "acquisitionAreas": [],
       "setId": "68654"
     },
@@ -15328,7 +15328,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "体力",
-      "set": "Flamechaser Creed",
+      "set": "火の信仰",
       "acquisitionAreas": [],
       "setId": "68654"
     },
@@ -15340,7 +15340,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "防御力",
-      "set": "Treasured Finds",
+      "set": "慧眼の選定",
       "acquisitionAreas": [],
       "setId": "68950"
     },
@@ -15352,7 +15352,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "体力",
-      "set": "Treasured Finds",
+      "set": "慧眼の選定",
       "acquisitionAreas": [],
       "setId": "68950"
     },
@@ -15364,7 +15364,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "物理熟知",
-      "set": "Treasured Finds",
+      "set": "慧眼の選定",
       "acquisitionAreas": [],
       "setId": "68950"
     },
@@ -15376,7 +15376,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "速度",
-      "set": "Treasured Finds",
+      "set": "慧眼の選定",
       "acquisitionAreas": [],
       "setId": "68950"
     },
@@ -15388,7 +15388,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "攻撃力",
-      "set": "Midnight Edge",
+      "set": "闇の刃",
       "acquisitionAreas": [],
       "setId": "68951"
     },
@@ -15400,7 +15400,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "体力",
-      "set": "Midnight Edge",
+      "set": "闇の刃",
       "acquisitionAreas": [],
       "setId": "68951"
     },
@@ -15412,7 +15412,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "属性耐性",
-      "set": "Midnight Edge",
+      "set": "闇の刃",
       "acquisitionAreas": [],
       "setId": "68951"
     },
@@ -15424,7 +15424,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "速度",
-      "set": "Midnight Edge",
+      "set": "闇の刃",
       "acquisitionAreas": [],
       "setId": "68951"
     },
@@ -15436,7 +15436,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "防御力",
-      "set": "Sylvan Zephyr",
+      "set": "森族の風",
       "acquisitionAreas": [],
       "setId": "68952"
     },
@@ -15448,7 +15448,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "速度",
-      "set": "Sylvan Zephyr",
+      "set": "森族の風",
       "acquisitionAreas": [],
       "setId": "68952"
     },
@@ -15460,7 +15460,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "攻撃力",
-      "set": "Sylvan Zephyr",
+      "set": "森族の風",
       "acquisitionAreas": [],
       "setId": "68952"
     },
@@ -15472,7 +15472,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "体力",
-      "set": "Sylvan Zephyr",
+      "set": "森族の風",
       "acquisitionAreas": [],
       "setId": "68952"
     },
@@ -15484,7 +15484,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "防御力",
-      "set": "Tidewrought Craft",
+      "set": "深海の工芸",
       "acquisitionAreas": [],
       "setId": "68953"
     },
@@ -15496,7 +15496,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "基礎速度(%)",
-      "set": "Tidewrought Craft",
+      "set": "深海の工芸",
       "acquisitionAreas": [],
       "setId": "68953"
     },
@@ -15508,7 +15508,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "ダメージ増加(%)",
-      "set": "Tidewrought Craft",
+      "set": "深海の工芸",
       "acquisitionAreas": [],
       "setId": "68953"
     },
@@ -15520,7 +15520,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "効果命中",
-      "set": "Tidewrought Craft",
+      "set": "深海の工芸",
       "acquisitionAreas": [],
       "setId": "68953"
     },
@@ -15532,7 +15532,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "属性熟知",
-      "set": "Ember Prospector",
+      "set": "灼熱の鉱夫",
       "acquisitionAreas": [],
       "setId": "68954"
     },
@@ -15544,7 +15544,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "攻撃力",
-      "set": "Ember Prospector",
+      "set": "灼熱の鉱夫",
       "acquisitionAreas": [],
       "setId": "68954"
     },
@@ -15556,7 +15556,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "基礎体力(%)",
-      "set": "Ember Prospector",
+      "set": "灼熱の鉱夫",
       "acquisitionAreas": [],
       "setId": "68954"
     },
@@ -15568,7 +15568,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "物理耐性",
-      "set": "Ember Prospector",
+      "set": "灼熱の鉱夫",
       "acquisitionAreas": [],
       "setId": "68954"
     },
@@ -15580,7 +15580,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "体力",
-      "set": "Gilded Aegis",
+      "set": "黄金の加護",
       "acquisitionAreas": [],
       "setId": "69250"
     },
@@ -15592,7 +15592,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "攻撃力",
-      "set": "Gilded Aegis",
+      "set": "黄金の加護",
       "acquisitionAreas": [],
       "setId": "69250"
     },
@@ -15604,7 +15604,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "速度",
-      "set": "Gilded Aegis",
+      "set": "黄金の加護",
       "acquisitionAreas": [],
       "setId": "69250"
     },
@@ -15616,7 +15616,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "防御力",
-      "set": "Gilded Aegis",
+      "set": "黄金の加護",
       "acquisitionAreas": [],
       "setId": "69250"
     },
@@ -15628,7 +15628,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "攻撃力",
-      "set": "Spellbound Legacy",
+      "set": "魔法使いの遺産",
       "acquisitionAreas": [],
       "setId": "69251"
     },
@@ -15640,7 +15640,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "速度",
-      "set": "Spellbound Legacy",
+      "set": "魔法使いの遺産",
       "acquisitionAreas": [],
       "setId": "69251"
     },
@@ -15652,7 +15652,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "防御力",
-      "set": "Spellbound Legacy",
+      "set": "魔法使いの遺産",
       "acquisitionAreas": [],
       "setId": "69251"
     },
@@ -15664,7 +15664,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "体力",
-      "set": "Spellbound Legacy",
+      "set": "魔法使いの遺産",
       "acquisitionAreas": [],
       "setId": "69251"
     },
@@ -15676,7 +15676,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "速度",
-      "set": "Verdant Bounty",
+      "set": "自然の恵み",
       "acquisitionAreas": [],
       "setId": "69252"
     },
@@ -15688,7 +15688,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "防御力",
-      "set": "Verdant Bounty",
+      "set": "自然の恵み",
       "acquisitionAreas": [],
       "setId": "69252"
     },
@@ -15700,7 +15700,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "攻撃力",
-      "set": "Verdant Bounty",
+      "set": "自然の恵み",
       "acquisitionAreas": [],
       "setId": "69252"
     },
@@ -15712,7 +15712,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "体力",
-      "set": "Verdant Bounty",
+      "set": "自然の恵み",
       "acquisitionAreas": [],
       "setId": "69252"
     },
@@ -15724,7 +15724,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "防御力",
-      "set": "Life Echoes",
+      "set": "命の痕跡",
       "acquisitionAreas": [],
       "setId": "69253"
     },
@@ -15736,7 +15736,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "体力",
-      "set": "Life Echoes",
+      "set": "命の痕跡",
       "acquisitionAreas": [],
       "setId": "69253"
     },
@@ -15748,7 +15748,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "攻撃力",
-      "set": "Life Echoes",
+      "set": "命の痕跡",
       "acquisitionAreas": [],
       "setId": "69253"
     },
@@ -15760,7 +15760,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "速度",
-      "set": "Life Echoes",
+      "set": "命の痕跡",
       "acquisitionAreas": [],
       "setId": "69253"
     },
@@ -15772,7 +15772,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "攻撃力",
-      "set": "Hearthside Table",
+      "set": "温もりのテーブル",
       "acquisitionAreas": [],
       "setId": "69254"
     },
@@ -15784,7 +15784,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "防御力",
-      "set": "Hearthside Table",
+      "set": "温もりのテーブル",
       "acquisitionAreas": [],
       "setId": "69254"
     },
@@ -15796,7 +15796,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "速度",
-      "set": "Hearthside Table",
+      "set": "温もりのテーブル",
       "acquisitionAreas": [],
       "setId": "69254"
     },
@@ -15808,7 +15808,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "体力",
-      "set": "Hearthside Table",
+      "set": "温もりのテーブル",
       "acquisitionAreas": [],
       "setId": "69254"
     },
@@ -15820,7 +15820,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "体力",
-      "set": "Sylvan Halo",
+      "set": "精霊の輝き",
       "acquisitionAreas": [],
       "setId": "68355"
     },
@@ -15832,7 +15832,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "速度",
-      "set": "Sylvan Halo",
+      "set": "精霊の輝き",
       "acquisitionAreas": [],
       "setId": "68355"
     },
@@ -15844,7 +15844,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "基礎防御力(%)",
-      "set": "Sylvan Halo",
+      "set": "精霊の輝き",
       "acquisitionAreas": [],
       "setId": "68355"
     },
@@ -15856,7 +15856,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "基礎攻撃力(%)",
-      "set": "Sylvan Halo",
+      "set": "精霊の輝き",
       "acquisitionAreas": [],
       "setId": "68355"
     },
@@ -15868,7 +15868,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "ガード効果(%)",
-      "set": "Midnight Silhouette",
+      "set": "夜闇の孤影",
       "acquisitionAreas": [],
       "setId": "68356"
     },
@@ -15880,7 +15880,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "体力",
-      "set": "Midnight Silhouette",
+      "set": "夜闇の孤影",
       "acquisitionAreas": [],
       "setId": "68356"
     },
@@ -15892,7 +15892,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "速度",
-      "set": "Midnight Silhouette",
+      "set": "夜闇の孤影",
       "acquisitionAreas": [],
       "setId": "68356"
     },
@@ -15904,7 +15904,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "ガード率(%)",
-      "set": "Midnight Silhouette",
+      "set": "夜闇の孤影",
       "acquisitionAreas": [],
       "setId": "68356"
     },
@@ -15916,7 +15916,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "攻撃力",
-      "set": "Windborne Echo",
+      "set": "風追いの軌跡",
       "acquisitionAreas": [],
       "setId": "68357"
     },
@@ -15928,7 +15928,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "会心抵抗(%)",
-      "set": "Windborne Echo",
+      "set": "風追いの軌跡",
       "acquisitionAreas": [],
       "setId": "68357"
     },
@@ -15940,7 +15940,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "防御力",
-      "set": "Windborne Echo",
+      "set": "風追いの軌跡",
       "acquisitionAreas": [],
       "setId": "68357"
     },
@@ -15952,7 +15952,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "会心率(%)",
-      "set": "Windborne Echo",
+      "set": "風追いの軌跡",
       "acquisitionAreas": [],
       "setId": "68357"
     },
@@ -15964,7 +15964,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "攻撃力",
-      "set": "Harvest Jubilee",
+      "set": "豊穣の喜び",
       "acquisitionAreas": [],
       "setId": "68358"
     },
@@ -15976,7 +15976,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "防御力",
-      "set": "Harvest Jubilee",
+      "set": "豊穣の喜び",
       "acquisitionAreas": [],
       "setId": "68358"
     },
@@ -15988,7 +15988,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "ダメージ増加(%)",
-      "set": "Harvest Jubilee",
+      "set": "豊穣の喜び",
       "acquisitionAreas": [],
       "setId": "68358"
     },
@@ -16000,7 +16000,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "ダメージ抵抗(%)",
-      "set": "Harvest Jubilee",
+      "set": "豊穣の喜び",
       "acquisitionAreas": [],
       "setId": "68358"
     },
@@ -16012,7 +16012,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "攻撃力",
-      "set": "Blazeborn Vanguard",
+      "set": "灼炎の先駆者",
       "acquisitionAreas": [],
       "setId": "68359"
     },
@@ -16024,7 +16024,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "防御力",
-      "set": "Blazeborn Vanguard",
+      "set": "灼炎の先駆者",
       "acquisitionAreas": [],
       "setId": "68359"
     },
@@ -16036,7 +16036,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "体力",
-      "set": "Blazeborn Vanguard",
+      "set": "灼炎の先駆者",
       "acquisitionAreas": [],
       "setId": "68359"
     },
@@ -16048,7 +16048,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "速度",
-      "set": "Blazeborn Vanguard",
+      "set": "灼炎の先駆者",
       "acquisitionAreas": [],
       "setId": "68359"
     },
@@ -16060,7 +16060,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "ガード抵抗(%)",
-      "set": "Luminous Lore",
+      "set": "輝ける学識",
       "acquisitionAreas": [],
       "setId": "68655"
     },
@@ -16072,7 +16072,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "基礎防御力(%)",
-      "set": "Luminous Lore",
+      "set": "輝ける学識",
       "acquisitionAreas": [],
       "setId": "68655"
     },
@@ -16084,7 +16084,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "属性耐性",
-      "set": "Luminous Lore",
+      "set": "輝ける学識",
       "acquisitionAreas": [],
       "setId": "68655"
     },
@@ -16096,7 +16096,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "効果抵抗",
-      "set": "Luminous Lore",
+      "set": "輝ける学識",
       "acquisitionAreas": [],
       "setId": "68655"
     },
@@ -16108,7 +16108,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "攻撃力",
-      "set": "Dusk Sentinel",
+      "set": "暗影の護衛",
       "acquisitionAreas": [],
       "setId": "68656"
     },
@@ -16120,7 +16120,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "効果抵抗",
-      "set": "Dusk Sentinel",
+      "set": "暗影の護衛",
       "acquisitionAreas": [],
       "setId": "68656"
     },
@@ -16132,7 +16132,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "基礎攻撃力(%)",
-      "set": "Dusk Sentinel",
+      "set": "暗影の護衛",
       "acquisitionAreas": [],
       "setId": "68656"
     },
@@ -16144,7 +16144,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "属性耐性",
-      "set": "Dusk Sentinel",
+      "set": "暗影の護衛",
       "acquisitionAreas": [],
       "setId": "68656"
     },
@@ -16156,7 +16156,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "物理熟知",
-      "set": "Verdant Wayfarer",
+      "set": "自然と共に",
       "acquisitionAreas": [],
       "setId": "68657"
     },
@@ -16168,7 +16168,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "物理耐性",
-      "set": "Verdant Wayfarer",
+      "set": "自然と共に",
       "acquisitionAreas": [],
       "setId": "68657"
     },
@@ -16180,7 +16180,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "基礎速度(%)",
-      "set": "Verdant Wayfarer",
+      "set": "自然と共に",
       "acquisitionAreas": [],
       "setId": "68657"
     },
@@ -16192,7 +16192,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "基礎体力(%)",
-      "set": "Verdant Wayfarer",
+      "set": "自然と共に",
       "acquisitionAreas": [],
       "setId": "68657"
     },
@@ -16204,7 +16204,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "ガード率(%)",
-      "set": "Oceanborn Artistry",
+      "set": "深海の芸術",
       "acquisitionAreas": [],
       "setId": "68658"
     },
@@ -16216,7 +16216,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "会心抵抗(%)",
-      "set": "Oceanborn Artistry",
+      "set": "深海の芸術",
       "acquisitionAreas": [],
       "setId": "68658"
     },
@@ -16228,7 +16228,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "体力",
-      "set": "Oceanborn Artistry",
+      "set": "深海の芸術",
       "acquisitionAreas": [],
       "setId": "68658"
     },
@@ -16240,7 +16240,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "速度",
-      "set": "Oceanborn Artistry",
+      "set": "深海の芸術",
       "acquisitionAreas": [],
       "setId": "68658"
     },
@@ -16252,7 +16252,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "防御力",
-      "set": "First Horizon",
+      "set": "征途の起源",
       "acquisitionAreas": [],
       "setId": "68659"
     },
@@ -16264,7 +16264,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "効果命中",
-      "set": "First Horizon",
+      "set": "征途の起源",
       "acquisitionAreas": [],
       "setId": "68659"
     },
@@ -16276,7 +16276,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "会心率(%)",
-      "set": "First Horizon",
+      "set": "征途の起源",
       "acquisitionAreas": [],
       "setId": "68659"
     },
@@ -16288,7 +16288,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "属性熟知",
-      "set": "First Horizon",
+      "set": "征途の起源",
       "acquisitionAreas": [],
       "setId": "68659"
     },
@@ -16300,7 +16300,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "基礎速度(%)",
-      "set": "Tranquil Charms",
+      "set": "安らぎの装飾品",
       "acquisitionAreas": [],
       "setId": "68955"
     },
@@ -16312,7 +16312,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "攻撃力",
-      "set": "Tranquil Charms",
+      "set": "安らぎの装飾品",
       "acquisitionAreas": [],
       "setId": "68955"
     },
@@ -16324,7 +16324,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "防御力",
-      "set": "Tranquil Charms",
+      "set": "安らぎの装飾品",
       "acquisitionAreas": [],
       "setId": "68955"
     },
@@ -16336,7 +16336,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "体力",
-      "set": "Tranquil Charms",
+      "set": "安らぎの装飾品",
       "acquisitionAreas": [],
       "setId": "68955"
     },
@@ -16348,7 +16348,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "攻撃力",
-      "set": "Buried Ages",
+      "set": "太古の沈殿",
       "acquisitionAreas": [],
       "setId": "68956"
     },
@@ -16360,7 +16360,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "防御力",
-      "set": "Buried Ages",
+      "set": "太古の沈殿",
       "acquisitionAreas": [],
       "setId": "68956"
     },
@@ -16372,7 +16372,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "速度",
-      "set": "Buried Ages",
+      "set": "太古の沈殿",
       "acquisitionAreas": [],
       "setId": "68956"
     },
@@ -16384,7 +16384,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "体力",
-      "set": "Buried Ages",
+      "set": "太古の沈殿",
       "acquisitionAreas": [],
       "setId": "68956"
     },
@@ -16396,7 +16396,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "基礎攻撃力(%)",
-      "set": "Windswept Nomad",
+      "set": "風巡る旅人",
       "acquisitionAreas": [],
       "setId": "68957"
     },
@@ -16408,7 +16408,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "基礎防御力(%)",
-      "set": "Windswept Nomad",
+      "set": "風巡る旅人",
       "acquisitionAreas": [],
       "setId": "68957"
     },
@@ -16420,7 +16420,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "効果抵抗",
-      "set": "Windswept Nomad",
+      "set": "風巡る旅人",
       "acquisitionAreas": [],
       "setId": "68957"
     },
@@ -16432,7 +16432,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "速度",
-      "set": "Windswept Nomad",
+      "set": "風巡る旅人",
       "acquisitionAreas": [],
       "setId": "68957"
     },
@@ -16444,7 +16444,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "攻撃力",
-      "set": "Artisan Marvel",
+      "set": "巧みなる神業",
       "acquisitionAreas": [],
       "setId": "68958"
     },
@@ -16456,7 +16456,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "体力",
-      "set": "Artisan Marvel",
+      "set": "巧みなる神業",
       "acquisitionAreas": [],
       "setId": "68958"
     },
@@ -16468,7 +16468,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "防御力",
-      "set": "Artisan Marvel",
+      "set": "巧みなる神業",
       "acquisitionAreas": [],
       "setId": "68958"
     },
@@ -16480,7 +16480,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "速度",
-      "set": "Artisan Marvel",
+      "set": "巧みなる神業",
       "acquisitionAreas": [],
       "setId": "68958"
     },
@@ -16492,7 +16492,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "防御力",
-      "set": "Ember Temper",
+      "set": "温もりの鋳造",
       "acquisitionAreas": [],
       "setId": "68959"
     },
@@ -16504,7 +16504,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "攻撃力",
-      "set": "Ember Temper",
+      "set": "温もりの鋳造",
       "acquisitionAreas": [],
       "setId": "68959"
     },
@@ -16516,7 +16516,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "体力",
-      "set": "Ember Temper",
+      "set": "温もりの鋳造",
       "acquisitionAreas": [],
       "setId": "68959"
     },
@@ -16528,7 +16528,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "速度",
-      "set": "Ember Temper",
+      "set": "温もりの鋳造",
       "acquisitionAreas": [],
       "setId": "68959"
     },
@@ -16540,7 +16540,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "攻撃力",
-      "set": "Humble Haven",
+      "set": "素朴な加護",
       "acquisitionAreas": [],
       "setId": "69255"
     },
@@ -16552,7 +16552,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "防御力",
-      "set": "Humble Haven",
+      "set": "素朴な加護",
       "acquisitionAreas": [],
       "setId": "69255"
     },
@@ -16564,7 +16564,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "体力",
-      "set": "Humble Haven",
+      "set": "素朴な加護",
       "acquisitionAreas": [],
       "setId": "69255"
     },
@@ -16576,7 +16576,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "速度",
-      "set": "Humble Haven",
+      "set": "素朴な加護",
       "acquisitionAreas": [],
       "setId": "69255"
     },
@@ -16588,7 +16588,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "防御力",
-      "set": "Midnight Hexes",
+      "set": "暗黒呪術",
       "acquisitionAreas": [],
       "setId": "69256"
     },
@@ -16600,7 +16600,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "速度",
-      "set": "Midnight Hexes",
+      "set": "暗黒呪術",
       "acquisitionAreas": [],
       "setId": "69256"
     },
@@ -16612,7 +16612,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "体力",
-      "set": "Midnight Hexes",
+      "set": "暗黒呪術",
       "acquisitionAreas": [],
       "setId": "69256"
     },
@@ -16624,7 +16624,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "攻撃力",
-      "set": "Midnight Hexes",
+      "set": "暗黒呪術",
       "acquisitionAreas": [],
       "setId": "69256"
     },
@@ -16636,7 +16636,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "速度",
-      "set": "Meadow Days",
+      "set": "田園の暮らし",
       "acquisitionAreas": [],
       "setId": "69257"
     },
@@ -16648,7 +16648,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "防御力",
-      "set": "Meadow Days",
+      "set": "田園の暮らし",
       "acquisitionAreas": [],
       "setId": "69257"
     },
@@ -16660,7 +16660,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "攻撃力",
-      "set": "Meadow Days",
+      "set": "田園の暮らし",
       "acquisitionAreas": [],
       "setId": "69257"
     },
@@ -16672,7 +16672,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "体力",
-      "set": "Meadow Days",
+      "set": "田園の暮らし",
       "acquisitionAreas": [],
       "setId": "69257"
     },
@@ -16684,7 +16684,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "体力",
-      "set": "Sylvan Charms",
+      "set": "青霊の彩り",
       "acquisitionAreas": [],
       "setId": "69258"
     },
@@ -16696,7 +16696,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "速度",
-      "set": "Sylvan Charms",
+      "set": "青霊の彩り",
       "acquisitionAreas": [],
       "setId": "69258"
     },
@@ -16708,7 +16708,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "攻撃力",
-      "set": "Sylvan Charms",
+      "set": "青霊の彩り",
       "acquisitionAreas": [],
       "setId": "69258"
     },
@@ -16720,7 +16720,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "防御力",
-      "set": "Sylvan Charms",
+      "set": "青霊の彩り",
       "acquisitionAreas": [],
       "setId": "69258"
     },
@@ -16732,7 +16732,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "防御力",
-      "set": "Hunter Cache",
+      "set": "狩人の物資",
       "acquisitionAreas": [],
       "setId": "69259"
     },
@@ -16744,7 +16744,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "体力",
-      "set": "Hunter Cache",
+      "set": "狩人の物資",
       "acquisitionAreas": [],
       "setId": "69259"
     },
@@ -16756,7 +16756,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "攻撃力",
-      "set": "Hunter Cache",
+      "set": "狩人の物資",
       "acquisitionAreas": [],
       "setId": "69259"
     },
@@ -16768,7 +16768,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "速度",
-      "set": "Hunter Cache",
+      "set": "狩人の物資",
       "acquisitionAreas": [],
       "setId": "69259"
     },
@@ -16780,7 +16780,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "防御力",
-      "set": "Divine Repose",
+      "set": "微睡む神",
       "acquisitionAreas": [],
       "setId": "68360"
     },
@@ -16792,7 +16792,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "ガード率(%)",
-      "set": "Divine Repose",
+      "set": "微睡む神",
       "acquisitionAreas": [],
       "setId": "68360"
     },
@@ -16804,7 +16804,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "体力",
-      "set": "Divine Repose",
+      "set": "微睡む神",
       "acquisitionAreas": [],
       "setId": "68360"
     },
@@ -16816,7 +16816,7 @@
       "rarity": "UR",
       "element": "光親和性",
       "effect": "会心ダメージ(%)",
-      "set": "Divine Repose",
+      "set": "微睡む神",
       "acquisitionAreas": [],
       "setId": "68360"
     },
@@ -16828,7 +16828,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "防御力",
-      "set": "Umbral Weaver",
+      "set": "影紡ぎ",
       "acquisitionAreas": [],
       "setId": "68361"
     },
@@ -16840,7 +16840,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "攻撃力",
-      "set": "Umbral Weaver",
+      "set": "影紡ぎ",
       "acquisitionAreas": [],
       "setId": "68361"
     },
@@ -16852,7 +16852,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "会心率(%)",
-      "set": "Umbral Weaver",
+      "set": "影紡ぎ",
       "acquisitionAreas": [],
       "setId": "68361"
     },
@@ -16864,7 +16864,7 @@
       "rarity": "UR",
       "element": "闇親和性",
       "effect": "基礎体力(%)",
-      "set": "Umbral Weaver",
+      "set": "影紡ぎ",
       "acquisitionAreas": [],
       "setId": "68361"
     },
@@ -16876,7 +16876,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "基礎速度(%)",
-      "set": "Divineforged Gale",
+      "set": "神造の風息",
       "acquisitionAreas": [],
       "setId": "68362"
     },
@@ -16888,7 +16888,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "ガード抵抗(%)",
-      "set": "Divineforged Gale",
+      "set": "神造の風息",
       "acquisitionAreas": [],
       "setId": "68362"
     },
@@ -16900,7 +16900,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "ダメージ抵抗(%)",
-      "set": "Divineforged Gale",
+      "set": "神造の風息",
       "acquisitionAreas": [],
       "setId": "68362"
     },
@@ -16912,7 +16912,7 @@
       "rarity": "UR",
       "element": "風親和性",
       "effect": "速度",
-      "set": "Divineforged Gale",
+      "set": "神造の風息",
       "acquisitionAreas": [],
       "setId": "68362"
     },
@@ -16924,7 +16924,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "会心抵抗(%)",
-      "set": "Ripple Chimes",
+      "set": "水音の鈴",
       "acquisitionAreas": [],
       "setId": "68363"
     },
@@ -16936,7 +16936,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "体力",
-      "set": "Ripple Chimes",
+      "set": "水音の鈴",
       "acquisitionAreas": [],
       "setId": "68363"
     },
@@ -16948,7 +16948,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "基礎攻撃力(%)",
-      "set": "Ripple Chimes",
+      "set": "水音の鈴",
       "acquisitionAreas": [],
       "setId": "68363"
     },
@@ -16960,7 +16960,7 @@
       "rarity": "UR",
       "element": "水親和性",
       "effect": "速度",
-      "set": "Ripple Chimes",
+      "set": "水音の鈴",
       "acquisitionAreas": [],
       "setId": "68363"
     },
@@ -16972,7 +16972,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "基礎防御力(%)",
-      "set": "Firstflame Pact",
+      "set": "古き火の契約",
       "acquisitionAreas": [],
       "setId": "68364"
     },
@@ -16984,7 +16984,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "ダメージ増加(%)",
-      "set": "Firstflame Pact",
+      "set": "古き火の契約",
       "acquisitionAreas": [],
       "setId": "68364"
     },
@@ -16996,7 +16996,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "攻撃力",
-      "set": "Firstflame Pact",
+      "set": "古き火の契約",
       "acquisitionAreas": [],
       "setId": "68364"
     },
@@ -17008,7 +17008,7 @@
       "rarity": "UR",
       "element": "火親和性",
       "effect": "基礎体力(%)",
-      "set": "Firstflame Pact",
+      "set": "古き火の契約",
       "acquisitionAreas": [],
       "setId": "68364"
     },
@@ -17020,7 +17020,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "防御力",
-      "set": "Luminous Sigil",
+      "set": "光輝の軌跡",
       "acquisitionAreas": [],
       "setId": "68660"
     },
@@ -17032,7 +17032,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "体力",
-      "set": "Luminous Sigil",
+      "set": "光輝の軌跡",
       "acquisitionAreas": [],
       "setId": "68660"
     },
@@ -17044,7 +17044,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "ダメージ増加(%)",
-      "set": "Luminous Sigil",
+      "set": "光輝の軌跡",
       "acquisitionAreas": [],
       "setId": "68660"
     },
@@ -17056,7 +17056,7 @@
       "rarity": "SSR",
       "element": "光親和性",
       "effect": "速度",
-      "set": "Luminous Sigil",
+      "set": "光輝の軌跡",
       "acquisitionAreas": [],
       "setId": "68660"
     },
@@ -17068,7 +17068,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "速度",
-      "set": "Starlit Reverie",
+      "set": "静寂の観測",
       "acquisitionAreas": [],
       "setId": "68661"
     },
@@ -17080,7 +17080,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "会心ダメージ(%)",
-      "set": "Starlit Reverie",
+      "set": "静寂の観測",
       "acquisitionAreas": [],
       "setId": "68661"
     },
@@ -17092,7 +17092,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "ガード抵抗(%)",
-      "set": "Starlit Reverie",
+      "set": "静寂の観測",
       "acquisitionAreas": [],
       "setId": "68661"
     },
@@ -17104,7 +17104,7 @@
       "rarity": "SSR",
       "element": "闇親和性",
       "effect": "防御力",
-      "set": "Starlit Reverie",
+      "set": "静寂の観測",
       "acquisitionAreas": [],
       "setId": "68661"
     },
@@ -17116,7 +17116,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "効果命中",
-      "set": "Zephyr Devotion",
+      "set": "風の崇拝",
       "acquisitionAreas": [],
       "setId": "68662"
     },
@@ -17128,7 +17128,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "体力",
-      "set": "Zephyr Devotion",
+      "set": "風の崇拝",
       "acquisitionAreas": [],
       "setId": "68662"
     },
@@ -17140,7 +17140,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "攻撃力",
-      "set": "Zephyr Devotion",
+      "set": "風の崇拝",
       "acquisitionAreas": [],
       "setId": "68662"
     },
@@ -17152,7 +17152,7 @@
       "rarity": "SSR",
       "element": "風親和性",
       "effect": "属性耐性",
-      "set": "Zephyr Devotion",
+      "set": "風の崇拝",
       "acquisitionAreas": [],
       "setId": "68662"
     },
@@ -17164,7 +17164,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "攻撃力",
-      "set": "Tidal Dancer",
+      "set": "海の舞姫",
       "acquisitionAreas": [],
       "setId": "68663"
     },
@@ -17176,7 +17176,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "物理耐性",
-      "set": "Tidal Dancer",
+      "set": "海の舞姫",
       "acquisitionAreas": [],
       "setId": "68663"
     },
@@ -17188,7 +17188,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "物理熟知",
-      "set": "Tidal Dancer",
+      "set": "海の舞姫",
       "acquisitionAreas": [],
       "setId": "68663"
     },
@@ -17200,7 +17200,7 @@
       "rarity": "SSR",
       "element": "水親和性",
       "effect": "属性熟知",
-      "set": "Tidal Dancer",
+      "set": "海の舞姫",
       "acquisitionAreas": [],
       "setId": "68663"
     },
@@ -17212,7 +17212,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "ガード効果(%)",
-      "set": "Forged Elegance",
+      "set": "鋳造の技巧",
       "acquisitionAreas": [],
       "setId": "68664"
     },
@@ -17224,7 +17224,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "効果抵抗",
-      "set": "Forged Elegance",
+      "set": "鋳造の技巧",
       "acquisitionAreas": [],
       "setId": "68664"
     },
@@ -17236,7 +17236,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "ダメージ抵抗(%)",
-      "set": "Forged Elegance",
+      "set": "鋳造の技巧",
       "acquisitionAreas": [],
       "setId": "68664"
     },
@@ -17248,7 +17248,7 @@
       "rarity": "SSR",
       "element": "火親和性",
       "effect": "基礎速度(%)",
-      "set": "Forged Elegance",
+      "set": "鋳造の技巧",
       "acquisitionAreas": [],
       "setId": "68664"
     },
@@ -17260,7 +17260,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "速度",
-      "set": "Dawn Seeker",
+      "set": "光を求めて",
       "acquisitionAreas": [],
       "setId": "68960"
     },
@@ -17272,7 +17272,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "体力",
-      "set": "Dawn Seeker",
+      "set": "光を求めて",
       "acquisitionAreas": [],
       "setId": "68960"
     },
@@ -17284,7 +17284,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "攻撃力",
-      "set": "Dawn Seeker",
+      "set": "光を求めて",
       "acquisitionAreas": [],
       "setId": "68960"
     },
@@ -17296,7 +17296,7 @@
       "rarity": "SR",
       "element": "光親和性",
       "effect": "基礎防御力(%)",
-      "set": "Dawn Seeker",
+      "set": "光を求めて",
       "acquisitionAreas": [],
       "setId": "68960"
     },
@@ -17308,7 +17308,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "基礎攻撃力(%)",
-      "set": "Outlaw Legacy",
+      "set": "義賊の遺産",
       "acquisitionAreas": [],
       "setId": "68961"
     },
@@ -17320,7 +17320,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "防御力",
-      "set": "Outlaw Legacy",
+      "set": "義賊の遺産",
       "acquisitionAreas": [],
       "setId": "68961"
     },
@@ -17332,7 +17332,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "基礎体力(%)",
-      "set": "Outlaw Legacy",
+      "set": "義賊の遺産",
       "acquisitionAreas": [],
       "setId": "68961"
     },
@@ -17344,7 +17344,7 @@
       "rarity": "SR",
       "element": "闇親和性",
       "effect": "ダメージ抵抗(%)",
-      "set": "Outlaw Legacy",
+      "set": "義賊の遺産",
       "acquisitionAreas": [],
       "setId": "68961"
     },
@@ -17356,7 +17356,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "攻撃力",
-      "set": "Picnic Bliss",
+      "set": "のんびりピクニック",
       "acquisitionAreas": [],
       "setId": "68962"
     },
@@ -17368,7 +17368,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "防御力",
-      "set": "Picnic Bliss",
+      "set": "のんびりピクニック",
       "acquisitionAreas": [],
       "setId": "68962"
     },
@@ -17380,7 +17380,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "体力",
-      "set": "Picnic Bliss",
+      "set": "のんびりピクニック",
       "acquisitionAreas": [],
       "setId": "68962"
     },
@@ -17392,7 +17392,7 @@
       "rarity": "SR",
       "element": "風親和性",
       "effect": "速度",
-      "set": "Picnic Bliss",
+      "set": "のんびりピクニック",
       "acquisitionAreas": [],
       "setId": "68962"
     },
@@ -17404,7 +17404,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "防御力",
-      "set": "Wellspring Renewal",
+      "set": "水源の浄化",
       "acquisitionAreas": [],
       "setId": "68963"
     },
@@ -17416,7 +17416,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "攻撃力",
-      "set": "Wellspring Renewal",
+      "set": "水源の浄化",
       "acquisitionAreas": [],
       "setId": "68963"
     },
@@ -17428,7 +17428,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "速度",
-      "set": "Wellspring Renewal",
+      "set": "水源の浄化",
       "acquisitionAreas": [],
       "setId": "68963"
     },
@@ -17440,7 +17440,7 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "体力",
-      "set": "Wellspring Renewal",
+      "set": "水源の浄化",
       "acquisitionAreas": [],
       "setId": "68963"
     },
@@ -17452,7 +17452,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "攻撃力",
-      "set": "Ember Artistry",
+      "set": "炎の工芸",
       "acquisitionAreas": [],
       "setId": "68964"
     },
@@ -17464,7 +17464,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "防御力",
-      "set": "Ember Artistry",
+      "set": "炎の工芸",
       "acquisitionAreas": [],
       "setId": "68964"
     },
@@ -17476,7 +17476,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "速度",
-      "set": "Ember Artistry",
+      "set": "炎の工芸",
       "acquisitionAreas": [],
       "setId": "68964"
     },
@@ -17488,7 +17488,7 @@
       "rarity": "SR",
       "element": "火親和性",
       "effect": "体力",
-      "set": "Ember Artistry",
+      "set": "炎の工芸",
       "acquisitionAreas": [],
       "setId": "68964"
     },
@@ -17500,7 +17500,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "体力",
-      "set": "Artisan Essentials",
+      "set": "職人の道具箱",
       "acquisitionAreas": [],
       "setId": "69260"
     },
@@ -17512,7 +17512,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "攻撃力",
-      "set": "Artisan Essentials",
+      "set": "職人の道具箱",
       "acquisitionAreas": [],
       "setId": "69260"
     },
@@ -17524,7 +17524,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "防御力",
-      "set": "Artisan Essentials",
+      "set": "職人の道具箱",
       "acquisitionAreas": [],
       "setId": "69260"
     },
@@ -17536,7 +17536,7 @@
       "rarity": "R",
       "element": "光親和性",
       "effect": "速度",
-      "set": "Artisan Essentials",
+      "set": "職人の道具箱",
       "acquisitionAreas": [],
       "setId": "69260"
     },
@@ -17548,7 +17548,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "体力",
-      "set": "Scavenger Trove",
+      "set": "廃品の収集物",
       "acquisitionAreas": [],
       "setId": "69261"
     },
@@ -17560,7 +17560,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "攻撃力",
-      "set": "Scavenger Trove",
+      "set": "廃品の収集物",
       "acquisitionAreas": [],
       "setId": "69261"
     },
@@ -17572,7 +17572,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "速度",
-      "set": "Scavenger Trove",
+      "set": "廃品の収集物",
       "acquisitionAreas": [],
       "setId": "69261"
     },
@@ -17584,7 +17584,7 @@
       "rarity": "R",
       "element": "闇親和性",
       "effect": "防御力",
-      "set": "Scavenger Trove",
+      "set": "廃品の収集物",
       "acquisitionAreas": [],
       "setId": "69261"
     },
@@ -17596,7 +17596,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "防御力",
-      "set": "Wilderness Survivor",
+      "set": "荒野のサバイバー",
       "acquisitionAreas": [],
       "setId": "69262"
     },
@@ -17608,7 +17608,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "速度",
-      "set": "Wilderness Survivor",
+      "set": "荒野のサバイバー",
       "acquisitionAreas": [],
       "setId": "69262"
     },
@@ -17620,7 +17620,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "体力",
-      "set": "Wilderness Survivor",
+      "set": "荒野のサバイバー",
       "acquisitionAreas": [],
       "setId": "69262"
     },
@@ -17632,7 +17632,7 @@
       "rarity": "R",
       "element": "風親和性",
       "effect": "攻撃力",
-      "set": "Wilderness Survivor",
+      "set": "荒野のサバイバー",
       "acquisitionAreas": [],
       "setId": "69262"
     },
@@ -17644,7 +17644,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "防御力",
-      "set": "Tidal Murmurs",
+      "set": "海流の声",
       "acquisitionAreas": [],
       "setId": "69263"
     },
@@ -17656,7 +17656,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "攻撃力",
-      "set": "Tidal Murmurs",
+      "set": "海流の声",
       "acquisitionAreas": [],
       "setId": "69263"
     },
@@ -17668,7 +17668,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "体力",
-      "set": "Tidal Murmurs",
+      "set": "海流の声",
       "acquisitionAreas": [],
       "setId": "69263"
     },
@@ -17680,7 +17680,7 @@
       "rarity": "R",
       "element": "水親和性",
       "effect": "速度",
-      "set": "Tidal Murmurs",
+      "set": "海流の声",
       "acquisitionAreas": [],
       "setId": "69263"
     },
@@ -17692,7 +17692,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "防御力",
-      "set": "Hearthside Respite",
+      "set": "温もりの療養",
       "acquisitionAreas": [],
       "setId": "69264"
     },
@@ -17704,7 +17704,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "攻撃力",
-      "set": "Hearthside Respite",
+      "set": "温もりの療養",
       "acquisitionAreas": [],
       "setId": "69264"
     },
@@ -17716,7 +17716,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "体力",
-      "set": "Hearthside Respite",
+      "set": "温もりの療養",
       "acquisitionAreas": [],
       "setId": "69264"
     },
@@ -17728,7 +17728,7 @@
       "rarity": "R",
       "element": "火親和性",
       "effect": "速度",
-      "set": "Hearthside Respite",
+      "set": "温もりの療養",
       "acquisitionAreas": [],
       "setId": "69264"
     },
