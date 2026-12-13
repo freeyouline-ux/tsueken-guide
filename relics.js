@@ -109,10 +109,22 @@ const loadRelicCatalogue = (() => {
         const sources = detail.sources || [];
         const methods = [];
         if (sources.some(source => /国別ガチャ|時空ガチャ|^イグニス[·・]/.test(source))) {
-          const category = item.category === 'other' ? '' : item.categoryName;
-          methods.push(category ? category + 'ガチャ' : 'ガチャ');
+          const category = item.category === 'other' ? '' : item.categoryName.replace('の国', '');
+          methods.push(category ? '国別ガチャ（' + category + '）' : '国別ガチャ');
         }
         if (sources.includes('属性ガチャ')) methods.push('属性ガチャ');
+        const selectionBoxes = sources.flatMap(source => {
+          const name = source.match(/^(【(?:UR|SSR)】選択式古代遺物箱.*?)から選択/)?.[1];
+          return name ? [name] : [];
+        });
+        const boxGroups = [
+          name => name.includes('（') && !name.endsWith('属性）'),
+          name => !name.includes('（'),
+          name => name.endsWith('属性）'),
+        ];
+        for (const matches of boxGroups) {
+          methods.push(...new Set(selectionBoxes.filter(matches).map(name => name + 'から選択')));
+        }
         if (sources.some(source => /運命探し|運命の実/.test(source))) {
           const digits = '〇一二三四五六七八九';
           const areas = item.acquisitionAreas.map(area => area.replace(/([一二三四五六七八九]?)(十?)([一二三四五六七八九]?)$/, (suffix, tens, ten, ones) => {
