@@ -16,7 +16,7 @@ function createSkillJobFilters(classes, tier, job, emptyJobLabel){
   };
 }
 
-function createSkillBuildEditor({dialog, picker, skills, classes, skillsForClass, icon, escape, normalize}) {
+function createSkillBuildEditor({dialog, picker, skills, classes, skillsForClass, family, icon, escape, normalize}) {
   const form = dialog.querySelector('form');
   const status = dialog.querySelector('[data-build-status]');
   const search=picker.querySelector('input');
@@ -99,9 +99,9 @@ function createSkillBuildEditor({dialog, picker, skills, classes, skillsForClass
     const query=normalize(search.value.trim());
     const allowed=new Set(job.value?skillsForClass(job.value):[]);
     const matches=Object.values(skills).filter(skill=>
-      skill.kind===kinds[key] && allowed.has(skill.id) && (!slots.includes(skill.id)||slots[index]===skill.id) && normalize(skill.name).includes(query));
+      skill.kind===kinds[key] && allowed.has(skill.id) && !slots.some((id,i)=>i!==Number(index)&&id&&family(id)===family(skill.id)) && normalize([skill.name,skill.baseName].filter(Boolean).join(' ')).includes(query));
     results.innerHTML=matches.map(skill=>
-      '<button type="button" data-skill-choice="'+escape(skill.id)+'" aria-pressed="'+(slots[index]===skill.id)+'">'+icon(skill.id)+'<span>'+escape(skill.name)+'</span></button>'
+      '<button type="button" data-skill-choice="'+escape(skill.id)+'" aria-pressed="'+(slots[index]===skill.id)+'">'+icon(skill.id)+'<span>'+escape(skill.name)+(skill.isSkin?' <small>スキン</small>':'')+'</span></button>'
     ).join('') || '<p>該当するスキルがありません。</p>';
   }
   function selectSkill(id){

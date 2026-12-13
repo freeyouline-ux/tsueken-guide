@@ -204,10 +204,27 @@ if (currentServer.id !== defaultServerId) {
 rebuild();draw();
 const COMBAT={...files.skills,...files.skillGrowth,shapes:files.skillShapes,classes:files.classes};
 const skillById=Object.fromEntries(COMBAT.skills.map(s=>[s.id,s]));
+const skinsByBase=new Map();
+for(const skin of COMBAT.skills.filter(s=>s.isSkin)){
+ const base=skillById[skin.baseSkillId];
+ if(!base)continue;
+ // Unverified skin performance follows the currently published base skill.
+ const appearance={...base,...skin,baseName:base.name};
+ if(skin.performanceSource==='baseSkill'){
+  for(const key of ['facts','effect','cooldown','area','foreign','noRankValues'])appearance[key]=base[key];
+ }
+ appearance.kind=base.kind;
+ appearance.initialRarity=base.initialRarity;
+ skillById[skin.id]=appearance;
+ if(!skinsByBase.has(base.id))skinsByBase.set(base.id,[]);
+ skinsByBase.get(base.id).push(skin.id);
+}
+const skillFamily=id=>skillById[id]?.baseSkillId||id;
+function skillAppearanceIds(ids){return [...new Set(ids.flatMap(id=>[id,...(skinsByBase.get(id)||[])]))];}
 const combatClasses=COMBAT.classes,rankText={Rare:'R',Epic:'SR',Legendary:'SSR',Mythic:'UR',Divine:'LR',Immortal:'ER'};
 function refillCombatClasses(){
  const tier=Number(document.querySelector('#combat-tier').value),select=document.querySelector('#combat-class'),previous=select.value;
- const entries=Object.entries(combatClasses).filter(([,c])=>c.tier===tier);
+ const entries=Object.entries(combatClasses).filter(([,c])=>!tier||c.tier===tier);
  select.innerHTML=entries.length?'<option value="all">すべて</option>'+entries.map(([id,c])=>'<option value="'+id+'">'+esc(c.name)+'</option>').join(''):'<option value="">未掲載</option>';
  select.disabled=!entries.length;if(previous==='all'&&entries.length||entries.some(([id])=>id===previous))select.value=previous;
 }
@@ -219,7 +236,7 @@ function openCombatFromTimeline(mode,tier){
  document.querySelector('#detail').classList.remove('open');setMainTab(mode);
  document.querySelector('#combat-page').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
 }
-function combatOptions(){document.querySelector('#combat-tier').innerHTML=Array.from({length:9},(_,i)=>'<option value="'+(i+1)+'">'+(i+1)+'次職</option>').join('');refillCombatClasses();document.querySelector('#combat-rank').innerHTML=Object.entries(COMBAT.ranks).map(([id,n])=>'<option value="'+id+'">'+esc(n.replace(/Rare|Epic|Legendary|Mythic|Divine|Immortal/g,x=>rankText[x]))+'</option>').join('');document.querySelector('#change-tier').innerHTML=Array.from({length:9},(_,i)=>'<option>'+ (i+1)+'</option>').join('');document.querySelector('#change-tier').value='4';}
+function combatOptions(){document.querySelector('#combat-tier').innerHTML='<option value="0">すべて</option>'+Array.from({length:9},(_,i)=>'<option value="'+(i+1)+'">'+(i+1)+'次職</option>').join('');refillCombatClasses();document.querySelector('#combat-rank').innerHTML=Object.entries(COMBAT.ranks).map(([id,n])=>'<option value="'+id+'">'+esc(n.replace(/Rare|Epic|Legendary|Mythic|Divine|Immortal/g,x=>rankText[x]))+'</option>').join('');document.querySelector('#change-tier').innerHTML=Array.from({length:9},(_,i)=>'<option>'+ (i+1)+'</option>').join('');document.querySelector('#change-tier').value='4';}
 function classSkillIds(id){const out=[];for(let n=0;id&&combatClasses[id]&&n<10;n++){const c=combatClasses[id];for(const [g,ids] of c.groups)out.push(...ids);id=c.pre;}return [...new Set(out)];}
 const combatDecimal=new Intl.NumberFormat("ja-JP",{maximumFractionDigits:1,roundingMode:"trunc"});
 function combatNumber(n,percent=false){
@@ -276,9 +293,13 @@ function skillShareDecode(input){
  if(!/^HTSK1\.[A-Za-z0-9_-]+$/.test(code))throw Error('共有URLまたは共有コードを確認してください。');
  let data;try{const base=code.slice(6).replaceAll('-','+').replaceAll('_','/');const binary=atob(base+'='.repeat((4-base.length%4)%4));data=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(binary,c=>c.charCodeAt(0))));}catch{throw Error('共有内容を読み込めませんでした。');}
  if(!data||data.v!==1||!Array.isArray(data.t)||!Array.isArray(data.p))throw Error('対応していない共有形式です。');
- for(const [ids,kind]of [[data.t,'戦技'],[data.p,'秘術']])if(ids.length>4||new Set(ids).size!==ids.length||ids.some(id=>typeof id!=='string'||!skillById[id]||skillById[id].kind!==kind))throw Error('スキルの種類・個数を確認してください。戦技と秘術は各4つまでです。');
+ for(const [ids,kind]of [[data.t,'戦技'],[data.p,'秘術']])if(ids.length>4||new Set(ids.map(skillFamily)).size!==ids.length||ids.some(id=>typeof id!=='string'||!skillById[id]||skillById[id].kind!==kind))throw Error('スキルの種類・個数を確認してください。戦技と秘術は各4つまでです。');
  if(!data.t.length&&!data.p.length)throw Error('スキルが選択されていません。');
  return {v:1,title:typeof data.title==='string'?data.title.slice(0,40):'',t:data.t,p:data.p,f:data.f&&typeof data.f==='object'?data.f:{}};
+}
+function skillInitialRarity(skill){
+ const rarity=rankText[skill.initialRarity];
+ return rarity?'<small class="skill-initial-rarity">初期レアリティ '+esc(rarity)+'</small>':'';
 }
 function skillIconHtml(id){
  const skillId=String(id);
@@ -291,14 +312,21 @@ function skillNameWithIcon(id){
 function combatSkills(){
  const id=document.querySelector('#combat-class').value,rank=document.querySelector('#combat-rank').value,q=document.querySelector('#combat-search').value.trim().toLowerCase(),level=Math.max(1,Math.min(COMBAT.maxLevel,Math.trunc(Number(document.querySelector('#combat-level').value)||1))),character=document.querySelector('#combat-character').value;
  const kind=document.querySelector('#combat-kind').value;
- const skillIds=(id==='all'?[...new Set(Object.entries(combatClasses).filter(([,c])=>c.tier===Number(document.querySelector('#combat-tier').value)).flatMap(([classId])=>classSkillIds(classId)))]:classSkillIds(id));
- const list=skillIds.map(i=>skillById[i]).filter(s=>s&&(kind==='all'||s.kind===kind)&&(!q||(s.name+' '+s.id+' '+s.effect).toLowerCase().includes(q)));
- document.querySelector('#skill-results').innerHTML=list.map(s=>{const rows=combatValueRows(s,rank,level,character);return '<article class="combat-skill"><div class="combat-card-heading"><h3 class="game-icon-label">'+skillIconHtml(s.id)+esc(s.name)+'</h3><span>'+esc(s.kind)+' · #'+s.id+'</span>'+'</div><p class="combat-effect">'+esc(s.effect||'効果説明は未確認です。')+'</p>'+(s.foreign?'<small class="combat-foreign">海外版の効果を要約</small>':'')+(rows.length?'<table class="combat-values"><tbody>'+rows.map(([label,v,important])=>'<tr'+(important?' class="combat-main-value"':'')+'><th>'+esc(label)+'</th><td>'+esc(v)+'</td></tr>').join('')+'</tbody></table>':'<p class="combat-muted">'+(s.noRankValues?'召喚・特殊効果。戦技／秘術本体のランク別数値は設定されていません。':'このランクの数値データは未掲載です。')+'</p>')+combatAreaHtml(s)+'</article>';}).join('')||(id?'<p>該当するスキルはありません。</p>':'<p>この次数のスキルデータは未掲載です。</p>');
+ const tier=Number($('#combat-tier').value), rarity=$('#combat-rarity').value;
+ const skillIds=id==='all'
+  ? tier ? Object.keys(combatClasses).filter(key=>combatClasses[key].tier===tier).flatMap(classSkillIds) : COMBAT.skills.map(skill=>skill.id)
+  : classSkillIds(id);
+ const list=skillAppearanceIds(skillIds).map(id=>skillById[id]).filter(s=>s
+  && (kind==='all'||s.kind===kind)
+  && (rarity==='all'||s.initialRarity===rarity)
+  && (!q||normalizeJapaneseSearch([s.name,s.baseName,s.id,s.effect].filter(Boolean).join(' ')).includes(normalizeJapaneseSearch(q))));
+ document.querySelector('#skill-results').innerHTML=list.map(s=>{const rows=combatValueRows(s,rank,level,character);return '<article class="combat-skill"><div class="combat-card-heading"><h3 class="game-icon-label">'+skillIconHtml(s.id)+esc(s.name)+(s.isSkin?' <span class="tag">スキン</span>':'')+'</h3><span>'+esc(s.kind)+' · #'+s.id+'</span>'+'</div>'+skillInitialRarity(s)+'<p class="combat-effect">'+esc(s.effect||'効果説明は未確認です。')+'</p>'+(s.foreign?'<small class="combat-foreign">海外版の効果を要約</small>':'')+(rows.length?'<table class="combat-values"><tbody>'+rows.map(([label,v,important])=>'<tr'+(important?' class="combat-main-value"':'')+'><th>'+esc(label)+'</th><td>'+esc(v)+'</td></tr>').join('')+'</tbody></table>':'<p class="combat-muted">'+(s.noRankValues?'召喚・特殊効果。戦技／秘術本体のランク別数値は設定されていません。':'このランクの数値データは未掲載です。')+'</p>')+combatAreaHtml(s)+'</article>';}).join('')||(id?'<p>該当するスキルはありません。</p>':'<p>この次数のスキルデータは未掲載です。</p>');
  document.querySelector('#combat-count').textContent=list.length+'件';
 }
 document.querySelector('#combat-level').oninput=combatSkills;
 document.querySelector('#combat-character').onchange=combatSkills;
 document.querySelector('#combat-kind').onchange=combatSkills;
+$('#combat-rarity').onchange=combatSkills;
 document.querySelector('#skill-results').addEventListener('click',event=>{const cell=event.target.closest('[data-aim]');if(!cell)return;const host=cell.closest('[data-area-id]'),id=host.dataset.areaId;combatAim[id]=cell.dataset.aim.split(',').map(Number);host.outerHTML=combatAreaHtml(skillById[id]);});
 document.querySelector('#skill-results').addEventListener('keydown',event=>{if((event.key==='Enter'||event.key===' ')&&event.target.matches('[data-aim]')){event.preventDefault();event.target.dispatchEvent(new MouseEvent('click',{bubbles:true}));}});
 
@@ -420,7 +448,7 @@ document.querySelector('#equipment-query').addEventListener('input',equipmentRen
 document.querySelector('#equipment-nav').addEventListener('click',event=>{const button=event.target.closest('[data-equipment-view]');if(button){equipmentView=button.dataset.equipmentView;equipmentRender();}});
 equipmentRender();
 
-const skillEditor=createSkillBuildEditor({dialog:$('#skill-build-dialog'),picker:$('#skill-build-picker'),skills:skillById,classes:combatClasses,skillsForClass:classSkillIds,icon:skillIconHtml,escape:esc,normalize:normalizeJapaneseSearch});
+const skillEditor=createSkillBuildEditor({dialog:$('#skill-build-dialog'),picker:$('#skill-build-picker'),skills:skillById,classes:combatClasses,skillsForClass:id=>skillAppearanceIds(classSkillIds(id)),family:skillFamily,icon:skillIconHtml,escape:esc,normalize:normalizeJapaneseSearch});
 const communityTier=$('[data-post-tier]'), communityJob=$('[data-post-job]');
 createSkillJobFilters(combatClasses,communityTier,communityJob,'すべて');
 $('[data-build-open]').addEventListener('click',()=>skillEditor.open());
@@ -459,7 +487,7 @@ function loadSkillPosts(){
   shareImage:shareSkillBuildImage,
   skillDetails(id){
    const skill=skillById[id];
-   return '<strong>'+esc(skill.name)+'</strong><p>'+esc(skill.effect||'効果説明は未確認です。')+'</p>'+combatAreaHtml(skill,false);
+   return '<strong>'+esc(skill.name)+'</strong>'+skillInitialRarity(skill)+'<p>'+esc(skill.effect||'効果説明は未確認です。')+'</p>'+combatAreaHtml(skill,false);
   },
   previewBuild(code){
    try {

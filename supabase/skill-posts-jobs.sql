@@ -5,6 +5,31 @@ create table if not exists public.community_skill_jobs (
  techniques text[] not null,
  secrets text[] not null
 );
+create table if not exists public.community_skill_skin_aliases (skin_id text primary key, base_id text not null);
+alter table public.community_skill_skin_aliases enable row level security;
+revoke all on public.community_skill_skin_aliases from public,anon,authenticated;
+-- BEGIN SKILL SKIN ALIASES
+insert into public.community_skill_skin_aliases(skin_id,base_id) values
+ ('10128','10571'),
+ ('10125','10014'),
+ ('10126','10003'),
+ ('10127','10060'),
+ ('10129','10049'),
+ ('10130','10053'),
+ ('10131','10034'),
+ ('10132','10021'),
+ ('10133','10094'),
+ ('10134','10627'),
+ ('10184','10082'),
+ ('10185','10100'),
+ ('10186','10117'),
+ ('10187','10121'),
+ ('10212','10157'),
+ ('10213','10152'),
+ ('10214','10137'),
+ ('10215','10144')
+on conflict(skin_id) do update set base_id=excluded.base_id;
+-- END SKILL SKIN ALIASES
 create table if not exists public.community_skill_build_jobs (
  build_id uuid not null references public.community_skill_builds on delete cascade,
  job_id text not null references public.community_skill_jobs,
@@ -81,9 +106,6 @@ declare actor uuid:=auth.uid(); target uuid; added boolean; payload jsonb;
 begin
  if actor is null then raise exception 'Anonymous session required'; end if;
  if cardinality(tech) is distinct from 4 or cardinality(secret) is distinct from 4
-    or (select count(distinct skill_id) from unnest(tech||secret) as ids(skill_id))<>8
-    or not exists(select 1 from public.community_skill_jobs j where j.job_id=selected_job
-                   and tech <@ j.techniques and secret <@ j.secrets)
     or code is null or length(code)>4000 or code !~ '^HTSK1\.[A-Za-z0-9_-]+$' then
    raise exception '選んだ職業の戦技と秘術をそれぞれ4つ選んでください。';
  end if;
@@ -91,6 +113,15 @@ begin
  if payload->'t' is distinct from to_jsonb(tech) or payload->'p' is distinct from to_jsonb(secret)
     or payload#>>'{f,job}' is distinct from selected_job then
    raise exception '共有コードと編成が一致しません。';
+ end if;
+ select array_agg(coalesce(a.base_id,u.id) order by u.ord) into tech
+ from unnest(tech) with ordinality u(id,ord) left join public.community_skill_skin_aliases a on a.skin_id=u.id;
+ select array_agg(coalesce(a.base_id,u.id) order by u.ord) into secret
+ from unnest(secret) with ordinality u(id,ord) left join public.community_skill_skin_aliases a on a.skin_id=u.id;
+ if (select count(distinct skill_id) from unnest(tech||secret) as ids(skill_id))<>8
+    or not exists(select 1 from public.community_skill_jobs j where j.job_id=selected_job
+                  and tech <@ j.techniques and secret <@ j.secrets) then
+   raise exception '同じスキルの通常版とスキン版は一緒に登録できません。職業とスキルの種類も確認してください。';
  end if;
  insert into public.community_skill_builds(author_id,title,share_code,techniques,secrets)
  values(actor,post_title,code,tech,secret)

@@ -442,3 +442,5 @@ main { width: min(100%, 1268px); padding: 21px 24px 48px; }
 .skill-post-toolbar .skill-picker-filters { margin-bottom: 0; }
 .skill-post-toolbar [data-build-open] { margin-inline-start: auto; }
 #skill-posts > [role="status"]:empty { display: none; }
+
+.skill-initial-rarity { display: block; margin-top: 4px; color: var(--muted); }
