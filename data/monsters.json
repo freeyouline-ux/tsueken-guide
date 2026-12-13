@@ -59,7 +59,8 @@
       "dungeons": [
         "幽蝕深淵"
       ],
-      "monsterId": 3381
+      "monsterId": 3381,
+      "image": "assets/monsters/3381.webp"
     },
     {
       "name": "幽影",
@@ -67,7 +68,8 @@
         "幽蝕深淵",
         "天隕の雲台"
       ],
-      "monsterId": 3532
+      "monsterId": 3532,
+      "image": "assets/monsters/3532.webp"
     },
     {
       "name": "イエティマンモス",
@@ -107,7 +109,8 @@
         "灼溶城",
         "磐岩の門陣"
       ],
-      "monsterId": 3526
+      "monsterId": 3526,
+      "image": "https://www.purrwikimania.com/assets/visage/m_3526.webp"
     },
     {
       "name": "迅風竜",
@@ -117,7 +120,8 @@
         "灼溶城",
         "磐岩の門陣"
       ],
-      "monsterId": 3521
+      "monsterId": 3521,
+      "image": "https://www.purrwikimania.com/assets/visage/m_3521.webp"
     },
     {
       "name": "雷ヤモリ",
@@ -126,7 +130,8 @@
         "幽蝕深淵",
         "天隕の雲台"
       ],
-      "monsterId": 3370
+      "monsterId": 3370,
+      "image": "assets/monsters/3370.webp"
     },
     {
       "name": "雷トカゲ竜",
@@ -135,7 +140,8 @@
         "幽蝕深淵",
         "天隕の雲台"
       ],
-      "monsterId": 3529
+      "monsterId": 3529,
+      "image": "assets/monsters/3529.webp"
     },
     {
       "name": "爆雷獣",
@@ -144,7 +150,8 @@
         "幽蝕深淵",
         "天隕の雲台"
       ],
-      "monsterId": 3666
+      "monsterId": 3666,
+      "image": "assets/monsters/3666.webp"
     },
     {
       "name": "裂空獣",
@@ -153,7 +160,8 @@
         "潮汐殿",
         "灼溶城"
       ],
-      "monsterId": 3662
+      "monsterId": 3662,
+      "image": "assets/monsters/3662.webp"
     },
     {
       "name": "エンプティネス",
@@ -291,7 +299,8 @@
         "暴風の柱",
         "磐岩の門陣"
       ],
-      "monsterId": 3376
+      "monsterId": 3376,
+      "image": "assets/monsters/3376.webp"
     },
     {
       "name": "ゲロガエル",
@@ -313,7 +322,8 @@
         "灼溶城",
         "磐岩の門陣"
       ],
-      "monsterId": 3378
+      "monsterId": 3378,
+      "image": "assets/monsters/3378.webp"
     },
     {
       "name": "潮汐の元霊",
@@ -321,7 +331,8 @@
         "潮汐殿",
         "磐岩の門陣"
       ],
-      "monsterId": 3663
+      "monsterId": 3663,
+      "image": "https://www.purrwikimania.com/assets/visage/m_3663.webp"
     },
     {
       "name": "シュンゲイ",
@@ -346,7 +357,8 @@
         "磐岩の門陣",
         "天隕の雲台"
       ],
-      "monsterId": 3664
+      "monsterId": 3664,
+      "image": "https://www.purrwikimania.com/assets/visage/m_3664.webp"
     },
     {
       "name": "地殻の精霊",
@@ -354,7 +366,8 @@
         "磐岩の門陣",
         "幽蝕深淵"
       ],
-      "monsterId": 3528
+      "monsterId": 3528,
+      "image": "assets/monsters/3528.webp"
     },
     {
       "name": "セイウチ副長",
@@ -372,7 +385,8 @@
         "灼溶城",
         "磐岩の門陣"
       ],
-      "monsterId": 3522
+      "monsterId": 3522,
+      "image": "assets/monsters/3522.webp"
     },
     {
       "name": "稚風鳥",
@@ -382,7 +396,8 @@
         "灼溶城",
         "磐岩の門陣"
       ],
-      "monsterId": 3361
+      "monsterId": 3361,
+      "image": "assets/monsters/3361.webp"
     },
     {
       "name": "ゼンマイシャーク",
@@ -405,7 +420,8 @@
         "暴風の柱",
         "磐岩の門陣"
       ],
-      "monsterId": 3377
+      "monsterId": 3377,
+      "image": "assets/monsters/3377.webp"
     },
     {
       "name": "タコ船員",
@@ -448,7 +464,8 @@
         "幽蝕深淵",
         "天隕の雲台"
       ],
-      "monsterId": 3368
+      "monsterId": 3368,
+      "image": "assets/monsters/3368.webp"
     },
     {
       "name": "トウコツ",
@@ -463,7 +480,8 @@
         "幽蝕深淵",
         "天隕の雲台"
       ],
-      "monsterId": 3667
+      "monsterId": 3667,
+      "image": "https://www.purrwikimania.com/assets/visage/m_3667.webp"
     },
     {
       "name": "暗晶の幼竜",
@@ -471,7 +489,8 @@
         "幽蝕深淵",
         "天隕の雲台"
       ],
-      "monsterId": 3531
+      "monsterId": 3531,
+      "image": "assets/monsters/3531.webp"
     },
     {
       "name": "暗晶の竜獣の卵",
@@ -479,7 +498,8 @@
         "幽蝕深淵",
         "天隕の雲台"
       ],
-      "monsterId": 3371
+      "monsterId": 3371,
+      "image": "assets/monsters/3371.webp"
     },
     {
       "name": "どろたぼう",
@@ -493,14 +513,16 @@
       "dungeons": [
         "天隕の雲台"
       ],
-      "monsterId": 3373
+      "monsterId": 3373,
+      "image": "assets/monsters/3373.webp"
     },
     {
       "name": "霊喰い獣",
       "dungeons": [
         "天隕の雲台"
       ],
-      "monsterId": 3533
+      "monsterId": 3533,
+      "image": "assets/monsters/3533.webp"
     },
     {
       "name": "ぬいコウモリ",
@@ -514,7 +536,8 @@
       "dungeons": [
         "灼溶城"
       ],
-      "monsterId": 3367
+      "monsterId": 3367,
+      "image": "assets/monsters/3367.webp"
     },
     {
       "name": "バレットドッグ",
@@ -537,14 +560,16 @@
       "dungeons": [
         "潮汐殿"
       ],
-      "monsterId": 3363
+      "monsterId": 3363,
+      "image": "assets/monsters/3363.webp"
     },
     {
       "name": "火玉獣",
       "dungeons": [
         "曙光聖庭"
       ],
-      "monsterId": 3379
+      "monsterId": 3379,
+      "image": "assets/monsters/3379.webp"
     },
     {
       "name": "烈晶獣",
@@ -552,7 +577,8 @@
         "灼溶城",
         "磐岩の門陣"
       ],
-      "monsterId": 3525
+      "monsterId": 3525,
+      "image": "assets/monsters/3525.webp"
     },
     {
       "name": "ボロボロのぬいぐるみ",
@@ -596,7 +622,8 @@
       "dungeons": [
         "潮汐殿"
       ],
-      "monsterId": 3524
+      "monsterId": 3524,
+      "image": "https://www.purrwikimania.com/assets/visage/m_3524.webp"
     },
     {
       "name": "光玉獣",
@@ -605,7 +632,8 @@
         "磐岩の門陣",
         "曙光聖庭"
       ],
-      "monsterId": 3380
+      "monsterId": 3380,
+      "image": "assets/monsters/3380.webp"
     },
     {
       "name": "ロアー",
@@ -668,7 +696,8 @@
         "幽蝕深淵",
         "天隕の雲台"
       ],
-      "monsterId": 3372
+      "monsterId": 3372,
+      "image": "assets/monsters/3372.webp"
     },
     {
       "name": "永霜のマンモス",
@@ -707,7 +736,8 @@
       "dungeons": [
         "灼溶城"
       ],
-      "monsterId": 3364
+      "monsterId": 3364,
+      "image": "assets/monsters/3364.webp"
     },
     {
       "name": "化けサボテン",
@@ -760,7 +790,8 @@
       "dungeons": [
         "天隕の雲台"
       ],
-      "monsterId": 3534
+      "monsterId": 3534,
+      "image": "assets/monsters/3534.webp"
     },
     {
       "name": "鎧武者",
@@ -865,7 +896,8 @@
       "dungeons": [
         "潮汐殿"
       ],
-      "monsterId": 3523
+      "monsterId": 3523,
+      "image": "assets/monsters/3523.webp"
     },
     {
       "name": "窮奇",
@@ -946,7 +978,8 @@
         "幽蝕深淵",
         "天隕の雲台"
       ],
-      "monsterId": 3369
+      "monsterId": 3369,
+      "image": "assets/monsters/3369.webp"
     },
     {
       "name": "混沌シャーク",
@@ -1022,14 +1055,16 @@
       "dungeons": [
         "起源の門"
       ],
-      "monsterId": 3287
+      "monsterId": 3287,
+      "image": "assets/monsters/3287.webp"
     },
     {
       "name": "混沌の有毒植物",
       "dungeons": [
         "起源の門"
       ],
-      "monsterId": 3288
+      "monsterId": 3288,
+      "image": "assets/monsters/3288.webp"
     },
     {
       "name": "混沌の歩哨",
@@ -1109,7 +1144,8 @@
       "dungeons": [
         "灼溶城"
       ],
-      "monsterId": 3365
+      "monsterId": 3365,
+      "image": "assets/monsters/3365.webp"
     },
     {
       "name": "四角石の魔力人形",
@@ -1155,7 +1191,8 @@
         "灼溶城",
         "磐岩の門陣"
       ],
-      "monsterId": 3360
+      "monsterId": 3360,
+      "image": "assets/monsters/3360.webp"
     },
     {
       "name": "呪術のタヴァ",
@@ -1210,14 +1247,16 @@
         "磐岩の門陣",
         "天隕の雲台"
       ],
-      "monsterId": 3366
+      "monsterId": 3366,
+      "image": "assets/monsters/3366.webp"
     },
     {
       "name": "晶歯鼠",
       "dungeons": [
         "天隕の雲台"
       ],
-      "monsterId": 3374
+      "monsterId": 3374,
+      "image": "assets/monsters/3374.webp"
     },
     {
       "name": "城の防衛軍",
@@ -1487,7 +1526,8 @@
         "曙光聖庭",
         "天隕の雲台"
       ],
-      "monsterId": 3665
+      "monsterId": 3665,
+      "image": "assets/monsters/3665.webp"
     },
     {
       "name": "凋落女王",
@@ -1565,7 +1605,8 @@
         "幽蝕深淵",
         "天隕の雲台"
       ],
-      "monsterId": 3527
+      "monsterId": 3527,
+      "image": "https://www.purrwikimania.com/assets/visage/m_3527.webp"
     },
     {
       "name": "鉄砲オクトパス",
@@ -1810,14 +1851,16 @@
       "dungeons": [
         "潮汐殿"
       ],
-      "monsterId": 3362
+      "monsterId": 3362,
+      "image": "assets/monsters/3362.webp"
     },
     {
       "name": "イーター",
       "dungeons": [
         "起源の門"
       ],
-      "monsterId": 3485
+      "monsterId": 3485,
+      "image": "assets/monsters/3485.webp"
     },
     {
       "name": "魔羽",
@@ -1975,7 +2018,8 @@
         "幽蝕深淵",
         "天隕の雲台"
       ],
-      "monsterId": 3530
+      "monsterId": 3530,
+      "image": "https://www.purrwikimania.com/assets/visage/m_3530.webp"
     },
     {
       "name": "落葉祖霊",
@@ -2039,7 +2083,8 @@
       "dungeons": [
         "天隕の雲台"
       ],
-      "monsterId": 3668
+      "monsterId": 3668,
+      "image": "assets/monsters/3668.webp"
     },
     {
       "name": "鴉天狗",
