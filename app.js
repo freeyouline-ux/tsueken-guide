@@ -341,8 +341,8 @@ function renderMonsterList(){
  const countryFilter=$('#monster-country');
  if(!list.hasChildNodes()){
   for(const country of new Set(Object.values(countries))) countryFilter.add(new Option(country,country));
-  list.innerHTML=monsters.map(({name,dungeons}) =>
-   `<details class="monster-entry"><summary>${esc(name)}</summary><div class="monster-locations"><strong>出現ダンジョン</strong><ul>${dungeons.map(dungeon => `<li>${esc(countries[dungeon])} · ${esc(dungeon)}</li>`).join("")}</ul></div></details>`
+  list.innerHTML=monsters.map(({name,dungeons,image}) =>
+   `<details class="monster-entry"><summary>${image ? `<img class="monster-icon" src="${esc(image)}" alt="" loading="lazy" decoding="async">` : ""}${esc(name)}</summary><div class="monster-locations"><strong>出現ダンジョン</strong><ul>${dungeons.map(dungeon => `<li>${esc(countries[dungeon])} · ${esc(dungeon)}</li>`).join("")}</ul></div></details>`
   ).join('');
  }
  const query=normalizeJapaneseSearch($('#monster-search').value.trim());
