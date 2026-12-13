@@ -88,8 +88,8 @@ const loadRelicCatalogue = (() => {
       if (!detail) {
         info.textContent = '詳細情報は未掲載です。';
       } else {
-        info.textContent = detail.fromSupplement ? '遺物名とセット名は英語表記。効果の数値はレベル1・★0です。' : '';
-        detailSection('効果と数値', detail.effects);
+        info.textContent = detail.fromSupplement && detail.effects?.length && !detail.effectsAreCandidates && item.id !== '61419' ? '効果の数値はレベル1・★0です。' : '';
+        detailSection('効果と数値', detail.effectUnidentified ? ['効果未特定'] : detail.effects);
         detailSection('セット効果', detail.setEffects);
         detailSection('セットの遺物', detail.memberIds, (line, id) => {
           const member = catalogue.byId.get(id);

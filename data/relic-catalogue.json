@@ -14695,7 +14695,7 @@
     },
     {
       "id": "71636",
-      "name": "霜塵探求の神稿",
+      "name": "霜塵のツルハシ",
       "sourceName": "霜尘探求神稿",
       "category": "ignis-3",
       "rarity": "UR",
@@ -14854,7 +14854,7 @@
     },
     {
       "id": "71040",
-      "name": "Primordial Statue",
+      "name": "古代神像",
       "sourceName": "Primordial Statue",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -14866,7 +14866,7 @@
     },
     {
       "id": "71041",
-      "name": "Sunflare Mask",
+      "name": "光輝の仮面",
       "sourceName": "Sunflare Mask",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -14878,7 +14878,7 @@
     },
     {
       "id": "71042",
-      "name": "Prismflare Nebula",
+      "name": "煌めく星雲",
       "sourceName": "Prismflare Nebula",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -14890,7 +14890,7 @@
     },
     {
       "id": "71043",
-      "name": "Stormshard Rod",
+      "name": "滅びの雷晶棍",
       "sourceName": "Stormshard Rod",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -14902,7 +14902,7 @@
     },
     {
       "id": "71240",
-      "name": "Shadowveil Key",
+      "name": "闇の鍵",
       "sourceName": "Shadowveil Key",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -14914,7 +14914,7 @@
     },
     {
       "id": "71241",
-      "name": "Abyssal Cage",
+      "name": "深淵の檻",
       "sourceName": "Abyssal Cage",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -14926,7 +14926,7 @@
     },
     {
       "id": "71242",
-      "name": "Nightfall Crown",
+      "name": "闇の王冠",
       "sourceName": "Nightfall Crown",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -14938,7 +14938,7 @@
     },
     {
       "id": "71243",
-      "name": "Shadowmask Totem",
+      "name": "千面影のトーテム",
       "sourceName": "Shadowmask Totem",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -14950,7 +14950,7 @@
     },
     {
       "id": "71440",
-      "name": "Wanderleaf Lantern",
+      "name": "落葉の灯",
       "sourceName": "Wanderleaf Lantern",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -14962,7 +14962,7 @@
     },
     {
       "id": "71441",
-      "name": "Windgod Monolith",
+      "name": "風神の聖碑",
       "sourceName": "Windgod Monolith",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -14974,7 +14974,7 @@
     },
     {
       "id": "71442",
-      "name": "Stardrift Carpet",
+      "name": "流星の魔法絨毯",
       "sourceName": "Stardrift Carpet",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -14986,7 +14986,7 @@
     },
     {
       "id": "71443",
-      "name": "Windwing Comb",
+      "name": "蝶飾りの櫛",
       "sourceName": "Windwing Comb",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -14998,7 +14998,7 @@
     },
     {
       "id": "71640",
-      "name": "Tideking Chalice",
+      "name": "海王の聖杯",
       "sourceName": "Tideking Chalice",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -15010,7 +15010,7 @@
     },
     {
       "id": "71641",
-      "name": "Skycrystal Spring",
+      "name": "結晶の清泉",
       "sourceName": "Skycrystal Spring",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -15022,7 +15022,7 @@
     },
     {
       "id": "71642",
-      "name": "Oceanlord Gaze",
+      "name": "海神の眼差し",
       "sourceName": "Oceanlord Gaze",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -15034,7 +15034,7 @@
     },
     {
       "id": "71643",
-      "name": "Abyssfall Meteor",
+      "name": "深海の流星",
       "sourceName": "Abyssfall Meteor",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -15046,7 +15046,7 @@
     },
     {
       "id": "71840",
-      "name": "Ember Ringblade",
+      "name": "灼炎のチャクラム",
       "sourceName": "Ember Ringblade",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -15058,7 +15058,7 @@
     },
     {
       "id": "71841",
-      "name": "Flameharvest Scythe",
+      "name": "焔光の鎌",
       "sourceName": "Flameharvest Scythe",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -15070,7 +15070,7 @@
     },
     {
       "id": "71842",
-      "name": "Godfire Ashbane",
+      "name": "火神の灰燼",
       "sourceName": "Godfire Ashbane",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -15082,7 +15082,7 @@
     },
     {
       "id": "71843",
-      "name": "Hellquake Hammer",
+      "name": "炎獄の大槌",
       "sourceName": "Hellquake Hammer",
       "category": "eporsi-1",
       "rarity": "UR",
@@ -15094,7 +15094,7 @@
     },
     {
       "id": "72040",
-      "name": "Pocket Hamlet",
+      "name": "手のひらの集落",
       "sourceName": "Pocket Hamlet",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15106,7 +15106,7 @@
     },
     {
       "id": "72041",
-      "name": "Fateweaver Wheel",
+      "name": "運命の糸車",
       "sourceName": "Fateweaver Wheel",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15118,7 +15118,7 @@
     },
     {
       "id": "72042",
-      "name": "Hallowed Prism",
+      "name": "聖光のプリズム",
       "sourceName": "Hallowed Prism",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15130,7 +15130,7 @@
     },
     {
       "id": "72043",
-      "name": "Glimmerflow Hourglass",
+      "name": "光の砂時計",
       "sourceName": "Glimmerflow Hourglass",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15142,7 +15142,7 @@
     },
     {
       "id": "72240",
-      "name": "Spiral Horn",
+      "name": "螺旋の角",
       "sourceName": "Spiral Horn",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15154,7 +15154,7 @@
     },
     {
       "id": "72241",
-      "name": "Dreadfang Blade",
+      "name": "暗霊獣の牙",
       "sourceName": "Dreadfang Blade",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15166,7 +15166,7 @@
     },
     {
       "id": "72242",
-      "name": "Shadowshot Crossbow",
+      "name": "影のクロスボウ",
       "sourceName": "Shadowshot Crossbow",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15178,7 +15178,7 @@
     },
     {
       "id": "72243",
-      "name": "Wraithveil Cloak",
+      "name": "暗霊のマント",
       "sourceName": "Wraithveil Cloak",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15190,7 +15190,7 @@
     },
     {
       "id": "72440",
-      "name": "Galecatcher Net",
+      "name": "風捕り網",
       "sourceName": "Galecatcher Net",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15202,7 +15202,7 @@
     },
     {
       "id": "72441",
-      "name": "Breezespirit Vial",
+      "name": "風渡りの瓶",
       "sourceName": "Breezespirit Vial",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15214,7 +15214,7 @@
     },
     {
       "id": "72442",
-      "name": "Jadecrystal Armlets",
+      "name": "翡晶の腕輪",
       "sourceName": "Jadecrystal Armlets",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15226,7 +15226,7 @@
     },
     {
       "id": "72443",
-      "name": "Windwhisper Censer",
+      "name": "風息の香炉",
       "sourceName": "Windwhisper Censer",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15238,7 +15238,7 @@
     },
     {
       "id": "72640",
-      "name": "Whalegulp Flask",
+      "name": "鯨の瓶",
       "sourceName": "Whalegulp Flask",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15250,7 +15250,7 @@
     },
     {
       "id": "72641",
-      "name": "Bluewater Eye",
+      "name": "海の瞳",
       "sourceName": "Bluewater Eye",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15262,7 +15262,7 @@
     },
     {
       "id": "72642",
-      "name": "Ripplecrystal Shuttle",
+      "name": "水紋の杼",
       "sourceName": "Ripplecrystal Shuttle",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15274,7 +15274,7 @@
     },
     {
       "id": "72643",
-      "name": "Azure Seasteed",
+      "name": "海の駿馬",
       "sourceName": "Azure Seasteed",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15286,7 +15286,7 @@
     },
     {
       "id": "72840",
-      "name": "Owl Lantern",
+      "name": "梟の祝祭灯",
       "sourceName": "Owl Lantern",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15298,7 +15298,7 @@
     },
     {
       "id": "72841",
-      "name": "Hellfire Mushroom",
+      "name": "烈焔の魔キノコ",
       "sourceName": "Hellfire Mushroom",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15310,7 +15310,7 @@
     },
     {
       "id": "72842",
-      "name": "Wildgrowth Totem",
+      "name": "草木のトーテム",
       "sourceName": "Wildgrowth Totem",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15322,7 +15322,7 @@
     },
     {
       "id": "72843",
-      "name": "Flamedance Mask",
+      "name": "炎舞の仮面",
       "sourceName": "Flamedance Mask",
       "category": "eporsi-1",
       "rarity": "SSR",
@@ -15334,7 +15334,7 @@
     },
     {
       "id": "73040",
-      "name": "Amberbound Insect",
+      "name": "虫入り琥珀",
       "sourceName": "Amberbound Insect",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15346,7 +15346,7 @@
     },
     {
       "id": "73041",
-      "name": "Warding Gloves",
+      "name": "防護グローブ",
       "sourceName": "Warding Gloves",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15358,7 +15358,7 @@
     },
     {
       "id": "73042",
-      "name": "Crystalbug Specimen",
+      "name": "結晶虫の標本",
       "sourceName": "Crystalbug Specimen",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15370,7 +15370,7 @@
     },
     {
       "id": "73043",
-      "name": "Glimmer Lens",
+      "name": "輝光レンズ",
       "sourceName": "Glimmer Lens",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15382,7 +15382,7 @@
     },
     {
       "id": "73240",
-      "name": "Nightowl Talon",
+      "name": "夜梟の鉤爪",
       "sourceName": "Nightowl Talon",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15394,7 +15394,7 @@
     },
     {
       "id": "73241",
-      "name": "Duskstone Ore",
+      "name": "黒影の原石",
       "sourceName": "Duskstone Ore",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15406,7 +15406,7 @@
     },
     {
       "id": "73242",
-      "name": "Scorpion Stinger",
+      "name": "毒蠍の針",
       "sourceName": "Scorpion Stinger",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15418,7 +15418,7 @@
     },
     {
       "id": "73243",
-      "name": "Nightfall Twinblades",
+      "name": "闇夜の双刃",
       "sourceName": "Nightfall Twinblades",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15430,7 +15430,7 @@
     },
     {
       "id": "73440",
-      "name": "Wildwood Heart",
+      "name": "森の心",
       "sourceName": "Wildwood Heart",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15442,7 +15442,7 @@
     },
     {
       "id": "73441",
-      "name": "Venomspider Husk",
+      "name": "風化した毒蜘蛛",
       "sourceName": "Venomspider Husk",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15454,7 +15454,7 @@
     },
     {
       "id": "73442",
-      "name": "Jadeglow Butterfly",
+      "name": "翠の幻蝶",
       "sourceName": "Jadeglow Butterfly",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15466,7 +15466,7 @@
     },
     {
       "id": "73443",
-      "name": "Windwhisper Bell",
+      "name": "風語りの鈴",
       "sourceName": "Windwhisper Bell",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15478,7 +15478,7 @@
     },
     {
       "id": "73640",
-      "name": "Tidehorn Flute",
+      "name": "潮汐の角笛",
       "sourceName": "Tidehorn Flute",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15490,7 +15490,7 @@
     },
     {
       "id": "73641",
-      "name": "Abyssal Reef",
+      "name": "深海の暗礁",
       "sourceName": "Abyssal Reef",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15502,7 +15502,7 @@
     },
     {
       "id": "73642",
-      "name": "Rippleclay Jar",
+      "name": "水紋の壺",
       "sourceName": "Rippleclay Jar",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15514,7 +15514,7 @@
     },
     {
       "id": "73643",
-      "name": "Abyssal Pearls",
+      "name": "深海の珠飾り",
       "sourceName": "Abyssal Pearls",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15526,7 +15526,7 @@
     },
     {
       "id": "73840",
-      "name": "Stonehide Shell",
+      "name": "岩の甲殻",
       "sourceName": "Stonehide Shell",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15538,7 +15538,7 @@
     },
     {
       "id": "73841",
-      "name": "Hearthside Cookware",
+      "name": "安らぎの調理具",
       "sourceName": "Hearthside Cookware",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15550,7 +15550,7 @@
     },
     {
       "id": "73842",
-      "name": "Firelight Helm",
+      "name": "炎の兜",
       "sourceName": "Firelight Helm",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15562,7 +15562,7 @@
     },
     {
       "id": "73843",
-      "name": "Crimson Lantern",
+      "name": "緋色のランタン",
       "sourceName": "Crimson Lantern",
       "category": "eporsi-1",
       "rarity": "SR",
@@ -15574,7 +15574,7 @@
     },
     {
       "id": "74040",
-      "name": "Engraved Token",
+      "name": "刻印の札",
       "sourceName": "Engraved Token",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15586,7 +15586,7 @@
     },
     {
       "id": "74041",
-      "name": "Amberwood Twig",
+      "name": "琥珀化した枝",
       "sourceName": "Amberwood Twig",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15598,7 +15598,7 @@
     },
     {
       "id": "74042",
-      "name": "Crystal Horn",
+      "name": "水晶の角",
       "sourceName": "Crystal Horn",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15610,7 +15610,7 @@
     },
     {
       "id": "74043",
-      "name": "Sunwarm Amulet",
+      "name": "ヒマワリの護符",
       "sourceName": "Sunwarm Amulet",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15622,7 +15622,7 @@
     },
     {
       "id": "74240",
-      "name": "Rustnail Chain",
+      "name": "旧き日の錨鎖",
       "sourceName": "Rustnail Chain",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15634,7 +15634,7 @@
     },
     {
       "id": "74241",
-      "name": "Duskcarved Fang",
+      "name": "闇の牙",
       "sourceName": "Duskcarved Fang",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15646,7 +15646,7 @@
     },
     {
       "id": "74242",
-      "name": "Stormscar Timber",
+      "name": "落雷の木片",
       "sourceName": "Stormscar Timber",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15658,7 +15658,7 @@
     },
     {
       "id": "74243",
-      "name": "Cracked Claypot",
+      "name": "割れた壺",
       "sourceName": "Cracked Claypot",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15670,7 +15670,7 @@
     },
     {
       "id": "74440",
-      "name": "Windfaring Chest",
+      "name": "風渡りの匣",
       "sourceName": "Windfaring Chest",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15682,7 +15682,7 @@
     },
     {
       "id": "74441",
-      "name": "Coolbreeze Soap",
+      "name": "爽やかな石鹸",
       "sourceName": "Coolbreeze Soap",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15694,7 +15694,7 @@
     },
     {
       "id": "74442",
-      "name": "Rootresin Mesh",
+      "name": "網の樹脂",
       "sourceName": "Rootresin Mesh",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15706,7 +15706,7 @@
     },
     {
       "id": "74443",
-      "name": "Pinecone Doll",
+      "name": "松ぼっくり人形",
       "sourceName": "Pinecone Doll",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15718,7 +15718,7 @@
     },
     {
       "id": "74640",
-      "name": "Crystal Conch",
+      "name": "水晶の巻貝",
       "sourceName": "Crystal Conch",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15730,7 +15730,7 @@
     },
     {
       "id": "74641",
-      "name": "Stonebloom",
+      "name": "石中の花",
       "sourceName": "Stonebloom",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15742,7 +15742,7 @@
     },
     {
       "id": "74642",
-      "name": "Eldertrace Fossil",
+      "name": "古代の化石",
       "sourceName": "Eldertrace Fossil",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15754,7 +15754,7 @@
     },
     {
       "id": "74643",
-      "name": "Tideglass Armor",
+      "name": "水晶の甲殻",
       "sourceName": "Tideglass Armor",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15766,7 +15766,7 @@
     },
     {
       "id": "74840",
-      "name": "Everflame Candle",
+      "name": "不滅の蝋燭",
       "sourceName": "Everflame Candle",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15778,7 +15778,7 @@
     },
     {
       "id": "74841",
-      "name": "Pocket Idol",
+      "name": "小さな石像",
       "sourceName": "Pocket Idol",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15790,7 +15790,7 @@
     },
     {
       "id": "74842",
-      "name": "Ember Incense",
+      "name": "灼熱の香",
       "sourceName": "Ember Incense",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15802,7 +15802,7 @@
     },
     {
       "id": "74843",
-      "name": "Crimson Firethread",
+      "name": "赤炎の糸",
       "sourceName": "Crimson Firethread",
       "category": "eporsi-1",
       "rarity": "R",
@@ -15814,7 +15814,7 @@
     },
     {
       "id": "71044",
-      "name": "Glimmerwood Seed",
+      "name": "結晶の木の種",
       "sourceName": "Glimmerwood Seed",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -15826,7 +15826,7 @@
     },
     {
       "id": "71045",
-      "name": "Moonspirit Statue",
+      "name": "月の霊獣像",
       "sourceName": "Moonspirit Statue",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -15838,7 +15838,7 @@
     },
     {
       "id": "71046",
-      "name": "Everhope Banner",
+      "name": "永遠の希望の旗",
       "sourceName": "Everhope Banner",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -15850,7 +15850,7 @@
     },
     {
       "id": "71047",
-      "name": "Sprite Haven",
+      "name": "精霊の家",
       "sourceName": "Sprite Haven",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -15862,7 +15862,7 @@
     },
     {
       "id": "71244",
-      "name": "Runeshade Stele",
+      "name": "黒影の碑",
       "sourceName": "Runeshade Stele",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -15874,7 +15874,7 @@
     },
     {
       "id": "71245",
-      "name": "Nightmare Effigy",
+      "name": "悪夢の神像",
       "sourceName": "Nightmare Effigy",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -15886,7 +15886,7 @@
     },
     {
       "id": "71246",
-      "name": "Sealed Spellstone",
+      "name": "封印の魔晶石",
       "sourceName": "Sealed Spellstone",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -15898,7 +15898,7 @@
     },
     {
       "id": "71247",
-      "name": "Tenfold Nightblade",
+      "name": "夜渡りの刃",
       "sourceName": "Tenfold Nightblade",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -15910,7 +15910,7 @@
     },
     {
       "id": "71444",
-      "name": "Cyclone Wings",
+      "name": "旋風の翼",
       "sourceName": "Cyclone Wings",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -15922,7 +15922,7 @@
     },
     {
       "id": "71445",
-      "name": "Crystalwind Wand",
+      "name": "風霊結晶の短杖",
       "sourceName": "Crystalwind Wand",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -15934,7 +15934,7 @@
     },
     {
       "id": "71446",
-      "name": "Hurricane Ward",
+      "name": "烈風の加護",
       "sourceName": "Hurricane Ward",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -15946,7 +15946,7 @@
     },
     {
       "id": "71447",
-      "name": "Windgod Blessing",
+      "name": "風神の祝福",
       "sourceName": "Windgod Blessing",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -15958,7 +15958,7 @@
     },
     {
       "id": "71644",
-      "name": "Raincaller Horn",
+      "name": "天恵の角笛",
       "sourceName": "Raincaller Horn",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -15970,7 +15970,7 @@
     },
     {
       "id": "71645",
-      "name": "Frostspring Ewer",
+      "name": "霜清めの壺",
       "sourceName": "Frostspring Ewer",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -15982,7 +15982,7 @@
     },
     {
       "id": "71646",
-      "name": "Moonwater Astrolabe",
+      "name": "水月の天球儀",
       "sourceName": "Moonwater Astrolabe",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -15994,7 +15994,7 @@
     },
     {
       "id": "71647",
-      "name": "Stargleam Mirror",
+      "name": "星結晶の鏡",
       "sourceName": "Stargleam Mirror",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -16006,7 +16006,7 @@
     },
     {
       "id": "71844",
-      "name": "Elderflame Pillar",
+      "name": "古炎の火柱",
       "sourceName": "Elderflame Pillar",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -16018,7 +16018,7 @@
     },
     {
       "id": "71845",
-      "name": "Prismite Rumbler",
+      "name": "轟きのジェムボール",
       "sourceName": "Prismite Rumbler",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -16030,7 +16030,7 @@
     },
     {
       "id": "71846",
-      "name": "Ember Separator",
+      "name": "火炎切断機",
       "sourceName": "Ember Separator",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -16042,7 +16042,7 @@
     },
     {
       "id": "71847",
-      "name": "Inferno Shaker",
+      "name": "炎の震撼者",
       "sourceName": "Inferno Shaker",
       "category": "eporsi-2",
       "rarity": "UR",
@@ -16054,7 +16054,7 @@
     },
     {
       "id": "72044",
-      "name": "Dancing Lantern",
+      "name": "揺らめく花ランタン",
       "sourceName": "Dancing Lantern",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16066,7 +16066,7 @@
     },
     {
       "id": "72045",
-      "name": "Sunburst Garland",
+      "name": "陽光の花冠",
       "sourceName": "Sunburst Garland",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16078,7 +16078,7 @@
     },
     {
       "id": "72046",
-      "name": "Sunflare Polyhedron",
+      "name": "光の多面体",
       "sourceName": "Sunflare Polyhedron",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16090,7 +16090,7 @@
     },
     {
       "id": "72047",
-      "name": "Oracle Ironscroll",
+      "name": "神託の巻物",
       "sourceName": "Oracle Ironscroll",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16102,7 +16102,7 @@
     },
     {
       "id": "72244",
-      "name": "Blightshade Pauldrons",
+      "name": "幽蝕の肩当て",
       "sourceName": "Blightshade Pauldrons",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16114,7 +16114,7 @@
     },
     {
       "id": "72245",
-      "name": "Midnight Perfume",
+      "name": "幽夜の香水瓶",
       "sourceName": "Midnight Perfume",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16126,7 +16126,7 @@
     },
     {
       "id": "72246",
-      "name": "Ebon Polyhedron",
+      "name": "影の多面体",
       "sourceName": "Ebon Polyhedron",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16138,7 +16138,7 @@
     },
     {
       "id": "72247",
-      "name": "Earthshaker Hand",
+      "name": "大地の轟き",
       "sourceName": "Earthshaker Hand",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16150,7 +16150,7 @@
     },
     {
       "id": "72444",
-      "name": "Galedance Mark",
+      "name": "風舞の痕",
       "sourceName": "Galedance Mark",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16162,7 +16162,7 @@
     },
     {
       "id": "72445",
-      "name": "Windwhisper Cloak",
+      "name": "風のマント",
       "sourceName": "Windwhisper Cloak",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16174,7 +16174,7 @@
     },
     {
       "id": "72446",
-      "name": "Leafcrown Throne",
+      "name": "若葉の玉座",
       "sourceName": "Leafcrown Throne",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16186,7 +16186,7 @@
     },
     {
       "id": "72447",
-      "name": "Breeze Bounty",
+      "name": "風の恵み",
       "sourceName": "Breeze Bounty",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16198,7 +16198,7 @@
     },
     {
       "id": "72644",
-      "name": "Tidal Banquet",
+      "name": "海の饗宴",
       "sourceName": "Tidal Banquet",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16210,7 +16210,7 @@
     },
     {
       "id": "72645",
-      "name": "Whispering Effigy",
+      "name": "静寂の言霊",
       "sourceName": "Whispering Effigy",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16222,7 +16222,7 @@
     },
     {
       "id": "72646",
-      "name": "Seaspirit Idol",
+      "name": "海霊の像",
       "sourceName": "Seaspirit Idol",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16234,7 +16234,7 @@
     },
     {
       "id": "72647",
-      "name": "Glacier Urn",
+      "name": "極寒の壺",
       "sourceName": "Glacier Urn",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16246,7 +16246,7 @@
     },
     {
       "id": "72844",
-      "name": "Scarlett Dagger",
+      "name": "紅玉の短剣",
       "sourceName": "Scarlett Dagger",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16258,7 +16258,7 @@
     },
     {
       "id": "72845",
-      "name": "Ember Eye",
+      "name": "炎の瞳",
       "sourceName": "Ember Eye",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16270,7 +16270,7 @@
     },
     {
       "id": "72846",
-      "name": "Dragonbreath Flame",
+      "name": "火竜の息吹",
       "sourceName": "Dragonbreath Flame",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16282,7 +16282,7 @@
     },
     {
       "id": "72847",
-      "name": "Flameglass Helm",
+      "name": "炎映しの兜",
       "sourceName": "Flameglass Helm",
       "category": "eporsi-2",
       "rarity": "SSR",
@@ -16294,7 +16294,7 @@
     },
     {
       "id": "73044",
-      "name": "Amber Earring",
+      "name": "琥珀のイヤリング",
       "sourceName": "Amber Earring",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16306,7 +16306,7 @@
     },
     {
       "id": "73045",
-      "name": "Goldenbough Bracelet",
+      "name": "金枝の腕輪",
       "sourceName": "Goldenbough Bracelet",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16318,7 +16318,7 @@
     },
     {
       "id": "73046",
-      "name": "Dreamglow Lamp",
+      "name": "柔光の常夜灯",
       "sourceName": "Dreamglow Lamp",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16330,7 +16330,7 @@
     },
     {
       "id": "73047",
-      "name": "Thunderflash Brooch",
+      "name": "雷光のブローチ",
       "sourceName": "Thunderflash Brooch",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16342,7 +16342,7 @@
     },
     {
       "id": "73244",
-      "name": "Voidheart Crystal",
+      "name": "崩壊恒星の結晶",
       "sourceName": "Voidheart Crystal",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16354,7 +16354,7 @@
     },
     {
       "id": "73245",
-      "name": "Shadowshark Fossil",
+      "name": "影鮫の化石",
       "sourceName": "Shadowshark Fossil",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16366,7 +16366,7 @@
     },
     {
       "id": "73246",
-      "name": "Duskfall Bell",
+      "name": "夜の鈴",
       "sourceName": "Duskfall Bell",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16378,7 +16378,7 @@
     },
     {
       "id": "73247",
-      "name": "Blackgold Gorget",
+      "name": "黒金の首当て",
       "sourceName": "Blackgold Gorget",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16390,7 +16390,7 @@
     },
     {
       "id": "73444",
-      "name": "Wind Vane",
+      "name": "風向計",
       "sourceName": "Wind Vane",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16402,7 +16402,7 @@
     },
     {
       "id": "73445",
-      "name": "Breezespirit Satchel",
+      "name": "風霊のポシェット",
       "sourceName": "Breezespirit Satchel",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16414,7 +16414,7 @@
     },
     {
       "id": "73446",
-      "name": "Windward Compass",
+      "name": "風導きの羅針盤",
       "sourceName": "Windward Compass",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16426,7 +16426,7 @@
     },
     {
       "id": "73447",
-      "name": "Windborne Doll",
+      "name": "風に舞う人形",
       "sourceName": "Windborne Doll",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16438,7 +16438,7 @@
     },
     {
       "id": "73644",
-      "name": "Purewater Essence",
+      "name": "純水凝縮液",
       "sourceName": "Purewater Essence",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16450,7 +16450,7 @@
     },
     {
       "id": "73645",
-      "name": "Frozen Saltfish",
+      "name": "凍った塩漬け魚",
       "sourceName": "Frozen Saltfish",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16462,7 +16462,7 @@
     },
     {
       "id": "73646",
-      "name": "Frostcrystal Bloom",
+      "name": "氷晶の花",
       "sourceName": "Frostcrystal Bloom",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16474,7 +16474,7 @@
     },
     {
       "id": "73647",
-      "name": "Tidespirit Stone",
+      "name": "水霊石",
       "sourceName": "Tidespirit Stone",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16486,7 +16486,7 @@
     },
     {
       "id": "73844",
-      "name": "Flamespirit Oven",
+      "name": "炎霊のオーブン",
       "sourceName": "Flamespirit Oven",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16498,7 +16498,7 @@
     },
     {
       "id": "73845",
-      "name": "Scorchstone Stove",
+      "name": "灼石のかまど",
       "sourceName": "Scorchstone Stove",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16510,7 +16510,7 @@
     },
     {
       "id": "73846",
-      "name": "Baking Hearth",
+      "name": "焼き窯",
       "sourceName": "Baking Hearth",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16522,7 +16522,7 @@
     },
     {
       "id": "73847",
-      "name": "Ironclaw Prosthetic",
+      "name": "鉄ばさみの義肢",
       "sourceName": "Ironclaw Prosthetic",
       "category": "eporsi-2",
       "rarity": "SR",
@@ -16534,7 +16534,7 @@
     },
     {
       "id": "74044",
-      "name": "Blessed Plaque",
+      "name": "加護の木札",
       "sourceName": "Blessed Plaque",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16546,7 +16546,7 @@
     },
     {
       "id": "74045",
-      "name": "Featherwing Carving",
+      "name": "羽の木彫",
       "sourceName": "Featherwing Carving",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16558,7 +16558,7 @@
     },
     {
       "id": "74046",
-      "name": "Sunflare Whistle",
+      "name": "光輝の笛",
       "sourceName": "Sunflare Whistle",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16570,7 +16570,7 @@
     },
     {
       "id": "74047",
-      "name": "Cloudsoft Pouch",
+      "name": "ふわ綿の布袋",
       "sourceName": "Cloudsoft Pouch",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16582,7 +16582,7 @@
     },
     {
       "id": "74244",
-      "name": "Darkcrystal Hammer",
+      "name": "暗晶のハンマー",
       "sourceName": "Darkcrystal Hammer",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16594,7 +16594,7 @@
     },
     {
       "id": "74245",
-      "name": "Shadow Slate",
+      "name": "黒影の石板",
       "sourceName": "Shadow Slate",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16606,7 +16606,7 @@
     },
     {
       "id": "74246",
-      "name": "Eerie Idol",
+      "name": "不気味な石像",
       "sourceName": "Eerie Idol",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16618,7 +16618,7 @@
     },
     {
       "id": "74247",
-      "name": "Ghostorchid Elixir",
+      "name": "幽蘭の薬",
       "sourceName": "Ghostorchid Elixir",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16630,7 +16630,7 @@
     },
     {
       "id": "74444",
-      "name": "Dewleaf Planter",
+      "name": "清涼盆栽",
       "sourceName": "Dewleaf Planter",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16642,7 +16642,7 @@
     },
     {
       "id": "74445",
-      "name": "Windguide Stone",
+      "name": "風導きの台座",
       "sourceName": "Windguide Stone",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16654,7 +16654,7 @@
     },
     {
       "id": "74446",
-      "name": "Galebeak Amulet",
+      "name": "風切りの護符",
       "sourceName": "Galebeak Amulet",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16666,7 +16666,7 @@
     },
     {
       "id": "74447",
-      "name": "Shatterwind Shard",
+      "name": "風結晶のかけら",
       "sourceName": "Shatterwind Shard",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16678,7 +16678,7 @@
     },
     {
       "id": "74644",
-      "name": "Ocean Crest",
+      "name": "海の紋章",
       "sourceName": "Ocean Crest",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16690,7 +16690,7 @@
     },
     {
       "id": "74645",
-      "name": "Prismo Starfish",
+      "name": "宝石ヒトデ",
       "sourceName": "Prismo Starfish",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16702,7 +16702,7 @@
     },
     {
       "id": "74646",
-      "name": "Crystal Sprig",
+      "name": "結晶の枝",
       "sourceName": "Crystal Sprig",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16714,7 +16714,7 @@
     },
     {
       "id": "74647",
-      "name": "Living Dewdrop",
+      "name": "自然の雫",
       "sourceName": "Living Dewdrop",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16726,7 +16726,7 @@
     },
     {
       "id": "74844",
-      "name": "Flamebeast Bracer",
+      "name": "炎獣の腕当て",
       "sourceName": "Flamebeast Bracer",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16738,7 +16738,7 @@
     },
     {
       "id": "74845",
-      "name": "Rough Firestone",
+      "name": "火の原石",
       "sourceName": "Rough Firestone",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16750,7 +16750,7 @@
     },
     {
       "id": "74846",
-      "name": "Emberpupa Shell",
+      "name": "火蛹の殻",
       "sourceName": "Emberpupa Shell",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16762,7 +16762,7 @@
     },
     {
       "id": "74847",
-      "name": "Fuel Canister",
+      "name": "燃料缶",
       "sourceName": "Fuel Canister",
       "category": "eporsi-2",
       "rarity": "R",
@@ -16774,7 +16774,7 @@
     },
     {
       "id": "71048",
-      "name": "Resplendent Meteor",
+      "name": "煌めく流星",
       "sourceName": "Resplendent Meteor",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16786,7 +16786,7 @@
     },
     {
       "id": "71049",
-      "name": "Sacred Crystalveil",
+      "name": "輝晶のヴェール",
       "sourceName": "Sacred Crystalveil",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16798,7 +16798,7 @@
     },
     {
       "id": "71050",
-      "name": "Sunsand Altar",
+      "name": "聖砂の台座",
       "sourceName": "Sunsand Altar",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16810,7 +16810,7 @@
     },
     {
       "id": "71051",
-      "name": "Moonlit Slumber",
+      "name": "安眠の月光",
       "sourceName": "Moonlit Slumber",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16822,7 +16822,7 @@
     },
     {
       "id": "71248",
-      "name": "Netherlord Seed",
+      "name": "幽界の覇王種",
       "sourceName": "Netherlord Seed",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16834,7 +16834,7 @@
     },
     {
       "id": "71249",
-      "name": "Shadowlion Keystone",
+      "name": "獅子の楔石",
       "sourceName": "Shadowlion Keystone",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16846,7 +16846,7 @@
     },
     {
       "id": "71250",
-      "name": "Shadowink Casket",
+      "name": "影封じの墨箱",
       "sourceName": "Shadowink Casket",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16858,7 +16858,7 @@
     },
     {
       "id": "71251",
-      "name": "Godwoven Nightcloth",
+      "name": "夜幕の神織布",
       "sourceName": "Godwoven Nightcloth",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16870,7 +16870,7 @@
     },
     {
       "id": "71448",
-      "name": "Zephyr Ark",
+      "name": "風息の神舟",
       "sourceName": "Zephyr Ark",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16882,7 +16882,7 @@
     },
     {
       "id": "71449",
-      "name": "Stormking Aegis",
+      "name": "嵐の古王結界",
       "sourceName": "Stormking Aegis",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16894,7 +16894,7 @@
     },
     {
       "id": "71450",
-      "name": "Goldwind Shuttle",
+      "name": "嵐を織る金の杼",
       "sourceName": "Goldwind Shuttle",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16906,7 +16906,7 @@
     },
     {
       "id": "71451",
-      "name": "Firstwind Sapling",
+      "name": "風宿りの苗木",
       "sourceName": "Firstwind Sapling",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16918,7 +16918,7 @@
     },
     {
       "id": "71648",
-      "name": "Frostmoon Zither",
+      "name": "寒月の氷琴",
       "sourceName": "Frostmoon Zither",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16930,7 +16930,7 @@
     },
     {
       "id": "71649",
-      "name": "Prismatic Edge",
+      "name": "煌めきの刃",
       "sourceName": "Prismatic Edge",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16942,7 +16942,7 @@
     },
     {
       "id": "71650",
-      "name": "Jadeflow Gate",
+      "name": "玉の水門",
       "sourceName": "Jadeflow Gate",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16954,7 +16954,7 @@
     },
     {
       "id": "71651",
-      "name": "Seaspirit Ward",
+      "name": "海霊の守護像",
       "sourceName": "Seaspirit Ward",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16966,7 +16966,7 @@
     },
     {
       "id": "71848",
-      "name": "Flameseal Pact",
+      "name": "炎封じの聖約",
       "sourceName": "Flameseal Pact",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16978,7 +16978,7 @@
     },
     {
       "id": "71849",
-      "name": "Gilded Cinderspike",
+      "name": "燼砂の金鋲",
       "sourceName": "Gilded Cinderspike",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -16990,7 +16990,7 @@
     },
     {
       "id": "71850",
-      "name": "Crimson Flamewell",
+      "name": "赤炎の源泉",
       "sourceName": "Crimson Flamewell",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -17002,7 +17002,7 @@
     },
     {
       "id": "71851",
-      "name": "Blazeforge Core",
+      "name": "灼炎の炉心",
       "sourceName": "Blazeforge Core",
       "category": "eporsi-3",
       "rarity": "UR",
@@ -17014,7 +17014,7 @@
     },
     {
       "id": "72048",
-      "name": "Prismite Beacon",
+      "name": "宝玉の探照灯",
       "sourceName": "Prismite Beacon",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17026,7 +17026,7 @@
     },
     {
       "id": "72049",
-      "name": "Suncrest Disc",
+      "name": "太陽の古円盤",
       "sourceName": "Suncrest Disc",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17038,7 +17038,7 @@
     },
     {
       "id": "72050",
-      "name": "Sunforge Mold",
+      "name": "光輝の鋳型",
       "sourceName": "Sunforge Mold",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17050,7 +17050,7 @@
     },
     {
       "id": "72051",
-      "name": "Dawnveil Knot",
+      "name": "曙の金結び",
       "sourceName": "Dawnveil Knot",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17062,7 +17062,7 @@
     },
     {
       "id": "72248",
-      "name": "Starlit Crystal",
+      "name": "星夜の結晶",
       "sourceName": "Starlit Crystal",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17074,7 +17074,7 @@
     },
     {
       "id": "72249",
-      "name": "Mooncrest Disc",
+      "name": "月光の古円盤",
       "sourceName": "Mooncrest Disc",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17086,7 +17086,7 @@
     },
     {
       "id": "72250",
-      "name": "Starfall Rug",
+      "name": "星空のフェルト",
       "sourceName": "Starfall Rug",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17098,7 +17098,7 @@
     },
     {
       "id": "72251",
-      "name": "Shadowprism Telescope",
+      "name": "斥力の望遠鏡",
       "sourceName": "Shadowprism Telescope",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17110,7 +17110,7 @@
     },
     {
       "id": "72448",
-      "name": "Windbeast Bust",
+      "name": "風霊獣の彫像",
       "sourceName": "Windbeast Bust",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17122,7 +17122,7 @@
     },
     {
       "id": "72449",
-      "name": "Cyclone Dart",
+      "name": "疾風のブーメラン",
       "sourceName": "Cyclone Dart",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17134,7 +17134,7 @@
     },
     {
       "id": "72450",
-      "name": "Windrest Waystone",
+      "name": "風留めの石標",
       "sourceName": "Windrest Waystone",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17146,7 +17146,7 @@
     },
     {
       "id": "72451",
-      "name": "Windrider Sail",
+      "name": "御風の霊帆",
       "sourceName": "Windrider Sail",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17158,7 +17158,7 @@
     },
     {
       "id": "72648",
-      "name": "Tidebound Knot",
+      "name": "潮結び",
       "sourceName": "Tidebound Knot",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17170,7 +17170,7 @@
     },
     {
       "id": "72649",
-      "name": "Abyssal Echo",
+      "name": "深海の音",
       "sourceName": "Abyssal Echo",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17182,7 +17182,7 @@
     },
     {
       "id": "72650",
-      "name": "Bluejade Boots",
+      "name": "蒼晶のブーツ",
       "sourceName": "Bluejade Boots",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17194,7 +17194,7 @@
     },
     {
       "id": "72651",
-      "name": "Frostcrescent Blade",
+      "name": "三日月の氷刃",
       "sourceName": "Frostcrescent Blade",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17206,7 +17206,7 @@
     },
     {
       "id": "72848",
-      "name": "Forgefire Surge",
+      "name": "鋳炎の湧火",
       "sourceName": "Forgefire Surge",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17218,7 +17218,7 @@
     },
     {
       "id": "72849",
-      "name": "Inferno Tower",
+      "name": "灼炎の塔",
       "sourceName": "Inferno Tower",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17230,7 +17230,7 @@
     },
     {
       "id": "72850",
-      "name": "Godfire Temper",
+      "name": "神火の鍛造",
       "sourceName": "Godfire Temper",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17242,7 +17242,7 @@
     },
     {
       "id": "72851",
-      "name": "Flamespirit Coffer",
+      "name": "火霊の匣",
       "sourceName": "Flamespirit Coffer",
       "category": "eporsi-3",
       "rarity": "SSR",
@@ -17254,7 +17254,7 @@
     },
     {
       "id": "73048",
-      "name": "Fungal Fieldnotes",
+      "name": "キノコの図",
       "sourceName": "Fungal Fieldnotes",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17266,7 +17266,7 @@
     },
     {
       "id": "73049",
-      "name": "Timber Chimes",
+      "name": "木製の風鈴",
       "sourceName": "Timber Chimes",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17278,7 +17278,7 @@
     },
     {
       "id": "73050",
-      "name": "Solar Halo",
+      "name": "太陽の環",
       "sourceName": "Solar Halo",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17290,7 +17290,7 @@
     },
     {
       "id": "73051",
-      "name": "Pocket Xylophone",
+      "name": "ミニシロフォン",
       "sourceName": "Pocket Xylophone",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17302,7 +17302,7 @@
     },
     {
       "id": "73248",
-      "name": "Crystal Bouquet",
+      "name": "水晶の花毬",
       "sourceName": "Crystal Bouquet",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17314,7 +17314,7 @@
     },
     {
       "id": "73249",
-      "name": "Nightscar Veil",
+      "name": "夜影のヴェール",
       "sourceName": "Nightscar Veil",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17326,7 +17326,7 @@
     },
     {
       "id": "73250",
-      "name": "Darkcrystal Prosthetic",
+      "name": "闇晶の義指",
       "sourceName": "Darkcrystal Prosthetic",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17338,7 +17338,7 @@
     },
     {
       "id": "73251",
-      "name": "Midnight Brick",
+      "name": "闇夜の青煉瓦",
       "sourceName": "Midnight Brick",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17350,7 +17350,7 @@
     },
     {
       "id": "73448",
-      "name": "Gale Sigil",
+      "name": "風紋",
       "sourceName": "Gale Sigil",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17362,7 +17362,7 @@
     },
     {
       "id": "73449",
-      "name": "Jadefish",
+      "name": "翡翠魚",
       "sourceName": "Jadefish",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17374,7 +17374,7 @@
     },
     {
       "id": "73450",
-      "name": "Airflow Stove",
+      "name": "風穴かまど",
       "sourceName": "Airflow Stove",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17386,7 +17386,7 @@
     },
     {
       "id": "73451",
-      "name": "Canvas Windmill",
+      "name": "布の風車",
       "sourceName": "Canvas Windmill",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17398,7 +17398,7 @@
     },
     {
       "id": "73648",
-      "name": "Seaecho Flute",
+      "name": "海鳴りの木笛",
       "sourceName": "Seaecho Flute",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17410,7 +17410,7 @@
     },
     {
       "id": "73649",
-      "name": "Rippledance Scallop",
+      "name": "水舞の帆立貝",
       "sourceName": "Rippledance Scallop",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17422,7 +17422,7 @@
     },
     {
       "id": "73650",
-      "name": "Crystal Doll",
+      "name": "水晶人形",
       "sourceName": "Crystal Doll",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17434,7 +17434,7 @@
     },
     {
       "id": "73651",
-      "name": "Clearwater Purifier",
+      "name": "浄水器",
       "sourceName": "Clearwater Purifier",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17446,7 +17446,7 @@
     },
     {
       "id": "73848",
-      "name": "Ember Ladle",
+      "name": "火種すくい",
       "sourceName": "Ember Ladle",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17458,7 +17458,7 @@
     },
     {
       "id": "73849",
-      "name": "Sunhearth Furnace",
+      "name": "ヒマワリの炉",
       "sourceName": "Sunhearth Furnace",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17470,7 +17470,7 @@
     },
     {
       "id": "73850",
-      "name": "Flameborn Orb",
+      "name": "火炙りの炎珠",
       "sourceName": "Flameborn Orb",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17482,7 +17482,7 @@
     },
     {
       "id": "73851",
-      "name": "Ember Puppet",
+      "name": "火のデク人形",
       "sourceName": "Ember Puppet",
       "category": "eporsi-3",
       "rarity": "SR",
@@ -17494,7 +17494,7 @@
     },
     {
       "id": "74048",
-      "name": "Carving Chisel",
+      "name": "彫刻道具",
       "sourceName": "Carving Chisel",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17506,7 +17506,7 @@
     },
     {
       "id": "74049",
-      "name": "Wilds Chronicle",
+      "name": "荒野の記録",
       "sourceName": "Wilds Chronicle",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17518,7 +17518,7 @@
     },
     {
       "id": "74050",
-      "name": "Ringwood",
+      "name": "曲げ木の輪",
       "sourceName": "Ringwood",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17530,7 +17530,7 @@
     },
     {
       "id": "74051",
-      "name": "Lightspirit Ring",
+      "name": "光霊の指輪",
       "sourceName": "Lightspirit Ring",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17542,7 +17542,7 @@
     },
     {
       "id": "74248",
-      "name": "Crystalbug Carapace",
+      "name": "晶虫の甲殻",
       "sourceName": "Crystalbug Carapace",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17554,7 +17554,7 @@
     },
     {
       "id": "74249",
-      "name": "Blackiron Crown",
+      "name": "黒鉄の冠",
       "sourceName": "Blackiron Crown",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17566,7 +17566,7 @@
     },
     {
       "id": "74250",
-      "name": "Coral Pipes",
+      "name": "筒状サンゴ",
       "sourceName": "Coral Pipes",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17578,7 +17578,7 @@
     },
     {
       "id": "74251",
-      "name": "Inkcrystal Jar",
+      "name": "墨晶の壺",
       "sourceName": "Inkcrystal Jar",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17590,7 +17590,7 @@
     },
     {
       "id": "74448",
-      "name": "Raw Jade",
+      "name": "翡翠の原石",
       "sourceName": "Raw Jade",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17602,7 +17602,7 @@
     },
     {
       "id": "74449",
-      "name": "Gale Herald",
+      "name": "疾風の使者",
       "sourceName": "Gale Herald",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17614,7 +17614,7 @@
     },
     {
       "id": "74450",
-      "name": "Sproutback Shell",
+      "name": "若草の亀甲",
       "sourceName": "Sproutback Shell",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17626,7 +17626,7 @@
     },
     {
       "id": "74451",
-      "name": "Gale Blade",
+      "name": "風の刃",
       "sourceName": "Gale Blade",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17638,7 +17638,7 @@
     },
     {
       "id": "74648",
-      "name": "Crystal Spike",
+      "name": "結晶の釘",
       "sourceName": "Crystal Spike",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17650,7 +17650,7 @@
     },
     {
       "id": "74649",
-      "name": "Tidebound Stone",
+      "name": "潮汐の奇石",
       "sourceName": "Tidebound Stone",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17662,7 +17662,7 @@
     },
     {
       "id": "74650",
-      "name": "Watercall Flute",
+      "name": "喚水の笛",
       "sourceName": "Watercall Flute",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17674,7 +17674,7 @@
     },
     {
       "id": "74651",
-      "name": "Rippleloop Bangle",
+      "name": "環流の水腕輪",
       "sourceName": "Rippleloop Bangle",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17686,7 +17686,7 @@
     },
     {
       "id": "74848",
-      "name": "Flareguard Visor",
+      "name": "灼眼バリア",
       "sourceName": "Flareguard Visor",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17698,7 +17698,7 @@
     },
     {
       "id": "74849",
-      "name": "Scorch Whistle",
+      "name": "熱口の火笛",
       "sourceName": "Scorch Whistle",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17710,7 +17710,7 @@
     },
     {
       "id": "74850",
-      "name": "Flamewood Claw",
+      "name": "炎木の三本指",
       "sourceName": "Flamewood Claw",
       "category": "eporsi-3",
       "rarity": "R",
@@ -17722,7 +17722,7 @@
     },
     {
       "id": "74851",
-      "name": "Crackleclay Lid",
+      "name": "ひび割れた陶蓋",
       "sourceName": "Crackleclay Lid",
       "category": "eporsi-3",
       "rarity": "R",
@@ -18218,7 +18218,7 @@
     },
     {
       "id": "61020",
-      "name": "Thunderlord Diadem",
+      "name": "神王の宝冠",
       "sourceName": "Thunderlord Diadem",
       "category": "other",
       "rarity": "UR",
@@ -18229,7 +18229,7 @@
     },
     {
       "id": "61116",
-      "name": "Bauhinia Crown",
+      "name": "ハナズオウの冠",
       "sourceName": "Bauhinia Crown",
       "category": "other",
       "rarity": "UR",
@@ -18240,7 +18240,7 @@
     },
     {
       "id": "61217",
-      "name": "Inspirational Poms",
+      "name": "応援ポンポン",
       "sourceName": "Inspirational Poms",
       "category": "other",
       "rarity": "UR",
@@ -18251,29 +18251,29 @@
     },
     {
       "id": "61218",
-      "name": "Eonwood Remnant",
+      "name": "悠久の切り株",
       "sourceName": "Eonwood Remnant",
       "category": "other",
       "rarity": "UR",
       "element": "風親和性",
-      "effect": "ホームの木材生産量増加(%)",
+      "effect": "ホーム木材産出ボーナス（候補）",
       "set": "",
       "acquisitionAreas": []
     },
     {
       "id": "61219",
-      "name": "Flavor Bonanza",
+      "name": "彩り食材ギフトボックス",
       "sourceName": "Flavor Bonanza",
       "category": "other",
       "rarity": "UR",
       "element": "風親和性",
-      "effect": "ホームの幻獣の餌生産量増加(%)",
+      "effect": "効果未特定",
       "set": "",
       "acquisitionAreas": []
     },
     {
       "id": "61318",
-      "name": "Azure Diadem",
+      "name": "ブルーダイヤの冠",
       "sourceName": "Azure Diadem",
       "category": "other",
       "rarity": "UR",
@@ -18284,18 +18284,18 @@
     },
     {
       "id": "61319",
-      "name": "Triumph Chime",
+      "name": "勝利の響き",
       "sourceName": "Triumph Chime",
       "category": "other",
       "rarity": "UR",
       "element": "水親和性",
-      "effect": "ホームの熟練度生産量増加(%)",
+      "effect": "ホーム歴戦の心得産出ボーナス（候補）",
       "set": "",
       "acquisitionAreas": []
     },
     {
       "id": "61417",
-      "name": "Blazing Dream Ball",
+      "name": "熱血サッカー",
       "sourceName": "Blazing Dream Ball",
       "category": "other",
       "rarity": "UR",
@@ -18306,29 +18306,29 @@
     },
     {
       "id": "61418",
-      "name": "Leyline Rock",
+      "name": "地脈の岩石",
       "sourceName": "Leyline Rock",
       "category": "other",
       "rarity": "UR",
       "element": "火親和性",
-      "effect": "ホームの石材生産量増加(%)",
+      "effect": "ホーム石材産出ボーナス（候補）",
       "set": "",
       "acquisitionAreas": []
     },
     {
       "id": "61419",
-      "name": "Impish Basket",
+      "name": "イタズラのバスケット",
       "sourceName": "Impish Basket",
       "category": "other",
       "rarity": "UR",
       "element": "火親和性",
-      "effect": "基礎攻撃力(%)",
+      "effect": "攻撃力",
       "set": "",
       "acquisitionAreas": []
     },
     {
       "id": "62317",
-      "name": "DNTBDUCK-260730100001",
+      "name": "B.Duckのぬいぐるみ",
       "sourceName": "DNTBDUCK-260730100001",
       "category": "other",
       "rarity": "SR",
