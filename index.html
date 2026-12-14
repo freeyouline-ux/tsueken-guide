@@ -10,6 +10,10 @@
   <p class="note">分類名で絞り込めます。遺物を押すと所持・未所持が切り替わり、記録はこのブラウザーに保存されます。</p>
   <p id="relic-save-status" class="note" role="status" hidden></p>
   <ul id="relic-category-progress" class="relic-category-progress" aria-label="分類別の獲得状況"></ul>
+  <details id="relic-set-progress">
+    <summary>セット完成まであと何個</summary>
+    <div id="relic-set-progress-results" class="relic-set-progress-results"></div>
+  </details>
 </section>
 <details id="relic-materials">
 <summary id="relic-cost-title">昇星・覚醒の必要素材</summary>
@@ -122,4 +126,11 @@
   <p>当サイトで使用しているゲーム画像、名称、ロゴ、キャラクター等の著作権・商標その他の権利は、各権利者に帰属します。ゲーム画像は、運営窓口に非商用での利用が可能であることを確認したうえで、情報紹介・解説のために使用しています。</p>
   <p>掲載情報は、アップデートなどによりゲーム内の内容と異なる場合があります。</p>
 </footer>
+<dialog id="dungeon-drop-dialog" class="skill-build-dialog" aria-labelledby="dungeon-drop-title">
+  <header class="companion-detail-header">
+    <h2 id="dungeon-drop-title"></h2>
+    <form method="dialog"><button type="submit" autofocus>閉じる</button></form>
+  </header>
+  <div id="dungeon-drop-content"></div>
+</dialog>
 <script src="relics.js" defer></script><script src="skill-build-image.js" defer></script><script src="skill-build-editor.js" defer></script><script src="app.js" defer></script></html>

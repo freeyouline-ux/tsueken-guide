@@ -219,6 +219,67 @@ const loadRelicCatalogue = (() => {
     renderFiltered();
   }
 
+  const setProgress = select('set-progress');
+  let setGroups;
+  let loadingSetGroups=false;
+  async function renderSetProgress() {
+    if (!catalogue || !setProgress.open || loadingSetGroups) return;
+    const results=select('set-progress-results');
+    if (!setGroups) {
+      loadingSetGroups=true;
+      results.textContent='セット構成を読み込んでいます…';
+      try {
+        const {relics}=await loadDetails();
+        const groups=new Map();
+        for (const item of catalogue.entries) {
+          const ids=[...new Set(relics[item.id]?.memberIds||[])].sort();
+          if (ids.length<2 || !ids.includes(item.id) || !ids.every(id=>catalogue.byId.has(id))) continue;
+          const key=ids.join(',');
+          if (!groups.has(key)) groups.set(key,{name:item.set||item.name,members:ids.map(id=>catalogue.byId.get(id))});
+        }
+        setGroups=[...groups.values()];
+      } catch {
+        const retry=document.createElement('button');
+        retry.type='button';
+        retry.textContent='セット構成を再読み込み';
+        retry.addEventListener('click',renderSetProgress);
+        results.replaceChildren(retry);
+        return;
+      } finally {
+        loadingSetGroups=false;
+      }
+    }
+    const groups=setGroups.map(group=>({...group,missing:group.members.filter(item=>!owned.has(item.id))}))
+      .filter(group=>group.missing.length>0 && group.missing.length<group.members.length)
+      .sort((a,b)=>a.missing.length-b.missing.length || a.name.localeCompare(b.name,'ja'));
+    if (!groups.length) {
+      results.textContent='所持済みの遺物を含む未完成セットはありません。';
+      return;
+    }
+    const rows=document.createDocumentFragment();
+    for (const group of groups) {
+      const entry=document.createElement('section');
+      const title=document.createElement('h4');
+      title.textContent=group.name+' · あと'+group.missing.length+'個（'+(group.members.length-group.missing.length)+' / '+group.members.length+'）';
+      const list=document.createElement('ul');
+      for (const item of group.missing) {
+        const line=document.createElement('li');
+        const button=document.createElement('button');
+        button.type='button';
+        button.className='game-icon-label relic-detail-trigger';
+        button.setAttribute('aria-haspopup','dialog');
+        button.append(relicIcon(item.id),item.name);
+        button.addEventListener('click',()=>openDetail(item));
+        line.append(button);
+        list.append(line);
+      }
+      entry.append(title,list);
+      rows.append(entry);
+    }
+    results.replaceChildren(rows);
+  }
+  setProgress.addEventListener('toggle',renderSetProgress);
+
   function renderProgress() {
     if (!catalogue || view !== 'checker') return;
     const counts = new Map([...catalogue.categories].map(([key, name]) => [key, { name, total: 0, owned: 0 }]));
@@ -262,6 +323,7 @@ const loadRelicCatalogue = (() => {
     }
     categoryList.replaceChildren(rows);
     restoreFocus?.focus({ preventScroll: true });
+    renderSetProgress();
   }
 
   function updateOwnershipCard(card, id) {
@@ -379,7 +441,6 @@ const loadRelicCatalogue = (() => {
       select('ownership-label').hidden = !checking;
       bulkSelection.hidden = !checking;
       select('materials').hidden = checking;
-      select('translation-note').hidden = checking;
       document.querySelectorAll('[data-relic-view]').forEach(tab => {
         const active = tab === button;
         tab.classList.toggle('active', active);
@@ -422,10 +483,10 @@ const loadRelicCatalogue = (() => {
     cardGrid.hidden = !showCards;
     select('table-wrap').hidden = showCards;
     cardGrid.classList.toggle('relic-grouped-cards', showCards);
+    renderProgress();
     if (showCards) {
       if (body.childElementCount) body.replaceChildren();
       renderCards(matches);
-      renderProgress();
       return;
     }
     if (cardGrid.childElementCount) cardGrid.replaceChildren();

@@ -489,3 +489,80 @@ main { width: min(100%, 1268px); padding: 21px 24px 48px; }
 .pet-detail-forms figure { flex: 1; min-width: 0; margin: 0; padding: 12px 8px 8px; border-radius: 12px; background: var(--sky-soft); text-align: center; }
 .pet-detail-portrait { display: block; width: 100%; height: clamp(100px, 31vw, 215px); object-fit: contain; margin: 0 auto 8px; }
 .pet-detail-forms figcaption { font-size: .875rem; color: var(--muted); }
+
+.event-card-stack { min-width: 0; }
+.event-card-stack > .card { width: calc(100% - 10px); }
+.dungeon-card { min-width: 0; }
+.dungeon-card-main { display: block; width: 100%; padding: 0; border: 0; background: transparent; color: inherit; text-align: left; }
+.dungeon-card:has(.dungeon-card-main.selected) { border-color: var(--accent); outline: 2px solid var(--accent); outline-offset: 1px; }
+.dungeon-card > .powers:empty { display: none; }
+.dungeon-difficulty { padding: 3px 8px; font-size: .82rem; background: white; }
+.dungeon-difficulty:hover { background: var(--sky-soft); }
+.relic-set-progress-results { display: grid; gap: 8px; margin-top: 10px; }
+.relic-set-progress-results section { padding: 8px 12px; background: var(--sky-soft); border-radius: 8px; }
+.relic-set-progress-results h4 { margin: 0 0 6px; }
+.relic-set-progress-results ul { list-style: none; padding: 0; margin: 0; }
+
+.dungeon-rating-groups {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 8px;
+}
+.dungeon-rating-group {
+ display: flex;
+ align-items: flex-start;
+ gap: 7px;
+ max-width: 100%;
+ padding: 8px;
+ border: 1px solid var(--line);
+ border-radius: 8px;
+ background: var(--sky-soft);
+}
+.dungeon-rating-badge {
+ min-width: 23px;
+ margin: 4px 0 0;
+ border-radius: 50%;
+ background: #dae2ed;
+ color: #193342;
+ text-align: center;
+}
+.dungeon-rating-badge[data-rating="S"] { background: #ffd48f; }
+.dungeon-rating-badge[data-rating="A"] { background: #e1c8ff; }
+.dungeon-rating-badge[data-rating="B"] { background: #b6daff; }
+.dungeon-rating-badge[data-rating="C"] { background: #b5efd2; }
+.dungeon-rating-items {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 5px;
+ margin: 0;
+ padding: 0;
+ list-style: none;
+}
+.dungeon-rating-items li {
+ display: grid;
+ grid-template-rows: 32px min-content min-content;
+ justify-items: center;
+ width: 72px;
+ text-align: center;
+ line-height: 1.3;
+}
+.dungeon-rating-items img { width: 32px; height: 32px; object-fit: contain; }
+.dungeon-reward-rarity {
+ display: grid;
+ min-width: 32px;
+ height: 32px;
+ place-items: center;
+ padding: 0 3px;
+ border-radius: 50%;
+ background: #fff1d5;
+ color: #75430d;
+ font-size: .68rem;
+ font-weight: 700;
+}
+.dungeon-reward-name { font-size: .68rem; overflow-wrap: anywhere; }
+.dungeon-reward-variants { max-width: 100%; margin: 0; }
+.dungeon-reward-variants .dungeon-rating-items {
+ margin-top: 6px;
+ padding-top: 6px;
+ border-top: 1px solid var(--line);
+}
