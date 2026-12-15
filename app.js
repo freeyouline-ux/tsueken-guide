@@ -14,6 +14,7 @@ async function loadSiteData(){
   "equipmentAppearances": "equipment-appearances.json",
   "dungeonRatingDrops": "dungeon-rating-drops.json",
   "destiny": "destiny.json",
+  "cooking": "cooking.json",
   "monsters": "monsters.json",
   "companions": "companions.json",
   "pets": "pets.json",
@@ -466,12 +467,24 @@ function companionCountryName(country){return companionCountries[country]||count
 const companionCountryOrder=['森の国','山の国','水の国','龍の国','羽の国','ハーパディ','イグニス','エポルシ','コラボ','期間限定'];
 const visibleCompanions=files.companions.companions.filter(row=>row.japanReleased!==false);
 let currentCompanionId='';
+const companionNumberFormat=new Intl.NumberFormat('ja-JP',{maximumFractionDigits:2});
+const companionBonusSearchAliases={DmgAddPercent:'ダメージアップ',BlockAvoidPercent:'ガード抵抗'};
+function formatCompanionBonus(key,amount){
+ const percent=files.companions.percent.includes(key);
+ return (amount>0?'+':'')+companionNumberFormat.format(amount/(percent?100:1))+(percent?'%':'');
+}
 function companionIcon(companion){
  return companion.image?'<img class="companion-icon" src="'+esc(companion.image)+'" alt="" loading="lazy" decoding="async">':'';
 }
 function filterCompanions(){
  const country=$('#companion-country'),group=$('#companion-gift-group');
  const companions=visibleCompanions;
+ const query=normalizeJapaneseSearch($('#companion-search').value.trim());
+ const statLabels=files.companions.stats;
+ const statKeys=query?Object.entries(statLabels)
+  .filter(([key,label])=>[label,companionBonusSearchAliases[key]].filter(Boolean)
+    .some(name=>normalizeJapaneseSearch(name).includes(query)))
+  .map(([key])=>key):[];
  const countries=[...new Set([...companionCountryOrder,...companions.map(row=>companionCountryName(row.kingdom))])];
  if(country.options.length===1){
   for(const key of countries) country.add(new Option(key,key));
@@ -480,11 +493,17 @@ function filterCompanions(){
  const groups=new Map(countries.map(key=>[key,[]]));
  for(const row of companions){
   const name=companionCountryName(row.kingdom);
-  if((!country.value||country.value===name)&&(!group.value||row.giftGroup===group.value))groups.get(name).push(row);
+  if((country.value&&country.value!==name)||(group.value&&row.giftGroup!==group.value))continue;
+  const bonuses=statKeys.flatMap(key=>{
+   const values=row.bonuses?.[key];
+   const firstLevel=values?.findIndex(value=>value>0);
+   return firstLevel>=0?[statLabels[key]+' Lv'+(firstLevel+1)+'で獲得 · 最大 '+formatCompanionBonus(key,values.at(-1))]:[];
+  });
+  if(!query||normalizeJapaneseSearch(row.name).includes(query)||bonuses.length)groups.get(name).push({row,bonuses});
  }
  $('#companion-list').innerHTML=[...groups].filter(([,rows])=>rows.length).map(([name,rows])=>
-  '<section class="companion-country-group"><h3>'+esc(name)+'</h3><ul class="companion-list-grid">'+rows.map(row=>
-   '<li class="companion-list-card">'+companionIcon(row)+'<div><strong>'+esc(row.name)+'</strong>'+[row.collaboration,row.eventName,row.job].filter(Boolean).map(label=>'<small>'+esc(label)+'</small>').join('')+'</div>'
+  '<section class="companion-country-group"><h3>'+esc(name)+'</h3><ul class="companion-list-grid">'+rows.map(({row,bonuses})=>
+   '<li class="companion-list-card">'+companionIcon(row)+'<div><strong>'+esc(row.name)+'</strong>'+[row.collaboration,row.eventName,row.job,...bonuses].filter(Boolean).map(label=>'<small>'+esc(label)+'</small>').join('')+'</div>'
    +'<button type="button" data-companion-id="'+esc(row.id)+'" aria-label="'+esc(row.name)+'の詳細">詳細</button></li>'
   ).join('')+'</ul></section>'
  ).join('')||'<p>条件に一致する仲間はいません。</p>';
@@ -494,7 +513,7 @@ function renderCompanion(){
  const companion=visibleCompanions.find(row=>row.id===currentCompanionId);
  if(!companion)return;
  const summary=$('#companion-summary'),gift=$('#companion-gift-bonus'),bonuses=$('#companion-bonuses');
- const format=new Intl.NumberFormat('ja-JP',{maximumFractionDigits:2});
+ const format=companionNumberFormat;
  summary.innerHTML=[companion.collaboration||companion.eventName||companionCountryName(companion.kingdom),companion.job].filter(Boolean)
   .map(label=>'<span class="tag">'+esc(label)+'</span>').join('');
  const liked=companionGiftGroups[companion.giftGroup];
@@ -522,18 +541,14 @@ function renderCompanion(){
    +'<small>'+(reward.levels.length?'好感度Lv '+reward.levels.map(esc).join('・'):'会話報酬')+'</small></li>'
  ).join('');
  const stats=Object.entries(companion.bonuses);
- function formatBonus(key,amount){
-  const percent=data.percent.includes(key);
-  return (amount>0?'+':'')+format.format(amount/(percent?100:1))+(percent?'%':'');
- }
  $('#companion-overview-stats').innerHTML=stats.map(([key,values])=>
-  '<div class="companion-stat"><span>'+esc(data.stats[key])+'</span><strong>'+formatBonus(key,values.at(-1))+'</strong></div>'
+  '<div class="companion-stat"><span>'+esc(data.stats[key])+'</span><strong>'+formatCompanionBonus(key,values.at(-1))+'</strong></div>'
  ).join('')||'<p>ボーナス値は確認中です。</p>';
  bonuses.innerHTML=companion.affinity.map((required,index)=>{
   const gains=stats.flatMap(([key,values])=>{
    const amount=values[index]-(index?values[index-1]:0);
    if(!amount)return [];
-   return [esc(data.stats[key])+' '+formatBonus(key,amount)];
+   return [esc(data.stats[key])+' '+formatCompanionBonus(key,amount)];
   });
   const text=stats.length?gains.join('、')||'追加ボーナスなし':'ボーナス値は確認中';
   return '<tr><th scope="row">Lv'+(index+1)+'</th><td>'+format.format(required)+'</td><td>'+text+'</td></tr>';
@@ -541,6 +556,7 @@ function renderCompanion(){
 }
 $('#companion-country').addEventListener('change',filterCompanions);
 $('#companion-gift-group').addEventListener('change',filterCompanions);
+$('#companion-search').addEventListener('input',filterCompanions);
 $('#companion-list').addEventListener('click',event=>{
  const button=event.target.closest('[data-companion-id]');
  if(!button)return;
@@ -581,6 +597,8 @@ function setMainTab(mode){
  analyticsPage=mode;
  if(analyticsReady)window.recordGuidePageView?.(mode);
  $('#pets-page').hidden=mode!=='pets';
+ $('#cooking-page').hidden=mode!=='cooking';
+ if(mode==='cooking')renderCooking();
  $('#companions-page').hidden=mode!=='companions';
  if(mode==='companions')filterCompanions();
  const officialPage = document.querySelector('#official-page');
@@ -730,6 +748,27 @@ function loadSkillPosts(){
 }
 
 skillShareReadHash();
+
+const cookingCountry=$('#cooking-country');
+for(const country of new Set(files.cooking.recipes.map(row=>row.country))){
+ cookingCountry.add(new Option(country,country));
+}
+function renderCooking(){
+ const query=normalizeJapaneseSearch($('#cooking-search').value.trim());
+ const recipes=files.cooking.recipes.filter(row=>
+  (!cookingCountry.value||row.country===cookingCountry.value)
+  &&(!query||[row.name,row.effect,...row.ingredients.map(item=>item.name)].some(text=>normalizeJapaneseSearch(text).includes(query))));
+ $('#cooking-count').textContent=recipes.length+'件';
+ $('#cooking-results').innerHTML=recipes.length
+  ?'<div class="equipment-table-wrap"><table class="equipment-table"><thead><tr><th scope="col">料理</th><th scope="col">国</th><th scope="col">効果</th><th scope="col">食材</th></tr></thead><tbody>'
+    +recipes.map(row=>'<tr><th scope="row">'+itemLabel(row.name,row.image)+' <span class="tag">'+esc(row.rarity)+'</span></th>'
+     +'<td>'+esc(row.country)+'</td><td>'+esc(row.effect)+'</td><td>'
+     +(row.ingredients.map(item=>itemLabel(item.name,item.image)+' ×'+esc(item.quantity)).join('、')||'—')+'</td></tr>').join('')
+    +'</tbody></table></div>'
+  :'<p>条件に一致する料理はありません。</p>';
+}
+cookingCountry.addEventListener('change',renderCooking);
+$('#cooking-search').addEventListener('input',renderCooking);
 
 const DESTINY=files.destiny;
 let destinyView='odds';

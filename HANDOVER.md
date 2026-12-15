@@ -30,8 +30,9 @@ HTML・CSS・JavaScriptとJSONで動く日本語の非公式ファンサイト�
 | 遺物 | 1,379件・18分類。図鑑と獲得チェッカーを分ける。分類別の獲得状況、一括選択と解除、セット完成までの残数は獲得チェッカーに表示し、所持情報はブラウザーに保存。昇星・覚醒素材は初期状態で折りたたむ。333セットの構成から残数を算出 | relics.js、data/relic-catalogue.json、data/relic-details.json、data/relic-costs.json |
 | 装備 | サブオプション165件とセット64件。2部位・4部位の効果と発動効果の補足、元の公式告知画像と投稿リンクを表示。セット効果に公式告知値を収録済みの場合は表示を優先 | data/equipment-options.json、data/equipment-sets.json、data/equipment-appearances.json |
 | 運命探し | 確率・天井、商人の商品、料理・食材、印・トークンを表示。対応を確認したアイテムには画像を付ける | data/destiny.json、data/item-icons.json |
+| 料理 | 日本語名・食材・効果で検索し、国で絞り込み。既存版と照合済みの110品を掲載 | data/cooking.json、assets/cooking |
 | 魔物 | 表示291体。掲載ダンジョンに出現する257体と、ダンジョン出現なし34体。名前・国・ダンジョン出現有無で絞り込み。国フィルタの「その他」で期間限定イベントの3体を表示。ダンジョン出現257体のうち243体はフィールド出現国も詳細に併記。賞金首は「賞金首(国名)」、イベント限定は「期間限定イベント」を表示。カボチャゴースト・怪奇カボチャ・巨大クジライムは期間限定、召喚専用の爆裂の霊は非表示 | data/monsters.json、assets/monsters |
-| 仲間と幻獣 | 仲間は国・コラボ別の一覧と画像付き詳細、好み・専用プレゼント、解放報酬、レベルごとの好感度ボーナス。幻獣は画像付き一覧と詳細、実体化前・後の姿を表示。日本未開催のコラボ仲間と日本未実装の幻獣は非表示 | data/companions.json、data/pets.json、assets/companions、assets/beasts、assets/pets |
+| 仲間と幻獣 | 仲間は国・コラボ別の一覧と画像付き詳細、好み・専用プレゼント、解放報酬、レベルごとの好感度ボーナス。仲間名や効果名で検索でき、該当するボーナスの初回獲得Lvと最大量を表示。幻獣は画像付き一覧と詳細、実体化前・後の姿を表示。日本未開催のコラボ仲間と日本未実装の幻獣は非表示 | data/companions.json、data/pets.json、assets/companions、assets/beasts、assets/pets |
 | 公式・管理 | 公開の「公式」タブは公式X・サイト・Discord・LINE・YouTubeへの案内。管理画面で公式XのURLから手動候補を作成し、確認してからタイムラインへ適用。Xの定期取得は停止し、GitHub Actionsは手動実行のみ | admin/index.html、admin/review.js、admin/apply-timeline.cjs、.github/workflows/official-x.yml |
 | アクセス集計 | 今日・直近7日・直近30日の合計閲覧数と画面別ランキング。閲覧数の記録はログイン不要。集計の読み出しはSupabaseで許可した管理者に限定。公開環境のSQL適用と管理者登録は要確認 | site-analytics.js、admin/analytics.html、admin/analytics.js、supabase/site-analytics.sql |
 

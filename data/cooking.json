@@ -1,0 +1,2440 @@
+{
+  "version": "356_157164",
+  "recipes": [
+    {
+      "name": "草団子",
+      "country": "森の国",
+      "rarity": "N",
+      "effect": "食べると体力を回復する。",
+      "ingredients": [
+        {
+          "name": "水",
+          "quantity": 2,
+          "image": "assets/cooking/8050.webp"
+        },
+        {
+          "name": "稲穂",
+          "quantity": 4,
+          "image": "assets/cooking/8101.webp"
+        }
+      ],
+      "image": "assets/cooking/7500.webp"
+    },
+    {
+      "name": "キノコの炭火焼き",
+      "country": "山の国",
+      "rarity": "N",
+      "effect": "食べると体力を回復する。",
+      "ingredients": [
+        {
+          "name": "胡椒",
+          "quantity": 2,
+          "image": "assets/cooking/8051.webp"
+        },
+        {
+          "name": "キノコ",
+          "quantity": 4,
+          "image": "assets/cooking/8102.webp"
+        }
+      ],
+      "image": "assets/cooking/7501.webp"
+    },
+    {
+      "name": "稲穂ジュース",
+      "country": "水の国",
+      "rarity": "N",
+      "effect": "食べると体力を回復する。",
+      "ingredients": [
+        {
+          "name": "砂糖",
+          "quantity": 2,
+          "image": "assets/cooking/8052.webp"
+        },
+        {
+          "name": "稲穂",
+          "quantity": 4,
+          "image": "assets/cooking/8101.webp"
+        }
+      ],
+      "image": "assets/cooking/7502.webp"
+    },
+    {
+      "name": "カラシナのお焼き",
+      "country": "龍の国",
+      "rarity": "N",
+      "effect": "食べると体力を回復する。",
+      "ingredients": [
+        {
+          "name": "塩",
+          "quantity": 2,
+          "image": "assets/cooking/8053.webp"
+        },
+        {
+          "name": "カラシナ",
+          "quantity": 4,
+          "image": "assets/cooking/8104.webp"
+        }
+      ],
+      "image": "assets/cooking/7503.webp"
+    },
+    {
+      "name": "スターライトパン",
+      "country": "羽の国",
+      "rarity": "N",
+      "effect": "食べると体力を回復する。",
+      "ingredients": [
+        {
+          "name": "木の実の粉",
+          "quantity": 2,
+          "image": "assets/cooking/8054.webp"
+        },
+        {
+          "name": "琥珀ゼリー",
+          "quantity": 4,
+          "image": "assets/cooking/8105.webp"
+        }
+      ],
+      "image": "assets/cooking/7504.webp"
+    },
+    {
+      "name": "ミルクポップコーン",
+      "country": "ハーパディ",
+      "rarity": "N",
+      "effect": "食べると体力を回復する。",
+      "ingredients": [
+        {
+          "name": "楽園ミルク",
+          "quantity": 2,
+          "image": "assets/cooking/8055.webp"
+        },
+        {
+          "name": "トウモロコシ",
+          "quantity": 4,
+          "image": "assets/cooking/8106.webp"
+        }
+      ],
+      "image": "assets/cooking/7505.webp"
+    },
+    {
+      "name": "バニラクリーム饅頭",
+      "country": "イグニス",
+      "rarity": "N",
+      "effect": "食べると体力を回復する。",
+      "ingredients": [
+        {
+          "name": "生クリーム",
+          "quantity": 2,
+          "image": "assets/cooking/8056.webp"
+        },
+        {
+          "name": "微光のバニラ",
+          "quantity": 4,
+          "image": "assets/cooking/8107.webp"
+        }
+      ],
+      "image": "assets/cooking/7506.webp"
+    },
+    {
+      "name": "フルーツスライスパイ",
+      "country": "エポルシ",
+      "rarity": "N",
+      "effect": "食べると体力を回復する。",
+      "ingredients": [
+        {
+          "name": "黄玉チーズ",
+          "quantity": 2,
+          "image": "assets/cooking/8057.webp"
+        },
+        {
+          "name": "琉璃リンゴ",
+          "quantity": 4,
+          "image": "assets/cooking/8108.webp"
+        }
+      ],
+      "image": "assets/cooking/7507.webp"
+    },
+    {
+      "name": "キャベツ炒め",
+      "country": "共通",
+      "rarity": "SR",
+      "effect": "戦闘中に攻撃力+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [],
+      "image": "assets/cooking/7520.webp"
+    },
+    {
+      "name": "冒険者向けの特製定食",
+      "country": "共通",
+      "rarity": "SSR",
+      "effect": "戦闘中に攻撃力+30%、1回の戦闘終了まで持続する。",
+      "ingredients": [],
+      "image": "assets/cooking/7521.webp"
+    },
+    {
+      "name": "百味串しゃぶ",
+      "country": "共通",
+      "rarity": "SR",
+      "effect": "戦闘中にダメージ増加+25%、2回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "やわらか肉",
+          "quantity": 2,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "百味鍋の素",
+          "quantity": 10,
+          "image": "assets/cooking/8010.webp"
+        },
+        {
+          "name": "水",
+          "quantity": 2,
+          "image": "assets/cooking/8050.webp"
+        },
+        {
+          "name": "稲穂",
+          "quantity": 2,
+          "image": "assets/cooking/8101.webp"
+        }
+      ],
+      "image": "assets/cooking/7522.webp"
+    },
+    {
+      "name": "百味鍋",
+      "country": "共通",
+      "rarity": "SSR",
+      "effect": "戦闘中、ダメージ抵抗+35%、2回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "上質な肉",
+          "quantity": 2,
+          "image": "assets/cooking/8002.webp"
+        },
+        {
+          "name": "千味鍋の素",
+          "quantity": 10,
+          "image": "assets/cooking/8010.webp"
+        },
+        {
+          "name": "水",
+          "quantity": 3,
+          "image": "assets/cooking/8050.webp"
+        }
+      ],
+      "image": "assets/cooking/7523.webp"
+    },
+    {
+      "name": "千灯ゼリー",
+      "country": "共通",
+      "rarity": "SR",
+      "effect": "戦闘中に速度を一時的に増加させる料理。",
+      "ingredients": [
+        {
+          "name": "ドゥドゥベリー",
+          "quantity": 10,
+          "image": "assets/cooking/8126.webp"
+        },
+        {
+          "name": "スライムゼリー",
+          "quantity": 2,
+          "image": "assets/cooking/43001.webp"
+        }
+      ],
+      "image": "assets/cooking/7524.webp"
+    },
+    {
+      "name": "夢の一周年",
+      "country": "共通",
+      "rarity": "UR",
+      "effect": "戦闘中にダメージ増加とダメージ抵抗を一時的に増加させる料理。",
+      "ingredients": [],
+      "image": "assets/cooking/7525.webp"
+    },
+    {
+      "name": "極上ちまき",
+      "country": "共通",
+      "rarity": "UR",
+      "effect": "戦闘中に最大体力+40%、1回の戦闘終了まで持続する。",
+      "ingredients": [],
+      "image": "assets/cooking/7526.webp"
+    },
+    {
+      "name": "月華の黄金月餅",
+      "country": "共通",
+      "rarity": "UR",
+      "effect": "戦闘中に攻撃力+30%、精度+15%、1回の戦闘終了まで持続する。",
+      "ingredients": [],
+      "image": "assets/cooking/7527.webp"
+    },
+    {
+      "name": "ミニクッキー",
+      "country": "森の国",
+      "rarity": "R",
+      "effect": "戦闘中に防御力+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "水",
+          "quantity": 1,
+          "image": "assets/cooking/8050.webp"
+        },
+        {
+          "name": "小麦粉",
+          "quantity": 10,
+          "image": "assets/cooking/8120.webp"
+        }
+      ],
+      "image": "assets/cooking/7550.webp"
+    },
+    {
+      "name": "しあわせサラダ",
+      "country": "森の国",
+      "rarity": "R",
+      "effect": "戦闘中に防御力+10%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "稲穂",
+          "quantity": 2,
+          "image": "assets/cooking/8101.webp"
+        },
+        {
+          "name": "ジャガイモ",
+          "quantity": 10,
+          "image": "assets/cooking/8124.webp"
+        }
+      ],
+      "image": "assets/cooking/7551.webp"
+    },
+    {
+      "name": "激辛肉じゃが",
+      "country": "森の国",
+      "rarity": "R",
+      "effect": "戦闘中に防御力+10%、2回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "生肉",
+          "quantity": 3,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "ジャガイモ",
+          "quantity": 10,
+          "image": "assets/cooking/8124.webp"
+        }
+      ],
+      "image": "assets/cooking/7552.webp"
+    },
+    {
+      "name": "旬野菜の煮込み",
+      "country": "森の国",
+      "rarity": "R",
+      "effect": "戦闘中に速度+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "生肉",
+          "quantity": 3,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "稲穂",
+          "quantity": 2,
+          "image": "assets/cooking/8101.webp"
+        },
+        {
+          "name": "小麦粉",
+          "quantity": 10,
+          "image": "assets/cooking/8120.webp"
+        }
+      ],
+      "image": "assets/cooking/7553.webp"
+    },
+    {
+      "name": "蜜汁焼肉",
+      "country": "森の国",
+      "rarity": "SR",
+      "effect": "戦闘中に攻撃力+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "やわらか肉",
+          "quantity": 2,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "蜂蜜",
+          "quantity": 10,
+          "image": "assets/cooking/8121.webp"
+        }
+      ],
+      "image": "assets/cooking/7554.webp"
+    },
+    {
+      "name": "カンスティンバーガー",
+      "country": "森の国",
+      "rarity": "SR",
+      "effect": "戦闘中に防御力+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "やわらか肉",
+          "quantity": 2,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "甘ジャガイモ",
+          "quantity": 10,
+          "image": "assets/cooking/8124.webp"
+        }
+      ],
+      "image": "assets/cooking/7555.webp"
+    },
+    {
+      "name": "甘酢ドゥドゥ肉",
+      "country": "森の国",
+      "rarity": "SR",
+      "effect": "戦闘中に速度+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "やわらか肉",
+          "quantity": 2,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "ドゥドゥベリー",
+          "quantity": 10,
+          "image": "assets/cooking/8126.webp"
+        }
+      ],
+      "image": "assets/cooking/7556.webp"
+    },
+    {
+      "name": "ドゥドゥベリーワイン",
+      "country": "森の国",
+      "rarity": "SR",
+      "effect": "戦闘中に速度+20%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "水",
+          "quantity": 2,
+          "image": "assets/cooking/8050.webp"
+        },
+        {
+          "name": "ドゥドゥベリー",
+          "quantity": 10,
+          "image": "assets/cooking/8126.webp"
+        }
+      ],
+      "image": "assets/cooking/7557.webp"
+    },
+    {
+      "name": "蜜汁目玉焼き",
+      "country": "森の国",
+      "rarity": "SSR",
+      "effect": "戦闘中にガード発動率+30%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "稲穂",
+          "quantity": 2,
+          "image": "assets/cooking/8101.webp"
+        },
+        {
+          "name": "百花蜜",
+          "quantity": 7,
+          "image": "assets/cooking/8121.webp"
+        },
+        {
+          "name": "青い鳥のたまご",
+          "quantity": 3,
+          "image": "assets/items/8128.webp"
+        }
+      ],
+      "image": "assets/items/7558.webp"
+    },
+    {
+      "name": "ラズベリーケーキ",
+      "country": "森の国",
+      "rarity": "SSR",
+      "effect": "戦闘中に回復量ボーナス+30%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "稲穂",
+          "quantity": 2,
+          "image": "assets/cooking/8101.webp"
+        },
+        {
+          "name": "ジューシードゥドゥベリー",
+          "quantity": 3,
+          "image": "assets/cooking/8126.webp"
+        },
+        {
+          "name": "青い鳥のたまご",
+          "quantity": 7,
+          "image": "assets/items/8128.webp"
+        }
+      ],
+      "image": "assets/items/7559.webp"
+    },
+    {
+      "name": "クラウンミートピザ",
+      "country": "森の国",
+      "rarity": "UR",
+      "effect": "戦闘中にダメージ増加+40%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "絶品の肉",
+          "quantity": 1,
+          "image": "assets/cooking/8002.webp"
+        },
+        {
+          "name": "青メッキ鳥のたまご",
+          "quantity": 4,
+          "image": "assets/items/8128.webp"
+        },
+        {
+          "name": "白トリュフ",
+          "quantity": 6,
+          "image": "assets/items/8130.webp"
+        }
+      ],
+      "image": "assets/items/7560.webp"
+    },
+    {
+      "name": "トリュフケバブ",
+      "country": "森の国",
+      "rarity": "UR",
+      "effect": "戦闘中に会心率+40%、会心ダメージ+60%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "絶品の肉",
+          "quantity": 1,
+          "image": "assets/cooking/8002.webp"
+        },
+        {
+          "name": "稲穂",
+          "quantity": 2,
+          "image": "assets/cooking/8101.webp"
+        },
+        {
+          "name": "ロイヤルゼリー",
+          "quantity": 4,
+          "image": "assets/cooking/8121.webp"
+        },
+        {
+          "name": "白トリュフ",
+          "quantity": 16,
+          "image": "assets/items/8130.webp"
+        }
+      ],
+      "image": "assets/items/7561.webp"
+    },
+    {
+      "name": "焼きキノコ",
+      "country": "山の国",
+      "rarity": "R",
+      "effect": "戦闘中に速度+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "生肉",
+          "quantity": 3,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "キノコ",
+          "quantity": 2,
+          "image": "assets/cooking/8102.webp"
+        },
+        {
+          "name": "ジャガイモ",
+          "quantity": 10,
+          "image": "assets/cooking/8124.webp"
+        }
+      ],
+      "image": "assets/cooking/7600.webp"
+    },
+    {
+      "name": "濃厚キノコ汁",
+      "country": "山の国",
+      "rarity": "R",
+      "effect": "戦闘中に攻撃力+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "水",
+          "quantity": 1,
+          "image": "assets/cooking/8050.webp"
+        },
+        {
+          "name": "キノコ",
+          "quantity": 2,
+          "image": "assets/cooking/8102.webp"
+        },
+        {
+          "name": "とげとげの実",
+          "quantity": 10,
+          "image": "assets/cooking/8145.webp"
+        }
+      ],
+      "image": "assets/cooking/7601.webp"
+    },
+    {
+      "name": "とげとげジュース",
+      "country": "山の国",
+      "rarity": "R",
+      "effect": "戦闘中に攻撃力+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "水",
+          "quantity": 1,
+          "image": "assets/cooking/8050.webp"
+        },
+        {
+          "name": "とげとげの実",
+          "quantity": 10,
+          "image": "assets/cooking/8145.webp"
+        }
+      ],
+      "image": "assets/cooking/7602.webp"
+    },
+    {
+      "name": "ステーキ",
+      "country": "山の国",
+      "rarity": "R",
+      "effect": "戦闘中に攻撃力+10%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "生肉",
+          "quantity": 3,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "胡椒",
+          "quantity": 1,
+          "image": "assets/cooking/8051.webp"
+        },
+        {
+          "name": "とげとげの実",
+          "quantity": 10,
+          "image": "assets/cooking/8145.webp"
+        }
+      ],
+      "image": "assets/cooking/7603.webp"
+    },
+    {
+      "name": "フルーツ焼き肉",
+      "country": "山の国",
+      "rarity": "SR",
+      "effect": "戦闘中に会心ダメージ+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "やわらか肉",
+          "quantity": 2,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "カレー",
+          "quantity": 5,
+          "image": "assets/cooking/8143.webp"
+        },
+        {
+          "name": "鋭いとげとげの実",
+          "quantity": 5,
+          "image": "assets/cooking/8145.webp"
+        }
+      ],
+      "image": "assets/cooking/7604.webp"
+    },
+    {
+      "name": "タジン鍋の煮込み",
+      "country": "山の国",
+      "rarity": "SR",
+      "effect": "戦闘中にダメージ抵抗+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "やわらか肉",
+          "quantity": 2,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "甘ジャガイモ",
+          "quantity": 5,
+          "image": "assets/cooking/8124.webp"
+        },
+        {
+          "name": "カレー",
+          "quantity": 5,
+          "image": "assets/cooking/8143.webp"
+        }
+      ],
+      "image": "assets/cooking/7605.webp"
+    },
+    {
+      "name": "栗と肉のロースト",
+      "country": "山の国",
+      "rarity": "SR",
+      "effect": "戦闘中に防御力+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "やわらか肉",
+          "quantity": 2,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "胡椒",
+          "quantity": 2,
+          "image": "assets/cooking/8051.webp"
+        },
+        {
+          "name": "シェル栗",
+          "quantity": 10,
+          "image": "assets/cooking/8147.webp"
+        }
+      ],
+      "image": "assets/cooking/7606.webp"
+    },
+    {
+      "name": "甘栗",
+      "country": "山の国",
+      "rarity": "SR",
+      "effect": "戦闘中にガード発動率+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "バター",
+          "quantity": 5,
+          "image": "assets/cooking/8140.webp"
+        },
+        {
+          "name": "シェル栗",
+          "quantity": 5,
+          "image": "assets/cooking/8147.webp"
+        }
+      ],
+      "image": "assets/cooking/7607.webp"
+    },
+    {
+      "name": "太陽の光輪",
+      "country": "山の国",
+      "rarity": "SSR",
+      "effect": "戦闘中に回復量ボーナス+30%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "塩バター",
+          "quantity": 4,
+          "image": "assets/cooking/8140.webp"
+        },
+        {
+          "name": "アイアンシェル栗",
+          "quantity": 3,
+          "image": "assets/cooking/8147.webp"
+        },
+        {
+          "name": "オアシスの星",
+          "quantity": 3,
+          "image": "assets/items/8149.webp"
+        }
+      ],
+      "image": "assets/items/7608.webp"
+    },
+    {
+      "name": "ごった煮カレー",
+      "country": "山の国",
+      "rarity": "SSR",
+      "effect": "戦闘中に速度+30%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "上質な肉",
+          "quantity": 2,
+          "image": "assets/cooking/8002.webp"
+        },
+        {
+          "name": "スパイシーカレー",
+          "quantity": 4,
+          "image": "assets/cooking/8143.webp"
+        },
+        {
+          "name": "アイアンシェル栗",
+          "quantity": 3,
+          "image": "assets/cooking/8147.webp"
+        },
+        {
+          "name": "オアシスの星",
+          "quantity": 3,
+          "image": "assets/items/8149.webp"
+        }
+      ],
+      "image": "assets/items/7609.webp"
+    },
+    {
+      "name": "超越の舞",
+      "country": "山の国",
+      "rarity": "UR",
+      "effect": "戦闘中に回復量ボーナス+40%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "ロイヤルゼリー",
+          "quantity": 2,
+          "image": "assets/cooking/8121.webp"
+        },
+        {
+          "name": "オアシスの新星",
+          "quantity": 2,
+          "image": "assets/items/8149.webp"
+        },
+        {
+          "name": "ラクダミルク",
+          "quantity": 8,
+          "image": "assets/items/8151.webp"
+        }
+      ],
+      "image": "assets/items/7610.webp"
+    },
+    {
+      "name": "満月の夜",
+      "country": "山の国",
+      "rarity": "UR",
+      "effect": "戦闘中に体力+40%、ダメージ抵抗+40%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "キノコ",
+          "quantity": 2,
+          "image": "assets/cooking/8102.webp"
+        },
+        {
+          "name": "青メッキ鳥のたまご",
+          "quantity": 2,
+          "image": "assets/items/8128.webp"
+        },
+        {
+          "name": "脱脂バター",
+          "quantity": 2,
+          "image": "assets/cooking/8140.webp"
+        },
+        {
+          "name": "ラクダミルク",
+          "quantity": 16,
+          "image": "assets/items/8151.webp"
+        }
+      ],
+      "image": "assets/items/7611.webp"
+    },
+    {
+      "name": "さっぱり海藻",
+      "country": "水の国",
+      "rarity": "R",
+      "effect": "戦闘中に速度+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "水",
+          "quantity": 1,
+          "image": "assets/cooking/8050.webp"
+        },
+        {
+          "name": "水舞の藻",
+          "quantity": 10,
+          "image": "assets/cooking/8162.webp"
+        }
+      ],
+      "image": "assets/cooking/7650.webp"
+    },
+    {
+      "name": "稲穂寿司",
+      "country": "水の国",
+      "rarity": "R",
+      "effect": "戦闘中に速度+10%、2回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "稲穂",
+          "quantity": 2,
+          "image": "assets/cooking/8101.webp"
+        },
+        {
+          "name": "水舞の藻",
+          "quantity": 10,
+          "image": "assets/cooking/8162.webp"
+        }
+      ],
+      "image": "assets/cooking/7651.webp"
+    },
+    {
+      "name": "おでん",
+      "country": "水の国",
+      "rarity": "R",
+      "effect": "戦闘中に速度+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "生肉",
+          "quantity": 3,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "水舞の藻",
+          "quantity": 10,
+          "image": "assets/cooking/8162.webp"
+        }
+      ],
+      "image": "assets/cooking/7652.webp"
+    },
+    {
+      "name": "源氏ラーメン",
+      "country": "水の国",
+      "rarity": "SR",
+      "effect": "戦闘中に回復量ボーナス+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "やわらか肉",
+          "quantity": 2,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "味噌",
+          "quantity": 5,
+          "image": "assets/cooking/8160.webp"
+        },
+        {
+          "name": "花びら魚",
+          "quantity": 5,
+          "image": "assets/cooking/8164.webp"
+        }
+      ],
+      "image": "assets/cooking/7654.webp"
+    },
+    {
+      "name": "海の味",
+      "country": "水の国",
+      "rarity": "SR",
+      "effect": "戦闘中にガード発動率+20%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "味噌",
+          "quantity": 2,
+          "image": "assets/cooking/8160.webp"
+        },
+        {
+          "name": "天舞青葉",
+          "quantity": 5,
+          "image": "assets/cooking/8162.webp"
+        },
+        {
+          "name": "花びら魚",
+          "quantity": 3,
+          "image": "assets/cooking/8164.webp"
+        }
+      ],
+      "image": "assets/cooking/7655.webp"
+    },
+    {
+      "name": "花魚の天ぷら",
+      "country": "水の国",
+      "rarity": "SR",
+      "effect": "戦闘中にダメージ増加+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "鋭いとげとげの実",
+          "quantity": 5,
+          "image": "assets/cooking/8145.webp"
+        },
+        {
+          "name": "天舞青葉",
+          "quantity": 2,
+          "image": "assets/cooking/8162.webp"
+        },
+        {
+          "name": "花びら魚",
+          "quantity": 3,
+          "image": "assets/cooking/8164.webp"
+        }
+      ],
+      "image": "assets/cooking/7656.webp"
+    },
+    {
+      "name": "源氏たこ焼き",
+      "country": "水の国",
+      "rarity": "SSR",
+      "effect": "戦闘中に会心率+30%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "ジューシードゥドゥベリー",
+          "quantity": 2,
+          "image": "assets/cooking/8126.webp"
+        },
+        {
+          "name": "辛味噌",
+          "quantity": 3,
+          "image": "assets/cooking/8160.webp"
+        },
+        {
+          "name": "タコ",
+          "quantity": 5,
+          "image": "assets/items/8166.webp"
+        }
+      ],
+      "image": "assets/items/7658.webp"
+    },
+    {
+      "name": "厄落としの刺身",
+      "country": "水の国",
+      "rarity": "SSR",
+      "effect": "戦闘中にダメージ増加+30%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "辛味噌",
+          "quantity": 2,
+          "image": "assets/cooking/8160.webp"
+        },
+        {
+          "name": "新鮮な花びら魚",
+          "quantity": 5,
+          "image": "assets/cooking/8164.webp"
+        },
+        {
+          "name": "タコ",
+          "quantity": 3,
+          "image": "assets/items/8166.webp"
+        }
+      ],
+      "image": "assets/items/7659.webp"
+    },
+    {
+      "name": "珍味盛り合わせ",
+      "country": "水の国",
+      "rarity": "UR",
+      "effect": "戦闘中に会心率+40%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "水",
+          "quantity": 4,
+          "image": "assets/cooking/8050.webp"
+        },
+        {
+          "name": "潮汐タコ",
+          "quantity": 2,
+          "image": "assets/items/8166.webp"
+        },
+        {
+          "name": "青いロブスター",
+          "quantity": 8,
+          "image": "assets/items/8168.webp"
+        }
+      ],
+      "image": "assets/items/7660.webp"
+    },
+    {
+      "name": "ロブスターのバター焼き",
+      "country": "水の国",
+      "rarity": "UR",
+      "effect": "戦闘中に防御力+40%、ガード発動率+40%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "砂糖",
+          "quantity": 4,
+          "image": "assets/cooking/8052.webp"
+        },
+        {
+          "name": "脱脂バター",
+          "quantity": 2,
+          "image": "assets/cooking/8140.webp"
+        },
+        {
+          "name": "オアシスの新星",
+          "quantity": 2,
+          "image": "assets/items/8149.webp"
+        },
+        {
+          "name": "青いロブスター",
+          "quantity": 16,
+          "image": "assets/items/8168.webp"
+        }
+      ],
+      "image": "assets/items/7661.webp"
+    },
+    {
+      "name": "激ウマ肉炒め",
+      "country": "龍の国",
+      "rarity": "R",
+      "effect": "戦闘中に最大体力+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "生肉",
+          "quantity": 3,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "塩",
+          "quantity": 1,
+          "image": "assets/cooking/8053.webp"
+        },
+        {
+          "name": "豆",
+          "quantity": 10,
+          "image": "assets/cooking/8182.webp"
+        }
+      ],
+      "image": "assets/cooking/7700.webp"
+    },
+    {
+      "name": "豆と肉の煮込み",
+      "country": "龍の国",
+      "rarity": "R",
+      "effect": "戦闘中に最大体力+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "生肉",
+          "quantity": 3,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "豆",
+          "quantity": 10,
+          "image": "assets/cooking/8182.webp"
+        }
+      ],
+      "image": "assets/cooking/7701.webp"
+    },
+    {
+      "name": "冷奴",
+      "country": "龍の国",
+      "rarity": "R",
+      "effect": "戦闘中に最大体力+10%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "塩",
+          "quantity": 1,
+          "image": "assets/cooking/8053.webp"
+        },
+        {
+          "name": "豆",
+          "quantity": 10,
+          "image": "assets/cooking/8182.webp"
+        }
+      ],
+      "image": "assets/cooking/7702.webp"
+    },
+    {
+      "name": "翡翠ラーメン",
+      "country": "龍の国",
+      "rarity": "R",
+      "effect": "戦闘中に速度+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "塩",
+          "quantity": 1,
+          "image": "assets/cooking/8053.webp"
+        },
+        {
+          "name": "小麦粉",
+          "quantity": 5,
+          "image": "assets/cooking/8120.webp"
+        },
+        {
+          "name": "水舞の藻",
+          "quantity": 5,
+          "image": "assets/cooking/8162.webp"
+        }
+      ],
+      "image": "assets/cooking/7703.webp"
+    },
+    {
+      "name": "蜜汁豆餅",
+      "country": "龍の国",
+      "rarity": "SR",
+      "effect": "戦闘中にダメージ増加+20%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "蜂蜜",
+          "quantity": 5,
+          "image": "assets/cooking/8121.webp"
+        },
+        {
+          "name": "シャキ豆",
+          "quantity": 5,
+          "image": "assets/cooking/8182.webp"
+        }
+      ],
+      "image": "assets/cooking/7704.webp"
+    },
+    {
+      "name": "ほろほろ煮豚",
+      "country": "龍の国",
+      "rarity": "SR",
+      "effect": "戦闘中に最大体力+20%、2回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "やわらか肉",
+          "quantity": 2,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "砂糖",
+          "quantity": 2,
+          "image": "assets/cooking/8052.webp"
+        },
+        {
+          "name": "シャキ豆",
+          "quantity": 10,
+          "image": "assets/cooking/8182.webp"
+        }
+      ],
+      "image": "assets/cooking/7705.webp"
+    },
+    {
+      "name": "タケノコと肉の煮物",
+      "country": "龍の国",
+      "rarity": "SR",
+      "effect": "戦闘中に攻撃力+20%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "やわらか肉",
+          "quantity": 2,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "タケノコ",
+          "quantity": 10,
+          "image": "assets/cooking/8184.webp"
+        }
+      ],
+      "image": "assets/cooking/7706.webp"
+    },
+    {
+      "name": "煮込み団子",
+      "country": "龍の国",
+      "rarity": "SR",
+      "effect": "戦闘中に攻撃力+20%、2回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "やわらか肉",
+          "quantity": 2,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "唐辛子",
+          "quantity": 10,
+          "image": "assets/cooking/8180.webp"
+        }
+      ],
+      "image": "assets/cooking/7707.webp"
+    },
+    {
+      "name": "将軍蟹の煮込み",
+      "country": "龍の国",
+      "rarity": "SSR",
+      "effect": "戦闘中に防御力+30%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "上質な肉",
+          "quantity": 2,
+          "image": "assets/cooking/8002.webp"
+        },
+        {
+          "name": "悪魔の唐辛子",
+          "quantity": 5,
+          "image": "assets/cooking/8180.webp"
+        },
+        {
+          "name": "ゾウガニ",
+          "quantity": 5,
+          "image": "assets/items/8186.webp"
+        }
+      ],
+      "image": "assets/items/7708.webp"
+    },
+    {
+      "name": "黄金炒め",
+      "country": "龍の国",
+      "rarity": "SSR",
+      "effect": "戦闘中に会心率+30%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "上質な肉",
+          "quantity": 2,
+          "image": "assets/cooking/8002.webp"
+        },
+        {
+          "name": "剛直タケノコ",
+          "quantity": 5,
+          "image": "assets/cooking/8184.webp"
+        },
+        {
+          "name": "ゾウガニ",
+          "quantity": 5,
+          "image": "assets/items/8186.webp"
+        }
+      ],
+      "image": "assets/items/7709.webp"
+    },
+    {
+      "name": "山海珍味鍋",
+      "country": "龍の国",
+      "rarity": "UR",
+      "effect": "戦闘中にダメージ抵抗+40%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "絶品の肉",
+          "quantity": 1,
+          "image": "assets/cooking/8002.webp"
+        },
+        {
+          "name": "ゾウガニキング",
+          "quantity": 4,
+          "image": "assets/items/8186.webp"
+        },
+        {
+          "name": "金色の霊芝",
+          "quantity": 6,
+          "image": "assets/items/8188.webp"
+        }
+      ],
+      "image": "assets/items/7710.webp"
+    },
+    {
+      "name": "黄金餃子",
+      "country": "龍の国",
+      "rarity": "UR",
+      "effect": "戦闘中に攻撃力+40%、ダメージ増加+40%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "絶品の肉",
+          "quantity": 1,
+          "image": "assets/cooking/8002.webp"
+        },
+        {
+          "name": "カラシナ",
+          "quantity": 2,
+          "image": "assets/cooking/8104.webp"
+        },
+        {
+          "name": "潮汐タコ",
+          "quantity": 4,
+          "image": "assets/items/8166.webp"
+        },
+        {
+          "name": "金色の霊芝",
+          "quantity": 16,
+          "image": "assets/items/8188.webp"
+        }
+      ],
+      "image": "assets/items/7711.webp"
+    },
+    {
+      "name": "星夜サラダ",
+      "country": "羽の国",
+      "rarity": "R",
+      "effect": "戦闘中に速度+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "琥珀ゼリー",
+          "quantity": 2,
+          "image": "assets/cooking/8105.webp"
+        },
+        {
+          "name": "水舞の藻",
+          "quantity": 3,
+          "image": "assets/cooking/8162.webp"
+        },
+        {
+          "name": "蘭香キノコ",
+          "quantity": 7,
+          "image": "assets/cooking/8202.webp"
+        }
+      ],
+      "image": "assets/cooking/7750.webp"
+    },
+    {
+      "name": "幻雲炒め",
+      "country": "羽の国",
+      "rarity": "R",
+      "effect": "戦闘中に会心ダメージ+10%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "カラシナ",
+          "quantity": 2,
+          "image": "assets/cooking/8104.webp"
+        },
+        {
+          "name": "小麦粉",
+          "quantity": 2,
+          "image": "assets/cooking/8120.webp"
+        },
+        {
+          "name": "蘭香キノコ",
+          "quantity": 8,
+          "image": "assets/cooking/8202.webp"
+        }
+      ],
+      "image": "assets/cooking/7751.webp"
+    },
+    {
+      "name": "濃厚フルーツスープ",
+      "country": "羽の国",
+      "rarity": "R",
+      "effect": "戦闘中に攻撃力+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "生肉",
+          "quantity": 3,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "とげとげの実",
+          "quantity": 10,
+          "image": "assets/cooking/8145.webp"
+        }
+      ],
+      "image": "assets/cooking/7752.webp"
+    },
+    {
+      "name": "天穹巻",
+      "country": "羽の国",
+      "rarity": "R",
+      "effect": "戦闘中に回復量ボーナス+10%、6回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "生肉",
+          "quantity": 3,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "豆",
+          "quantity": 3,
+          "image": "assets/cooking/8182.webp"
+        },
+        {
+          "name": "蘭香キノコ",
+          "quantity": 7,
+          "image": "assets/cooking/8202.webp"
+        }
+      ],
+      "image": "assets/cooking/7753.webp"
+    },
+    {
+      "name": "軍団焼き肉",
+      "country": "羽の国",
+      "rarity": "SR",
+      "effect": "戦闘中に会心率+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "やわらか肉",
+          "quantity": 2,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "タケノコ",
+          "quantity": 2,
+          "image": "assets/cooking/8184.webp"
+        },
+        {
+          "name": "雲海貝",
+          "quantity": 8,
+          "image": "assets/cooking/8204.webp"
+        }
+      ],
+      "image": "assets/cooking/7754.webp"
+    },
+    {
+      "name": "香ばしい肉巻き",
+      "country": "羽の国",
+      "rarity": "SR",
+      "effect": "戦闘中に速度+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "やわらか肉",
+          "quantity": 2,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "雷電オイル",
+          "quantity": 5,
+          "image": "assets/cooking/8200.webp"
+        },
+        {
+          "name": "星夜蘭香キノコ",
+          "quantity": 5,
+          "image": "assets/cooking/8202.webp"
+        }
+      ],
+      "image": "assets/cooking/7755.webp"
+    },
+    {
+      "name": "呪文貝焼き",
+      "country": "羽の国",
+      "rarity": "SR",
+      "effect": "戦闘中、ダメージ抵抗+20%、6回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "唐辛子",
+          "quantity": 2,
+          "image": "assets/cooking/8180.webp"
+        },
+        {
+          "name": "雷電オイル",
+          "quantity": 4,
+          "image": "assets/cooking/8200.webp"
+        },
+        {
+          "name": "雲海貝",
+          "quantity": 4,
+          "image": "assets/cooking/8204.webp"
+        }
+      ],
+      "image": "assets/cooking/7756.webp"
+    },
+    {
+      "name": "雲上のフルーツタルト",
+      "country": "羽の国",
+      "rarity": "SR",
+      "effect": "戦闘中に速度+20%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "ドゥドゥベリー",
+          "quantity": 1,
+          "image": "assets/cooking/8126.webp"
+        },
+        {
+          "name": "バター",
+          "quantity": 2,
+          "image": "assets/cooking/8140.webp"
+        },
+        {
+          "name": "星夜蘭香キノコ",
+          "quantity": 7,
+          "image": "assets/cooking/8202.webp"
+        }
+      ],
+      "image": "assets/cooking/7757.webp"
+    },
+    {
+      "name": "サニーシチュー",
+      "country": "羽の国",
+      "rarity": "SSR",
+      "effect": "戦闘中に会心率+30%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "純正雷電オイル",
+          "quantity": 2,
+          "image": "assets/cooking/8200.webp"
+        },
+        {
+          "name": "風行雲海貝",
+          "quantity": 6,
+          "image": "assets/cooking/8204.webp"
+        },
+        {
+          "name": "陽光の実",
+          "quantity": 2,
+          "image": "assets/items/8206.webp"
+        }
+      ],
+      "image": "assets/items/7758.webp"
+    },
+    {
+      "name": "聖光のあめ煮",
+      "country": "羽の国",
+      "rarity": "SSR",
+      "effect": "戦闘中に攻撃力+30%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "百花蜜",
+          "quantity": 1,
+          "image": "assets/cooking/8121.webp"
+        },
+        {
+          "name": "純正雷電オイル",
+          "quantity": 2,
+          "image": "assets/cooking/8200.webp"
+        },
+        {
+          "name": "陽光の実",
+          "quantity": 7,
+          "image": "assets/items/8206.webp"
+        }
+      ],
+      "image": "assets/items/7759.webp"
+    },
+    {
+      "name": "キラキラアイス",
+      "country": "羽の国",
+      "rarity": "UR",
+      "effect": "戦闘中に最大体力+40%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "ラクダミルク",
+          "quantity": 1,
+          "image": "assets/items/8151.webp"
+        },
+        {
+          "name": "黄金陽光の実",
+          "quantity": 3,
+          "image": "assets/items/8206.webp"
+        },
+        {
+          "name": "女神の涙",
+          "quantity": 6,
+          "image": "assets/items/8208.webp"
+        }
+      ],
+      "image": "assets/items/7760.webp"
+    },
+    {
+      "name": "ファントムケーキ",
+      "country": "羽の国",
+      "rarity": "UR",
+      "effect": "戦闘中に攻撃力+40%、ダメージ増加+40%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "小麦粉",
+          "quantity": 4,
+          "image": "assets/cooking/8120.webp"
+        },
+        {
+          "name": "青メッキ鳥のたまご",
+          "quantity": 4,
+          "image": "assets/items/8128.webp"
+        },
+        {
+          "name": "黄金陽光の実",
+          "quantity": 4,
+          "image": "assets/items/8206.webp"
+        },
+        {
+          "name": "女神の涙",
+          "quantity": 12,
+          "image": "assets/items/8208.webp"
+        }
+      ],
+      "image": "assets/items/7761.webp"
+    },
+    {
+      "name": "海洋プリン",
+      "country": "ハーパディ",
+      "rarity": "R",
+      "effect": "戦闘中に速度+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "砂糖",
+          "quantity": 2,
+          "image": "assets/cooking/8052.webp"
+        },
+        {
+          "name": "水舞の藻",
+          "quantity": 4,
+          "image": "assets/cooking/8162.webp"
+        },
+        {
+          "name": "蘭香キノコ",
+          "quantity": 6,
+          "image": "assets/cooking/8202.webp"
+        }
+      ],
+      "image": "assets/cooking/7800.webp"
+    },
+    {
+      "name": "スイートパンケーキ",
+      "country": "ハーパディ",
+      "rarity": "R",
+      "effect": "戦闘中にガード発動率+10%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "豆",
+          "quantity": 2,
+          "image": "assets/cooking/8182.webp"
+        },
+        {
+          "name": "カボチャ",
+          "quantity": 8,
+          "image": "assets/cooking/8222.webp"
+        }
+      ],
+      "image": "assets/cooking/7801.webp"
+    },
+    {
+      "name": "黄金カボチャパイ",
+      "country": "ハーパディ",
+      "rarity": "R",
+      "effect": "戦闘中に防御力+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "楽園ミルク",
+          "quantity": 2,
+          "image": "assets/cooking/8055.webp"
+        },
+        {
+          "name": "カボチャ",
+          "quantity": 10,
+          "image": "assets/cooking/8222.webp"
+        }
+      ],
+      "image": "assets/cooking/7802.webp"
+    },
+    {
+      "name": "人形プリン",
+      "country": "ハーパディ",
+      "rarity": "R",
+      "effect": "戦闘中に攻撃力+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "砂糖",
+          "quantity": 2,
+          "image": "assets/cooking/8052.webp"
+        },
+        {
+          "name": "琥珀ゼリー",
+          "quantity": 2,
+          "image": "assets/cooking/8105.webp"
+        },
+        {
+          "name": "とげとげの実",
+          "quantity": 10,
+          "image": "assets/cooking/8145.webp"
+        }
+      ],
+      "image": "assets/cooking/7803.webp"
+    },
+    {
+      "name": "フォンダンショコラ",
+      "country": "ハーパディ",
+      "rarity": "SR",
+      "effect": "戦闘中に回復量ボーナス+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "星夜蘭香キノコ",
+          "quantity": 2,
+          "image": "assets/cooking/8202.webp"
+        },
+        {
+          "name": "甘々ココア",
+          "quantity": 8,
+          "image": "assets/cooking/8220.webp"
+        }
+      ],
+      "image": "assets/cooking/7804.webp"
+    },
+    {
+      "name": "パチパチソーダ",
+      "country": "ハーパディ",
+      "rarity": "SR",
+      "effect": "戦闘中に速度+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "水",
+          "quantity": 2,
+          "image": "assets/cooking/8050.webp"
+        },
+        {
+          "name": "砂糖",
+          "quantity": 2,
+          "image": "assets/cooking/8052.webp"
+        },
+        {
+          "name": "パチパチフルーツ",
+          "quantity": 10,
+          "image": "assets/cooking/8224.webp"
+        }
+      ],
+      "image": "assets/cooking/7805.webp"
+    },
+    {
+      "name": "カボチャプリン",
+      "country": "ハーパディ",
+      "rarity": "SR",
+      "effect": "戦闘中に会心率+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "琥珀ゼリー",
+          "quantity": 2,
+          "image": "assets/cooking/8105.webp"
+        },
+        {
+          "name": "蜂蜜",
+          "quantity": 2,
+          "image": "assets/cooking/8121.webp"
+        },
+        {
+          "name": "巨大カボチャ",
+          "quantity": 8,
+          "image": "assets/cooking/8222.webp"
+        }
+      ],
+      "image": "assets/cooking/7806.webp"
+    },
+    {
+      "name": "アイスクリーム",
+      "country": "ハーパディ",
+      "rarity": "SR",
+      "effect": "戦闘中に回復量ボーナス+20%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "バター",
+          "quantity": 2,
+          "image": "assets/cooking/8140.webp"
+        },
+        {
+          "name": "甘々ココア",
+          "quantity": 2,
+          "image": "assets/cooking/8220.webp"
+        },
+        {
+          "name": "パチパチフルーツ",
+          "quantity": 6,
+          "image": "assets/cooking/8224.webp"
+        }
+      ],
+      "image": "assets/cooking/7807.webp"
+    },
+    {
+      "name": "水晶スムージー",
+      "country": "ハーパディ",
+      "rarity": "SSR",
+      "effect": "戦闘中にダメージ増加+30%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "塩バター",
+          "quantity": 2,
+          "image": "assets/cooking/8140.webp"
+        },
+        {
+          "name": "濃厚ココア",
+          "quantity": 4,
+          "image": "assets/cooking/8220.webp"
+        },
+        {
+          "name": "水晶のパイナップル",
+          "quantity": 4,
+          "image": "assets/items/8226.webp"
+        }
+      ],
+      "image": "assets/items/7808.webp"
+    },
+    {
+      "name": "パイナップルホットドッグ",
+      "country": "ハーパディ",
+      "rarity": "SSR",
+      "effect": "戦闘中にガード発動率+30%、2回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "上質な肉",
+          "quantity": 2,
+          "image": "assets/cooking/8002.webp"
+        },
+        {
+          "name": "風行雲海貝",
+          "quantity": 2,
+          "image": "assets/cooking/8204.webp"
+        },
+        {
+          "name": "活力パチパチフルーツ",
+          "quantity": 4,
+          "image": "assets/cooking/8224.webp"
+        },
+        {
+          "name": "水晶のパイナップル",
+          "quantity": 4,
+          "image": "assets/items/8226.webp"
+        }
+      ],
+      "image": "assets/items/7809.webp"
+    },
+    {
+      "name": "メテオスペシャル",
+      "country": "ハーパディ",
+      "rarity": "UR",
+      "effect": "戦闘中に攻撃力+40%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "黄金陽光の実",
+          "quantity": 2,
+          "image": "assets/items/8206.webp"
+        },
+        {
+          "name": "陽光水晶のパイナップル",
+          "quantity": 4,
+          "image": "assets/items/8226.webp"
+        },
+        {
+          "name": "星流フルーツ",
+          "quantity": 4,
+          "image": "assets/items/8228.webp"
+        }
+      ],
+      "image": "assets/items/7810.webp"
+    },
+    {
+      "name": "星空ムース",
+      "country": "ハーパディ",
+      "rarity": "UR",
+      "effect": "戦闘中に攻撃力+40%、ダメージ増加+40%、2回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "楽園ミルク",
+          "quantity": 4,
+          "image": "assets/cooking/8055.webp"
+        },
+        {
+          "name": "白トリュフ",
+          "quantity": 4,
+          "image": "assets/items/8130.webp"
+        },
+        {
+          "name": "陽光水晶のパイナップル",
+          "quantity": 4,
+          "image": "assets/items/8226.webp"
+        },
+        {
+          "name": "星流フルーツ",
+          "quantity": 12,
+          "image": "assets/items/8228.webp"
+        }
+      ],
+      "image": "assets/items/7811.webp"
+    },
+    {
+      "name": "火竜の実のサラダ",
+      "country": "イグニス",
+      "rarity": "R",
+      "effect": "戦闘中にダメージ増加+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "生クリーム",
+          "quantity": 2,
+          "image": "assets/cooking/8056.webp"
+        },
+        {
+          "name": "とげとげの実",
+          "quantity": 4,
+          "image": "assets/cooking/8145.webp"
+        },
+        {
+          "name": "火竜の実",
+          "quantity": 6,
+          "image": "assets/cooking/8242.webp"
+        }
+      ],
+      "image": "assets/cooking/7850.webp"
+    },
+    {
+      "name": "火竜の実クリームスープ",
+      "country": "イグニス",
+      "rarity": "R",
+      "effect": "戦闘中に最大体力+10%、2回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "生クリーム",
+          "quantity": 2,
+          "image": "assets/cooking/8056.webp"
+        },
+        {
+          "name": "微光のバニラ",
+          "quantity": 4,
+          "image": "assets/cooking/8107.webp"
+        },
+        {
+          "name": "火竜の実",
+          "quantity": 10,
+          "image": "assets/cooking/8242.webp"
+        }
+      ],
+      "image": "assets/cooking/7851.webp"
+    },
+    {
+      "name": "バニラアイス",
+      "country": "イグニス",
+      "rarity": "R",
+      "effect": "戦闘中に速度+10%、2回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "生クリーム",
+          "quantity": 2,
+          "image": "assets/cooking/8056.webp"
+        },
+        {
+          "name": "微光のバニラ",
+          "quantity": 4,
+          "image": "assets/cooking/8107.webp"
+        },
+        {
+          "name": "蘭香キノコ",
+          "quantity": 10,
+          "image": "assets/cooking/8202.webp"
+        }
+      ],
+      "image": "assets/cooking/7852.webp"
+    },
+    {
+      "name": "灼熱のジャム",
+      "country": "イグニス",
+      "rarity": "R",
+      "effect": "戦闘中にガード発動率+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "生クリーム",
+          "quantity": 2,
+          "image": "assets/cooking/8056.webp"
+        },
+        {
+          "name": "ジャガイモ",
+          "quantity": 4,
+          "image": "assets/cooking/8124.webp"
+        },
+        {
+          "name": "火竜の実",
+          "quantity": 6,
+          "image": "assets/cooking/8242.webp"
+        }
+      ],
+      "image": "assets/cooking/7853.webp"
+    },
+    {
+      "name": "激辛エビ",
+      "country": "イグニス",
+      "rarity": "SR",
+      "effect": "戦闘中に会心率+20%、2回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "激辛ジャム",
+          "quantity": 2,
+          "image": "assets/cooking/8240.webp"
+        },
+        {
+          "name": "冷凍海エビ",
+          "quantity": 8,
+          "image": "assets/cooking/8244.webp"
+        }
+      ],
+      "image": "assets/cooking/7854.webp"
+    },
+    {
+      "name": "激辛肉スープ",
+      "country": "イグニス",
+      "rarity": "SR",
+      "effect": "戦闘中に会心率+20%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "やわらか肉",
+          "quantity": 2,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "唐辛子",
+          "quantity": 5,
+          "image": "assets/cooking/8180.webp"
+        },
+        {
+          "name": "激辛ジャム",
+          "quantity": 5,
+          "image": "assets/cooking/8240.webp"
+        }
+      ],
+      "image": "assets/cooking/7855.webp"
+    },
+    {
+      "name": "黄金のエビ玉",
+      "country": "イグニス",
+      "rarity": "SR",
+      "effect": "戦闘中にダメージ増加+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "バター",
+          "quantity": 3,
+          "image": "assets/cooking/8140.webp"
+        },
+        {
+          "name": "冷凍海エビ",
+          "quantity": 7,
+          "image": "assets/cooking/8244.webp"
+        }
+      ],
+      "image": "assets/cooking/7856.webp"
+    },
+    {
+      "name": "火竜ジャムのエビ焼き",
+      "country": "イグニス",
+      "rarity": "SR",
+      "effect": "戦闘中にダメージ増加+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "ジューシー火竜の実",
+          "quantity": 7,
+          "image": "assets/cooking/8242.webp"
+        },
+        {
+          "name": "冷凍海エビ",
+          "quantity": 3,
+          "image": "assets/cooking/8244.webp"
+        }
+      ],
+      "image": "assets/cooking/7857.webp"
+    },
+    {
+      "name": "極地のエビ料理",
+      "country": "イグニス",
+      "rarity": "SSR",
+      "effect": "戦闘中に攻撃力+30%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "トウモロコシ",
+          "quantity": 4,
+          "image": "assets/cooking/8106.webp"
+        },
+        {
+          "name": "超激辛ジャム",
+          "quantity": 5,
+          "image": "assets/cooking/8240.webp"
+        },
+        {
+          "name": "急速冷凍海エビ",
+          "quantity": 5,
+          "image": "assets/cooking/8244.webp"
+        }
+      ],
+      "image": "assets/items/7858.webp"
+    },
+    {
+      "name": "果肉入りロールケーキ",
+      "country": "イグニス",
+      "rarity": "SSR",
+      "effect": "戦闘中に防御力+30%、2回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "生クリーム",
+          "quantity": 2,
+          "image": "assets/cooking/8056.webp"
+        },
+        {
+          "name": "小麦粉",
+          "quantity": 2,
+          "image": "assets/cooking/8120.webp"
+        },
+        {
+          "name": "氷晶の実",
+          "quantity": 10,
+          "image": "assets/items/8246.webp"
+        }
+      ],
+      "image": "assets/items/7859.webp"
+    },
+    {
+      "name": "氷と炎の踊り",
+      "country": "イグニス",
+      "rarity": "UR",
+      "effect": "戦闘中にダメージ抵抗+40%、2回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "ラクダミルク",
+          "quantity": 2,
+          "image": "assets/items/8151.webp"
+        },
+        {
+          "name": "青き氷晶の実",
+          "quantity": 4,
+          "image": "assets/items/8246.webp"
+        },
+        {
+          "name": "氷焔の実",
+          "quantity": 4,
+          "image": "assets/items/8248.webp"
+        }
+      ],
+      "image": "assets/cooking/7860.webp"
+    },
+    {
+      "name": "氷と炎の交わり",
+      "country": "イグニス",
+      "rarity": "UR",
+      "effect": "戦闘中に速度+40%、精度+40%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "オアシスの新星",
+          "quantity": 2,
+          "image": "assets/items/8149.webp"
+        },
+        {
+          "name": "女神の涙",
+          "quantity": 2,
+          "image": "assets/items/8208.webp"
+        },
+        {
+          "name": "青き氷晶の実",
+          "quantity": 6,
+          "image": "assets/items/8246.webp"
+        },
+        {
+          "name": "氷焔の実",
+          "quantity": 10,
+          "image": "assets/items/8248.webp"
+        }
+      ],
+      "image": "assets/cooking/7861.webp"
+    },
+    {
+      "name": "アップルタルト",
+      "country": "エポルシ",
+      "rarity": "R",
+      "effect": "戦闘中に最大体力+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "生クリーム",
+          "quantity": 1,
+          "image": "assets/cooking/8056.webp"
+        },
+        {
+          "name": "琉璃リンゴ",
+          "quantity": 2,
+          "image": "assets/cooking/8108.webp"
+        },
+        {
+          "name": "火竜の実",
+          "quantity": 10,
+          "image": "assets/cooking/8242.webp"
+        }
+      ],
+      "image": "assets/cooking/7900.webp"
+    },
+    {
+      "name": "宝石フルーツ盛り",
+      "country": "エポルシ",
+      "rarity": "R",
+      "effect": "戦闘中に攻撃力+10%、2回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "微光のバニラ",
+          "quantity": 2,
+          "image": "assets/cooking/8107.webp"
+        },
+        {
+          "name": "琉璃リンゴ",
+          "quantity": 2,
+          "image": "assets/cooking/8108.webp"
+        },
+        {
+          "name": "青水晶ベリー",
+          "quantity": 10,
+          "image": "assets/cooking/8262.webp"
+        }
+      ],
+      "image": "assets/cooking/7901.webp"
+    },
+    {
+      "name": "フルーツピラフ",
+      "country": "エポルシ",
+      "rarity": "R",
+      "effect": "戦闘中に攻撃力+10%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "生肉",
+          "quantity": 3,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "琉璃リンゴ",
+          "quantity": 2,
+          "image": "assets/cooking/8108.webp"
+        },
+        {
+          "name": "青水晶ベリー",
+          "quantity": 10,
+          "image": "assets/cooking/8262.webp"
+        }
+      ],
+      "image": "assets/cooking/7902.webp"
+    },
+    {
+      "name": "青水晶ベリー団子",
+      "country": "エポルシ",
+      "rarity": "R",
+      "effect": "戦闘中に攻撃力+10%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "黄玉チーズ",
+          "quantity": 1,
+          "image": "assets/cooking/8057.webp"
+        },
+        {
+          "name": "青水晶ベリー",
+          "quantity": 10,
+          "image": "assets/cooking/8262.webp"
+        }
+      ],
+      "image": "assets/cooking/7903.webp"
+    },
+    {
+      "name": "琥珀ソースパイ",
+      "country": "エポルシ",
+      "rarity": "SR",
+      "effect": "戦闘中に体力+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "黄玉チーズ",
+          "quantity": 2,
+          "image": "assets/cooking/8057.webp"
+        },
+        {
+          "name": "琥珀ソース",
+          "quantity": 10,
+          "image": "assets/cooking/8260.webp"
+        }
+      ],
+      "image": "assets/cooking/7904.webp"
+    },
+    {
+      "name": "ナマコの琥珀スープ",
+      "country": "エポルシ",
+      "rarity": "SR",
+      "effect": "戦闘中に最大体力+20%、2回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "琉璃リンゴ",
+          "quantity": 2,
+          "image": "assets/cooking/8108.webp"
+        },
+        {
+          "name": "琥珀ソース",
+          "quantity": 2,
+          "image": "assets/cooking/8260.webp"
+        },
+        {
+          "name": "黒曜ナマコ",
+          "quantity": 8,
+          "image": "assets/cooking/8264.webp"
+        }
+      ],
+      "image": "assets/cooking/7905.webp"
+    },
+    {
+      "name": "青水晶の雫",
+      "country": "エポルシ",
+      "rarity": "SR",
+      "effect": "戦闘中に攻撃力+20%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "やわらか肉",
+          "quantity": 2,
+          "image": "assets/cooking/8000.webp"
+        },
+        {
+          "name": "甘く香る青水晶ベリー",
+          "quantity": 10,
+          "image": "assets/cooking/8262.webp"
+        }
+      ],
+      "image": "assets/cooking/7906.webp"
+    },
+    {
+      "name": "琥珀チーズグラタン",
+      "country": "エポルシ",
+      "rarity": "SR",
+      "effect": "戦闘中にガード発動率+20%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "黄玉チーズ",
+          "quantity": 2,
+          "image": "assets/cooking/8057.webp"
+        },
+        {
+          "name": "雲海貝",
+          "quantity": 7,
+          "image": "assets/cooking/8204.webp"
+        },
+        {
+          "name": "琥珀ソース",
+          "quantity": 3,
+          "image": "assets/cooking/8260.webp"
+        }
+      ],
+      "image": "assets/cooking/7907.webp"
+    },
+    {
+      "name": "ピンクダイヤ煮込み",
+      "country": "エポルシ",
+      "rarity": "SSR",
+      "effect": "戦闘中に体力+30%、2回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "上質な肉",
+          "quantity": 2,
+          "image": "assets/cooking/8002.webp"
+        },
+        {
+          "name": "パッションフルーツ琥珀ソース",
+          "quantity": 5,
+          "image": "assets/cooking/8260.webp"
+        },
+        {
+          "name": "ピンクダイヤベリー",
+          "quantity": 5,
+          "image": "assets/items/8266.webp"
+        }
+      ],
+      "image": "assets/items/7908.webp"
+    },
+    {
+      "name": "ピンクダイヤ焼きナマコ",
+      "country": "エポルシ",
+      "rarity": "SSR",
+      "effect": "戦闘中に速度+30%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "パッションフルーツ琥珀ソース",
+          "quantity": 1,
+          "image": "assets/cooking/8260.webp"
+        },
+        {
+          "name": "希少な黒曜ナマコ",
+          "quantity": 7,
+          "image": "assets/cooking/8264.webp"
+        },
+        {
+          "name": "ピンクダイヤベリー",
+          "quantity": 2,
+          "image": "assets/items/8266.webp"
+        }
+      ],
+      "image": "assets/items/7909.webp"
+    },
+    {
+      "name": "月と星の宴",
+      "country": "エポルシ",
+      "rarity": "UR",
+      "effect": "戦闘中に会心+40%、1回のコンテンツ終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "星流フルーツ",
+          "quantity": 2,
+          "image": "assets/items/8228.webp"
+        },
+        {
+          "name": "きらめくピンクダイヤベリー",
+          "quantity": 4,
+          "image": "assets/items/8266.webp"
+        },
+        {
+          "name": "ムーンストーンフルーツ",
+          "quantity": 4,
+          "image": "assets/items/8268.webp"
+        }
+      ],
+      "image": "assets/items/7910.webp"
+    },
+    {
+      "name": "宝石の饗宴",
+      "country": "エポルシ",
+      "rarity": "UR",
+      "effect": "戦闘中に防御力+40%·ダメージ抵抗+40%、1回の戦闘終了まで持続する。",
+      "ingredients": [
+        {
+          "name": "黄金陽光の実",
+          "quantity": 2,
+          "image": "assets/items/8206.webp"
+        },
+        {
+          "name": "氷焔の実",
+          "quantity": 2,
+          "image": "assets/items/8248.webp"
+        },
+        {
+          "name": "きらめくピンクダイヤベリー",
+          "quantity": 8,
+          "image": "assets/items/8266.webp"
+        },
+        {
+          "name": "ムーンストーンフルーツ",
+          "quantity": 8,
+          "image": "assets/items/8268.webp"
+        }
+      ],
+      "image": "assets/items/7911.webp"
+    }
+  ]
+}
