@@ -2109,7 +2109,9 @@
       ],
       "source": "client-stage-bounty",
       "mapCountries": [],
-      "image": "assets/monsters/3192.webp"
+      "image": "assets/monsters/3192.webp",
+      "specialAppearance": "戦技「爆裂の霊」で召喚されます。",
+      "appearanceType": "summon"
     },
     {
       "name": "風のスライム",
@@ -2404,7 +2406,9 @@
       ],
       "source": "client-stage-bounty",
       "mapCountries": [],
-      "image": "assets/monsters/3461.webp"
+      "image": "assets/monsters/3461.webp",
+      "specialAppearance": "「クジライムを浄化する」開催中にワールドマップでスタミナを消費すると、確率で発生します。",
+      "appearanceType": "event"
     },
     {
       "name": "ぬいぐるみ",
@@ -2502,6 +2506,24 @@
         "ハーパディ"
       ],
       "image": "assets/monsters/3640.webp"
+    },
+    {
+      "name": "カボチャゴースト",
+      "dungeons": [],
+      "source": "client-event",
+      "mapCountries": [],
+      "appearanceType": "event",
+      "specialAppearance": "ハロウィンイベント「怪奇の夜宴」。開催中にワールドマップでスタミナを消費すると、確率で出現します。",
+      "image": "assets/monsters/3335.webp"
+    },
+    {
+      "name": "怪奇カボチャ",
+      "dungeons": [],
+      "source": "client-event",
+      "mapCountries": [],
+      "appearanceType": "event",
+      "specialAppearance": "ハロウィンイベント「怪奇の夜宴」のボス戦に出現します。",
+      "image": "assets/monsters/3614.webp"
     }
   ]
 }

@@ -418,17 +418,18 @@ combatOptions();combatSkills();refillChange();
 document.querySelector('#combat-tier').onchange=()=>{refillCombatClasses();combatSkills();};
 document.querySelector('#combat-class').onchange=combatSkills;document.querySelector('#combat-rank').onchange=combatSkills;document.querySelector('#combat-search').oninput=combatSkills;document.querySelector('#change-tier').onchange=refillChange;document.querySelector('#change-from').onchange=combatChange;document.querySelector('#change-to').onchange=combatChange;
 function renderMonsterList(){
- const {monsters,countries}=files.monsters;
+ const {countries}=files.monsters;
+ const monsters=files.monsters.monsters.filter(monster=>monster.appearanceType!=='summon');
  const list=$('#monster-list');
  const countryFilter=$('#monster-country');
  if(!list.hasChildNodes()){
   for(const country of new Set(Object.values(countries))) countryFilter.add(new Option(country,country));
-  list.innerHTML=monsters.map(({name,dungeons,image,mapCountries,appearanceSources}) =>
-   `<details class="monster-entry"><summary>${image ? `<img class="monster-icon" src="${esc(image)}" alt="" loading="lazy" decoding="async">` : ""}${esc(name)}</summary><div class="monster-locations">${dungeons.length
+  list.innerHTML=monsters.map(({name,dungeons,image,mapCountries,appearanceSources,appearanceType,specialAppearance}) =>
+   `<details class="monster-entry"><summary>${image ? `<img class="monster-icon" src="${esc(image)}" alt="" loading="lazy" decoding="async">` : ""}${esc(name)}${appearanceType==='event'?'<span class="tag">期間限定イベント</span>':''}</summary><div class="monster-locations">${dungeons.length
     ?`<strong>出現ダンジョン</strong><ul>${dungeons.map(dungeon => `<li>${esc(countries[dungeon])} · ${esc(dungeon)}</li>`).join("")}</ul>`
-    :`<strong>出現マップ</strong>${mapCountries?.length
+    :`<strong>${specialAppearance?'出現条件':'出現マップ'}</strong>${specialAppearance?`<div>${esc(specialAppearance)}</div>`:''}${mapCountries?.length
      ? `<ul>${mapCountries.map(country=>`<li>${esc(appearanceSources?.includes('賞金首')?'賞金首('+country+')':country)}</li>`).join('')}</ul>`
-     : appearanceSources?.includes('賞金首') ? '<div>賞金首(国名未確認)</div>' : '<div>未確認</div>'}`}</div></details>`
+     : appearanceSources?.includes('賞金首') ? '<div>賞金首(国名未確認)</div>' : specialAppearance ? '' : '<div>未確認</div>'}`}</div></details>`
   ).join('');
  }
  const query=normalizeJapaneseSearch($('#monster-search').value.trim());
