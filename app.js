@@ -256,6 +256,7 @@ $('#tabs').onclick=ev=>{const b=ev.target.closest('[data-season]');if(b){active=
  detail(Number(button.dataset.event));
  if(matchMedia('(max-width:760px)').matches)$('#detail').classList.add('open');
 };
+$('#timeline-detail-backdrop').addEventListener('click',()=>$('#detail').classList.remove('open'));
 $('#detail').onclick=ev=>{if(ev.target.closest('.close'))$('#detail').classList.remove('open');};document.onkeydown=e=>{if(e.key==='Escape')$('#detail').classList.remove('open');};for(const id of ['query','type','reference','future'])$('#'+id).addEventListener(id==='query'?'input':'change',draw);
 const WEB_NAMES={'虹彩の星霊':'幻獣-虹彩の星霊','跋淵の砦':'羽の国-アビスフォート','天穹の聖約':'羽の国II古代遺物ガチャ-天穹の聖約','浄化の庭':'羽の国-浄化の庭','秩序の神殿':'羽の国-秩序の神殿','陽炎の尖塔':'羽の国-炎陽の尖塔','君臨の巣窟':'羽の国-君臨の巣窟'};
 const CYCLE_REWARDS=files.recurring.definitions.rewards;
@@ -415,45 +416,72 @@ function combatChange(){let a=document.querySelector('#change-from').value,b=doc
 combatOptions();combatSkills();refillChange();
 document.querySelector('#combat-tier').onchange=()=>{refillCombatClasses();combatSkills();};
 document.querySelector('#combat-class').onchange=combatSkills;document.querySelector('#combat-rank').onchange=combatSkills;document.querySelector('#combat-search').oninput=combatSkills;document.querySelector('#change-tier').onchange=refillChange;document.querySelector('#change-from').onchange=combatChange;document.querySelector('#change-to').onchange=combatChange;
-function renderMonsterList(){
- const {countries}=files.monsters;
- const monsters=files.monsters.monsters.filter(monster=>monster.appearanceType!=='summon');
- const list=$('#monster-list');
- const countryFilter=$('#monster-country');
- if(!list.hasChildNodes()){
-  for(const country of new Set(Object.values(countries))) countryFilter.add(new Option(country,country));
-  countryFilter.add(new Option('その他','other'));
-  list.innerHTML=monsters.map(({name,dungeons,image,mapCountries,appearanceSources,appearanceType,specialAppearance})=>{
-   const isBounty=appearanceSources?.includes('賞金首');
-   const dungeonLocations=dungeons.length
-    ?'<strong>出現ダンジョン</strong><ul>'+dungeons.map(dungeon=>'<li>'+esc(countries[dungeon])+' · '+esc(dungeon)+'</li>').join('')+'</ul>'
-    :'';
-   const fieldLocations=mapCountries?.length
-    ?'<ul>'+mapCountries.map(country=>'<li>'+esc(isBounty?'賞金首('+country+')':country)+'</li>').join('')+'</ul>'
-    :isBounty?'<div>賞金首(国名未確認)</div>':'';
-   const appearance=specialAppearance?'<strong>出現条件</strong><div>'+esc(specialAppearance)+'</div>':'';
-   const field=fieldLocations?'<strong>出現マップ</strong>'+fieldLocations:'';
-   const locations=dungeonLocations+appearance+field||'<strong>出現マップ</strong><div>未確認</div>';
-   const icon=image?'<img class="monster-icon" src="'+esc(image)+'" alt="" loading="lazy" decoding="async">':'';
-   const tag=appearanceType==='event'?'<span class="tag">期間限定イベント</span>':'';
-   return '<details class="monster-entry"><summary>'+icon+esc(name)+tag+'</summary><div class="monster-locations">'+locations+'</div></details>';
-  }).join('');
- }
- const query=normalizeJapaneseSearch($('#monster-search').value.trim());
- const country=countryFilter.value;
- const dungeon=$('#monster-dungeon').value;
- let count=0;
- monsters.forEach(({name,dungeons,mapCountries,appearanceType},index)=>{
-  const matchesCountry=!country||(country==='other'
-   ?appearanceType==='event'
-   :mapCountries?.includes(country)||dungeons.some(location=>countries[location]===country));
-  const matches=normalizeJapaneseSearch(name).includes(query)
-   &&(!dungeon||(dungeon==='yes')===Boolean(dungeons.length))
-   &&matchesCountry;
-  list.children[index].hidden=!matches;
-  if(matches)count++;
+for(const dialog of document.querySelectorAll('dialog[data-close-on-backdrop]')){
+ const isOutside=event=>{
+  if(event.target!==dialog)return false;
+  const bounds=dialog.getBoundingClientRect();
+  return event.clientX<bounds.left||event.clientX>=bounds.right
+   ||event.clientY<bounds.top||event.clientY>=bounds.bottom;
+ };
+ let startedOutside=false;
+ dialog.addEventListener('pointerdown',event=>{
+  startedOutside=event.isPrimary&&event.button===0&&isOutside(event);
  });
- $('#monster-count').textContent=count?count+'件':"該当する魔物はいません。";
+ dialog.addEventListener('pointercancel',()=>{startedOutside=false;});
+ dialog.addEventListener('click',event=>{
+  const shouldClose=startedOutside&&event.detail>0&&isOutside(event);
+  startedOutside=false;
+  if(shouldClose)dialog.close();
+ });
+ dialog.addEventListener('close',()=>{startedOutside=false;});
+}
+
+const monsterCountries=files.monsters.countries;
+const visibleMonsters=files.monsters.monsters.filter(monster=>monster.appearanceType!=='summon');
+const monsterCountryFilter=$('#monster-country');
+const monsterCountryOrder=[...new Set(Object.values(monsterCountries))];
+for(const country of monsterCountryOrder)monsterCountryFilter.add(new Option(country,country));
+monsterCountryFilter.add(new Option('その他','other'));
+function monsterIcon(image){
+ return image?'<img class="companion-icon" src="'+esc(image)+'" alt="" loading="lazy" decoding="async">':'';
+}
+function renderMonsterList(){
+ const query=normalizeJapaneseSearch($('#monster-search').value.trim());
+ const country=monsterCountryFilter.value;
+ const dungeon=$('#monster-dungeon').value;
+ const groups=new Map([...monsterCountryOrder,'その他'].map(label=>[label,[]]));
+ let count=0;
+ visibleMonsters.forEach(({name,dungeons,image,mapCountries,appearanceType},index)=>{
+  const locations=[...dungeons.map(dungeonName=>monsterCountries[dungeonName]),...(mapCountries||[])];
+  const isEvent=appearanceType==='event';
+  const matchesCountry=!country||(country==='other'?isEvent:locations.includes(country));
+  if(!matchesCountry||!normalizeJapaneseSearch(name).includes(query)
+    ||(dungeon&&(dungeon==='yes')!==Boolean(dungeons.length)))return;
+  const heading=isEvent?'その他':country||locations[0]||'その他';
+  groups.get(heading).push('<li class="catalogue-list-card">'+monsterIcon(image)
+   +'<div><strong>'+esc(name)+'</strong>'+(isEvent?'<small>期間限定イベント</small>':'')+'</div>'
+   +'<button type="button" data-monster-index="'+index+'" aria-haspopup="dialog" aria-label="'+esc(name)+'の詳細">詳細</button></li>');
+  count++;
+ });
+ $('#monster-list').innerHTML=[...groups].filter(([,cards])=>cards.length).map(([heading,cards])=>
+  '<section><h3>'+esc(heading)+'</h3><ul class="catalogue-list-grid">'+cards.join('')+'</ul></section>').join('');
+ $('#monster-count').textContent=count?count+'件':'該当する魔物はいません。';
+}
+function openMonsterDetail({name,image,dungeons,mapCountries,appearanceSources,appearanceType,specialAppearance}){
+ $('#monster-detail-name').textContent=name;
+ $('#monster-detail-portrait').innerHTML=monsterIcon(image);
+ $('#monster-detail-event').hidden=appearanceType!=='event';
+ const isBounty=appearanceSources?.includes('賞金首');
+ const dungeonLocations=dungeons.length
+  ?'<h3>出現ダンジョン</h3><ul>'+dungeons.map(dungeon=>'<li>'+esc(monsterCountries[dungeon])+' · '+esc(dungeon)+'</li>').join('')+'</ul>'
+  :'';
+ const fieldLocations=mapCountries?.length
+  ?'<ul>'+mapCountries.map(country=>'<li>'+esc(isBounty?'賞金首('+country+')':country)+'</li>').join('')+'</ul>'
+  :isBounty?'<p>賞金首(国名未確認)</p>':'';
+ const appearance=specialAppearance?'<h3>出現条件</h3><p>'+esc(specialAppearance)+'</p>':'';
+ const field=fieldLocations?'<h3>出現マップ</h3>'+fieldLocations:'';
+ $('#monster-detail-locations').innerHTML=dungeonLocations+appearance+field||'<h3>出現マップ</h3><p>未確認</p>';
+ $('#monster-detail').showModal();
 }
 function normalizeJapaneseSearch(name){
  return name.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,kana=>String.fromCharCode(kana.charCodeAt(0)-0x60));
@@ -461,6 +489,10 @@ function normalizeJapaneseSearch(name){
 $('#monster-search').addEventListener('input',renderMonsterList);
 $('#monster-country').addEventListener('change',renderMonsterList);
 $('#monster-dungeon').addEventListener('change',renderMonsterList);
+$('#monster-list').addEventListener('click',event=>{
+ const button=event.target.closest('[data-monster-index]');
+ if(button)openMonsterDetail(visibleMonsters[Number(button.dataset.monsterIndex)]);
+});
 const companionCountries={Ignis:'イグニス',Aeperis:'エポルシ','Crossover guests':'コラボ'};
 const companionGiftGroups={Book:'本',Commodity:'日用品',Flower:'花',Valuables:'貴重品'};
 function companionCountryName(country){return companionCountries[country]||country||'所属国未確認';}
@@ -502,8 +534,8 @@ function filterCompanions(){
   if(!query||normalizeJapaneseSearch(row.name).includes(query)||bonuses.length)groups.get(name).push({row,bonuses});
  }
  $('#companion-list').innerHTML=[...groups].filter(([,rows])=>rows.length).map(([name,rows])=>
-  '<section class="companion-country-group"><h3>'+esc(name)+'</h3><ul class="companion-list-grid">'+rows.map(({row,bonuses})=>
-   '<li class="companion-list-card">'+companionIcon(row)+'<div><strong>'+esc(row.name)+'</strong>'+[row.collaboration,row.eventName,row.job,...bonuses].filter(Boolean).map(label=>'<small>'+esc(label)+'</small>').join('')+'</div>'
+  '<section class="companion-country-group"><h3>'+esc(name)+'</h3><ul class="catalogue-list-grid">'+rows.map(({row,bonuses})=>
+   '<li class="catalogue-list-card">'+companionIcon(row)+'<div><strong>'+esc(row.name)+'</strong>'+[row.collaboration,row.eventName,row.job,...bonuses].filter(Boolean).map(label=>'<small>'+esc(label)+'</small>').join('')+'</div>'
    +'<button type="button" data-companion-id="'+esc(row.id)+'" aria-label="'+esc(row.name)+'の詳細">詳細</button></li>'
   ).join('')+'</ul></section>'
  ).join('')||'<p>条件に一致する仲間はいません。</p>';
@@ -750,24 +782,46 @@ function loadSkillPosts(){
 skillShareReadHash();
 
 const cookingCountry=$('#cooking-country');
+const cookingRarity=$('#cooking-rarity');
+const cookingPermanent=$('#cooking-permanent');
 for(const country of new Set(files.cooking.recipes.map(row=>row.country))){
  cookingCountry.add(new Option(country,country));
 }
+const cookingRarities=new Set(files.cooking.recipes.map(row=>row.rarity));
+for(const rarity of ['N','R','SR','SSR','UR','LR'].filter(rarity=>cookingRarities.has(rarity))){
+ cookingRarity.add(new Option(rarity,rarity));
+}
+const cookingStats=new Set(files.cooking.recipes.flatMap(row=>row.permanentBonuses?.map(bonus=>bonus.stat)||[]));
+for(const stat of cookingStats){
+ cookingPermanent.add(new Option(stat,stat));
+}
 function renderCooking(){
  const query=normalizeJapaneseSearch($('#cooking-search').value.trim());
- const recipes=files.cooking.recipes.filter(row=>
-  (!cookingCountry.value||row.country===cookingCountry.value)
-  &&(!query||[row.name,row.effect,...row.ingredients.map(item=>item.name)].some(text=>normalizeJapaneseSearch(text).includes(query))));
+ const permanentFilter=cookingPermanent.value;
+ const recipes=files.cooking.recipes.filter(row=>{
+  if(cookingCountry.value&&row.country!==cookingCountry.value)return false;
+  if(cookingRarity.value&&row.rarity!==cookingRarity.value)return false;
+  const bonuses=row.permanentBonuses||[];
+  const matchesPermanent=permanentFilter==='yes'?bonuses.length>0
+   :permanentFilter==='no'?bonuses.length===0
+   :!permanentFilter||bonuses.some(bonus=>bonus.stat===permanentFilter);
+  return matchesPermanent&&(!query||[
+   row.name,row.rarity,row.effect,...row.ingredients.map(item=>item.name),...bonuses.map(bonus=>bonus.stat),
+  ].some(text=>normalizeJapaneseSearch(text).includes(query)));
+ });
  $('#cooking-count').textContent=recipes.length+'件';
  $('#cooking-results').innerHTML=recipes.length
-  ?'<div class="equipment-table-wrap"><table class="equipment-table"><thead><tr><th scope="col">料理</th><th scope="col">国</th><th scope="col">効果</th><th scope="col">食材</th></tr></thead><tbody>'
+  ?'<div class="equipment-table-wrap"><table class="equipment-table"><thead><tr><th scope="col">料理</th><th scope="col">国</th><th scope="col">効果</th><th scope="col">永続ステータス</th><th scope="col">食材</th></tr></thead><tbody>'
     +recipes.map(row=>'<tr><th scope="row">'+itemLabel(row.name,row.image)+' <span class="tag">'+esc(row.rarity)+'</span></th>'
      +'<td>'+esc(row.country)+'</td><td>'+esc(row.effect)+'</td><td>'
+     +(row.permanentBonuses?.map(bonus=>esc(bonus.stat)+' +'+esc(bonus.percent)+'%').join('<br>')||'—')+'</td><td>'
      +(row.ingredients.map(item=>itemLabel(item.name,item.image)+' ×'+esc(item.quantity)).join('、')||'—')+'</td></tr>').join('')
     +'</tbody></table></div>'
   :'<p>条件に一致する料理はありません。</p>';
 }
 cookingCountry.addEventListener('change',renderCooking);
+cookingRarity.addEventListener('change',renderCooking);
+cookingPermanent.addEventListener('change',renderCooking);
 $('#cooking-search').addEventListener('input',renderCooking);
 
 const DESTINY=files.destiny;

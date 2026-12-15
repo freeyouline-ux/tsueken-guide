@@ -159,7 +159,13 @@
       "rarity": "SR",
       "effect": "戦闘中に攻撃力+20%、1回の戦闘終了まで持続する。",
       "ingredients": [],
-      "image": "assets/cooking/7520.webp"
+      "image": "assets/cooking/7520.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "冒険者向けの特製定食",
@@ -167,7 +173,13 @@
       "rarity": "SSR",
       "effect": "戦闘中に攻撃力+30%、1回の戦闘終了まで持続する。",
       "ingredients": [],
-      "image": "assets/cooking/7521.webp"
+      "image": "assets/cooking/7521.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "百味串しゃぶ",
@@ -196,7 +208,13 @@
           "image": "assets/cooking/8101.webp"
         }
       ],
-      "image": "assets/cooking/7522.webp"
+      "image": "assets/cooking/7522.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "百味鍋",
@@ -220,7 +238,13 @@
           "image": "assets/cooking/8050.webp"
         }
       ],
-      "image": "assets/cooking/7523.webp"
+      "image": "assets/cooking/7523.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "千灯ゼリー",
@@ -239,7 +263,13 @@
           "image": "assets/cooking/43001.webp"
         }
       ],
-      "image": "assets/cooking/7524.webp"
+      "image": "assets/cooking/7524.webp",
+      "permanentBonuses": [
+        {
+          "stat": "速度",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "夢の一周年",
@@ -247,7 +277,25 @@
       "rarity": "UR",
       "effect": "戦闘中にダメージ増加とダメージ抵抗を一時的に増加させる料理。",
       "ingredients": [],
-      "image": "assets/cooking/7525.webp"
+      "image": "assets/cooking/7525.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 2.0
+        },
+        {
+          "stat": "防御力",
+          "percent": 2.0
+        },
+        {
+          "stat": "体力",
+          "percent": 2.0
+        },
+        {
+          "stat": "速度",
+          "percent": 2.0
+        }
+      ]
     },
     {
       "name": "極上ちまき",
@@ -255,7 +303,13 @@
       "rarity": "UR",
       "effect": "戦闘中に最大体力+40%、1回の戦闘終了まで持続する。",
       "ingredients": [],
-      "image": "assets/cooking/7526.webp"
+      "image": "assets/cooking/7526.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 3.0
+        }
+      ]
     },
     {
       "name": "月華の黄金月餅",
@@ -263,7 +317,13 @@
       "rarity": "UR",
       "effect": "戦闘中に攻撃力+30%、精度+15%、1回の戦闘終了まで持続する。",
       "ingredients": [],
-      "image": "assets/cooking/7527.webp"
+      "image": "assets/cooking/7527.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 3.0
+        }
+      ]
     },
     {
       "name": "ミニクッキー",
@@ -363,7 +423,13 @@
           "image": "assets/cooking/8121.webp"
         }
       ],
-      "image": "assets/cooking/7554.webp"
+      "image": "assets/cooking/7554.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "カンスティンバーガー",
@@ -382,7 +448,13 @@
           "image": "assets/cooking/8124.webp"
         }
       ],
-      "image": "assets/cooking/7555.webp"
+      "image": "assets/cooking/7555.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "甘酢ドゥドゥ肉",
@@ -401,7 +473,13 @@
           "image": "assets/cooking/8126.webp"
         }
       ],
-      "image": "assets/cooking/7556.webp"
+      "image": "assets/cooking/7556.webp",
+      "permanentBonuses": [
+        {
+          "stat": "速度",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "ドゥドゥベリーワイン",
@@ -420,7 +498,13 @@
           "image": "assets/cooking/8126.webp"
         }
       ],
-      "image": "assets/cooking/7557.webp"
+      "image": "assets/cooking/7557.webp",
+      "permanentBonuses": [
+        {
+          "stat": "速度",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "蜜汁目玉焼き",
@@ -444,7 +528,13 @@
           "image": "assets/items/8128.webp"
         }
       ],
-      "image": "assets/items/7558.webp"
+      "image": "assets/items/7558.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "ラズベリーケーキ",
@@ -468,7 +558,13 @@
           "image": "assets/items/8128.webp"
         }
       ],
-      "image": "assets/items/7559.webp"
+      "image": "assets/items/7559.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "クラウンミートピザ",
@@ -492,7 +588,13 @@
           "image": "assets/items/8130.webp"
         }
       ],
-      "image": "assets/items/7560.webp"
+      "image": "assets/items/7560.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 3.0
+        }
+      ]
     },
     {
       "name": "トリュフケバブ",
@@ -521,7 +623,13 @@
           "image": "assets/items/8130.webp"
         }
       ],
-      "image": "assets/items/7561.webp"
+      "image": "assets/items/7561.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 7.0
+        }
+      ]
     },
     {
       "name": "焼きキノコ",
@@ -636,7 +744,13 @@
           "image": "assets/cooking/8145.webp"
         }
       ],
-      "image": "assets/cooking/7604.webp"
+      "image": "assets/cooking/7604.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "タジン鍋の煮込み",
@@ -660,7 +774,13 @@
           "image": "assets/cooking/8143.webp"
         }
       ],
-      "image": "assets/cooking/7605.webp"
+      "image": "assets/cooking/7605.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "栗と肉のロースト",
@@ -684,7 +804,13 @@
           "image": "assets/cooking/8147.webp"
         }
       ],
-      "image": "assets/cooking/7606.webp"
+      "image": "assets/cooking/7606.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "甘栗",
@@ -703,7 +829,13 @@
           "image": "assets/cooking/8147.webp"
         }
       ],
-      "image": "assets/cooking/7607.webp"
+      "image": "assets/cooking/7607.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "太陽の光輪",
@@ -727,7 +859,13 @@
           "image": "assets/items/8149.webp"
         }
       ],
-      "image": "assets/items/7608.webp"
+      "image": "assets/items/7608.webp",
+      "permanentBonuses": [
+        {
+          "stat": "速度",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "ごった煮カレー",
@@ -756,7 +894,13 @@
           "image": "assets/items/8149.webp"
         }
       ],
-      "image": "assets/items/7609.webp"
+      "image": "assets/items/7609.webp",
+      "permanentBonuses": [
+        {
+          "stat": "速度",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "超越の舞",
@@ -780,7 +924,13 @@
           "image": "assets/items/8151.webp"
         }
       ],
-      "image": "assets/items/7610.webp"
+      "image": "assets/items/7610.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 3.0
+        }
+      ]
     },
     {
       "name": "満月の夜",
@@ -809,7 +959,13 @@
           "image": "assets/items/8151.webp"
         }
       ],
-      "image": "assets/items/7611.webp"
+      "image": "assets/items/7611.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 7.0
+        }
+      ]
     },
     {
       "name": "さっぱり海藻",
@@ -890,7 +1046,13 @@
           "image": "assets/cooking/8164.webp"
         }
       ],
-      "image": "assets/cooking/7654.webp"
+      "image": "assets/cooking/7654.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "海の味",
@@ -914,7 +1076,13 @@
           "image": "assets/cooking/8164.webp"
         }
       ],
-      "image": "assets/cooking/7655.webp"
+      "image": "assets/cooking/7655.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "花魚の天ぷら",
@@ -938,7 +1106,13 @@
           "image": "assets/cooking/8164.webp"
         }
       ],
-      "image": "assets/cooking/7656.webp"
+      "image": "assets/cooking/7656.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "源氏たこ焼き",
@@ -962,7 +1136,13 @@
           "image": "assets/items/8166.webp"
         }
       ],
-      "image": "assets/items/7658.webp"
+      "image": "assets/items/7658.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "厄落としの刺身",
@@ -986,7 +1166,13 @@
           "image": "assets/items/8166.webp"
         }
       ],
-      "image": "assets/items/7659.webp"
+      "image": "assets/items/7659.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "珍味盛り合わせ",
@@ -1010,7 +1196,13 @@
           "image": "assets/items/8168.webp"
         }
       ],
-      "image": "assets/items/7660.webp"
+      "image": "assets/items/7660.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 3.0
+        }
+      ]
     },
     {
       "name": "ロブスターのバター焼き",
@@ -1039,7 +1231,13 @@
           "image": "assets/items/8168.webp"
         }
       ],
-      "image": "assets/items/7661.webp"
+      "image": "assets/items/7661.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 7.0
+        }
+      ]
     },
     {
       "name": "激ウマ肉炒め",
@@ -1144,7 +1342,13 @@
           "image": "assets/cooking/8182.webp"
         }
       ],
-      "image": "assets/cooking/7704.webp"
+      "image": "assets/cooking/7704.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "ほろほろ煮豚",
@@ -1168,7 +1372,13 @@
           "image": "assets/cooking/8182.webp"
         }
       ],
-      "image": "assets/cooking/7705.webp"
+      "image": "assets/cooking/7705.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "タケノコと肉の煮物",
@@ -1187,7 +1397,13 @@
           "image": "assets/cooking/8184.webp"
         }
       ],
-      "image": "assets/cooking/7706.webp"
+      "image": "assets/cooking/7706.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "煮込み団子",
@@ -1206,7 +1422,13 @@
           "image": "assets/cooking/8180.webp"
         }
       ],
-      "image": "assets/cooking/7707.webp"
+      "image": "assets/cooking/7707.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "将軍蟹の煮込み",
@@ -1230,7 +1452,13 @@
           "image": "assets/items/8186.webp"
         }
       ],
-      "image": "assets/items/7708.webp"
+      "image": "assets/items/7708.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "黄金炒め",
@@ -1254,7 +1482,13 @@
           "image": "assets/items/8186.webp"
         }
       ],
-      "image": "assets/items/7709.webp"
+      "image": "assets/items/7709.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "山海珍味鍋",
@@ -1278,7 +1512,13 @@
           "image": "assets/items/8188.webp"
         }
       ],
-      "image": "assets/items/7710.webp"
+      "image": "assets/items/7710.webp",
+      "permanentBonuses": [
+        {
+          "stat": "速度",
+          "percent": 3.0
+        }
+      ]
     },
     {
       "name": "黄金餃子",
@@ -1307,7 +1547,13 @@
           "image": "assets/items/8188.webp"
         }
       ],
-      "image": "assets/items/7711.webp"
+      "image": "assets/items/7711.webp",
+      "permanentBonuses": [
+        {
+          "stat": "速度",
+          "percent": 7.0
+        }
+      ]
     },
     {
       "name": "星夜サラダ",
@@ -1422,7 +1668,13 @@
           "image": "assets/cooking/8204.webp"
         }
       ],
-      "image": "assets/cooking/7754.webp"
+      "image": "assets/cooking/7754.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "香ばしい肉巻き",
@@ -1446,7 +1698,13 @@
           "image": "assets/cooking/8202.webp"
         }
       ],
-      "image": "assets/cooking/7755.webp"
+      "image": "assets/cooking/7755.webp",
+      "permanentBonuses": [
+        {
+          "stat": "速度",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "呪文貝焼き",
@@ -1470,7 +1728,13 @@
           "image": "assets/cooking/8204.webp"
         }
       ],
-      "image": "assets/cooking/7756.webp"
+      "image": "assets/cooking/7756.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "雲上のフルーツタルト",
@@ -1494,7 +1758,13 @@
           "image": "assets/cooking/8202.webp"
         }
       ],
-      "image": "assets/cooking/7757.webp"
+      "image": "assets/cooking/7757.webp",
+      "permanentBonuses": [
+        {
+          "stat": "速度",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "サニーシチュー",
@@ -1518,7 +1788,13 @@
           "image": "assets/items/8206.webp"
         }
       ],
-      "image": "assets/items/7758.webp"
+      "image": "assets/items/7758.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "聖光のあめ煮",
@@ -1542,7 +1818,13 @@
           "image": "assets/items/8206.webp"
         }
       ],
-      "image": "assets/items/7759.webp"
+      "image": "assets/items/7759.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "キラキラアイス",
@@ -1566,7 +1848,13 @@
           "image": "assets/items/8208.webp"
         }
       ],
-      "image": "assets/items/7760.webp"
+      "image": "assets/items/7760.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 3.0
+        }
+      ]
     },
     {
       "name": "ファントムケーキ",
@@ -1595,7 +1883,13 @@
           "image": "assets/items/8208.webp"
         }
       ],
-      "image": "assets/items/7761.webp"
+      "image": "assets/items/7761.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 7.0
+        }
+      ]
     },
     {
       "name": "海洋プリン",
@@ -1700,7 +1994,13 @@
           "image": "assets/cooking/8220.webp"
         }
       ],
-      "image": "assets/cooking/7804.webp"
+      "image": "assets/cooking/7804.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "パチパチソーダ",
@@ -1724,7 +2024,13 @@
           "image": "assets/cooking/8224.webp"
         }
       ],
-      "image": "assets/cooking/7805.webp"
+      "image": "assets/cooking/7805.webp",
+      "permanentBonuses": [
+        {
+          "stat": "速度",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "カボチャプリン",
@@ -1748,7 +2054,13 @@
           "image": "assets/cooking/8222.webp"
         }
       ],
-      "image": "assets/cooking/7806.webp"
+      "image": "assets/cooking/7806.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "アイスクリーム",
@@ -1772,7 +2084,13 @@
           "image": "assets/cooking/8224.webp"
         }
       ],
-      "image": "assets/cooking/7807.webp"
+      "image": "assets/cooking/7807.webp",
+      "permanentBonuses": [
+        {
+          "stat": "速度",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "水晶スムージー",
@@ -1796,7 +2114,13 @@
           "image": "assets/items/8226.webp"
         }
       ],
-      "image": "assets/items/7808.webp"
+      "image": "assets/items/7808.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "パイナップルホットドッグ",
@@ -1825,7 +2149,13 @@
           "image": "assets/items/8226.webp"
         }
       ],
-      "image": "assets/items/7809.webp"
+      "image": "assets/items/7809.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "メテオスペシャル",
@@ -1849,7 +2179,13 @@
           "image": "assets/items/8228.webp"
         }
       ],
-      "image": "assets/items/7810.webp"
+      "image": "assets/items/7810.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 3.0
+        }
+      ]
     },
     {
       "name": "星空ムース",
@@ -1878,7 +2214,13 @@
           "image": "assets/items/8228.webp"
         }
       ],
-      "image": "assets/items/7811.webp"
+      "image": "assets/items/7811.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 7.0
+        }
+      ]
     },
     {
       "name": "火竜の実のサラダ",
@@ -1993,7 +2335,13 @@
           "image": "assets/cooking/8244.webp"
         }
       ],
-      "image": "assets/cooking/7854.webp"
+      "image": "assets/cooking/7854.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "激辛肉スープ",
@@ -2017,7 +2365,13 @@
           "image": "assets/cooking/8240.webp"
         }
       ],
-      "image": "assets/cooking/7855.webp"
+      "image": "assets/cooking/7855.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "黄金のエビ玉",
@@ -2036,7 +2390,13 @@
           "image": "assets/cooking/8244.webp"
         }
       ],
-      "image": "assets/cooking/7856.webp"
+      "image": "assets/cooking/7856.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "火竜ジャムのエビ焼き",
@@ -2055,7 +2415,13 @@
           "image": "assets/cooking/8244.webp"
         }
       ],
-      "image": "assets/cooking/7857.webp"
+      "image": "assets/cooking/7857.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "極地のエビ料理",
@@ -2079,7 +2445,13 @@
           "image": "assets/cooking/8244.webp"
         }
       ],
-      "image": "assets/items/7858.webp"
+      "image": "assets/items/7858.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "果肉入りロールケーキ",
@@ -2103,7 +2475,13 @@
           "image": "assets/items/8246.webp"
         }
       ],
-      "image": "assets/items/7859.webp"
+      "image": "assets/items/7859.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "氷と炎の踊り",
@@ -2127,7 +2505,13 @@
           "image": "assets/items/8248.webp"
         }
       ],
-      "image": "assets/cooking/7860.webp"
+      "image": "assets/cooking/7860.webp",
+      "permanentBonuses": [
+        {
+          "stat": "速度",
+          "percent": 3.0
+        }
+      ]
     },
     {
       "name": "氷と炎の交わり",
@@ -2156,7 +2540,13 @@
           "image": "assets/items/8248.webp"
         }
       ],
-      "image": "assets/cooking/7861.webp"
+      "image": "assets/cooking/7861.webp",
+      "permanentBonuses": [
+        {
+          "stat": "速度",
+          "percent": 7.0
+        }
+      ]
     },
     {
       "name": "アップルタルト",
@@ -2266,7 +2656,13 @@
           "image": "assets/cooking/8260.webp"
         }
       ],
-      "image": "assets/cooking/7904.webp"
+      "image": "assets/cooking/7904.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "ナマコの琥珀スープ",
@@ -2290,7 +2686,13 @@
           "image": "assets/cooking/8264.webp"
         }
       ],
-      "image": "assets/cooking/7905.webp"
+      "image": "assets/cooking/7905.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "青水晶の雫",
@@ -2309,7 +2711,13 @@
           "image": "assets/cooking/8262.webp"
         }
       ],
-      "image": "assets/cooking/7906.webp"
+      "image": "assets/cooking/7906.webp",
+      "permanentBonuses": [
+        {
+          "stat": "攻撃力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "琥珀チーズグラタン",
@@ -2333,7 +2741,13 @@
           "image": "assets/cooking/8260.webp"
         }
       ],
-      "image": "assets/cooking/7907.webp"
+      "image": "assets/cooking/7907.webp",
+      "permanentBonuses": [
+        {
+          "stat": "体力",
+          "percent": 1.0
+        }
+      ]
     },
     {
       "name": "ピンクダイヤ煮込み",
@@ -2357,7 +2771,13 @@
           "image": "assets/items/8266.webp"
         }
       ],
-      "image": "assets/items/7908.webp"
+      "image": "assets/items/7908.webp",
+      "permanentBonuses": [
+        {
+          "stat": "速度",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "ピンクダイヤ焼きナマコ",
@@ -2381,7 +2801,13 @@
           "image": "assets/items/8266.webp"
         }
       ],
-      "image": "assets/items/7909.webp"
+      "image": "assets/items/7909.webp",
+      "permanentBonuses": [
+        {
+          "stat": "速度",
+          "percent": 1.5
+        }
+      ]
     },
     {
       "name": "月と星の宴",
@@ -2405,7 +2831,13 @@
           "image": "assets/items/8268.webp"
         }
       ],
-      "image": "assets/items/7910.webp"
+      "image": "assets/items/7910.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 3.0
+        }
+      ]
     },
     {
       "name": "宝石の饗宴",
@@ -2434,7 +2866,13 @@
           "image": "assets/items/8268.webp"
         }
       ],
-      "image": "assets/items/7911.webp"
+      "image": "assets/items/7911.webp",
+      "permanentBonuses": [
+        {
+          "stat": "防御力",
+          "percent": 7.0
+        }
+      ]
     }
   ]
 }
