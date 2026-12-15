@@ -9,7 +9,7 @@
     "将軍陵": "龍の国",
     "青雲観": "龍の国",
     "古剣城": "龍の国",
-    "仙海雲舟": "龍の国",
+    "仙海の神船": "龍の国",
     "結晶螺旋樹": "羽の国",
     "永遠の花園": "羽の国",
     "アビスフォート": "羽の国",
@@ -21,23 +21,23 @@
     "楽園の海賊船": "ハーパディ",
     "海皇潜水艦": "ハーパディ",
     "ゼンマイ要塞": "ハーパディ",
-    "天体観測所": "ハーパディ",
+    "天文観測所": "ハーパディ",
     "タイタンバルーン": "ハーパディ",
     "星空の城": "ハーパディ",
-    "氷柱の尖塔": "イグニス",
-    "黒岩遺跡": "イグニス",
-    "永霜の聖堂": "イグニス",
+    "氷柱の塔": "イグニス",
+    "黒岩の遺跡": "イグニス",
+    "永霜聖堂": "イグニス",
     "炎獄の玉座": "イグニス",
     "月の宮殿": "イグニス",
     "赤炎の楔": "イグニス",
     "起源の門": "イグニス",
-    "暴風の柱": "エポルシ",
+    "ハリケーンの柱": "エポルシ",
     "潮汐殿": "エポルシ",
     "灼溶城": "エポルシ",
-    "磐岩の門陣": "エポルシ",
+    "磐岩闘場": "エポルシ",
     "曙光聖庭": "エポルシ",
     "幽蝕深淵": "エポルシ",
-    "天隕の雲台": "エポルシ"
+    "天隕要塞": "エポルシ"
   },
   "monsters": [
     {
@@ -45,14 +45,20 @@
       "dungeons": [
         "封魔の渓谷"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3247.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3247.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "アラームソルジャー",
       "dungeons": [
         "不思議な時計塔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3320.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3320.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "闇玉獣",
@@ -60,24 +66,33 @@
         "幽蝕深淵"
       ],
       "monsterId": 3381,
-      "image": "assets/monsters/3381.webp"
+      "image": "assets/monsters/3381.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "幽影",
       "dungeons": [
         "幽蝕深淵",
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3532,
-      "image": "assets/monsters/3532.webp"
+      "image": "assets/monsters/3532.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "イエティマンモス",
       "dungeons": [
-        "永霜の聖堂",
+        "永霜聖堂",
         "月の宮殿"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3354.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3354.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "イカリザメ",
@@ -85,7 +100,10 @@
         "楽園の海賊船",
         "海皇潜水艦"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3463.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3463.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "イッカク",
@@ -94,74 +112,98 @@
         "源水大社",
         "黄泉閣"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3238.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3238.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "イノシシ",
       "dungeons": [
         "世界樹"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3206.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3206.png",
+      "mapCountries": [
+        "森の国"
+      ]
     },
     {
       "name": "炎刃竜",
       "dungeons": [
         "灼溶城",
-        "磐岩の門陣"
+        "磐岩闘場"
       ],
       "monsterId": 3526,
-      "image": "https://www.purrwikimania.com/assets/visage/m_3526.webp"
+      "image": "https://www.purrwikimania.com/assets/visage/m_3526.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "迅風竜",
       "dungeons": [
-        "暴風の柱",
+        "ハリケーンの柱",
         "潮汐殿",
         "灼溶城",
-        "磐岩の門陣"
+        "磐岩闘場"
       ],
       "monsterId": 3521,
-      "image": "https://www.purrwikimania.com/assets/visage/m_3521.webp"
+      "image": "https://www.purrwikimania.com/assets/visage/m_3521.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "雷ヤモリ",
       "dungeons": [
         "曙光聖庭",
         "幽蝕深淵",
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3370,
-      "image": "assets/monsters/3370.webp"
+      "image": "assets/monsters/3370.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "雷トカゲ竜",
       "dungeons": [
         "曙光聖庭",
         "幽蝕深淵",
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3529,
-      "image": "assets/monsters/3529.webp"
+      "image": "assets/monsters/3529.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "爆雷獣",
       "dungeons": [
         "曙光聖庭",
         "幽蝕深淵",
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3666,
-      "image": "assets/monsters/3666.webp"
+      "image": "assets/monsters/3666.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "裂空獣",
       "dungeons": [
-        "暴風の柱",
+        "ハリケーンの柱",
         "潮汐殿",
         "灼溶城"
       ],
       "monsterId": 3662,
-      "image": "assets/monsters/3662.webp"
+      "image": "assets/monsters/3662.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "エンプティネス",
@@ -177,14 +219,20 @@
         "楽園の海賊船",
         "海皇潜水艦"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3464.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3464.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "かかし",
       "dungeons": [
         "青雲観"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3270.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3270.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "カッパ",
@@ -192,7 +240,10 @@
         "源水大社",
         "黄泉閣"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3241.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3241.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "カブト武士",
@@ -201,7 +252,10 @@
         "源水大社",
         "黄泉閣"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3436.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3436.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "かまいたち",
@@ -209,49 +263,70 @@
         "海の宮遺跡",
         "源水大社"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3441.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3441.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "からくりサソリ",
       "dungeons": [
         "機神山"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3225.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3225.png",
+      "mapCountries": [
+        "山の国"
+      ]
     },
     {
       "name": "からくりロブスター",
       "dungeons": [
         "機神山"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3223.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3223.png",
+      "mapCountries": [
+        "山の国"
+      ]
     },
     {
       "name": "からくり恐竜",
       "dungeons": [
         "機神山"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3422.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3422.png",
+      "mapCountries": [
+        "山の国"
+      ]
     },
     {
       "name": "からくり蛇",
       "dungeons": [
         "機神山"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3222.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3222.png",
+      "mapCountries": [
+        "山の国"
+      ]
     },
     {
       "name": "からくり鷹",
       "dungeons": [
         "機神山"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3224.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3224.png",
+      "mapCountries": [
+        "山の国"
+      ]
     },
     {
       "name": "からくり魔力ドール",
       "dungeons": [
         "機神山"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3421.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3421.png",
+      "mapCountries": [
+        "山の国"
+      ]
     },
     {
       "name": "ギョギョギョ",
@@ -259,30 +334,42 @@
         "海の宮遺跡",
         "源水大社"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3233.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3233.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "キングエル",
       "dungeons": [
-        "氷柱の尖塔",
-        "永霜の聖堂"
+        "氷柱の塔",
+        "永霜聖堂"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3659.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3659.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "キングタヴァ",
       "dungeons": [
-        "黒岩遺跡",
+        "黒岩の遺跡",
         "炎獄の玉座"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3655.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3655.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "クサ花",
       "dungeons": [
         "世界樹"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3207.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3207.png",
+      "mapCountries": [
+        "森の国"
+      ]
     },
     {
       "name": "クワガタムシ",
@@ -291,48 +378,66 @@
         "源水大社",
         "黄泉閣"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3235.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3235.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "風玉獣",
       "dungeons": [
-        "暴風の柱",
-        "磐岩の門陣"
+        "ハリケーンの柱",
+        "磐岩闘場"
       ],
       "monsterId": 3376,
-      "image": "assets/monsters/3376.webp"
+      "image": "assets/monsters/3376.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "ゲロガエル",
       "dungeons": [
         "海の宮遺跡"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3230.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3230.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "コオリガメ",
       "dungeons": [
-        "仙海雲舟"
+        "仙海の神船"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3278.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3278.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "剛玉獣",
       "dungeons": [
         "灼溶城",
-        "磐岩の門陣"
+        "磐岩闘場"
       ],
       "monsterId": 3378,
-      "image": "assets/monsters/3378.webp"
+      "image": "assets/monsters/3378.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "潮汐の元霊",
       "dungeons": [
         "潮汐殿",
-        "磐岩の門陣"
+        "磐岩闘場"
       ],
       "monsterId": 3663,
-      "image": "https://www.purrwikimania.com/assets/visage/m_3663.webp"
+      "image": "https://www.purrwikimania.com/assets/visage/m_3663.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "シュンゲイ",
@@ -340,7 +445,10 @@
         "将軍陵",
         "古剣城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3242.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3242.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "スカベンジャー",
@@ -348,26 +456,35 @@
         "楽園の海賊船",
         "海皇潜水艦"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3315.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3315.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "灼熱",
       "dungeons": [
         "灼溶城",
-        "磐岩の門陣",
-        "天隕の雲台"
+        "磐岩闘場",
+        "天隕要塞"
       ],
       "monsterId": 3664,
-      "image": "https://www.purrwikimania.com/assets/visage/m_3664.webp"
+      "image": "https://www.purrwikimania.com/assets/visage/m_3664.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "地殻の精霊",
       "dungeons": [
-        "磐岩の門陣",
+        "磐岩闘場",
         "幽蝕深淵"
       ],
       "monsterId": 3528,
-      "image": "assets/monsters/3528.webp"
+      "image": "assets/monsters/3528.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "セイウチ副長",
@@ -375,29 +492,38 @@
         "楽園の海賊船",
         "海皇潜水艦"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3632.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3632.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "ウィンドビーク",
       "dungeons": [
-        "暴風の柱",
+        "ハリケーンの柱",
         "潮汐殿",
         "灼溶城",
-        "磐岩の門陣"
+        "磐岩闘場"
       ],
       "monsterId": 3522,
-      "image": "assets/monsters/3522.webp"
+      "image": "assets/monsters/3522.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "稚風鳥",
       "dungeons": [
-        "暴風の柱",
+        "ハリケーンの柱",
         "潮汐殿",
         "灼溶城",
-        "磐岩の門陣"
+        "磐岩闘場"
       ],
       "monsterId": 3361,
-      "image": "assets/monsters/3361.webp"
+      "image": "assets/monsters/3361.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "ゼンマイシャーク",
@@ -405,23 +531,32 @@
         "楽園の海賊船",
         "海皇潜水艦"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3317.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3317.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "ゼンマイの国王",
       "dungeons": [
         "ゼンマイ要塞"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3637.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3637.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "水玉獣",
       "dungeons": [
-        "暴風の柱",
-        "磐岩の門陣"
+        "ハリケーンの柱",
+        "磐岩闘場"
       ],
       "monsterId": 3377,
-      "image": "assets/monsters/3377.webp"
+      "image": "assets/monsters/3377.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "タコ船員",
@@ -429,7 +564,10 @@
         "楽園の海賊船",
         "海皇潜水艦"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3333.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3333.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "デケイキング",
@@ -451,85 +589,115 @@
     {
       "name": "デスファイター",
       "dungeons": [
-        "天体観測所",
+        "天文観測所",
         "タイタンバルーン",
         "星空の城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3329.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3329.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "岩の精霊",
       "dungeons": [
-        "磐岩の門陣",
+        "磐岩闘場",
         "幽蝕深淵",
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3368,
-      "image": "assets/monsters/3368.webp"
+      "image": "assets/monsters/3368.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "トウコツ",
       "dungeons": [
         "封魔の渓谷"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3626.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3626.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "暗晶の竜獣",
       "dungeons": [
         "幽蝕深淵",
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3667,
-      "image": "https://www.purrwikimania.com/assets/visage/m_3667.webp"
+      "image": "https://www.purrwikimania.com/assets/visage/m_3667.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "暗晶の幼竜",
       "dungeons": [
         "幽蝕深淵",
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3531,
-      "image": "assets/monsters/3531.webp"
+      "image": "assets/monsters/3531.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "暗晶の竜獣の卵",
       "dungeons": [
         "幽蝕深淵",
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3371,
-      "image": "assets/monsters/3371.webp"
+      "image": "assets/monsters/3371.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "どろたぼう",
       "dungeons": [
         "源水大社"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3236.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3236.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "霊喰い",
       "dungeons": [
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3373,
-      "image": "assets/monsters/3373.webp"
+      "image": "assets/monsters/3373.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "霊喰い獣",
       "dungeons": [
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3533,
-      "image": "assets/monsters/3533.webp"
+      "image": "assets/monsters/3533.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "ぬいコウモリ",
       "dungeons": [
         "星空の城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3330.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3330.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "火刃竜",
@@ -537,23 +705,32 @@
         "灼溶城"
       ],
       "monsterId": 3367,
-      "image": "assets/monsters/3367.webp"
+      "image": "assets/monsters/3367.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "バレットドッグ",
       "dungeons": [
-        "天体観測所",
+        "天文観測所",
         "タイタンバルーン",
         "星空の城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3327.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3327.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "ヒネズミ",
       "dungeons": [
         "封魔の渓谷"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3248.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3248.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "宝玉クラゲ",
@@ -561,7 +738,10 @@
         "潮汐殿"
       ],
       "monsterId": 3363,
-      "image": "assets/monsters/3363.webp"
+      "image": "assets/monsters/3363.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "火玉獣",
@@ -569,16 +749,22 @@
         "曙光聖庭"
       ],
       "monsterId": 3379,
-      "image": "assets/monsters/3379.webp"
+      "image": "assets/monsters/3379.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "烈晶獣",
       "dungeons": [
         "灼溶城",
-        "磐岩の門陣"
+        "磐岩闘場"
       ],
       "monsterId": 3525,
-      "image": "assets/monsters/3525.webp"
+      "image": "assets/monsters/3525.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "ボロボロのぬいぐるみ",
@@ -586,7 +772,10 @@
         "不思議な時計塔",
         "ゼンマイ要塞"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3321.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3321.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "ミサイルシャーク",
@@ -594,28 +783,40 @@
         "タイタンバルーン",
         "星空の城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3639.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3639.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "ヨロイガエル",
       "dungeons": [
-        "仙海雲舟"
+        "仙海の神船"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3279.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3279.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "ヨロイリュウ",
       "dungeons": [
         "封魔の渓谷"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3280.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3280.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "ライウンシ",
       "dungeons": [
-        "仙海雲舟"
+        "仙海の神船"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3277.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3277.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "月輝クラゲ",
@@ -623,17 +824,23 @@
         "潮汐殿"
       ],
       "monsterId": 3524,
-      "image": "https://www.purrwikimania.com/assets/visage/m_3524.webp"
+      "image": "https://www.purrwikimania.com/assets/visage/m_3524.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "光玉獣",
       "dungeons": [
         "灼溶城",
-        "磐岩の門陣",
+        "磐岩闘場",
         "曙光聖庭"
       ],
       "monsterId": 3380,
-      "image": "assets/monsters/3380.webp"
+      "image": "assets/monsters/3380.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "ロアー",
@@ -646,11 +853,14 @@
     {
       "name": "ロケットガエル",
       "dungeons": [
-        "天体観測所",
+        "天文観測所",
         "タイタンバルーン",
         "星空の城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3472.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3472.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "ワニの従者",
@@ -658,22 +868,31 @@
         "楽園の海賊船",
         "海皇潜水艦"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3318.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3318.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "悪魔の兵長",
       "dungeons": [
-        "黒岩遺跡",
+        "黒岩の遺跡",
         "炎獄の玉座"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3506.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3506.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "悪夢のぬいぐるみ",
       "dungeons": [
         "星空の城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3331.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3331.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "偉大なるアクル",
@@ -681,47 +900,65 @@
         "海の宮遺跡",
         "黄泉閣"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3619.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3619.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "雲海の氷鳳",
       "dungeons": [
-        "仙海雲舟"
+        "仙海の神船"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3630.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3630.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "暗霊",
       "dungeons": [
         "幽蝕深淵",
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3372,
-      "image": "assets/monsters/3372.webp"
+      "image": "assets/monsters/3372.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "永霜のマンモス",
       "dungeons": [
-        "永霜の聖堂",
+        "永霜聖堂",
         "月の宮殿"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3514.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3514.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "英霊のエル",
       "dungeons": [
-        "氷柱の尖塔",
-        "永霜の聖堂",
+        "氷柱の塔",
+        "永霜聖堂",
         "月の宮殿"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3517.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3517.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "疫病神",
       "dungeons": [
         "青雲観"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3449.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3449.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "炎獄長",
@@ -729,7 +966,10 @@
         "炎獄の玉座",
         "赤炎の楔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3510.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3510.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "火晶獣",
@@ -737,21 +977,30 @@
         "灼溶城"
       ],
       "monsterId": 3364,
-      "image": "assets/monsters/3364.webp"
+      "image": "assets/monsters/3364.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "化けサボテン",
       "dungeons": [
         "機神山"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3229.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3229.png",
+      "mapCountries": [
+        "山の国"
+      ]
     },
     {
       "name": "火雲の犬",
       "dungeons": [
         "封魔の渓谷"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3268.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3268.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "牙雷獣",
@@ -759,12 +1008,15 @@
         "結晶螺旋樹",
         "炎陽の尖塔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3303.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3303.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "怪魚",
       "dungeons": [
-        "仙海雲舟"
+        "仙海の神船"
       ],
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3458.png"
     },
@@ -774,7 +1026,10 @@
         "海の宮遺跡",
         "黄泉閣"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3435.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3435.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "貝がらの妖精",
@@ -783,15 +1038,21 @@
         "源水大社",
         "黄泉閣"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3237.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3237.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "巡回兵",
       "dungeons": [
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3534,
-      "image": "assets/monsters/3534.webp"
+      "image": "assets/monsters/3534.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "鎧武者",
@@ -800,7 +1061,10 @@
         "源水大社",
         "黄泉閣"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3620.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3620.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "角雷獣",
@@ -808,7 +1072,10 @@
         "結晶螺旋樹",
         "炎陽の尖塔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3503.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3503.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "鎌の傀儡",
@@ -822,51 +1089,72 @@
       "dungeons": [
         "月の宮殿"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3661.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3661.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "寒鉄の魔力人形",
       "dungeons": [
         "月の宮殿"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3520.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3520.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "寒冬の刃",
       "dungeons": [
-        "氷柱の尖塔",
-        "永霜の聖堂"
+        "氷柱の塔",
+        "永霜聖堂"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3658.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3658.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "看守",
       "dungeons": [
         "炎獄の玉座"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3340.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3340.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "岩砕きの弓兵",
       "dungeons": [
         "赤炎の楔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3344.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3344.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "岩砕きの工兵",
       "dungeons": [
         "赤炎の楔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3342.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3342.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "岩盾のタヴァ",
       "dungeons": [
-        "黒岩遺跡",
+        "黒岩の遺跡",
         "炎獄の玉座"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3337.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3337.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "雁木",
@@ -874,7 +1162,10 @@
         "源水大社",
         "黄泉閣"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3243.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3243.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "機関車",
@@ -882,14 +1173,21 @@
         "不思議な時計塔",
         "ゼンマイ要塞"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3468.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3468.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "逆位守護巨像",
       "dungeons": [
         "結晶螺旋樹"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3608.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3608.png",
+      "mapCountries": [
+        "森の国",
+        "羽の国"
+      ]
     },
     {
       "name": "泡大ガニ",
@@ -897,42 +1195,60 @@
         "潮汐殿"
       ],
       "monsterId": 3523,
-      "image": "assets/monsters/3523.webp"
+      "image": "assets/monsters/3523.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "窮奇",
       "dungeons": [
         "青雲観"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3628.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3628.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "巨神兵",
       "dungeons": [
         "炎獄の玉座"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3656.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3656.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "巨大サボテン",
       "dungeons": [
         "機神山"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3426.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3426.png",
+      "mapCountries": [
+        "山の国"
+      ]
     },
     {
       "name": "巨大ツノガマ",
       "dungeons": [
-        "仙海雲舟"
+        "仙海の神船"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3459.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3459.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "極寒の青牛",
       "dungeons": [
-        "仙海雲舟"
+        "仙海の神船"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3457.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3457.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "九尾の狐",
@@ -940,14 +1256,20 @@
         "海の宮遺跡",
         "源水大社"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3618.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3618.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "熊の戦士",
       "dungeons": [
         "世界樹"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3411.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3411.png",
+      "mapCountries": [
+        "森の国"
+      ]
     },
     {
       "name": "月影の木",
@@ -955,31 +1277,43 @@
         "結晶螺旋樹",
         "炎陽の尖塔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3306.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3306.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "剣獅",
       "dungeons": [
         "古剣城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3623.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3623.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "護国の玄兵",
       "dungeons": [
         "将軍陵"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3629.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3629.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "蛍光虫",
       "dungeons": [
         "曙光聖庭",
         "幽蝕深淵",
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3369,
-      "image": "assets/monsters/3369.webp"
+      "image": "assets/monsters/3369.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "混沌シャーク",
@@ -989,7 +1323,12 @@
         "君臨の巣窟",
         "起源の門"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3285.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3285.png",
+      "mapCountries": [
+        "羽の国",
+        "ハーパディ",
+        "イグニス"
+      ]
     },
     {
       "name": "混沌シャドー",
@@ -999,7 +1338,12 @@
         "君臨の巣窟",
         "起源の門"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3286.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3286.png",
+      "mapCountries": [
+        "羽の国",
+        "ハーパディ",
+        "イグニス"
+      ]
     },
     {
       "name": "混沌のスライム",
@@ -1008,7 +1352,12 @@
         "秩序の神殿",
         "君臨の巣窟"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3284.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3284.png",
+      "mapCountries": [
+        "龍の国",
+        "羽の国",
+        "ハーパディ"
+      ]
     },
     {
       "name": "混沌の弓兵",
@@ -1018,7 +1367,13 @@
         "君臨の巣窟",
         "起源の門"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3282.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3282.png",
+      "mapCountries": [
+        "森の国",
+        "龍の国",
+        "羽の国",
+        "ハーパディ"
+      ]
     },
     {
       "name": "混沌の使い魔",
@@ -1028,7 +1383,13 @@
         "君臨の巣窟",
         "起源の門"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3281.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3281.png",
+      "mapCountries": [
+        "森の国",
+        "龍の国",
+        "羽の国",
+        "イグニス"
+      ]
     },
     {
       "name": "混沌の使者",
@@ -1037,7 +1398,10 @@
         "君臨の巣窟",
         "起源の門"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3643.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3643.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "混沌の司祭",
@@ -1048,7 +1412,14 @@
         "君臨の巣窟",
         "起源の門"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3481.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3481.png",
+      "mapCountries": [
+        "森の国",
+        "龍の国",
+        "羽の国",
+        "ハーパディ",
+        "イグニス"
+      ]
     },
     {
       "name": "混沌の虫",
@@ -1056,7 +1427,10 @@
         "起源の門"
       ],
       "monsterId": 3287,
-      "image": "assets/monsters/3287.webp"
+      "image": "assets/monsters/3287.webp",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "混沌の有毒植物",
@@ -1064,7 +1438,10 @@
         "起源の門"
       ],
       "monsterId": 3288,
-      "image": "assets/monsters/3288.webp"
+      "image": "assets/monsters/3288.webp",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "混沌の歩哨",
@@ -1073,7 +1450,14 @@
         "秩序の神殿",
         "君臨の巣窟"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3283.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3283.png",
+      "mapCountries": [
+        "森の国",
+        "龍の国",
+        "羽の国",
+        "ハーパディ",
+        "イグニス"
+      ]
     },
     {
       "name": "混沌の暴君",
@@ -1090,7 +1474,11 @@
         "君臨の巣窟",
         "起源の門"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3641.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3641.png",
+      "mapCountries": [
+        "森の国",
+        "羽の国"
+      ]
     },
     {
       "name": "混沌魔兵",
@@ -1101,43 +1489,63 @@
         "君臨の巣窟",
         "起源の門"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3482.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3482.png",
+      "mapCountries": [
+        "羽の国",
+        "ハーパディ",
+        "イグニス"
+      ]
     },
     {
       "name": "砕晶竜",
       "dungeons": [
-        "永霜の聖堂",
+        "永霜聖堂",
         "月の宮殿"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3660.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3660.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "山の精霊",
       "dungeons": [
-        "仙海雲舟"
+        "仙海の神船"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3276.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3276.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "山狼の巨盾勇者",
       "dungeons": [
         "機神山"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3428.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3428.png",
+      "mapCountries": [
+        "山の国"
+      ]
     },
     {
       "name": "山狼戦士",
       "dungeons": [
         "機神山"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3220.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3220.png",
+      "mapCountries": [
+        "山の国"
+      ]
     },
     {
       "name": "山狼投擲兵",
       "dungeons": [
         "機神山"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3221.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3221.png",
+      "mapCountries": [
+        "山の国"
+      ]
     },
     {
       "name": "炎尾",
@@ -1145,14 +1553,20 @@
         "灼溶城"
       ],
       "monsterId": 3365,
-      "image": "assets/monsters/3365.webp"
+      "image": "assets/monsters/3365.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "四角石の魔力人形",
       "dungeons": [
         "月の宮殿"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3355.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3355.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "子狐",
@@ -1160,48 +1574,66 @@
         "海の宮遺跡",
         "源水大社"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3232.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3232.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "時計の魔法使い",
       "dungeons": [
         "不思議な時計塔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3474.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3474.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "時計の霊",
       "dungeons": [
         "不思議な時計塔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3467.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3467.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "鹿頭の精霊",
       "dungeons": [
         "世界樹"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3415.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3415.png",
+      "mapCountries": [
+        "森の国"
+      ]
     },
     {
       "name": "風トカゲ",
       "dungeons": [
-        "暴風の柱",
+        "ハリケーンの柱",
         "潮汐殿",
         "灼溶城",
-        "磐岩の門陣"
+        "磐岩闘場"
       ],
       "monsterId": 3360,
-      "image": "assets/monsters/3360.webp"
+      "image": "assets/monsters/3360.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "呪術のタヴァ",
       "dungeons": [
-        "黒岩遺跡",
+        "黒岩の遺跡",
         "炎獄の玉座",
         "赤炎の楔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3339.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3339.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "囚人",
@@ -1209,14 +1641,20 @@
         "炎獄の玉座",
         "赤炎の楔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3341.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3341.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "重装甲のカニ兵",
       "dungeons": [
         "ゼンマイ要塞"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3475.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3475.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "処刑者",
@@ -1224,46 +1662,64 @@
         "炎獄の玉座",
         "赤炎の楔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3509.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3509.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "小悪魔",
       "dungeons": [
-        "黒岩遺跡",
+        "黒岩の遺跡",
         "炎獄の玉座"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3336.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3336.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "小型の開山巨像",
       "dungeons": [
         "機神山"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3451.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3451.png",
+      "mapCountries": [
+        "山の国"
+      ]
     },
     {
       "name": "宝石虫",
       "dungeons": [
-        "磐岩の門陣",
-        "天隕の雲台"
+        "磐岩闘場",
+        "天隕要塞"
       ],
       "monsterId": 3366,
-      "image": "assets/monsters/3366.webp"
+      "image": "assets/monsters/3366.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "晶歯鼠",
       "dungeons": [
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3374,
-      "image": "assets/monsters/3374.webp"
+      "image": "assets/monsters/3374.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "城の防衛軍",
       "dungeons": [
         "ゼンマイ要塞"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3470.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3470.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "蒸気機関車",
@@ -1271,63 +1727,90 @@
         "不思議な時計塔",
         "ゼンマイ要塞"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3322.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3322.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "新人船員",
       "dungeons": [
         "海皇潜水艦"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3332.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3332.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "森狼の巨盾勇者",
       "dungeons": [
         "世界樹"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3403.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3403.png",
+      "mapCountries": [
+        "森の国"
+      ]
     },
     {
       "name": "森狼の司祭",
       "dungeons": [
         "世界樹"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3404.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3404.png",
+      "mapCountries": [
+        "森の国"
+      ]
     },
     {
       "name": "森狼の首領",
       "dungeons": [
         "世界樹"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3602.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3602.png",
+      "mapCountries": [
+        "森の国"
+      ]
     },
     {
       "name": "森狼戦士",
       "dungeons": [
         "世界樹"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3204.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3204.png",
+      "mapCountries": [
+        "森の国"
+      ]
     },
     {
       "name": "森狼投擲兵",
       "dungeons": [
         "世界樹"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3205.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3205.png",
+      "mapCountries": [
+        "森の国"
+      ]
     },
     {
       "name": "深海の拳王",
       "dungeons": [
         "海皇潜水艦"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3633.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3633.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "神鳥",
       "dungeons": [
         "封魔の渓谷"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3448.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3448.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "親衛守護者",
@@ -1336,28 +1819,40 @@
         "浄化の庭",
         "君臨の巣窟"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3502.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3502.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "辛環",
       "dungeons": [
-        "仙海雲舟"
+        "仙海の神船"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3456.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3456.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "水糸蜘蛛",
       "dungeons": [
         "世界樹"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3215.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3215.png",
+      "mapCountries": [
+        "森の国"
+      ]
     },
     {
       "name": "水糸蜘蛛の女王",
       "dungeons": [
         "世界樹"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3607.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3607.png",
+      "mapCountries": [
+        "森の国"
+      ]
     },
     {
       "name": "水提灯",
@@ -1365,7 +1860,10 @@
         "海の宮遺跡",
         "黄泉閣"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3231.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3231.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "星空の悪竜",
@@ -1380,7 +1878,10 @@
         "将軍陵",
         "古剣城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3249.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3249.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "青銅鏡",
@@ -1388,7 +1889,10 @@
         "将軍陵",
         "古剣城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3274.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3274.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "青銅剣の付喪神",
@@ -1396,14 +1900,20 @@
         "将軍陵",
         "古剣城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3440.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3440.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "青銅剣魔",
       "dungeons": [
         "古剣城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3625.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3625.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "青銅鼎",
@@ -1411,7 +1921,10 @@
         "将軍陵",
         "古剣城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3453.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3453.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "青銅炉",
@@ -1419,7 +1932,10 @@
         "将軍陵",
         "古剣城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3273.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3273.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "青坊主",
@@ -1428,21 +1944,30 @@
         "源水大社",
         "黄泉閣"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3434.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3434.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "赤結晶の角竜",
       "dungeons": [
         "機神山"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3425.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3425.png",
+      "mapCountries": [
+        "山の国"
+      ]
     },
     {
       "name": "雪玉の魔力人形",
       "dungeons": [
         "月の宮殿"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3356.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3356.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "千面丸",
@@ -1454,44 +1979,59 @@
     {
       "name": "戦狂いのタヴァ",
       "dungeons": [
-        "黒岩遺跡",
+        "黒岩の遺跡",
         "炎獄の玉座",
         "赤炎の楔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3508.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3508.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "戦車クマ",
       "dungeons": [
         "不思議な時計塔",
         "ゼンマイ要塞",
-        "天体観測所"
+        "天文観測所"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3466.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3466.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "戦鎚のタヴァ",
       "dungeons": [
-        "黒岩遺跡",
+        "黒岩の遺跡",
         "炎獄の玉座"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3338.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3338.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "霜骨竜",
       "dungeons": [
-        "氷柱の尖塔",
-        "永霜の聖堂",
+        "氷柱の塔",
+        "永霜聖堂",
         "月の宮殿"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3353.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3353.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "多面体の太陽",
       "dungeons": [
         "機神山"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3611.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3611.png",
+      "mapCountries": [
+        "山の国"
+      ]
     },
     {
       "name": "堕落英雄",
@@ -1503,31 +2043,43 @@
         "君臨の巣窟",
         "起源の門"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3642.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3642.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "大タヌキ",
       "dungeons": [
         "源水大社"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3431.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3431.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "大鹿",
       "dungeons": [
         "封魔の渓谷"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3442.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3442.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "岩層の主",
       "dungeons": [
-        "磐岩の門陣",
+        "磐岩闘場",
         "曙光聖庭",
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3665,
-      "image": "assets/monsters/3665.webp"
+      "image": "assets/monsters/3665.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "凋落女王",
@@ -1536,7 +2088,10 @@
         "永遠の花園",
         "炎陽の尖塔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3631.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3631.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "潮狼の騎兵",
@@ -1544,7 +2099,10 @@
         "海の宮遺跡",
         "黄泉閣"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3430.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3430.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "潮狼の司祭",
@@ -1552,7 +2110,10 @@
         "海の宮遺跡",
         "源水大社"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3439.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3439.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "潮狼の盾兵士",
@@ -1560,28 +2121,40 @@
         "海の宮遺跡",
         "源水大社"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3261.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3261.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "潮狼の歩哨",
       "dungeons": [
         "源水大社"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3262.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3262.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "潮狼戦士",
       "dungeons": [
         "黄泉閣"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3239.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3239.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "潮狼投擲兵",
       "dungeons": [
         "黄泉閣"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3240.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3240.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "泥人形",
@@ -1589,24 +2162,33 @@
         "将軍陵",
         "青雲観"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3271.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3271.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "泥判官",
       "dungeons": [
         "青雲観"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3627.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3627.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "金剛虫",
       "dungeons": [
-        "磐岩の門陣",
+        "磐岩闘場",
         "幽蝕深淵",
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3527,
-      "image": "https://www.purrwikimania.com/assets/visage/m_3527.webp"
+      "image": "https://www.purrwikimania.com/assets/visage/m_3527.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "鉄砲オクトパス",
@@ -1614,65 +2196,92 @@
         "楽園の海賊船",
         "海皇潜水艦"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3462.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3462.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "鉄砲のタヴァ",
       "dungeons": [
-        "黒岩遺跡",
+        "黒岩の遺跡",
         "炎獄の玉座",
         "赤炎の楔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3507.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3507.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "天照の破片",
       "dungeons": [
         "源水大社"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3617.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3617.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "電磁クラゲ",
       "dungeons": [
         "海皇潜水艦"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3316.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3316.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "土偶",
       "dungeons": [
         "青雲観"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3269.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3269.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "独眼の開山巨像",
       "dungeons": [
         "機神山"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3613.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3613.png",
+      "mapCountries": [
+        "山の国"
+      ]
     },
     {
       "name": "突撃機兵",
       "dungeons": [
         "ゼンマイ要塞"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3469.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3469.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "白猿",
       "dungeons": [
-        "仙海雲舟"
+        "仙海の神船"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3275.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3275.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "白虎",
       "dungeons": [
-        "仙海雲舟"
+        "仙海の神船"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3622.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3622.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "爆炎の飛竜",
@@ -1680,30 +2289,42 @@
         "タイタンバルーン",
         "星空の城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3476.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3476.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "爆炎拳",
       "dungeons": [
         "赤炎の楔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3512.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3512.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "爆岩刺",
       "dungeons": [
-        "黒岩遺跡",
+        "黒岩の遺跡",
         "炎獄の玉座",
         "赤炎の楔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3513.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3513.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "爆弾小僧",
       "dungeons": [
         "ゼンマイ要塞"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3323.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3323.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "爆鳴守護者",
@@ -1712,14 +2333,20 @@
         "浄化の庭",
         "君臨の巣窟"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3501.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3501.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "飛鎌カマキリ",
       "dungeons": [
         "世界樹"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3217.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3217.png",
+      "mapCountries": [
+        "森の国"
+      ]
     },
     {
       "name": "筆持ちの泥人形",
@@ -1727,63 +2354,87 @@
         "将軍陵",
         "青雲観"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3272.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3272.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "氷原の獅子",
       "dungeons": [
-        "永霜の聖堂"
+        "永霜聖堂"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3519.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3519.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "氷原豹",
       "dungeons": [
-        "氷柱の尖塔",
-        "永霜の聖堂"
+        "氷柱の塔",
+        "永霜聖堂"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3352.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3352.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "氷雪の悪霊",
       "dungeons": [
-        "永霜の聖堂",
+        "永霜聖堂",
         "月の宮殿"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3347.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3347.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "氷雪の妖精",
       "dungeons": [
-        "永霜の聖堂",
+        "永霜聖堂",
         "月の宮殿"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3346.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3346.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "氷柱の竜鳥",
       "dungeons": [
-        "氷柱の尖塔",
-        "永霜の聖堂",
+        "氷柱の塔",
+        "永霜聖堂",
         "月の宮殿"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3516.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3516.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "氷柱雀",
       "dungeons": [
-        "氷柱の尖塔",
-        "永霜の聖堂",
+        "氷柱の塔",
+        "永霜聖堂",
         "月の宮殿"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3349.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3349.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "浮遊砲",
       "dungeons": [
         "タイタンバルーン"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3328.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3328.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "腐食の羽衛",
@@ -1794,7 +2445,10 @@
         "炎陽の尖塔",
         "君臨の巣窟"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3483.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3483.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "腐蝕戦士",
@@ -1802,7 +2456,10 @@
         "永遠の花園",
         "浄化の庭"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3308.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3308.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "腐蝕魔法使い",
@@ -1810,7 +2467,10 @@
         "永遠の花園",
         "浄化の庭"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3309.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3309.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "腐敗の斥候",
@@ -1821,7 +2481,10 @@
         "炎陽の尖塔",
         "君臨の巣窟"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3484.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3484.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "風鈴草",
@@ -1829,7 +2492,10 @@
         "結晶螺旋樹",
         "炎陽の尖塔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3305.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3305.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "宝集めの泥人形",
@@ -1837,7 +2503,10 @@
         "将軍陵",
         "青雲観"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3450.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3450.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "崩壊の王",
@@ -1852,7 +2521,10 @@
         "潮汐殿"
       ],
       "monsterId": 3362,
-      "image": "assets/monsters/3362.webp"
+      "image": "assets/monsters/3362.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "イーター",
@@ -1860,7 +2532,10 @@
         "起源の門"
       ],
       "monsterId": 3485,
-      "image": "assets/monsters/3485.webp"
+      "image": "assets/monsters/3485.webp",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "魔羽",
@@ -1868,7 +2543,10 @@
         "結晶螺旋樹",
         "炎陽の尖塔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3505.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3505.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "魔能の衛兵",
@@ -1877,7 +2555,10 @@
         "浄化の庭",
         "君臨の巣窟"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3301.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3301.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "魔能の歩哨",
@@ -1886,15 +2567,21 @@
         "浄化の庭",
         "君臨の巣窟"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3307.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3307.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "魔法使いのエル",
       "dungeons": [
-        "氷柱の尖塔",
-        "永霜の聖堂"
+        "氷柱の塔",
+        "永霜聖堂"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3350.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3350.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "万能修理者",
@@ -1910,7 +2597,10 @@
         "海の宮遺跡",
         "源水大社"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3234.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3234.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "蔓の精",
@@ -1919,50 +2609,68 @@
         "源水大社",
         "黄泉閣"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3437.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3437.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "未確認飛行物体-α",
       "dungeons": [
-        "天体観測所",
+        "天文観測所",
         "タイタンバルーン",
         "星空の城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3638.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3638.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "未確認飛行物体-β",
       "dungeons": [
-        "天体観測所",
+        "天文観測所",
         "タイタンバルーン",
         "星空の城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3471.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3471.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "未確認飛行物体-γ",
       "dungeons": [
-        "天体観測所",
+        "天文観測所",
         "タイタンバルーン",
         "星空の城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3326.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3326.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "未確認飛行物体-Σ",
       "dungeons": [
-        "天体観測所",
+        "天文観測所",
         "タイタンバルーン",
         "星空の城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3325.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3325.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "夢のぬいぐるみ",
       "dungeons": [
         "星空の城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3473.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3473.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "無敵の破壊クマ",
@@ -1978,7 +2686,10 @@
         "将軍陵",
         "古剣城"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3454.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3454.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "木霊",
@@ -1986,40 +2697,55 @@
         "結晶螺旋樹",
         "炎陽の尖塔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3304.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3304.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "溶岩の古の魔",
       "dungeons": [
         "赤炎の楔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3657.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3657.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "溶岩山の悪魔",
       "dungeons": [
-        "黒岩遺跡",
+        "黒岩の遺跡",
         "赤炎の楔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3654.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3654.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "溶岩刺",
       "dungeons": [
-        "黒岩遺跡",
+        "黒岩の遺跡",
         "炎獄の玉座"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3345.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3345.png",
+      "mapCountries": [
+        "イグニス"
+      ]
     },
     {
       "name": "雷光虫",
       "dungeons": [
         "曙光聖庭",
         "幽蝕深淵",
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3530,
-      "image": "https://www.purrwikimania.com/assets/visage/m_3530.webp"
+      "image": "https://www.purrwikimania.com/assets/visage/m_3530.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "落葉祖霊",
@@ -2027,14 +2753,20 @@
         "結晶螺旋樹",
         "炎陽の尖塔"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3504.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3504.png",
+      "mapCountries": [
+        "羽の国"
+      ]
     },
     {
       "name": "流星戦車",
       "dungeons": [
         "ゼンマイ要塞"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3324.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3324.png",
+      "mapCountries": [
+        "ハーパディ"
+      ]
     },
     {
       "name": "輪入道",
@@ -2048,26 +2780,35 @@
       "dungeons": [
         "封魔の渓谷"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3447.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3447.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "霊狼の盾兵士",
       "dungeons": [
         "封魔の渓谷"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3263.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3263.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "霊狼の歩哨",
       "dungeons": [
         "封魔の渓谷"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3264.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3264.png",
+      "mapCountries": [
+        "龍の国"
+      ]
     },
     {
       "name": "蓮魚",
       "dungeons": [
-        "仙海雲舟"
+        "仙海の神船"
       ],
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3302.png"
     },
@@ -2076,15 +2817,21 @@
       "dungeons": [
         "源水大社"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3433.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3433.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "蝕霊",
       "dungeons": [
-        "天隕の雲台"
+        "天隕要塞"
       ],
       "monsterId": 3668,
-      "image": "assets/monsters/3668.webp"
+      "image": "assets/monsters/3668.webp",
+      "mapCountries": [
+        "エポルシ"
+      ]
     },
     {
       "name": "鴉天狗",
@@ -2092,14 +2839,20 @@
         "海の宮遺跡",
         "黄泉閣"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3432.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3432.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "鵺",
       "dungeons": [
         "源水大社"
       ],
-      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3438.png"
+      "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3438.png",
+      "mapCountries": [
+        "水の国"
+      ]
     },
     {
       "name": "爆裂の霊",

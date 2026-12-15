@@ -244,7 +244,7 @@
   {
     "season": "S2",
     "day": 53,
-    "name": "仙海雲舟",
+    "name": "仙海の神船",
     "level": null,
     "power": [
       16500000,
@@ -582,7 +582,7 @@
   {
     "season": "S4",
     "day": 56,
-    "name": "天体観測所",
+    "name": "天文観測所",
     "level": null,
     "power": [
       145000000,
@@ -657,7 +657,7 @@
   {
     "season": "S5",
     "day": 1,
-    "name": "氷柱の尖塔",
+    "name": "氷柱の塔",
     "level": 190,
     "power": [
       "－",
@@ -675,7 +675,7 @@
   {
     "season": "S5",
     "day": 14,
-    "name": "黒岩遺跡",
+    "name": "黒岩の遺跡",
     "level": 220,
     "power": [
       110000000,
@@ -694,7 +694,7 @@
   {
     "season": "S5",
     "day": 15,
-    "name": "霜と炎の旅",
+    "name": "氷焔の旅",
     "level": null,
     "power": [
       null,
@@ -712,7 +712,7 @@
   {
     "season": "S5",
     "day": 28,
-    "name": "永霜の聖堂",
+    "name": "永霜聖堂",
     "level": null,
     "power": [
       166000000,
@@ -843,7 +843,7 @@
   {
     "season": "S6",
     "day": 1,
-    "name": "暴風の柱",
+    "name": "ハリケーンの柱",
     "level": 220,
     "power": [
       "－",
@@ -922,7 +922,7 @@
   {
     "season": "S6",
     "day": 31,
-    "name": "瓊華の古契",
+    "name": "瑶瓊の古き契約",
     "level": null,
     "power": [
       null,
@@ -941,7 +941,7 @@
   {
     "season": "S6",
     "day": 42,
-    "name": "磐岩の門陣",
+    "name": "磐岩闘場",
     "level": null,
     "power": [
       660000000,
@@ -981,7 +981,7 @@
   {
     "season": "S6",
     "day": 61,
-    "name": "名称未記載",
+    "name": "聖玉の宝札",
     "level": null,
     "power": [
       null,
@@ -1020,7 +1020,7 @@
   {
     "season": "S6",
     "day": 84,
-    "name": "天隕の雲台",
+    "name": "天隕要塞",
     "level": null,
     "power": [
       2200000000,
@@ -1039,33 +1039,44 @@
   {
     "season": "S7",
     "day": 1,
-    "name": "ノヴァ 第1ダンジョン",
+    "name": "廃土の地下壕",
     "level": 250,
     "power": null,
-    "note": "前シーズンと同じ開放間隔を仮定。正式名称・戦力条件は未発表。",
+    "note": "開放日は予測。戦力条件は未確認。",
     "type": "ダンジョン",
     "original": 1,
     "provisional": true,
     "id": 55,
-    "scheduleStatus": "予測"
+    "scheduleStatus": "予測",
+    "dungeonDifficulties": [
+      0,
+      1
+    ]
   },
   {
     "season": "S7",
     "day": 14,
-    "name": "ノヴァ 第2ダンジョン",
+    "name": "種火の宇宙船",
     "level": null,
     "power": null,
-    "note": "前シーズンと同じ開放間隔を仮定。正式名称・戦力条件は未発表。",
+    "note": "クライアントの開放条件はシーズン14日目。戦力条件は未確認。",
     "type": "ダンジョン",
     "original": 14,
     "provisional": true,
     "id": 56,
-    "scheduleStatus": "予測"
+    "scheduleStatus": "予測",
+    "dungeonDifficulties": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "daySource": "client:356_157164"
   },
   {
     "season": "S7",
     "day": 15,
-    "name": "ノヴァ シーズンマップ",
+    "name": "ゼロ号基地",
     "level": null,
     "power": [
       null,
@@ -1074,7 +1085,7 @@
       null,
       null
     ],
-    "note": "前シーズンと同じ15日目の開放を仮定。正式名称は未発表。",
+    "note": "開放日は前シーズンを基にした予測。",
     "type": "マップ",
     "original": 15,
     "provisional": true,
@@ -1084,20 +1095,36 @@
   {
     "season": "S7",
     "day": 28,
-    "name": "ノヴァ 第3ダンジョン",
+    "name": "パルスビーコン",
     "level": null,
     "power": null,
-    "note": "前シーズンと同じ開放間隔を仮定。正式名称・戦力条件は未発表。",
+    "note": "クライアントの開放条件はシーズン28日目。戦力条件は未確認。",
     "type": "ダンジョン",
     "original": 28,
     "provisional": true,
     "id": 58,
-    "scheduleStatus": "予測"
+    "scheduleStatus": "予測",
+    "dungeonDifficulties": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "daySource": "client:356_157164"
+  },
+  {
+    "id": 260,
+    "season": "S7",
+    "day": null,
+    "name": "末世の工芸",
+    "type": "ガチャ",
+    "provisional": true,
+    "note": "ノヴァ古代遺物ガチャ第1弾。開放日未確認。"
   },
   {
     "season": "S7",
     "day": 31,
-    "name": "ノヴァ 古代遺物ガチャ第2弾",
+    "name": "生命の方程式",
     "level": null,
     "power": [
       null,
@@ -1106,43 +1133,58 @@
       null,
       null
     ],
-    "note": "前シーズンと同じ開放間隔を仮定。正式名称は未発表。",
+    "note": "ノヴァ古代遺物ガチャ第2弾。クライアントの開放条件はシーズン31日目。",
     "type": "ガチャ",
     "original": 31,
     "provisional": true,
     "id": 59,
-    "scheduleStatus": "予測"
+    "scheduleStatus": "予測",
+    "daySource": "client:356_157164"
   },
   {
     "season": "S7",
     "day": 42,
-    "name": "ノヴァ 第4ダンジョン",
+    "name": "核融合炉心",
     "level": null,
     "power": null,
-    "note": "前シーズンと同じ開放間隔を仮定。正式名称・戦力条件は未発表。",
+    "note": "クライアントの開放条件はシーズン42日目。戦力条件は未確認。",
     "type": "ダンジョン",
     "original": 42,
     "provisional": true,
     "id": 60,
-    "scheduleStatus": "予測"
+    "scheduleStatus": "予測",
+    "dungeonDifficulties": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "daySource": "client:356_157164"
   },
   {
     "season": "S7",
     "day": 56,
-    "name": "ノヴァ 第5ダンジョン",
+    "name": "スパコンセンター",
     "level": null,
     "power": null,
-    "note": "前シーズンと同じ開放間隔を仮定。正式名称・戦力条件は未発表。",
+    "note": "クライアントの開放条件はシーズン56日目。戦力条件は未確認。",
     "type": "ダンジョン",
     "original": 56,
     "provisional": true,
     "id": 61,
-    "scheduleStatus": "予測"
+    "scheduleStatus": "予測",
+    "dungeonDifficulties": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "daySource": "client:356_157164"
   },
   {
     "season": "S7",
     "day": 61,
-    "name": "ノヴァ 古代遺物ガチャ第3弾",
+    "name": "エントロピー機関紀元",
     "level": null,
     "power": [
       null,
@@ -1151,38 +1193,53 @@
       null,
       null
     ],
-    "note": "前シーズンと同じ開放間隔を仮定。正式名称は未発表。",
+    "note": "ノヴァ古代遺物ガチャ第3弾。クライアントの開放条件はシーズン61日目。",
     "type": "ガチャ",
     "original": 61,
     "provisional": true,
     "id": 62,
-    "scheduleStatus": "予測"
+    "scheduleStatus": "予測",
+    "daySource": "client:356_157164"
   },
   {
     "season": "S7",
     "day": 70,
-    "name": "ノヴァ 第6ダンジョン",
+    "name": "重装武器庫",
     "level": null,
     "power": null,
-    "note": "前シーズンと同じ開放間隔を仮定。正式名称・戦力条件は未発表。",
+    "note": "クライアントの開放条件はシーズン70日目。戦力条件は未確認。",
     "type": "ダンジョン",
     "original": 70,
     "provisional": true,
     "id": 63,
-    "scheduleStatus": "予測"
+    "scheduleStatus": "予測",
+    "dungeonDifficulties": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "daySource": "client:356_157164"
   },
   {
     "season": "S7",
     "day": 84,
-    "name": "ノヴァ 第7ダンジョン",
+    "name": "中枢神座",
     "level": null,
     "power": null,
-    "note": "前シーズンと同じ開放間隔を仮定。正式名称・戦力条件は未発表。",
+    "note": "クライアントの開放条件はシーズン84日目。戦力条件は未確認。",
     "type": "ダンジョン",
     "original": 84,
     "provisional": true,
     "id": 64,
-    "scheduleStatus": "予測"
+    "scheduleStatus": "予測",
+    "dungeonDifficulties": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "daySource": "client:356_157164"
   },
   {
     "season": "S0",
@@ -1301,7 +1358,7 @@
     "id": 249,
     "season": "S6",
     "day": 91,
-    "name": "天隕の雲台：アビス解放",
+    "name": "天隕要塞：アビス解放",
     "type": "ダンジョン",
     "provisional": true,
     "scheduleStatus": "予測",
@@ -1312,12 +1369,16 @@
     "id": 250,
     "season": "S7",
     "day": 91,
-    "name": "ノヴァ 第7ダンジョン：アビス解放",
+    "name": "中枢神座：アビス解放",
     "type": "ダンジョン",
     "provisional": true,
     "scheduleStatus": "予測",
     "power": null,
-    "note": "前シーズンと同じ91日目の開放を仮定。正式日程・名称・戦力条件は未発表。"
+    "note": "クライアントの開放条件はシーズン91日目。戦力条件は未確認。",
+    "dungeonDifficulties": [
+      4
+    ],
+    "daySource": "client:356_157164"
   },
   {
     "id": 251,
