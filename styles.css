@@ -272,7 +272,7 @@ main { width: min(100%, 1268px); padding: 21px 24px 48px; }
   .site-server-picker select { max-width: 185px; }
 }
 
-.equipment-table .equipment-effect-note { margin-top: 6px; padding: 6px 9px; border: 1px solid var(--line); border-radius: 6px; background: var(--sky-soft); color: var(--accent-ink); font-size: inherit; }
+.equipment-effect-note { display: block; margin-top: 6px; padding: 6px 9px; border: 1px solid var(--line); border-radius: 6px; background: var(--sky-soft); color: var(--accent-ink); font-size: inherit; }
 
 .equipment-image-link { border: 0; background: none; padding: 0; color: var(--accent-ink); font: inherit; text-align: left; text-decoration: underline; cursor: pointer; }
 .equipment-appearance-list { margin-top: 16px; }
