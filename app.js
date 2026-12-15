@@ -676,6 +676,21 @@ setMainTab('timeline');
 const EQUIPMENT={...files.equipmentOptions,sets:files.equipmentSets,appearances:files.equipmentAppearances};
 let equipmentView='sub';
 function equipmentCell(value){return esc(value||'—');}
+function equipmentOptionAvailability(option){
+ const seasons=option.seasons.filter(seasonIsVisible);
+ const firstCountry=option.unlockCountries?.[0];
+ const availability=firstCountry ? '<small>'+esc(firstCountry)+'から解放</small>' :
+  option.clientWeightZero ? '<small>抽選対象外</small>' :
+  option.type==='NormalProp' && seasons.length===1 ? '<small>'+esc(EQUIPMENT.seasonNames[seasons[0]])+'</small>' : '';
+ return equipmentCell(seasons.join('・'))+availability;
+}
+function equipmentOptionMatchesSeason(option, season){
+ if(season==='all')return !option.seasons.length||option.seasons.some(seasonIsVisible);
+ const firstCountry=option.unlockCountries?.[0];
+ if(season==='unknown')return !firstCountry&&!option.clientWeightZero&&equipmentOptionMatchesSeason(option,'all');
+ if(!firstCountry||!seasonIsVisible(season))return false;
+ return season==='S0' ? firstCountry==='森の国'||firstCountry==='山の国' : firstCountry===EQUIPMENT.seasonNames[season];
+}
 function equipmentEffectNote(effect){
  if(!effect)return "";
  return '<small class="equipment-effect-note"><strong>〈'+esc(effect.name)+'〉</strong> '+esc(effect.description)+'</small>';
@@ -694,7 +709,8 @@ function equipmentRender(){
  const season=document.querySelector('#equipment-season').value,query=document.querySelector('#equipment-query').value.trim().toLowerCase(),kind=document.querySelector('#equipment-kind').value,quality=document.querySelector('#equipment-quality').value,isSet=equipmentView==='sets';
  document.querySelector('#equipment-set-view').hidden=!isSet;document.querySelector('#equipment-sub-view').hidden=isSet;document.querySelector('#equipment-kind-label').hidden=isSet;document.querySelector('#equipment-quality-label').hidden=isSet;
  document.querySelectorAll('[data-equipment-view]').forEach(button=>{const on=button.dataset.equipmentView===equipmentView;button.classList.toggle('active',on);button.setAttribute('aria-pressed',String(on));});
- document.querySelector('#equipment-season-note').textContent=season==='S5'&&!isSet?'S5の出現情報は海外版データ。共通効果の数値は対応する日本語定義を表示しています。':(season==='S6'&&!isSet)||season==='S7'?'このシーズンの装備データは未掲載です。':'';
+ document.querySelector('#equipment-season option[value="unknown"]').textContent=isSet?'登場シーズン未確認':'解放国未確認';
+ document.querySelector('#equipment-season-note').textContent=isSet?'':'シーズンを選ぶと、その国で初めて解放されるオプションを表示します。';
  const matchSeason=seasons=>season==='all'?(!seasons.length||seasons.some(seasonIsVisible)):season==='unknown'?!seasons.length:seasonIsVisible(season)&&seasons.includes(season);
  if(isSet){
  const appearances=EQUIPMENT.appearances.filter(a=>seasonIsVisible(a.season)&&(season==='all'||a.season===season));
@@ -707,13 +723,13 @@ function equipmentRender(){
  }
  const rows=EQUIPMENT.sets.filter(s=>matchSeason(s.seasons)&&(!query||[s.name,s.original,s.two,s.four,s.triggeredEffect?.description,s.referenceEffects?.name,s.referenceEffects?.two,s.referenceEffects?.four,s.referenceEffects?.triggeredEffect?.description,...(bySet.get(s.id)||[]).map(a=>a.name)].join(' ').toLowerCase().includes(query)));
   document.querySelector('#equipment-count').textContent=rows.length+'セット';
-  document.querySelector('#equipment-set-body').innerHTML=rows.map(s=>'<tr><th>'+equipmentAppearanceButton(s.referenceEffects?.name||s.name,bySet.get(s.id)||[])+(s.tentativeName&&!s.referenceEffects?'<small title="日本版名称未確認">仮訳 · '+esc(s.original)+'</small>':'')+'</th><td>'+equipmentCell(s.seasons.join('・')||'未確認')+(s.levels.length?'<small>装備Lv '+s.levels.join(' / ')+'</small>':'')+'</td><td>'+equipmentCell(s.referenceEffects?.two||s.two)+(s.referenceEffects?'<small>公式告知の値</small>':'')+'</td><td>'+equipmentCell(s.referenceEffects?.four||s.four)+equipmentEffectNote(s.referenceEffects?s.referenceEffects.triggeredEffect:s.triggeredEffect)+'</td></tr>').join('')||'<tr><td colspan="4">該当するセット装備はありません。</td></tr>';
+  document.querySelector('#equipment-set-body').innerHTML=rows.map(s=>'<tr><th>'+equipmentAppearanceButton(s.referenceEffects?.name||s.name,bySet.get(s.id)||[])+'</th><td>'+equipmentCell(s.seasons.join('・')||'未確認')+(s.levels.length?'<small>装備Lv '+s.levels.join(' / ')+'</small>':'')+'</td><td>'+equipmentCell(s.referenceEffects?.two||s.two)+(s.referenceEffects?'<small>公式告知の値</small>':'')+'</td><td>'+equipmentCell(s.referenceEffects?.four||s.four)+equipmentEffectNote(s.referenceEffects?s.referenceEffects.triggeredEffect:s.triggeredEffect)+'</td></tr>').join('')||'<tr><td colspan="4">該当するセット装備はありません。</td></tr>';
   const ids=new Set(rows.map(s=>s.id));
   const gallery=appearances.filter(a=>!query||a.name.toLowerCase().includes(query)||a.setIds.some(id=>ids.has(id)));
   document.querySelector('#equipment-appearance-gallery').innerHTML=gallery.map(a=>equipmentAppearanceButton(a.season+' '+a.name,[a])).join('')||'<p>該当する装備画像はありません。</p>';
- }else{const rows=EQUIPMENT.options.filter(o=>matchSeason(o.seasons)&&(kind==='all'||o.type===kind)&&(!query||[o.name,o.id,o.effect,...Object.values(o.values||{})].join(' ').toLowerCase().includes(query)));
+ }else{const rows=EQUIPMENT.options.filter(o=>equipmentOptionMatchesSeason(o,season)&&(kind==='all'||o.type===kind)&&(!query||[o.name,o.id,o.effect,...(o.unlockCountries||[]).filter(country=>country!=='ノヴァ'||seasonIsVisible('S7')),...Object.values(o.values||{})].join(' ').toLowerCase().includes(query)));
   document.querySelector('#equipment-count').textContent=rows.length+'オプション';
-  document.querySelector('#equipment-sub-body').innerHTML=rows.map(o=>'<tr><th>'+equipmentCell(o.name)+'<small>'+equipmentCell(o.typeLabel)+'</small></th><td>'+equipmentCell(o.seasons.join('・'))+'</td><td>'+equipmentCell(o.values?.[quality])+'</td><td>'+equipmentCell(o.maxValues?.[quality])+'</td><td>'+equipmentCell(o.slots)+'</td><td>'+equipmentCell(o.effect)+(season!=='all'&&o.probabilities?.[season]?'<small>出現率 '+esc(o.probabilities[season])+'</small>':'')+'</td></tr>').join('')||'<tr><td colspan="6">該当するサブオプションはありません。</td></tr>';
+  document.querySelector('#equipment-sub-body').innerHTML=rows.map(o=>'<tr><th>'+equipmentCell(o.name)+'<small>'+equipmentCell(o.typeLabel)+'</small></th><td>'+equipmentOptionAvailability(o)+'</td><td>'+equipmentCell(o.values?.[quality])+'</td><td>'+equipmentCell(o.maxValues?.[quality])+'</td><td>'+equipmentCell(o.slots)+'</td><td>'+equipmentCell(o.effect)+(!o.clientWeightZero&&season!=='all'&&o.probabilities?.[season]?'<small>出現率（参考） '+esc(o.probabilities[season])+'</small>':'')+'</td></tr>').join('')||'<tr><td colspan="6">該当するサブオプションはありません。</td></tr>';
  }
 }
 const equipmentDialog=document.querySelector('#equipment-image-dialog');

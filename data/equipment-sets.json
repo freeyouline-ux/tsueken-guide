@@ -1,9 +1,9 @@
 [
   {
     "id": "1",
-    "name": "反発",
+    "name": "防御",
     "original": "Repulsion",
-    "tentativeName": true,
+    "tentativeName": false,
     "seasons": [
       "S1"
     ],
@@ -22,7 +22,7 @@
     "id": "2",
     "name": "障壁",
     "original": "Barrier",
-    "tentativeName": true,
+    "tentativeName": false,
     "seasons": [
       "S1"
     ],
@@ -45,7 +45,7 @@
     "id": "3",
     "name": "制圧",
     "original": "Repression",
-    "tentativeName": true,
+    "tentativeName": false,
     "seasons": [
       "S1"
     ],
@@ -64,7 +64,7 @@
     "id": "4",
     "name": "灼心",
     "original": "Heartsear",
-    "tentativeName": true,
+    "tentativeName": false,
     "seasons": [
       "S1"
     ],
@@ -110,7 +110,7 @@
     "id": "6",
     "name": "均衡",
     "original": "Balanced",
-    "tentativeName": true,
+    "tentativeName": false,
     "seasons": [],
     "levels": [],
     "two": "攻撃力 +20%, 防御力 +20%",
@@ -118,9 +118,9 @@
   },
   {
     "id": "11",
-    "name": "同化",
+    "name": "適応",
     "original": "Assimilation",
-    "tentativeName": true,
+    "tentativeName": false,
     "seasons": [
       "S2"
     ],
@@ -134,7 +134,7 @@
     "id": "12",
     "name": "不屈",
     "original": "Indomitable",
-    "tentativeName": true,
+    "tentativeName": false,
     "seasons": [
       "S2"
     ],
@@ -146,9 +146,9 @@
   },
   {
     "id": "13",
-    "name": "落撃",
+    "name": "地揺れ",
     "original": "Cratering",
-    "tentativeName": true,
+    "tentativeName": false,
     "seasons": [
       "S2"
     ],
@@ -160,9 +160,9 @@
   },
   {
     "id": "14",
-    "name": "幻影",
+    "name": "瞬時変化",
     "original": "Ephemeral",
-    "tentativeName": true,
+    "tentativeName": false,
     "seasons": [
       "S2"
     ],
@@ -176,7 +176,7 @@
     "id": "15",
     "name": "追撃",
     "original": "Pursuit",
-    "tentativeName": true,
+    "tentativeName": false,
     "seasons": [
       "S2"
     ],
@@ -188,9 +188,9 @@
   },
   {
     "id": "16",
-    "name": "熟練",
+    "name": "熟達",
     "original": "Masterful",
-    "tentativeName": true,
+    "tentativeName": false,
     "seasons": [
       "S2"
     ],
@@ -216,9 +216,9 @@
   },
   {
     "id": "18",
-    "name": "冷気",
+    "name": "寒冷",
     "original": "Cold",
-    "tentativeName": true,
+    "tentativeName": false,
     "seasons": [
       "S2"
     ],
@@ -398,7 +398,7 @@
     "id": "31",
     "name": "波紋",
     "original": "Ripple",
-    "tentativeName": true,
+    "tentativeName": false,
     "seasons": [
       "S3"
     ],
@@ -410,9 +410,9 @@
   },
   {
     "id": "32",
-    "name": "統御",
+    "name": "領域",
     "original": "Reign",
-    "tentativeName": true,
+    "tentativeName": false,
     "seasons": [
       "S3"
     ],
@@ -926,9 +926,9 @@
   },
   {
     "id": "74",
-    "name": "鋭刃",
+    "name": "研ぎ澄まし",
     "original": "Keen Edge",
-    "tentativeName": true,
+    "tentativeName": false,
     "seasons": [],
     "levels": [],
     "two": "会心抵抗 +10%, 速度 +25%",
@@ -1000,9 +1000,9 @@
   },
   {
     "id": "79",
-    "name": "闇の鎖",
+    "name": "闇の伝導",
     "original": "Umbral Chain",
-    "tentativeName": true,
+    "tentativeName": false,
     "seasons": [],
     "levels": [],
     "two": "精度 +10%, 攻撃力 +25%",
@@ -1020,9 +1020,9 @@
   },
   {
     "id": "81",
-    "name": "血燃",
+    "name": "血炎",
     "original": "Bloodburn",
-    "tentativeName": true,
+    "tentativeName": false,
     "seasons": [],
     "levels": [],
     "two": "与ダメージ増加 +5%, 被ダメージ軽減 +5%",
