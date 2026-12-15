@@ -2100,6 +2100,408 @@
         "源水大社"
       ],
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3438.png"
+    },
+    {
+      "name": "爆裂の霊",
+      "dungeons": [],
+      "appearanceSources": [
+        "戦闘ステージ"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [],
+      "image": "assets/monsters/3192.webp"
+    },
+    {
+      "name": "風のスライム",
+      "dungeons": [],
+      "appearanceSources": [
+        "戦闘ステージ"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "森の国"
+      ],
+      "image": "assets/monsters/3201.webp"
+    },
+    {
+      "name": "火のスライム",
+      "dungeons": [],
+      "appearanceSources": [
+        "戦闘ステージ"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "山の国"
+      ],
+      "image": "assets/monsters/3202.webp"
+    },
+    {
+      "name": "水のスライム",
+      "dungeons": [],
+      "appearanceSources": [
+        "戦闘ステージ"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "森の国",
+        "水の国"
+      ],
+      "image": "assets/monsters/3203.webp"
+    },
+    {
+      "name": "光のスライム",
+      "dungeons": [],
+      "appearanceSources": [
+        "戦闘ステージ"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "山の国",
+        "羽の国"
+      ],
+      "image": "assets/monsters/3208.webp"
+    },
+    {
+      "name": "闇のスライム",
+      "dungeons": [],
+      "appearanceSources": [
+        "戦闘ステージ"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "山の国",
+        "羽の国"
+      ],
+      "image": "assets/monsters/3209.webp"
+    },
+    {
+      "name": "大型火のスライム",
+      "dungeons": [],
+      "appearanceSources": [
+        "戦闘ステージ"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "山の国"
+      ],
+      "image": "assets/monsters/3210.webp"
+    },
+    {
+      "name": "大型水のスライム",
+      "dungeons": [],
+      "appearanceSources": [
+        "戦闘ステージ"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "森の国",
+        "水の国"
+      ],
+      "image": "assets/monsters/3211.webp"
+    },
+    {
+      "name": "大型風のスライム",
+      "dungeons": [],
+      "appearanceSources": [
+        "戦闘ステージ"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "森の国"
+      ],
+      "image": "assets/monsters/3212.webp"
+    },
+    {
+      "name": "梟",
+      "dungeons": [],
+      "appearanceSources": [
+        "戦闘ステージ"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "森の国"
+      ],
+      "image": "assets/monsters/3218.webp"
+    },
+    {
+      "name": "砂のカマキリ",
+      "dungeons": [],
+      "appearanceSources": [
+        "戦闘ステージ"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "山の国"
+      ],
+      "image": "assets/monsters/3219.webp"
+    },
+    {
+      "name": "温泉ガニ",
+      "dungeons": [],
+      "appearanceSources": [
+        "戦闘ステージ"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "山の国"
+      ],
+      "image": "assets/monsters/3227.webp"
+    },
+    {
+      "name": "森狼の騎兵",
+      "dungeons": [],
+      "appearanceSources": [
+        "戦闘ステージ",
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "森の国"
+      ],
+      "image": "assets/monsters/3401.webp"
+    },
+    {
+      "name": "水のスライムキング",
+      "dungeons": [],
+      "appearanceSources": [
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "森の国",
+        "水の国"
+      ],
+      "image": "assets/monsters/3402.webp"
+    },
+    {
+      "name": "火のスライムキング",
+      "dungeons": [],
+      "appearanceSources": [
+        "戦闘ステージ",
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "山の国"
+      ],
+      "image": "assets/monsters/3406.webp"
+    },
+    {
+      "name": "風のスライムキング",
+      "dungeons": [],
+      "appearanceSources": [
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "森の国"
+      ],
+      "image": "assets/monsters/3407.webp"
+    },
+    {
+      "name": "巨大水糸蜘蛛",
+      "dungeons": [],
+      "appearanceSources": [
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "森の国"
+      ],
+      "image": "assets/monsters/3410.webp"
+    },
+    {
+      "name": "巨大クサ花",
+      "dungeons": [],
+      "appearanceSources": [
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "森の国"
+      ],
+      "image": "assets/monsters/3414.webp"
+    },
+    {
+      "name": "巨大な石像",
+      "dungeons": [],
+      "appearanceSources": [
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "森の国",
+        "羽の国"
+      ],
+      "image": "assets/monsters/3423.webp"
+    },
+    {
+      "name": "砂漠オオトカゲ",
+      "dungeons": [],
+      "appearanceSources": [
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "山の国"
+      ],
+      "image": "assets/monsters/3424.webp"
+    },
+    {
+      "name": "山狼の騎兵",
+      "dungeons": [],
+      "appearanceSources": [
+        "戦闘ステージ",
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "山の国"
+      ],
+      "image": "assets/monsters/3427.webp"
+    },
+    {
+      "name": "霊狼の騎兵",
+      "dungeons": [],
+      "appearanceSources": [
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "龍の国"
+      ],
+      "image": "assets/monsters/3446.webp"
+    },
+    {
+      "name": "獅子舞の泥人形",
+      "dungeons": [],
+      "appearanceSources": [
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "龍の国"
+      ],
+      "image": "assets/monsters/3452.webp"
+    },
+    {
+      "name": "墨猿",
+      "dungeons": [],
+      "appearanceSources": [
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "龍の国"
+      ],
+      "image": "assets/monsters/3455.webp"
+    },
+    {
+      "name": "巨大クジライム",
+      "dungeons": [],
+      "appearanceSources": [
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [],
+      "image": "assets/monsters/3461.webp"
+    },
+    {
+      "name": "ぬいぐるみ",
+      "dungeons": [],
+      "appearanceSources": [
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "ハーパディ"
+      ],
+      "image": "assets/monsters/3465.webp"
+    },
+    {
+      "name": "溶淵の鉄眼",
+      "dungeons": [],
+      "appearanceSources": [
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "イグニス"
+      ],
+      "image": "assets/monsters/3511.webp"
+    },
+    {
+      "name": "守護巨像",
+      "dungeons": [],
+      "appearanceSources": [
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "森の国"
+      ],
+      "image": "assets/monsters/3601.webp"
+    },
+    {
+      "name": "巨大ミノタウロス",
+      "dungeons": [],
+      "appearanceSources": [
+        "戦闘ステージ",
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "山の国"
+      ],
+      "image": "assets/monsters/3612.webp"
+    },
+    {
+      "name": "至高サボテン",
+      "dungeons": [],
+      "appearanceSources": [
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "山の国"
+      ],
+      "image": "assets/monsters/3615.webp"
+    },
+    {
+      "name": "巨大オクトパス",
+      "dungeons": [],
+      "appearanceSources": [
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "水の国"
+      ],
+      "image": "assets/monsters/3616.webp"
+    },
+    {
+      "name": "神秘の武装",
+      "dungeons": [],
+      "appearanceSources": [
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "ハーパディ"
+      ],
+      "image": "assets/monsters/3636.webp"
+    },
+    {
+      "name": "幽霊海賊船",
+      "dungeons": [],
+      "appearanceSources": [
+        "賞金首"
+      ],
+      "source": "client-stage-bounty",
+      "mapCountries": [
+        "ハーパディ"
+      ],
+      "image": "assets/monsters/3640.webp"
     }
   ]
 }

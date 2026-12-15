@@ -250,7 +250,15 @@ document.addEventListener('click',event=>{
  if(button)openDungeonDrops(Number(button.dataset.dropEvent),Number(button.dataset.dropDifficulty));
 });
 function draw(){drawWeekly();const q=$('#query').value.toLowerCase(),t=$('#type').value,ref=$('#reference').value;$('#tabs').innerHTML=[['all','全シーズン'],...Object.entries(DATA.names).filter(([season])=>seasonIsVisible(season))].map(([s,n])=>`<button type="button" data-season="${s}" aria-pressed="${active===s}" class="${active===s?'active':''}">${s==='all'?'全シーズン':s+' '+n}</button>`).join('');drawReferencePosition(ref);const list=placeTimelineFollowers(events.filter(e=>(active==='all'||e.season===active)&&(t==='すべて'||e.type===t)&&(!$('#future').checked||e.type==='転職・解放'||e.date&&e.date>=ref)&&[timelineEventName(e),timelineEventReward(e),e.type==='秘宝'?'':e.note].join(' ').toLowerCase().includes(q)).sort((a,b)=>a.season.localeCompare(b.season)||Number(b.type==='転職・解放')-Number(a.type==='転職・解放')||(a.date||'9999').localeCompare(b.date||'9999')||(!a.date&&!b.date&&a.type==='転職・解放'&&b.type==='転職・解放'?(a.level??0)-(b.level??0):0)||a.id-b.id));$('#count').textContent=list.length+'件';if(!list.some(e=>e.id===selected))selected=(list.find(e=>e.date>=ref)||list[0])?.id;let last='';$('#list').innerHTML=list.map(e=>{const head=last!==e.season?`${last?'</div></details>':''}<details class="season-collapse" data-fold-season="${e.season}" ${foldedSeasons.has(e.season)?'':'open'}><summary class="seasonhead" data-season-art="${e.season}">${e.season} ${esc(DATA.names[e.season])}<span class="fold-hint">クリックで開閉</span></summary><div class="season-events">`:'';last=e.season;const dungeon=e.type==='ダンジョン';return head+`<div class="event"><div class="day">${e.season}<b>${e.day||(e.level?'Lv':'—')}</b>${e.day?'日目':e.level||'条件'}</div><div class="${dungeon?'card dungeon-card':'event-card-stack'}"${dungeon?timelineArtworkAttribute(e):''}><button type="button" class="${dungeon?'dungeon-card-main':'card'}" data-event="${e.id}"${dungeon||e.type==='幻獣追加'?'':timelineArtworkAttribute(e)}>${timelineArtworkImage(e)}<div class="cardtop"${e.type==='幻獣追加'?timelineArtwork(e):''}><b>${esc(timelineEventName(e))}${scheduleLabel(e)?'（'+scheduleLabel(e)+'）':''}</b>${e.type==='転職・解放'&&!e.date?'':`<time class="date">${pretty(e.date)}</time>`}</div>${tags(e)}${e.type==='転職・解放'&&e.note?`<div class="unlock-conditions"><strong>解放条件</strong><div>${unlockRequirementsHtml(e.note)}</div></div>`:''}${timelineEventReward(e)?`<div class="reward">${itemText(timelineEventReward(e))}</div>`:''}${e.type!=='転職・解放'&&e.type!=='秘宝'&&eventDisplayNote(e.note)?`<div class="unlock-conditions">${!showEventNoteHeading(e)?'':'<strong>条件・備考</strong>'}<div>${itemText(eventDisplayNote(e.note))}</div></div>`:''}</button>${e.power?`<div class="powers">${e.power.map((v,i)=>!hasPowerRequirement(v)?'':e.type==='ダンジョン'?dungeonDifficultyButton(e,i,true):`<span>${labels[i]} ${power(v)}</span>`).join('')}</div>`:''}</div></div>`;}).join('')+(list.length?'</div></details>':'')||'<div class="empty">該当する予定がありません。</div>';detail(selected);}
-$('#tabs').onclick=ev=>{const b=ev.target.closest('[data-season]');if(b){active=b.dataset.season;if(active!=='all')foldedSeasons.delete(active);draw();}};$('#list').onclick=ev=>{const b=ev.target.closest('[data-event]');if(b){detail(+b.dataset.event);if(matchMedia('(max-width:760px)').matches)$('#detail').classList.add('open');}};$('#detail').onclick=ev=>{if(ev.target.closest('.close'))$('#detail').classList.remove('open');};document.onkeydown=e=>{if(e.key==='Escape')$('#detail').classList.remove('open');};for(const id of ['query','type','reference','future'])$('#'+id).addEventListener(id==='query'?'input':'change',draw);
+$('#tabs').onclick=ev=>{const b=ev.target.closest('[data-season]');if(b){active=b.dataset.season;if(active!=='all')foldedSeasons.delete(active);draw();}};$('#list').onclick=event=>{
+ if(event.target.closest('[data-drop-event]'))return;
+ const button=event.target.closest('[data-event]')
+  ||event.target.closest('.dungeon-card')?.querySelector('[data-event]');
+ if(!button)return;
+ detail(Number(button.dataset.event));
+ if(matchMedia('(max-width:760px)').matches)$('#detail').classList.add('open');
+};
+$('#detail').onclick=ev=>{if(ev.target.closest('.close'))$('#detail').classList.remove('open');};document.onkeydown=e=>{if(e.key==='Escape')$('#detail').classList.remove('open');};for(const id of ['query','type','reference','future'])$('#'+id).addEventListener(id==='query'?'input':'change',draw);
 const WEB_NAMES={'虹彩の星霊':'幻獣-虹彩の星霊','跋淵の砦':'羽の国-アビスフォート','天穹の聖約':'羽の国II古代遺物ガチャ-天穹の聖約','浄化の庭':'羽の国-浄化の庭','秩序の神殿':'羽の国-秩序の神殿','陽炎の尖塔':'羽の国-炎陽の尖塔','君臨の巣窟':'羽の国-君臨の巣窟'};
 const CYCLE_REWARDS=files.recurring.definitions.rewards;
 function weeklyName(e){if(e.type==='秘宝')return '秘宝大作戦-第'+e.period+'期';if(e.type==='イベント'&&e.period<=32){const n=e.name==='フィネックの謎かけ'?(e.period-1)/3:e.name==='ビンゴ抽選会'?(e.period+1)/3:e.period/3;return e.name+'-第'+Math.round(n)+'期';}return WEB_NAMES[e.name]||e.name;}
@@ -415,15 +423,22 @@ function renderMonsterList(){
  const countryFilter=$('#monster-country');
  if(!list.hasChildNodes()){
   for(const country of new Set(Object.values(countries))) countryFilter.add(new Option(country,country));
-  list.innerHTML=monsters.map(({name,dungeons,image}) =>
-   `<details class="monster-entry"><summary>${image ? `<img class="monster-icon" src="${esc(image)}" alt="" loading="lazy" decoding="async">` : ""}${esc(name)}</summary><div class="monster-locations"><strong>出現ダンジョン</strong><ul>${dungeons.map(dungeon => `<li>${esc(countries[dungeon])} · ${esc(dungeon)}</li>`).join("")}</ul></div></details>`
+  list.innerHTML=monsters.map(({name,dungeons,image,mapCountries,appearanceSources}) =>
+   `<details class="monster-entry"><summary>${image ? `<img class="monster-icon" src="${esc(image)}" alt="" loading="lazy" decoding="async">` : ""}${esc(name)}</summary><div class="monster-locations">${dungeons.length
+    ?`<strong>出現ダンジョン</strong><ul>${dungeons.map(dungeon => `<li>${esc(countries[dungeon])} · ${esc(dungeon)}</li>`).join("")}</ul>`
+    :`<strong>出現マップ</strong>${mapCountries?.length
+     ? `<ul>${mapCountries.map(country=>`<li>${esc(appearanceSources?.includes('賞金首')?'賞金首('+country+')':country)}</li>`).join('')}</ul>`
+     : appearanceSources?.includes('賞金首') ? '<div>賞金首(国名未確認)</div>' : '<div>未確認</div>'}`}</div></details>`
   ).join('');
  }
  const query=normalizeJapaneseSearch($('#monster-search').value.trim());
  const country=countryFilter.value;
+ const dungeon=$('#monster-dungeon').value;
  let count=0;
- monsters.forEach(({name,dungeons},index)=>{
-  const matches=normalizeJapaneseSearch(name).includes(query)&&(!country||dungeons.some(dungeon=>countries[dungeon]===country));
+ monsters.forEach(({name,dungeons,mapCountries},index)=>{
+  const matches=normalizeJapaneseSearch(name).includes(query)
+   &&(!dungeon||(dungeon==='yes')===Boolean(dungeons.length))
+   &&(!country||mapCountries?.includes(country)||dungeons.some(location=>countries[location]===country));
   list.children[index].hidden=!matches;
   if(matches)count++;
  });
@@ -434,6 +449,7 @@ function normalizeJapaneseSearch(name){
 }
 $('#monster-search').addEventListener('input',renderMonsterList);
 $('#monster-country').addEventListener('change',renderMonsterList);
+$('#monster-dungeon').addEventListener('change',renderMonsterList);
 const companionCountries={Ignis:'イグニス',Aeperis:'エポルシ','Crossover guests':'コラボ'};
 const companionGiftGroups={Book:'本',Commodity:'日用品',Flower:'花',Valuables:'貴重品'};
 function companionCountryName(country){return companionCountries[country]||country||'所属国未確認';}
@@ -549,7 +565,11 @@ $('#pet-list').addEventListener('click',event=>{
  $('#pet-detail-description').textContent=pet.description;
  $('#pet-detail').showModal();
 });
+let analyticsPage;
+let analyticsReady=false;
 function setMainTab(mode){
+ analyticsPage=mode;
+ if(analyticsReady)window.recordGuidePageView?.(mode);
  $('#pets-page').hidden=mode!=='pets';
  $('#companions-page').hidden=mode!=='companions';
  if(mode==='companions')filterCompanions();
@@ -755,6 +775,8 @@ serverSelect.addEventListener('change', () => {
   draw();
 });
 
+ analyticsReady=true;
+ window.recordGuidePageView?.(analyticsPage);
  document.querySelector('#app-loading')?.remove();
 }
 startHanataba().catch(error=>{

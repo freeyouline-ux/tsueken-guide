@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>アクセス集計</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="equipment-page">
+  <p><a href="index.html">タイムライン管理へ戻る</a></p>
+  <h1>アクセス集計</h1>
+  <form id="analytics-login" hidden>
+    <p><label>メールアドレス <input name="email" type="email" autocomplete="username" required></label></p>
+    <p><label>パスワード <input name="password" type="password" autocomplete="current-password" required></label></p>
+    <button type="submit">ログイン</button>
+  </form>
+  <p id="analytics-status" role="status">読み込み中…</p>
+  <button type="button" id="analytics-logout" hidden>ログアウト</button>
+  <section id="analytics-report" hidden aria-labelledby="analytics-ranking">
+    <h2 id="analytics-ranking">画面別の閲覧数</h2>
+    <label>集計期間
+      <select id="analytics-period">
+        <option value="1">今日</option>
+        <option value="7" selected>直近7日間</option>
+        <option value="30">直近30日間</option>
+      </select>
+    </label>
+    <p id="analytics-total"></p>
+    <div class="equipment-table-wrap">
+      <table class="equipment-table">
+        <thead><tr><th scope="col">画面</th><th scope="col">閲覧数</th></tr></thead>
+        <tbody id="analytics-rows"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<script type="module" src="analytics.js"></script>
+</body>
+</html>

@@ -492,7 +492,7 @@ main { width: min(100%, 1268px); padding: 21px 24px 48px; }
 
 .event-card-stack { min-width: 0; }
 .event-card-stack > .card { width: calc(100% - 10px); }
-.dungeon-card { min-width: 0; }
+.dungeon-card { min-width: 0; cursor: pointer; }
 .dungeon-card-main { display: block; width: 100%; padding: 0; border: 0; background: transparent; color: inherit; text-align: left; }
 .dungeon-card:has(.dungeon-card-main.selected) { border-color: var(--accent); outline: 2px solid var(--accent); outline-offset: 1px; }
 .dungeon-card > .powers:empty { display: none; }

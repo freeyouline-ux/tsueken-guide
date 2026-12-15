@@ -53,6 +53,11 @@
   <div class="equipment-nav">
     <label>魔物名 <input type="search" id="monster-search" placeholder="名前で検索"></label>
     <label>国 <select id="monster-country"><option value="">すべての国</option></select></label>
+    <label>ダンジョン出現 <select id="monster-dungeon">
+      <option value="">すべて</option>
+      <option value="yes">ダンジョン出現あり</option>
+      <option value="no">ダンジョン出現なし</option>
+    </select></label>
   </div>
   <p id="monster-count" role="status"></p>
   <div id="monster-list"></div>
@@ -133,4 +138,4 @@
   </header>
   <div id="dungeon-drop-content"></div>
 </dialog>
-<script src="relics.js" defer></script><script src="skill-build-image.js" defer></script><script src="skill-build-editor.js" defer></script><script src="app.js" defer></script></html>
+<script src="relics.js" defer></script><script src="skill-build-image.js" defer></script><script src="skill-build-editor.js" defer></script><script src="site-analytics.js" defer></script><script src="app.js" defer></script></html>
