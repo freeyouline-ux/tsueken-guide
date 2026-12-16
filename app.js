@@ -62,9 +62,12 @@ try {
 const starts = {};
 let phaseStarts = {};
 const estimateOffsets = {
-  S6: Math.round((stamp(DATA.starts.S6) - stamp(DATA.starts.S5)) / MS),
   S7: Math.round((stamp(DATA.starts.S7) - stamp(DATA.starts.S6)) / MS),
 };
+
+const s6Forecast = DATA.forecastSeasons.S6;
+const s6Reference = servers.get(s6Forecast.referenceServerId).seasonStarts;
+const s6ReferenceInterval = (stamp(s6Reference.S6) - stamp(s6Reference.S5)) / MS;
 
 function phaseAt(date) {
   return Object.keys(phaseStarts).filter(season => phaseStarts[season] <= date).at(-1) || 'S0';
@@ -80,7 +83,8 @@ function updateServerSchedule() {
     S3: seasonStarts.S3,
     S4: seasonStarts.S4,
     S5: seasonStarts.S5,
-    S6: seasonStarts.S6 || add(seasonStarts.S5, estimateOffsets.S6),
+    S6: seasonStarts.S6 || add(seasonStarts.S5, seasonStarts.S5 >= s6Reference.S5
+      ? s6ReferenceInterval : s6Forecast.earlierIntervalDays),
   });
   if (!isHanataba) starts.S7 = seasonStarts.S7 || add(starts.S6, estimateOffsets.S7);
   phaseStarts = { ...starts, S1: isHanataba ? add(starts.S1, 11) : seasonStarts.S1 };
