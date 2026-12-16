@@ -113,8 +113,12 @@ for (const option of catalogue.options) {
       .filter(([season]) => option.seasons.includes(season)));
     confirmed++;
   }
-  if (client.itemTypes?.length && client.itemTypes.every(id => audit.equipmentTypes[id] && equipmentTypes[id])) {
-    option.slots = client.itemTypes.map(id => equipmentTypes[id]).join('・');
+  if (client.itemTypes === null) {
+    option.slots = '全て';
+  } else if (Array.isArray(client.itemTypes)) {
+    assert.ok(client.itemTypes.every(id => audit.equipmentTypes[id] && equipmentTypes[id]),
+      'Unknown equipment type for option ' + option.id);
+    option.slots = client.itemTypes.map(id => equipmentTypes[id]).join('・') || '全て';
   }
   for (const row of comparisonById.get(option.id) || []) {
     const {quality} = row;
