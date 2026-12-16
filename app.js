@@ -687,7 +687,7 @@ document.querySelector('#skill-nav').addEventListener('click',event=>{
  if(button)setMainTab(button.dataset.skillView);
 });
 document.querySelector('#detail').addEventListener('click',e=>{const button=e.target.closest('[data-open-combat]');if(button)openCombatFromTimeline(button.dataset.openCombat,button.dataset.combatTier);});
-setMainTab('timeline');
+setMainTab(new URLSearchParams(location.search).get('view') === 'notices' ? 'notices' : 'timeline');
 
 const EQUIPMENT={...files.equipmentOptions,sets:files.equipmentSets,appearances:files.equipmentAppearances};
 let equipmentView='sub';

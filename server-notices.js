@@ -1,4 +1,4 @@
-import { ensureCommunitySession, getCommunityClient } from './community-client.js';
+import { ensureCommunitySession, getCommunityAdminClient, getCommunityClient } from './community-client.js';
 
 const templates = {
   event: {
@@ -53,6 +53,8 @@ export function initServerNotices(panel) {
   const submit = find('[data-notice-submit]');
   const insertTemplate = find('[data-notice-insert-template]');
   const editorServer = find('[data-notice-editor-server]');
+  const targetPicker = find('[data-notice-target]');
+  let boardAdmin;
   let currentServer;
   let postServer;
   let currentTemplate;
@@ -62,14 +64,26 @@ export function initServerNotices(panel) {
   let writing = false;
   const drafts = new Map();
 
-  async function rpc(name, args, write = false) {
-    const db = await getCommunityClient();
-    if (!db) throw new Error('サーバーお知らせは準備中です。');
-    if (write) await ensureCommunitySession(db);
-    const { data, error } = await db.rpc('server_notice_' + name, args);
-    if (error?.code === 'PGRST202') throw new Error('サーバーお知らせは準備中です。');
-    if (error) throw error;
-    return data;
+  async function findBoardAdmin() {
+    const client = await getCommunityAdminClient();
+    if (!client) return null;
+    const { data, error } = await client.auth.getSession();
+    if (error || !data.session) return null;
+    const permission = await client.rpc('server_notice_can_publish_all');
+    return permission.data === true ? client : null;
+  }
+
+  async function rpc(name, args, write = false, admin = boardAdmin) {
+    const db = admin || await getCommunityClient();
+    if (!db) throw new Error('サーバー内募集は準備中です。');
+    if (write && !admin) await ensureCommunitySession(db);
+    let response = await db.rpc('server_notice_' + name, args);
+    if (name === 'list_scoped' && response.error?.code === 'PGRST202') {
+      response = await db.rpc('server_notice_list', args);
+    }
+    if (response.error?.code === 'PGRST202') throw new Error('サーバー内募集は準備中です。');
+    if (response.error) throw response.error;
+    return response.data;
   }
 
   function element(tag, text, className) {
@@ -86,6 +100,7 @@ export function initServerNotices(panel) {
       element('span', templates[row.category].label, 'badge'),
       element('span', row.starts_on.replaceAll('-', '/') + ' ～ ' + row.ends_on.replaceAll('-', '/')),
     );
+    if (row.all_servers) meta.prepend(element('span', '全サーバー', 'badge'));
     if (mine.checked) {
       meta.append(element('span', today < row.starts_on ? '公開予定' : today > row.ends_on ? '公開終了' : '公開中'));
     }
@@ -98,7 +113,7 @@ export function initServerNotices(panel) {
       const remove = element('button', '削除');
       remove.type = 'button';
       remove.addEventListener('click', async () => {
-        if (writing || !window.confirm('このお知らせを削除しますか？')) return;
+        if (writing || !window.confirm('この募集を削除しますか？')) return;
         const serverId = currentServer.id;
         writing = true;
         remove.disabled = true;
@@ -128,7 +143,10 @@ export function initServerNotices(panel) {
     previous.disabled = next.disabled = true;
     open.disabled = true;
     try {
-      const rows = await rpc('list', {
+      const admin = await findBoardAdmin();
+      if (request !== generation) return;
+      boardAdmin = admin;
+      const rows = await rpc('list_scoped', {
         p_server:currentServer.id,
         p_category:category.value || null,
         p_mine:mine.checked,
@@ -141,12 +159,12 @@ export function initServerNotices(panel) {
       }
       const today = japanDate();
       list.replaceChildren(...rows.slice(0, pageSize).map(row => render(row, today)));
-      status.textContent = rows.length ? '' : mine.checked ? 'このサーバーに自分の投稿はありません。' : '公開中のお知らせはありません。';
+      status.textContent = rows.length ? '' : mine.checked ? 'このサーバーに自分の投稿はありません。' : '公開中の募集はありません。';
       previous.disabled = offset === 0;
       next.disabled = rows.length <= pageSize;
       open.disabled = false;
     } catch (error) {
-      if (request === generation) status.textContent = error.message || 'お知らせを読み込めませんでした。';
+      if (request === generation) status.textContent = error.message || '募集を読み込めませんでした。';
     }
   }
 
@@ -172,7 +190,7 @@ export function initServerNotices(panel) {
   function showServer(server) {
     const changed = currentServer?.id !== server.id;
     currentServer = server;
-    heading.textContent = server.name + 'のお知らせ';
+    heading.textContent = server.name + 'のサーバー内募集';
     if (changed) return resetList();
     return load();
   }
@@ -180,8 +198,10 @@ export function initServerNotices(panel) {
   open.addEventListener('click', () => {
     if (writing) return;
     postServer = currentServer;
-    editorServer.textContent = '投稿先 ' + postServer.name;
     form.reset();
+    fields.scope.options[0].textContent = postServer.name;
+    targetPicker.hidden = !boardAdmin;
+    editorServer.textContent = boardAdmin ? '' : '投稿先 ' + postServer.name;
     drafts.clear();
     currentTemplate = null;
     customEnd = false;
@@ -239,7 +259,7 @@ export function initServerNotices(panel) {
     formStatus.textContent = '投稿中…';
     try {
       await rpc('publish', {
-        p_server:postServer.id, p_category:currentTemplate, p_title:title, p_body:body,
+        p_server:boardAdmin && fields.scope.value === 'all' ? 'all' : postServer.id, p_category:currentTemplate, p_title:title, p_body:body,
         p_start:fields.starts_on.value, p_end:fields.ends_on.value,
       }, true);
       editor.close();
