@@ -638,11 +638,25 @@ $('#pet-list').addEventListener('click',event=>{
  $('#pet-detail-description').textContent=pet.description;
  $('#pet-detail').showModal();
 });
+const noticesPage = $('#server-notices-page');
+let noticeBoard;
+async function loadServerNotices(){
+ try {
+  noticeBoard ??= import('./server-notices.js').then(({initServerNotices})=>initServerNotices(noticesPage))
+   .catch(error=>{ noticeBoard=undefined; throw error; });
+  const showServer = await noticeBoard;
+  if (!noticesPage.hidden) await showServer(currentServer);
+ } catch (error) {
+  noticesPage.querySelector('[data-notice-status]').textContent = error.message || 'お知らせを読み込めませんでした。';
+ }
+}
 let analyticsPage;
 let analyticsReady=false;
 function setMainTab(mode){
  analyticsPage=mode;
- if(analyticsReady)window.recordGuidePageView?.(mode);
+ if(analyticsReady&&mode!=='notices')window.recordGuidePageView?.(mode);
+ noticesPage.hidden=mode!=='notices';
+ if(mode==='notices')loadServerNotices();
  $('#pets-page').hidden=mode!=='pets';
  $('#cooking-page').hidden=mode!=='cooking';
  if(mode==='cooking')renderCooking();
@@ -899,6 +913,7 @@ serverSelect.addEventListener('change', () => {
   const next = servers.get(serverSelect.value);
   if (!next || next === currentServer) return;
   currentServer = next;
+  if (!noticesPage.hidden) loadServerNotices();
   try {
     localStorage.setItem(serverStorageKey, next.id);
     $('#server-selection-status').textContent = '';

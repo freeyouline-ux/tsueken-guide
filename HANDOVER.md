@@ -15,7 +15,7 @@
 | ローカルプレビュー | [サイト](http://127.0.0.1:8765/) · [管理画面](http://127.0.0.1:8765/admin/index.html) |
 | 運用・設定手順 | [README-ja.md](README-ja.md) |
 
-HTML・CSS・JavaScriptとJSONで動く日本語の非公式ファンサイト。GitHub Pagesへの静的配信で、基本画面の閲覧にビルドやログインは不要。みんなのスキルとアクセス集計のみSupabaseを使う。画面の入り口は index.html、主な動作は app.js、見た目は styles.css。素材は assets、掲載データは data に置く。
+HTML・CSS・JavaScriptとJSONで動く日本語の非公式ファンサイト。GitHub Pagesへの静的配信で、基本画面の閲覧にビルドやログインは不要。みんなのスキル、サーバーお知らせ、アクセス集計はSupabaseを使う。画面の入り口は index.html、主な動作は app.js、見た目は styles.css。素材は assets、掲載データは data に置く。
 
 ローカルでは start-local.bat を起動してHTTP経由で確認する。集計の加算は公開HTTPSサイトが対象で、ローカルプレビューは対象外。
 
@@ -34,6 +34,7 @@ HTML・CSS・JavaScriptとJSONで動く日本語の非公式ファンサイト�
 | 魔物 | 表示291体。掲載ダンジョンに出現する257体と、ダンジョン出現なし34体。名前・国・ダンジョン出現有無で絞り込み。国フィルタの「その他」で期間限定イベントの3体を表示。ダンジョン出現257体のうち243体はフィールド出現国も詳細に併記。賞金首は「賞金首(国名)」、イベント限定は「期間限定イベント」を表示。カボチャゴースト・怪奇カボチャ・巨大クジライムは期間限定、召喚専用の爆裂の霊は非表示 | data/monsters.json、assets/monsters |
 | 仲間と幻獣 | 仲間は国・コラボ別の一覧と画像付き詳細、好み・専用プレゼント、解放報酬、レベルごとの好感度ボーナス。仲間名や効果名で検索でき、該当するボーナスの初回獲得Lvと最大量を表示。幻獣は画像付き一覧と詳細、実体化前・後の姿を表示。日本未開催のコラボ仲間と日本未実装の幻獣は非表示 | data/companions.json、data/pets.json、assets/companions、assets/beasts、assets/pets |
 | 公式・管理 | 公開の「公式」タブは公式X・サイト・Discord・LINE・YouTubeへの案内。管理画面で公式XのURLから手動候補を作成し、確認してからタイムラインへ適用。Xの定期取得は停止し、GitHub Actionsは手動実行のみ | admin/index.html、admin/review.js、admin/apply-timeline.cjs、.github/workflows/official-x.yml |
+| サーバーお知らせ | 選択中のサーバーにイベント募集・ギルド募集・その他を公開。初期の公開期間は当日から翌月同日まで。本人は公開前・終了後も表示し、削除できる。SupabaseへのSQL適用が必要 | server-notices.js、community-client.js、supabase/server-notices.sql |
 | アクセス集計 | 今日・直近7日・直近30日の合計閲覧数と画面別ランキング。閲覧数の記録はログイン不要。集計の読み出しはSupabaseで許可した管理者に限定。公開環境のSQL適用と管理者登録は要確認 | site-analytics.js、admin/analytics.html、admin/analytics.js、supabase/site-analytics.sql |
 
 ## 主な変更履歴

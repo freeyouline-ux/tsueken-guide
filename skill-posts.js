@@ -1,16 +1,12 @@
+import { ensureCommunitySession, getCommunityClient } from './community-client.js';
+
 export async function initSkillPosts(panel, { getBuild, previewBuild, onPosted, jobNames, shareImage, skillDetails }) {
   const status = panel.querySelector('[role=status]');
-  const response = await fetch('data/skill-posts-config.json', { cache:'no-store' });
-  if (!response.ok) throw new Error('投稿機能の設定を読み込めません。');
-  const config = await response.json();
-  if (!config.url || !config.publishableKey) {
+  const db = await getCommunityClient();
+  if (!db) {
     status.textContent = '編成投稿は準備中です。';
     return;
   }
-  const { createClient } = await import('https://esm.sh/@supabase/supabase-js@2');
-  const db = createClient(config.url, config.publishableKey, {
-    auth: { storageKey:'tsueken-skill-posts', detectSessionInUrl:false },
-  });
   const form = panel.querySelector('[data-post-form]');
   const list = panel.querySelector('[data-post-list]');
   const sort = panel.querySelector('[data-post-sort]');
@@ -28,13 +24,7 @@ export async function initSkillPosts(panel, { getBuild, previewBuild, onPosted, 
     if (error) throw error;
     return data;
   }
-  async function ensureSession() {
-    const { data, error } = await db.auth.getSession();
-    if (error) throw error;
-    if (data.session) return;
-    const result = await db.auth.signInAnonymously();
-    if (result.error) throw result.error;
-  }
+  const ensureSession = () => ensureCommunitySession(db);
   async function run(action) {
     if (panel.inert) return;
     panel.inert = true;
