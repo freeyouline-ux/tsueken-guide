@@ -93,8 +93,9 @@ button:hover { border-color: #73a9bd; }
 }
 .site-server { color: var(--accent-ink); font-size: 13px; text-align: right; }
 main { width: min(100%, 1268px); padding: 21px 24px 48px; }
+.main-navigation { margin-bottom: 21px; }
 .main-tabs {
-  margin: 0 0 21px;
+  margin: 0;
   padding: 5px;
   gap: 4px;
   background: var(--paper);
@@ -201,7 +202,7 @@ main { width: min(100%, 1268px); padding: 21px 24px 48px; }
   .site-header { padding-inline: 14px; }
   .site-server { font-size: 11px; }
   main { padding: 12px 12px 30px; }
-  .main-tabs { margin-bottom: 13px; }
+  .main-navigation { margin-bottom: 13px; }
   .main-tabs button { flex-basis: 92px; padding: 7px 6px; font-size: 13px; }
   .week-grid { gap: 10px; }
   .top { gap: 8px; }
@@ -209,7 +210,7 @@ main { width: min(100%, 1268px); padding: 21px 24px 48px; }
 }
 @media print {
   body { background: white; color: black; }
-  .main-tabs { display: none; }
+  .main-navigation { display: none; }
 }
 
 .relic-view-switch { margin-bottom: 14px; }
@@ -385,7 +386,57 @@ main { width: min(100%, 1268px); padding: 21px 24px 48px; }
 }
 
 @media screen {
-  .main-tabs { position: sticky; top: 0; z-index: 5; }
+  .main-navigation { position: sticky; top: 0; z-index: 5; }
+}
+@media screen and (max-width: 760px) {
+  .main-menu-toggle:not([hidden]) {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 44px;
+    padding: 8px 12px;
+    border-radius: var(--radius);
+    background: var(--paper);
+    font-weight: 700;
+  }
+  .main-menu-label { white-space: nowrap; color: var(--accent-ink); }
+  #main-menu-drawer {
+    box-sizing: border-box;
+    inset: 0 0 0 auto;
+    margin: 0;
+    width: min(320px, 88vw);
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    padding: 0 12px 12px;
+    border: 0;
+    border-left: 1px solid var(--line);
+    background: var(--paper);
+    color: var(--ink);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  #main-menu-drawer::backdrop { background: rgb(21 46 59 / 42%); }
+  html:has(#main-menu-drawer[open]) { overflow: hidden; }
+  .main-menu-heading {
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 0;
+    background: var(--paper);
+  }
+  .main-menu-heading h2 { margin: 0; font-size: 1.1rem; }
+  #main-menu-drawer .main-tabs { display: grid; padding: 0; border: 0; }
+  #main-menu-drawer .main-tabs button { min-height: 44px; padding-inline: 12px; text-align: left; font-size: inherit; }
+}
+@media screen and (max-width: 760px) and (prefers-reduced-motion: no-preference) {
+  #main-menu-drawer[open] { animation: main-menu-in 180ms ease-out; }
+  @keyframes main-menu-in { from { transform: translateX(100%); } }
 }
 @media screen and (min-width: 761px) {
   #timeline-page .detail { top: 68px; }

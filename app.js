@@ -656,6 +656,32 @@ async function loadServerNotices(){
 }
 let analyticsPage;
 let analyticsReady=false;
+const mainNavigation=$('.main-navigation');
+const mainTabs=$('.main-tabs');
+const mainMenuToggle=$('.main-menu-toggle');
+const mainMenuDrawer=$('#main-menu-drawer');
+const mainMenuCurrent=$('#main-menu-current');
+const mobileMainMenu=matchMedia('(max-width: 760px)');
+function updateMainNavigation(){
+ const mobile=mobileMainMenu.matches;
+ if(mobile){
+  mainMenuDrawer.append(mainTabs);
+ }else{
+  mainMenuDrawer.close();
+  mainNavigation.insertBefore(mainTabs,mainMenuDrawer);
+ }
+ mainMenuToggle.hidden=!mobile;
+}
+mobileMainMenu.addEventListener('change',updateMainNavigation);
+updateMainNavigation();
+mainMenuToggle.addEventListener('click',()=>{
+ mainMenuDrawer.showModal();
+ mainMenuToggle.setAttribute('aria-expanded','true');
+});
+$('#main-menu-close').addEventListener('click',()=>mainMenuDrawer.close());
+mainMenuDrawer.addEventListener('close',()=>{
+ mainMenuToggle.setAttribute('aria-expanded',String(mainMenuDrawer.open));
+});
 function setMainTab(mode){
  analyticsPage=mode;
  if(analyticsReady&&mode!=='notices')window.recordGuidePageView?.(mode);
@@ -683,9 +709,23 @@ function setMainTab(mode){
   button.classList.toggle('active',active);
   button.setAttribute('aria-pressed',String(active));
  });
- document.querySelectorAll('[data-main-tab]').forEach(b=>{const on=b.dataset.mainTab===(['change','posts'].includes(mode)?'skills':mode);b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
+ const mainMode=['change','posts'].includes(mode)?'skills':mode;
+ for(const button of mainTabs.querySelectorAll('[data-main-tab]')){
+  const active=button.dataset.mainTab===mainMode;
+  button.classList.toggle('active',active);
+  button.setAttribute('aria-pressed',String(active));
+  if(active)mainMenuCurrent.textContent=button.textContent;
+ }
 }
-document.querySelector('.main-tabs').addEventListener('click',e=>{const b=e.target.closest('[data-main-tab]');if(b)setMainTab(b.dataset.mainTab);});
+mainTabs.addEventListener('click',event=>{
+ const button=event.target.closest('[data-main-tab]');
+ if(!button)return;
+ const mobile=mainMenuDrawer.open;
+ const scrollToStart=mobile&&!button.classList.contains('active')&&mainNavigation.getBoundingClientRect().top<=0;
+ setMainTab(button.dataset.mainTab);
+ if(mobile)mainMenuDrawer.close();
+ if(scrollToStart)mainNavigation.parentElement.scrollIntoView();
+});
 document.querySelector('#skill-nav').addEventListener('click',event=>{
  const button=event.target.closest('[data-skill-view]');
  if(button)setMainTab(button.dataset.skillView);
