@@ -80,7 +80,7 @@ for (const server of servers.values()) {
     serverGroups.set(server.realm, group);
     serverSelect.append(group);
   }
-  serverGroups.get(server.realm).append(new Option(server.realmOnly ? server.name : server.name + ' · ' + server.id, server.id));
+  serverGroups.get(server.realm).append(new Option(server.name, server.id));
 }
 updateServerSchedule();
 
