@@ -1,0 +1,40 @@
+name: Discord weekly schedule
+on:
+  schedule:
+    # Monday 09:15 JST
+    - cron: '15 0 * * 1'
+  workflow_dispatch:
+    inputs:
+      server_id:
+        description: Game server ID for preview
+        default: '9002901'
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: discord-weekly-schedule
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preview without posting
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          PREVIEW_SERVER: ${{ inputs.server_id }}
+        run: node scripts/discord-weekly.cjs preview "$PREVIEW_SERVER"
+      - name: Post to registered channels
+        if: github.event_name == 'schedule' && github.run_attempt == '1'
+        env:
+          DISCORD_WEEKLY_SUBSCRIPTIONS: ${{ secrets.DISCORD_WEEKLY_SUBSCRIPTIONS }}
+        run: node scripts/discord-weekly.cjs send

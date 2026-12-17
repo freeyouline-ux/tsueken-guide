@@ -150,3 +150,22 @@ SupabaseのSQL Editorで `supabase/server-notices.sql` を実行します。匿�
 公開サイトの閲覧数を日本時間で日別・画面別に加算します。初回表示と別画面への切り替えを集計し、同じ画面のタブを押し直した場合は加算しません。アクセス集計では今日・直近7日間・直近30日間の合計と画面別ランキングを確認できます。公開サイトの集計開始より前のアクセスは含みません。
 
 集計テーブルに保存する項目は日付・画面・閲覧数です。ローカルプレビューからのアクセスは集計対象外です。集計値には再読み込みと自動アクセスが含まれることがあります。
+
+## Discordへの週間予定配信
+
+GitHub Actionsが毎週月曜日の9:15（日本時間）を目安に実行されます。登録したDiscordチャンネルに、指定したゲームサーバーの今週・来週の予定を投稿します。サイトと同じタイムライン、戦力条件、報酬データを参照します。
+
+1. Discordで投稿先のテキストチャンネルを指定してWebhookを作成し、URLをコピーします。
+2. GitHubのリポジトリで **Settings → Secrets and variables → Actions → New repository secret** を開き、名前を `DISCORD_WEEKLY_SUBSCRIPTIONS` にします。
+3. 値に次の形式のJSONを登録します。送信先を追加する場合は配列に行を追加し、停止する場合は該当する行を削除します。ゲームサーバーIDは `data/servers.json` の `id` です。Webhook URLはこのシークレットに保存します。
+
+```json
+[
+  {
+    "serverId": "9002901",
+    "webhookUrl": "DiscordでコピーしたWebhook URL"
+  }
+]
+```
+
+GitHubの **Actions → Discord weekly schedule → Run workflow** にサーバーIDを指定すると、投稿文を実行ログで確認できます。手動実行はプレビューです。月曜の自動実行から配信されます。実行基盤の混雑などで配信時刻は前後します。

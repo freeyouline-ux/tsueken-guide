@@ -29,7 +29,9 @@ async function loadSiteData(){
 async function startHanataba(){
  const files=await loadSiteData();
 
-const DATA={...files.config,events:files.timeline}, $=s=>document.querySelector(s), MS=86400000;
+const DATA={...files.config,events:files.timeline}, $=s=>document.querySelector(s);
+const {MS, defaultServerId, stamp, add, jstDate, labels, power, seasonIsVisible, scheduleLabel,
+ hasPowerRequirement, serverSchedule, buildEvents, weeklyName, weeklySchedule}=guideTimeline;
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const itemIcons=files.itemIcons;
 const itemNamePattern=new RegExp('('+Object.keys(itemIcons).sort((a,b)=>b.length-a.length)
@@ -40,15 +42,11 @@ function itemLabel(name,icon=Object.hasOwn(itemIcons,name)?itemIcons[name]:null)
 function itemText(value){
  return String(value??'').split(itemNamePattern).map((part,index)=>index%2?itemLabel(part):esc(part)).join('');
 }
-const stamp=s=>Date.parse(s+'T00:00:00Z'),add=(s,n)=>new Date(stamp(s)+n*MS).toISOString().slice(0,10),pretty=s=>s?new Intl.DateTimeFormat('ja-JP',{timeZone:'UTC',month:'2-digit',day:'2-digit',weekday:'short',year:'numeric'}).format(new Date(stamp(s))):'条件達成時・日付未確定';
-const labels=['ノーマル','ハード','ナイトメア','ヘル','アビス'],power=v=>typeof v==='number'?(v>=1e9?+(v/1e9).toFixed(3)+'B':v>=1e6?+(v/1e6).toFixed(3)+'M':v>=1e3?+(v/1e3).toFixed(3)+'K':String(v)):v==='X'?'対象外':v==='－'?'制限なし':v??'未記載';
-const hiddenSeasons=new Set(['S7']);
-const seasonIsVisible=season=>!hiddenSeasons.has(season);
+const pretty=s=>s?new Intl.DateTimeFormat('ja-JP',{timeZone:'UTC',month:'2-digit',day:'2-digit',weekday:'short',year:'numeric'}).format(new Date(stamp(s))):'条件達成時・日付未確定';
 const visibleSeasonAt=date=>{const season=phaseAt(date);return seasonIsVisible(season)?season:'all';};
 const foldedSeasons=new Set(['S0','S1','S2','S4','S5','S6','S7']);
 let selected=null,active='S3',events=[];
 
-const defaultServerId = '9002901';
 const serverStorageKey = 'hanataba.server.v1';
 const servers = new Map(files.servers.servers.map(server => [server.id, server]));
 const serverSelect = $('#site-server-select');
@@ -59,35 +57,14 @@ try {
   console.warn('サーバーの選択を読み込めませんでした。', error);
 }
 
-const starts = {};
-let phaseStarts = {};
-const estimateOffsets = {
-  S7: Math.round((stamp(DATA.starts.S7) - stamp(DATA.starts.S6)) / MS),
-};
-
-const s6Forecast = DATA.forecastSeasons.S6;
-const s6Reference = servers.get(s6Forecast.referenceServerId).seasonStarts;
-const s6ReferenceInterval = (stamp(s6Reference.S6) - stamp(s6Reference.S5)) / MS;
-
-function phaseAt(date) {
-  return Object.keys(phaseStarts).filter(season => phaseStarts[season] <= date).at(-1) || 'S0';
-}
+let schedule, starts, phaseAt;
+const s6ReferenceServer = servers.get(DATA.forecastSeasons.S6.referenceServerId);
 
 function updateServerSchedule() {
-  const { id, realm, openDate, openTime, seasonStarts } = currentServer;
-  const isHanataba = id === defaultServerId;
-  Object.assign(starts, isHanataba ? DATA.starts : {
-    S0: openDate,
-    S1: openDate,
-    S2: seasonStarts.S2,
-    S3: seasonStarts.S3,
-    S4: seasonStarts.S4,
-    S5: seasonStarts.S5,
-    S6: seasonStarts.S6 || add(seasonStarts.S5, seasonStarts.S5 >= s6Reference.S5
-      ? s6ReferenceInterval : s6Forecast.earlierIntervalDays),
-  });
-  if (!isHanataba) starts.S7 = seasonStarts.S7 || add(starts.S6, estimateOffsets.S7);
-  phaseStarts = { ...starts, S1: isHanataba ? add(starts.S1, 11) : seasonStarts.S1 };
+  const {id, realm, openDate, openTime, seasonStarts}=currentServer;
+  const isHanataba=id===defaultServerId;
+  schedule=serverSchedule(DATA,currentServer,s6ReferenceServer);
+  ({starts,phaseAt}=schedule);
   const forecast = ['S7'].filter(season => seasonIsVisible(season) && (isHanataba ? DATA.forecastSeasons[season] : !seasonStarts[season]));
   serverSelect.value = id;
   $('#site-realm').textContent = realm;
@@ -107,18 +84,7 @@ for (const server of servers.values()) {
 }
 updateServerSchedule();
 
-$('#reference').value=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-function makeRecurringEvents(){
- const source=files.recurring,schedule=source.schedule,definitions=source.definitions;
- const base=schedule.anchorDate||add(starts[schedule.anchorSeason],schedule.anchorDay-1),result=source.events.filter(e=>!e.weekly).map(e=>({...e,date:e.day?add(starts[e.season],e.day-1):null}));
- for(let period=schedule.firstPeriod;period<=schedule.lastPeriod;period++){
-  const date=add(base,(period-schedule.firstPeriod)*schedule.intervalDays),season=phaseAt(date),day=Math.round((stamp(date)-stamp(starts[season]))/MS)+1;
-  const known=source.events.filter(e=>e.weekly&&e.period===period),rotation=definitions.cycle,cycleName=rotation.sequence[((period-rotation.anchorPeriod)%rotation.sequence.length+rotation.sequence.length)%rotation.sequence.length];
-  const treasure=known.find(e=>e.type==='秘宝')||{id:1000000+period*2,name:definitions.treasure.name+' 第'+period+'期',type:'秘宝',period,reward:'未設定',provisional:true};
-  const cycle=known.find(e=>e.type==='イベント')||{id:1000001+period*2,name:cycleName,type:'イベント',period,provisional:true};
-  result.push({...treasure,date,season,day},{...cycle,date,season,day});
- }return result;
-}
+$('#reference').value=jstDate();
 function unlockRequirementsHtml(note){
  return note.split(/(?<=第[0-9０-９一二三四五六七八九十]+エリア。)\s*(?=\S)/).map(itemText).join("<br>");
 }
@@ -129,24 +95,14 @@ function formatUnlockRequirements(note){
   .filter(Boolean).join('。');
 }
 function rebuild(){
- const scheduled=DATA.events.filter(e=>!e.limited&&(!e.fixedDate||e.fixedDate>=starts.S0)).map(e=>{
-  const season=e.fixedDate?phaseAt(e.fixedDate):e.season;
-  const seasonDate=e.day?add(starts[season],e.day-1):null;
-  const date=e.fixedDate||(e.availableFrom&&(!seasonDate||e.availableFrom>seasonDate)?e.availableFrom:seasonDate);
-  const day=date&&(e.fixedDate||date!==seasonDate)?Math.floor((stamp(date)-stamp(starts[season]))/MS)+1:e.day;
-  const note=e.type==='転職・解放'&&e.note?formatUnlockRequirements(e.note):e.note;
-  return {...e,season,day,date,note};
- });
- const recurring=makeRecurringEvents().map(e=>({...e,id:2000000+e.period*2+Number(e.type==='イベント')}));
- events=[...scheduled,...recurring].filter(e=>seasonIsVisible(e.season));
+ events=buildEvents(DATA.events,files.recurring,schedule).map(event=>event.type==='転職・解放'&&event.note
+  ? {...event,note:formatUnlockRequirements(event.note)} : event);
 }
 function timelineEventName(e){return e.period?weeklyName(e):e.name;}
 function timelineEventReward(e){return e.reward||(e.period&&e.type==='イベント'?CYCLE_REWARDS[e.name]:'');}
-function scheduleLabel(e){return e.provisional&&Number(e.season.slice(1))<6?'仮':'';}
 function tags(e){return `<span class="tag">${esc(e.type)}</span>${scheduleLabel(e)?'<span class="tag gold">'+scheduleLabel(e)+'</span>':''}`;}
 const showEventNoteHeading=e=>!['ダンジョン','マップ','ガチャ'].includes(e.type);
 function eventDisplayNote(value){return String(value||'').replace(/[（(]原文[^）)]*[）)]/g,'').split('。').filter(s=>s&&!/Excel|Web掲載|資料間|仮定|予測|仮計算|推定|先行|海外版|正式日程待ち|原文で/.test(s)).join('。');}
-const hasPowerRequirement=value=>value!=null&&value!=='X';
 const hasDungeonDifficulty=(event,index)=>event.dungeonDifficulties?.includes(index)||hasPowerRequirement(event.power?.[index]);
 const dungeonArtworkIds=new Set([0,1,2,3,5,6,7,9,11,13,14,15,17,19,21,23,24,25,26,28,30,31,33,34,35,36,38,40,41,43,44,45,46,48,50,51,53,54,55,56,58,60,61,63,64]);
 const mapArtworkIds=new Set([4,8]);
@@ -264,11 +220,18 @@ $('#tabs').onclick=ev=>{const b=ev.target.closest('[data-season]');if(b){active=
 };
 $('#timeline-detail-backdrop').addEventListener('click',()=>$('#detail').classList.remove('open'));
 $('#detail').onclick=ev=>{if(ev.target.closest('.close'))$('#detail').classList.remove('open');};document.onkeydown=e=>{if(e.key==='Escape')$('#detail').classList.remove('open');};for(const id of ['query','type','reference','future'])$('#'+id).addEventListener(id==='query'?'input':'change',draw);
-const WEB_NAMES={'虹彩の星霊':'幻獣-虹彩の星霊','跋淵の砦':'羽の国-アビスフォート','天穹の聖約':'羽の国II古代遺物ガチャ-天穹の聖約','浄化の庭':'羽の国-浄化の庭','秩序の神殿':'羽の国-秩序の神殿','陽炎の尖塔':'羽の国-炎陽の尖塔','君臨の巣窟':'羽の国-君臨の巣窟'};
 const CYCLE_REWARDS=files.recurring.definitions.rewards;
-function weeklyName(e){if(e.type==='秘宝')return '秘宝大作戦-第'+e.period+'期';if(e.type==='イベント'&&e.period<=32){const n=e.name==='フィネックの謎かけ'?(e.period-1)/3:e.name==='ビンゴ抽選会'?(e.period+1)/3:e.period/3;return e.name+'-第'+Math.round(n)+'期';}return WEB_NAMES[e.name]||e.name;}
-function weeklyInfo(e){if(e.type==='秘宝')return '秘宝：'+(e.reward||'未記載');if(e.type==='イベント')return CYCLE_REWARDS[e.name]?'報酬：'+CYCLE_REWARDS[e.name]:'';if(e.type==='ダンジョン'&&e.power)return '戦力条件：'+e.power.map((v,i)=>!hasPowerRequirement(v)?'':labels[i]+' '+power(v)).filter(Boolean).join('／');return '';}
-function drawWeekly(){const ref=$('#reference').value;if(!ref)return;const weekday=new Date(stamp(ref)).getUTCDay(),monday=add(ref,-((weekday+6)%7));const md=s=>s.slice(5).replace('-','/');let result='<h2>'+esc(currentServer.name)+(currentServer.realmOnly?'':'（'+esc(currentServer.id)+'）')+'の週間予定</h2><div class="week-grid">';for(let i=0;i<2;i++){const first=add(monday,i*7),last=add(first,6),items=events.filter(e=>e.date&&e.date>=first&&e.date<=last&&e.type!=='転職・解放').sort((a,b)=>a.date.localeCompare(b.date)||a.id-b.id);result+='<section class="week-col"><h3>'+(i?'来週':'今週')+'（'+md(first)+'〜'+md(last)+'）</h3>'+(items.length?'<ul>'+items.map(e=>'<li><strong>'+md(e.date)+' '+esc(weeklyName(e))+(scheduleLabel(e)?'（'+scheduleLabel(e)+'）':'')+'</strong>'+(weeklyInfo(e)?'<small>'+itemText(weeklyInfo(e))+'</small>':'')+'</li>').join('')+'</ul>':'<p class="note">この週に始まる掲載済みの予定はありません。</p>')+'</section>';}$('#weekly').innerHTML=result+'</div>';}
+function drawWeekly(){
+ const ref=$('#reference').value;
+ if(!ref)return;
+ const heading=esc(currentServer.name)+(currentServer.realmOnly?'':'（'+esc(currentServer.id)+'）')+'の週間予定';
+ const columns=weeklySchedule(events,ref,CYCLE_REWARDS).map(week=>{
+  const items=week.items.map(item=>'<li><strong>'+esc(item.title)+'</strong>'+(item.info?'<small>'+itemText(item.info)+'</small>':'')+'</li>').join('');
+  return '<section class="week-col"><h3>'+esc(week.title)+'</h3>'+
+   (items?'<ul>'+items+'</ul>':'<p class="note">この週に始まる掲載済みの予定はありません。</p>')+'</section>';
+ }).join('');
+ $('#weekly').innerHTML='<h2>'+heading+'</h2><div class="week-grid">'+columns+'</div>';
+}
 
 document.querySelector('#list').addEventListener('toggle',e=>{const target=e.target;if(!target.matches('details[data-fold-season]'))return;const season=target.dataset.foldSeason;if(target.open)foldedSeasons.delete(season);else foldedSeasons.add(season);},true);
 
