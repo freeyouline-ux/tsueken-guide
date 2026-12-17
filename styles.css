@@ -125,6 +125,16 @@ main { width: min(100%, 1268px); padding: 21px 24px 48px; }
 }
 .weekly { margin: 17px 0; padding: clamp(15px, 2.5vw, 24px); }
 .weekly h2 { font-size: 20px; }
+.weekly-dungeon-notice {
+  margin: 0 0 14px;
+  padding: 10px 13px;
+  border: 1px solid #dfbe79;
+  border-inline-start: 4px solid #ac6b19;
+  border-radius: 8px;
+  background: #fff5dd;
+  color: #654014;
+  line-height: 1.65;
+}
 .week-grid { gap: 14px; }
 .week-col { min-width: 0; padding: 14px 16px; background: var(--sky-soft); border-radius: 11px; }
 .week-col:nth-child(even) { background: var(--lime-soft); }

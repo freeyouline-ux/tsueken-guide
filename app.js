@@ -222,15 +222,22 @@ $('#timeline-detail-backdrop').addEventListener('click',()=>$('#detail').classLi
 $('#detail').onclick=ev=>{if(ev.target.closest('.close'))$('#detail').classList.remove('open');};document.onkeydown=e=>{if(e.key==='Escape')$('#detail').classList.remove('open');};for(const id of ['query','type','reference','future'])$('#'+id).addEventListener(id==='query'?'input':'change',draw);
 const CYCLE_REWARDS=files.recurring.definitions.rewards;
 function drawWeekly(){
- const ref=$('#reference').value;
- if(!ref)return;
+ const today=jstDate();
+ const ref=$('#reference').value||today;
+ const tomorrow=add(today,1);
+ const dungeonNames=[...new Set(events.filter(event=>event.type==='ダンジョン'&&event.date===tomorrow)
+  .map(event=>event.name))];
+ const notice=dungeonNames.length
+  ? '<p class="weekly-dungeon-notice"><strong>明日、ダンジョン'+dungeonNames.map(name=>'「'+esc(name)+'」').join('、')
+    +'が解放されます。</strong> 回数をためる方はご注意を！</p>'
+  : '';
  const heading=esc(currentServer.name)+(currentServer.realmOnly?'':'（'+esc(currentServer.id)+'）')+'の週間予定';
  const columns=weeklySchedule(events,ref,CYCLE_REWARDS).map(week=>{
   const items=week.items.map(item=>'<li><strong>'+esc(item.title)+'</strong>'+(item.info?'<small>'+itemText(item.info)+'</small>':'')+'</li>').join('');
   return '<section class="week-col"><h3>'+esc(week.title)+'</h3>'+
    (items?'<ul>'+items+'</ul>':'<p class="note">この週に始まる掲載済みの予定はありません。</p>')+'</section>';
  }).join('');
- $('#weekly').innerHTML='<h2>'+heading+'</h2><div class="week-grid">'+columns+'</div>';
+ $('#weekly').innerHTML='<h2>'+heading+'</h2>'+notice+'<div class="week-grid">'+columns+'</div>';
 }
 
 document.querySelector('#list').addEventListener('toggle',e=>{const target=e.target;if(!target.matches('details[data-fold-season]'))return;const season=target.dataset.foldSeason;if(target.open)foldedSeasons.delete(season);else foldedSeasons.add(season);},true);
