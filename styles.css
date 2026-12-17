@@ -405,15 +405,7 @@ main {
   align-items: center;
   margin-bottom: 7px;
 }
-.event-card-heading {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 3px 8px;
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-.event-card-heading .tag { margin: 0; }
+.event-card-tags .tag { margin-top: 0; }
 #list .card[data-recurring-art] > :is(.reward, .unlock-conditions) {
   margin-top: 5px;
   padding: 5px 8px;

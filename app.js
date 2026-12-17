@@ -212,10 +212,9 @@ document.addEventListener('click',event=>{
 function timelineEventCard(event){
  const {id,type,date,power:requirements,note}=event;
  const dungeon=type==='ダンジョン';
- const art=recurringArtwork(event);
  const eventCard=type==='イベント'||type==='秘宝';
  const heading=`<b>${esc(timelineEventName(event))}${scheduleLabel(event)?'（仮）':''}</b>`;
- const title=art?`<span class="event-card-heading">${heading}${tags(event)}</span>`:heading;
+ const title=heading;
  const time=type==='転職・解放'&&!date?'':`<time class="date">${pretty(date)}</time>`;
  const conditions=type==='転職・解放'&&note
   ? `<div class="unlock-conditions"><strong>解放条件</strong><div>${unlockRequirementsHtml(note)}</div></div>` : '';
@@ -230,7 +229,7 @@ function timelineEventCard(event){
  return `<div class="${dungeon?'card dungeon-card':'event-card-stack'}"${dungeon?timelineArtworkAttribute(event):''}>
   <button type="button" class="${dungeon?'dungeon-card-main':eventCard?'card timeline-event-card':'card'}" data-event="${id}"${dungeon||type==='幻獣追加'?'':timelineArtworkAttribute(event)}>
    <div class="cardtop"${type==='幻獣追加'?timelineArtwork(event):''}>${title}${time}</div>
-   ${art?'':tags(event)}${conditions}${notes}${reward?`<div class="reward">${itemText(reward)}</div>`:''}
+   <div class="event-card-tags">${tags(event)}</div>${conditions}${notes}${reward?`<div class="reward">${itemText(reward)}</div>`:''}
   </button>${powers}</div>`;
 }
 
