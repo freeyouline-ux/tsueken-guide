@@ -121,7 +121,7 @@ function recurringArtwork(e){
 }
 function timelineArtworkAttribute(e){
  const art=recurringArtwork(e);
- return art?' data-recurring-art="'+art+'"':timelineArtwork(e);
+ return art?` data-recurring-art="${art}" style="--timeline-art: url(assets/events/${art}.png)"`:timelineArtwork(e);
 }
 function timelineArtworkImage(art,heading){
  return '<div class="recurring-art-banner"><img class="recurring-art-image" src="assets/events/'+art+'.png" alt="" decoding="async" loading="lazy">'+heading+'</div>';
@@ -209,7 +209,75 @@ document.addEventListener('click',event=>{
  const button=event.target.closest('[data-drop-event]');
  if(button)openDungeonDrops(Number(button.dataset.dropEvent),Number(button.dataset.dropDifficulty));
 });
-function draw(){drawWeekly();const q=$('#query').value.toLowerCase(),t=$('#type').value,ref=$('#reference').value;$('#tabs').innerHTML=[['all','全シーズン'],...Object.entries(DATA.names).filter(([season])=>seasonIsVisible(season))].map(([s,n])=>`<button type="button" data-season="${s}" aria-pressed="${active===s}" class="${active===s?'active':''}">${s==='all'?'全シーズン':s+' '+n}</button>`).join('');drawReferencePosition(ref);const list=placeTimelineFollowers(events.filter(e=>(active==='all'||e.season===active)&&(t==='すべて'||e.type===t)&&(!$('#future').checked||e.type==='転職・解放'||e.date&&e.date>=ref)&&[timelineEventName(e),timelineEventReward(e),e.type==='秘宝'?'':e.note].join(' ').toLowerCase().includes(q)).sort((a,b)=>a.season.localeCompare(b.season)||Number(b.type==='転職・解放')-Number(a.type==='転職・解放')||(a.date||'9999').localeCompare(b.date||'9999')||(!a.date&&!b.date&&a.type==='転職・解放'&&b.type==='転職・解放'?(a.level??0)-(b.level??0):0)||a.id-b.id));$('#count').textContent=list.length+'件';if(!list.some(e=>e.id===selected))selected=(list.find(e=>e.date>=ref)||list[0])?.id;let last='';$('#list').innerHTML=list.map(e=>{const head=last!==e.season?`${last?'</div></details>':''}<details class="season-collapse" data-fold-season="${e.season}" ${foldedSeasons.has(e.season)?'':'open'}><summary class="seasonhead" data-season-art="${e.season}">${e.season} ${esc(DATA.names[e.season])}<span class="fold-hint">クリックで開閉</span></summary><div class="season-events">`:'';last=e.season;const dungeon=e.type==='ダンジョン';const art=recurringArtwork(e);const heading=`<b>${esc(timelineEventName(e))}${scheduleLabel(e)?'（'+scheduleLabel(e)+'）':''}</b>`;return head+`<div class="event"><div class="day">${e.season}<b>${e.day||(e.level?'Lv':'—')}</b>${e.day?'日目':e.level||'条件'}</div><div class="${dungeon?'card dungeon-card':'event-card-stack'}"${dungeon?timelineArtworkAttribute(e):''}><button type="button" class="${dungeon?'dungeon-card-main':'card'}" data-event="${e.id}"${dungeon||e.type==='幻獣追加'?'':timelineArtworkAttribute(e)}>${art?timelineArtworkImage(art,heading):''}<div class="cardtop"${e.type==='幻獣追加'?timelineArtwork(e):''}>${art?'':heading}${e.type==='転職・解放'&&!e.date?'':`<time class="date">${pretty(e.date)}</time>`}</div>${tags(e)}${e.type==='転職・解放'&&e.note?`<div class="unlock-conditions"><strong>解放条件</strong><div>${unlockRequirementsHtml(e.note)}</div></div>`:''}${timelineEventReward(e)?`<div class="reward">${itemText(timelineEventReward(e))}</div>`:''}${e.type!=='転職・解放'&&e.type!=='秘宝'&&eventDisplayNote(e.note)?`<div class="unlock-conditions">${!showEventNoteHeading(e)?'':'<strong>条件・備考</strong>'}<div>${itemText(eventDisplayNote(e.note))}</div></div>`:''}</button>${e.power||e.dungeonDifficulties?`<div class="powers">${labels.map((label,i)=>dungeon?(hasDungeonDifficulty(e,i)?dungeonDifficultyButton(e,i,true):''):hasPowerRequirement(e.power?.[i])?`<span>${label} ${power(e.power[i])}</span>`:'').join('')}</div>`:''}</div></div>`;}).join('')+(list.length?'</div></details>':'')||'<div class="empty">該当する予定がありません。</div>';detail(selected);}
+function timelineEventCard(event){
+ const {id,type,date,power:requirements,note}=event;
+ const dungeon=type==='ダンジョン';
+ const art=recurringArtwork(event);
+ const eventCard=type==='イベント'||type==='秘宝';
+ const heading=`<b>${esc(timelineEventName(event))}${scheduleLabel(event)?'（仮）':''}</b>`;
+ const title=art?`<span class="event-card-heading">${heading}${tags(event)}</span>`:heading;
+ const time=type==='転職・解放'&&!date?'':`<time class="date">${pretty(date)}</time>`;
+ const conditions=type==='転職・解放'&&note
+  ? `<div class="unlock-conditions"><strong>解放条件</strong><div>${unlockRequirementsHtml(note)}</div></div>` : '';
+ const reward=timelineEventReward(event);
+ const displayNote=type==='転職・解放'||type==='秘宝'?'':eventDisplayNote(note);
+ const notes=displayNote?`<div class="unlock-conditions">${showEventNoteHeading(event)?'<strong>条件・備考</strong>':''}${itemText(displayNote)}</div>`:'';
+ const powers=requirements||event.dungeonDifficulties
+  ? `<div class="powers">${labels.map((label,i)=>{
+   if(dungeon)return hasDungeonDifficulty(event,i)?dungeonDifficultyButton(event,i,true):'';
+   return hasPowerRequirement(requirements?.[i])?`<span>${label} ${power(requirements[i])}</span>`:'';
+  }).join('')}</div>` : '';
+ return `<div class="${dungeon?'card dungeon-card':'event-card-stack'}"${dungeon?timelineArtworkAttribute(event):''}>
+  <button type="button" class="${dungeon?'dungeon-card-main':eventCard?'card timeline-event-card':'card'}" data-event="${id}"${dungeon||type==='幻獣追加'?'':timelineArtworkAttribute(event)}>
+   <div class="cardtop"${type==='幻獣追加'?timelineArtwork(event):''}>${title}${time}</div>
+   ${art?'':tags(event)}${conditions}${notes}${reward?`<div class="reward">${itemText(reward)}</div>`:''}
+  </button>${powers}</div>`;
+}
+
+function timelineSections(list){
+ const sections=[];
+ for(const event of list){
+  let section=sections.at(-1);
+  if(section?.season!==event.season){
+   section={season:event.season,days:[]};
+   sections.push(section);
+  }
+  const lastDay=section.days.at(-1);
+  if(event.date&&lastDay?.[0].date===event.date)lastDay.push(event);
+  else section.days.push([event]);
+ }
+ return sections.map(({season,days})=>`<details class="season-collapse" data-fold-season="${season}" ${foldedSeasons.has(season)?'':'open'}>
+  <summary class="seasonhead" data-season-art="${season}">${season} ${esc(DATA.names[season])}<span class="fold-hint">クリックで開閉</span></summary>
+  <div class="season-events">${days.map(group=>{
+   const first=group[0];
+   return `<div class="event">
+    <div class="day">${season}<b>${first.day||(first.level?'Lv':'—')}</b>${first.day?'日目':first.level||'条件'}</div>
+    <div class="event-day-cards">${group.map(timelineEventCard).join('')}</div>
+   </div>`;
+  }).join('')}</div></details>`).join('');
+}
+
+function draw(){
+ drawWeekly();
+ const query=$('#query').value.toLowerCase();
+ const type=$('#type').value;
+ const ref=$('#reference').value;
+ const future=$('#future').checked;
+ $('#tabs').innerHTML=[['all','全シーズン'],...Object.entries(DATA.names).filter(([season])=>seasonIsVisible(season))]
+  .map(([season,name])=>`<button type="button" data-season="${season}" aria-pressed="${active===season}" class="${active===season?'active':''}">${season==='all'?name:season+' '+name}</button>`).join('');
+ drawReferencePosition(ref);
+ const list=placeTimelineFollowers(events.filter(event=>
+  (active==='all'||event.season===active)&&(type==='すべて'||event.type===type)&&
+  (!future||event.type==='転職・解放'||event.date&&event.date>=ref)&&
+  [timelineEventName(event),timelineEventReward(event),event.type==='秘宝'?'':event.note].join(' ').toLowerCase().includes(query)
+ ).sort((a,b)=>a.season.localeCompare(b.season)||Number(b.type==='転職・解放')-Number(a.type==='転職・解放')||
+  (a.date||'9999').localeCompare(b.date||'9999')||
+  (!a.date&&!b.date&&a.type==='転職・解放'&&b.type==='転職・解放'?(a.level??0)-(b.level??0):0)||a.id-b.id));
+ $('#count').textContent=list.length+'件';
+ if(!list.some(event=>event.id===selected))selected=(list.find(event=>event.date>=ref)||list[0])?.id;
+ $('#list').innerHTML=timelineSections(list)||'<div class="empty">該当する予定がありません。</div>';
+ detail(selected);
+}
 $('#tabs').onclick=ev=>{const b=ev.target.closest('[data-season]');if(b){active=b.dataset.season;if(active!=='all')foldedSeasons.delete(active);draw();}};$('#list').onclick=event=>{
  if(event.target.closest('[data-drop-event]'))return;
  const button=event.target.closest('[data-event]')
@@ -691,10 +759,10 @@ mainTabs.addEventListener('click',event=>{
  const button=event.target.closest('[data-main-tab]');
  if(!button)return;
  const mobile=mainMenuDrawer.open;
- const scrollToStart=mobile&&!button.classList.contains('active')&&mainNavigation.getBoundingClientRect().top<=0;
+ const scrollToStart=!button.classList.contains('active')&&mainNavigation.getBoundingClientRect().top<=1;
  setMainTab(button.dataset.mainTab);
  if(mobile)mainMenuDrawer.close();
- if(scrollToStart)mainNavigation.parentElement.scrollIntoView();
+ if(scrollToStart)$('main').scrollIntoView();
 });
 document.querySelector('#skill-nav').addEventListener('click',event=>{
  const button=event.target.closest('[data-skill-view]');
