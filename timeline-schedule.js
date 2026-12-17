@@ -30,7 +30,9 @@ const guideTimeline = (() => {
         ? (stamp(reference.S6) - stamp(reference.S5)) / MS
         : config.forecastSeasons.S6.earlierIntervalDays;
       starts.S6 = seasonStarts.S6 || add(starts.S5, s6Interval);
-      starts.S7 = seasonStarts.S7 || add(starts.S6, (stamp(config.starts.S7) - stamp(config.starts.S6)) / MS);
+      const s7Interval = config.forecastSeasons.S7?.intervalDaysByServer?.[id]
+        ?? (stamp(config.starts.S7) - stamp(config.starts.S6)) / MS;
+      starts.S7 = seasonStarts.S7 || add(starts.S6, s7Interval);
     }
     const phaseStarts = {...starts, S1: id === defaultServerId ? add(starts.S1, 11) : seasonStarts.S1};
     const phaseAt = date => Object.keys(phaseStarts).filter(season => phaseStarts[season] <= date).at(-1) || 'S0';
