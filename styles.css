@@ -77,9 +77,9 @@ button:hover { border-color: #73a9bd; }
   color: var(--accent-ink);
 }
 .site-masthead {
-  height: var(--masthead-height);
-  background: var(--sky-panel) url("assets/site-header.png") center 32% / cover no-repeat;
+  background: #9fd3ee;
 }
+html[data-daypart="night"] .site-masthead { background: #1d1d4e; }
 .site-header-inner, .main-navigation, main {
   width: 100%;
   max-width: var(--site-max-width);
@@ -87,15 +87,18 @@ button:hover { border-color: #73a9bd; }
   padding-inline: var(--site-gutter);
 }
 .site-header-inner {
-  height: 100%;
-  padding-block: 14px;
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 12px;
+  position: relative;
+  max-width: none;
+  padding-inline: 0;
 }
-.site-brand { margin: 0; font-size: clamp(18px, 2vw, 22px); font-weight: 700; }
-.site-brand, .site-header .site-server-picker {
+.site-brand { position: relative; height: var(--masthead-height); margin: 0; overflow: hidden; font-size: clamp(18px, 2vw, 22px); font-weight: 700; }
+.site-header-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 70%; }
+.site-title-character { position: absolute; left: 12px; bottom: 0; height: 96%; width: auto; }
+.site-header .site-server-picker { position: absolute; top: 12px; right: 12px; }
+.site-title-night { display: none; }
+html[data-daypart="night"] .site-title-morning { display: none; }
+html[data-daypart="night"] .site-title-night { display: block; }
+.site-header .site-server-picker {
   padding: 5px 10px;
   border-radius: 8px;
   background: var(--paper);
@@ -299,8 +302,7 @@ main {
 #server-selection-status:empty, #server-schedule-note:empty { display: none; }
 #server-schedule-note { margin: 0 0 14px; }
 @media (max-width: 560px) {
-  .site-header-inner { flex-wrap: wrap; align-content: space-between; padding-block: 9px; gap: 4px 10px; }
-  .site-header .site-server-picker { margin-inline-start: auto; font-size: 12px; }
+  .site-header .site-server-picker { font-size: 12px; }
   .site-server-picker select { max-width: min(185px, 54vw); }
 }
 
