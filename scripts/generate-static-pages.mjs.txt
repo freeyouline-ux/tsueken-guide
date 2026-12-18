@@ -49,6 +49,12 @@ function description(e) {
 const HEADER = `<script>(function(){function apply(){var h=parseInt(new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tokyo',hour:'numeric',hourCycle:'h23'}).format(new Date()),10);document.documentElement.dataset.daypart=(h>=5&&h<18)?'morning':'night';}apply();setInterval(apply,60000);})();</script>
 <header class="site-header"><div class="site-masthead"><div class="site-header-inner"><a href="../" class="site-brand" aria-label="杖剣攻略ガイド トップページ"><img class="site-header-bg site-title-morning" src="../assets/site-header-morning.jpg" alt="" aria-hidden="true" width="1920" height="480"><img class="site-header-bg site-title-night" src="../assets/site-header-night.jpg" alt="" aria-hidden="true" width="1920" height="480"><img class="site-title-character" src="../assets/site-title-character.png" alt="杖剣攻略ガイド" width="1044" height="640"></a></div></div></header>
 `;
+const FOOTER = `<footer class="site-footer">
+  <p><a href="index.html">イベント・ダンジョン一覧</a></p>
+  <p>当サイトは『杖と剣の伝説』の非公式ファンサイトです。ゲームの運営会社および関係各社とは提携しておらず、公式に運営・監修されたものではありません。</p>
+  <p>当サイトで使用しているゲーム画像、名称、ロゴ、キャラクター等の著作権・商標その他の権利は、各権利者に帰属します。ゲーム画像は、運営窓口に非商用での利用が可能であることを確認したうえで、情報紹介・解説のために使用しています。</p>
+  <p>掲載情報は、アップデートなどによりゲーム内の内容と異なる場合があります。</p>
+</footer>`;
 function head(title, desc, url, image) {
   return `<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
@@ -94,8 +100,7 @@ ${hero}
 <p>『杖と剣の伝説』の${esc(e.type)}「${esc(e.name)}」の登場時期と条件をまとめたページです。サーバーごとの正確な日付は<a href="../">トップページのタイムライン</a>で確認できます。</p>
 <table>${rows.join('')}</table>
 ${powerTable}${note}${official}${rel}
-<footer><p>当サイトは『杖と剣の伝説』の非公式ファンサイトです。掲載情報はアップデートなどによりゲーム内の内容と異なる場合があります。</p></footer>
-</main></body></html>
+</main>${FOOTER}</body></html>
 `;
 }
 
@@ -114,8 +119,7 @@ function indexPage() {
 <h1>イベント・ダンジョン一覧</h1>
 <p>『杖と剣の伝説』のダンジョンやイベントなどをシーズンごとにまとめた一覧です。</p>
 ${body}
-<footer><p>当サイトは『杖と剣の伝説』の非公式ファンサイトです。</p></footer>
-</main></body></html>
+</main>${FOOTER}</body></html>
 `;
 }
 
