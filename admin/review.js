@@ -14,7 +14,6 @@ function officialPostId(input) {
 async function reviewAnnouncements() {
   const status = document.querySelector('#status');
   const list = document.querySelector('#candidates');
-  const save = document.querySelector('#export');
   async function read(url) {
     const response = await fetch(url, { cache: 'no-store' });
     if (!response.ok) throw new Error('データの読み込みに失敗しました（HTTP ' + response.status + '）。');
@@ -40,18 +39,8 @@ async function reviewAnnouncements() {
   status.textContent = '未反映の候補はありません。';
   candidateForm.hidden = false;
   function updateStatus() {
-    save.disabled = staged.size === 0;
     status.textContent = '確認済み ' + staged.size + '件';
   }
-  save.addEventListener('click', () => {
-    const output = JSON.stringify([...timeline, ...staged.values()], null, 2) + '\n';
-    const url = URL.createObjectURL(new Blob([output], { type: 'application/json' }));
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = 'timeline.json';
-    link.click();
-    setTimeout(() => URL.revokeObjectURL(url), 10000);
-  });
   function addCandidate(id) {
     const post = { id };
     const entry = document.createElement('details');
