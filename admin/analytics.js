@@ -11,7 +11,7 @@ const labels = {
   monster: '魔物', companions: '仲間', pets: '幻獣', official: '公式',
 };
 const formatCount = new Intl.NumberFormat('ja-JP');
-// 7日ごとの期間（直近7日間の前から、過去12ブロック分）を追加する
+// 日付は日本時間で計算する
 function jstToday() {
   const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
   return new Date(parts + 'T00:00:00Z');
@@ -22,18 +22,7 @@ function periodRange() {
   const today = jstToday();
   if (period.value === 'today') return { p_start: isoDay(today), p_end: isoDay(today) };
   if (period.value === 'all') return { p_start: null, p_end: null };
-  const offset = period.value === '7' ? 0 : Number(period.value.slice(5));
-  const end = addDays(today, -offset);
-  return { p_start: isoDay(addDays(end, -6)), p_end: isoDay(end) };
-}
-{
-  const today = jstToday();
-  for (let i = 1; i <= 12; i++) {
-    const end = addDays(today, -7 * i);
-    const start = addDays(end, -6);
-    const label = isoDay(start).slice(5).replace('-', '/') + '〜' + isoDay(end).slice(5).replace('-', '/') + '（7日間）';
-    period.add(new Option(label, 'week:' + 7 * i));
-  }
+  return { p_start: isoDay(addDays(today, -6)), p_end: isoDay(today) };
 }
 
 async function startAnalytics() {
@@ -61,18 +50,39 @@ async function startAnalytics() {
       return;
     }
     status.textContent = '集計を読み込み中…';
-    const { data, error } = await db.rpc('guide_page_view_summary_range', periodRange());
+    const { data, error } = await db.rpc('guide_page_view_daily_range', periodRange());
     if (current !== request) return;
     if (error) {
       status.textContent = error.code === '42501' ? 'このアカウントには閲覧権限がありません。'
         : '集計を読み込めません。Supabaseの設定を確認してください。';
       return;
     }
+    const daily = period.value !== 'all';
+    const days = daily ? [...new Set(data.map(entry => entry.day))].sort() : [] ;
+    const pages = [...new Set(data.map(entry => entry.page))];
+    const byKey = new Map();
+    for (const entry of data) { const key = entry.day + '|' + entry.page; byKey.set(key, (byKey.get(key) ?? 0n) + BigInt(entry.views)); }
+    const pageTotal = page => data.filter(e => e.page === page).reduce((sum, e) => sum + BigInt(e.views), 0n);
+    pages.sort((a, b) => Number(pageTotal(b) - pageTotal(a)));
     total.textContent = '合計 ' + formatCount.format(data.reduce((sum, entry) => sum + BigInt(entry.views), 0n)) + ' 回';
-    for (const entry of data) {
+    const head = document.querySelector('#analytics-rows').closest('table').querySelector('thead tr');
+    head.replaceChildren();
+    for (const label of ['画面', ...days.map(day => day.slice(5).replace('-', '/')), '合計']) {
+      const cell = document.createElement('th'); cell.scope = 'col'; cell.textContent = label; head.append(cell);
+    }
+    for (const page of pages) {
       const row = rows.insertRow();
-      row.insertCell().textContent = labels[entry.page] ?? entry.page;
-      row.insertCell().textContent = formatCount.format(BigInt(entry.views));
+      row.insertCell().textContent = labels[page] ?? page;
+      for (const day of days) row.insertCell().textContent = formatCount.format(byKey.get(day + '|' + page) ?? 0n);
+      row.insertCell().textContent = formatCount.format(pageTotal(page));
+    }
+    if (days.length > 1) {
+      const row = rows.insertRow();
+      row.insertCell().textContent = '日別合計';
+      for (const day of days) {
+        row.insertCell().textContent = formatCount.format(data.filter(e => e.day === day).reduce((sum, e) => sum + BigInt(e.views), 0n));
+      }
+      row.insertCell().textContent = formatCount.format(data.reduce((sum, e) => sum + BigInt(e.views), 0n));
     }
     status.textContent = data.length ? '' : 'この期間の閲覧記録はまだありません。';
     report.hidden = false;
