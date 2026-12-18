@@ -11,6 +11,30 @@ const labels = {
   monster: '魔物', companions: '仲間', pets: '幻獣', official: '公式',
 };
 const formatCount = new Intl.NumberFormat('ja-JP');
+// 7日ごとの期間（直近7日間の前から、過去12ブロック分）を追加する
+function jstToday() {
+  const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  return new Date(parts + 'T00:00:00Z');
+}
+function isoDay(date) { return date.toISOString().slice(0, 10); }
+function addDays(date, days) { const d = new Date(date); d.setUTCDate(d.getUTCDate() + days); return d; }
+function periodRange() {
+  const today = jstToday();
+  if (period.value === 'today') return { p_start: isoDay(today), p_end: isoDay(today) };
+  if (period.value === 'all') return { p_start: null, p_end: null };
+  const offset = period.value === '7' ? 0 : Number(period.value.slice(5));
+  const end = addDays(today, -offset);
+  return { p_start: isoDay(addDays(end, -6)), p_end: isoDay(end) };
+}
+{
+  const today = jstToday();
+  for (let i = 1; i <= 12; i++) {
+    const end = addDays(today, -7 * i);
+    const start = addDays(end, -6);
+    const label = isoDay(start).slice(5).replace('-', '/') + '〜' + isoDay(end).slice(5).replace('-', '/') + '（7日間）';
+    period.add(new Option(label, 'week:' + 7 * i));
+  }
+}
 
 async function startAnalytics() {
   const response = await fetch('../data/skill-posts-config.json', { cache: 'no-store' });
@@ -37,7 +61,7 @@ async function startAnalytics() {
       return;
     }
     status.textContent = '集計を読み込み中…';
-    const { data, error } = await db.rpc('guide_page_view_summary', { p_days: Number(period.value) });
+    const { data, error } = await db.rpc('guide_page_view_summary_range', periodRange());
     if (current !== request) return;
     if (error) {
       status.textContent = error.code === '42501' ? 'このアカウントには閲覧権限がありません。'
