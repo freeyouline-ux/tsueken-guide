@@ -855,9 +855,8 @@
     "note": "",
     "type": "ダンジョン",
     "original": 1,
-    "provisional": true,
+    "provisional": false,
     "id": 45,
-    "scheduleStatus": "予測",
     "officialPostId": "2106157278118445126"
   },
   {
@@ -875,9 +874,8 @@
     "note": "シーズンレベル解放はLv251",
     "type": "ダンジョン",
     "original": 14,
-    "provisional": true,
+    "provisional": false,
     "id": 46,
-    "scheduleStatus": "予測",
     "officialPostId": "2110868331183984903"
   },
   {
@@ -895,9 +893,8 @@
     "note": "シーズンマップ",
     "type": "マップ",
     "original": 15,
-    "provisional": true,
-    "id": 47,
-    "scheduleStatus": "予測"
+    "provisional": false,
+    "id": 47
   },
   {
     "season": "S6",
@@ -914,9 +911,8 @@
     "note": "",
     "type": "ダンジョン",
     "original": 28,
-    "provisional": true,
+    "provisional": false,
     "id": 48,
-    "scheduleStatus": "予測",
     "officialPostId": "2115941761352867869"
   },
   {
@@ -934,9 +930,8 @@
     "note": "エポルシガチャ第2弾",
     "type": "ガチャ",
     "original": 31,
-    "provisional": true,
-    "id": 49,
-    "scheduleStatus": "予測"
+    "provisional": false,
+    "id": 49
   },
   {
     "season": "S6",
@@ -953,9 +948,8 @@
     "note": "",
     "type": "ダンジョン",
     "original": 42,
-    "provisional": true,
+    "provisional": false,
     "id": 50,
-    "scheduleStatus": "予測",
     "officialPostId": "2120788694189711530"
   },
   {
@@ -973,9 +967,8 @@
     "note": "",
     "type": "ダンジョン",
     "original": 56,
-    "provisional": true,
+    "provisional": false,
     "id": 51,
-    "scheduleStatus": "予測",
     "officialPostId": "2124699477999006196"
   },
   {
@@ -993,9 +986,8 @@
     "note": "エポルシガチャ第3弾",
     "type": "ガチャ",
     "original": 61,
-    "provisional": true,
-    "id": 52,
-    "scheduleStatus": "予測"
+    "provisional": false,
+    "id": 52
   },
   {
     "season": "S6",
@@ -1012,9 +1004,8 @@
     "note": "",
     "type": "ダンジョン",
     "original": 70,
-    "provisional": true,
+    "provisional": false,
     "id": 53,
-    "scheduleStatus": "予測",
     "officialPostId": "2129486004440412610"
   },
   {
@@ -1032,9 +1023,8 @@
     "note": "",
     "type": "ダンジョン",
     "original": 84,
-    "provisional": true,
-    "id": 54,
-    "scheduleStatus": "予測"
+    "provisional": false,
+    "id": 54
   },
   {
     "season": "S7",
@@ -1339,9 +1329,8 @@
     "level": 230,
     "type": "転職・解放",
     "note": "キャラクターLv230 / 職業Lv480 / 7次職Lv55 / 第7エリア。探索アイテム：通行キー×5、幻楽のトランペット×3、宝石ハンマー×3",
-    "provisional": true,
-    "id": 74,
-    "scheduleStatus": "予測"
+    "provisional": false,
+    "id": 74
   },
   {
     "season": "S7",
