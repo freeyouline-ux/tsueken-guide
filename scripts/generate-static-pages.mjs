@@ -133,7 +133,7 @@ for (const e of events) {
 }
 writeFileSync(join(outDir, 'index.html'), indexPage());
 
-const urls = [`${SITE}/`, `${SITE}/events/`, ...events.map(e => `${SITE}/events/${e.id}.html`)];
+const urls = [`${SITE}/`, `${SITE}/events/`, `${SITE}/updates.html`, ...events.map(e => `${SITE}/events/${e.id}.html`)];
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`
   + urls.map(u => `  <url><loc>${u}</loc><lastmod>${today}</lastmod></url>`).join('\n')
   + `\n</urlset>\n`;
