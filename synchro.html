@@ -225,7 +225,13 @@ function renderStatSearch(){
     idealTotal+=r.total*w;
     if(i<4)assign.push('<figure class="'+(i===0?'main':'')+'"><img src="assets/pets/'+petIconId[r.name]+'.webp" alt=""><figcaption><span class="slot">'+(i===0?'メイン':'サブ')+'</span><br>'+r.name+'</figcaption></figure>');
   });
-  var html='<b>'+statLabel[stat]+'</b> のツリー分：現在配置で <b>'+fmtStat(stat,curTotal)+'</b>／理想配置で <b>'+fmtStat(stat,idealTotal)+'</b>';
+  var allStats=['HP','ATK','DEF','SPD','ACC','CRIT','GUARD','CRITRES','DMG','DMGRES'];
+  var bonusList=allStats.map(function(st){
+    var total=names.reduce(function(a,n){return a+treeTotal(n,st)*slotWeight[state.owned[n].slot];},0);
+    return statLabel[st]+' <b>+'+fmtStat(st,total)+'</b>';
+  }).join('／');
+  var html='現状のステータスボーナス一覧（ツリー分・現在配置）：<br>'+bonusList+'<br><br>';
+  html+='<b>'+statLabel[stat]+'</b> のツリー分：現在配置で <b>'+fmtStat(stat,curTotal)+'</b>／理想配置で <b>'+fmtStat(stat,idealTotal)+'</b>';
   if(idealTotal>curTotal+0.05)html+='（配置を変えるだけで +'+fmtStat(stat,idealTotal-curTotal)+'）';
   html+='<br>理想編成：<div class="syn-formation">'+assign.join('')+'</div>';
   // 次のツリーページ育成候補
@@ -242,7 +248,7 @@ function renderStatSearch(){
   if(cands.length){
     html+='<br><br>次に育てるツリー（素材効率順）：<ol style="margin:4px 0;padding-left:1.4em">';
     cands.slice(0,5).forEach(function(c){
-      html+='<li>'+c.name+'（'+roleName[c.role]+'）ページ'+c.next+'完成で +'+fmtStat(stat,c.gain)+'／素材 約'+num(c.cost)+'個分（'+matName[c.role]+'）</li>';
+      html+='<li>'+c.name+'（'+roleName[c.role]+'）ページ'+c.next+'完成で '+statLabel[stat]+' +'+fmtStat(stat,c.gain)+'／素材 約'+num(c.cost)+'個分（'+matName[c.role]+'）</li>';
     });
     html+='</ol>';
     var topRole=cands[0].role;
