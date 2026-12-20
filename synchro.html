@@ -436,7 +436,9 @@ function render(){
     :'所持している幻獣をタップして有効にしてください。';
   renderStatSearch();renderPlan();
 }
-document.getElementById('syn-stat').addEventListener('change',function(){renderStatSearch();renderPlan();});
+var statSel=document.getElementById('syn-stat');
+if(state.topStat)statSel.value=state.topStat;
+statSel.addEventListener('change',function(){state.topStat=statSel.value;persist();renderStatSearch();renderPlan();});
 document.getElementById('syn-filter-stat').addEventListener('change',function(){filterStat=this.value;render();});
 document.querySelectorAll('[data-mat]').forEach(function(inp){
   var key=inp.getAttribute('data-mat');
