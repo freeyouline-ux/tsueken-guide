@@ -48,7 +48,20 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3247.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "龍の国一",
+          "青き山麓",
+          "龍の国二",
+          "龍の国三",
+          "鹿追平原",
+          "さびしき庭園",
+          "龍の国四",
+          "瑞雲の谷",
+          "龍の国五"
+        ]
+      }
     },
     {
       "name": "アラームソルジャー",
@@ -58,7 +71,23 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3320.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ一",
+          "不思議な時計塔",
+          "ハーパディ二",
+          "ハーパディ三",
+          "遊びの回廊",
+          "ゼンマイ原野",
+          "ハーパディ八",
+          "ハーパディ十",
+          "ハーパディ十一",
+          "おもちゃ作業場",
+          "キューブ工場",
+          "戯言の地"
+        ]
+      }
     },
     {
       "name": "闇玉獣",
@@ -69,7 +98,14 @@
       "image": "assets/monsters/3381.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "暗光の石浜",
+          "エポルシ十七",
+          "エポルシ十八"
+        ]
+      }
     },
     {
       "name": "幽影",
@@ -81,7 +117,13 @@
       "image": "assets/monsters/3532.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "暮晶の森",
+          "夜紫の峡谷"
+        ]
+      }
     },
     {
       "name": "イエティマンモス",
@@ -92,7 +134,13 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3354.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "凛冬の目",
+          "氷骸の深淵"
+        ]
+      }
     },
     {
       "name": "イカリザメ",
@@ -103,7 +151,19 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3463.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "怪奇の浅瀬",
+          "セイウチの野営地",
+          "ハーパディ五",
+          "頑迷の干潟",
+          "泡沫の湾",
+          "ハーパディ七",
+          "波呼ぶ砂城",
+          "寝言の浜"
+        ]
+      }
     },
     {
       "name": "イッカク",
@@ -115,7 +175,21 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3238.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "海藻の森",
+          "イモリ海岸",
+          "珊瑚の島",
+          "カブト武士団",
+          "水の国八",
+          "雨の集落",
+          "葉桜の森",
+          "水の国十一",
+          "武道場",
+          "マングローブ島"
+        ]
+      }
     },
     {
       "name": "イノシシ",
@@ -125,7 +199,26 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3206.png",
       "mapCountries": [
         "森の国"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "始まりの島一",
+          "始まりの島二",
+          "始まりの島三",
+          "森の国二",
+          "森の国三",
+          "密林の野営地",
+          "狂花の海岸",
+          "梟の野営地",
+          "森の国七",
+          "大樹のキャンプ",
+          "森の国十二",
+          "花の密林",
+          "森の国十六",
+          "岬の巣",
+          "遺跡の草原"
+        ]
+      }
     },
     {
       "name": "炎刃竜",
@@ -137,7 +230,20 @@
       "image": "https://www.purrwikimania.com/assets/visage/m_3526.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "緋晶の坂",
+          "炎紋の台地",
+          "緋火の峡谷",
+          "エポルシ九",
+          "熔晶の回廊",
+          "灼晶の哨所",
+          "炎玉の聖所",
+          "火晶の段丘",
+          "琥珀の丘"
+        ]
+      }
     },
     {
       "name": "迅風竜",
@@ -151,7 +257,18 @@
       "image": "https://www.purrwikimania.com/assets/visage/m_3521.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "翡翠の哨所",
+          "エポルシ二",
+          "碧葉の丘",
+          "翠光の森",
+          "翡翠の断崖路",
+          "緑羽の台",
+          "翡翠の谷口"
+        ]
+      }
     },
     {
       "name": "雷ヤモリ",
@@ -164,7 +281,19 @@
       "image": "assets/monsters/3370.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ十三",
+          "金輝の花庭",
+          "日晶の回廊",
+          "エポルシ十四",
+          "金晶の荒野",
+          "エポルシ十五",
+          "エポルシ十六",
+          "光耀の迷路"
+        ]
+      }
     },
     {
       "name": "雷トカゲ竜",
@@ -177,7 +306,16 @@
       "image": "assets/monsters/3529.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "金輝の花庭",
+          "日晶の回廊",
+          "金晶の荒野",
+          "エポルシ十六",
+          "光耀の迷路"
+        ]
+      }
     },
     {
       "name": "爆雷獣",
@@ -203,7 +341,12 @@
       "image": "assets/monsters/3662.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "風晶獣の巣"
+        ]
+      }
     },
     {
       "name": "エンプティネス",
@@ -222,7 +365,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3464.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "積み木の岩岸",
+          "ハーパディ六",
+          "砂湾の楽園",
+          "波呼ぶ砂城",
+          "寝言の浜",
+          "深水の演武台"
+        ]
+      }
     },
     {
       "name": "かかし",
@@ -232,7 +385,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3270.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "龍の国八",
+          "枯れツタの狭間",
+          "残陽壁",
+          "龍の国九",
+          "コロの谷",
+          "日暮れ荒野",
+          "荒れた蓮池"
+        ]
+      }
     },
     {
       "name": "カッパ",
@@ -243,7 +407,25 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3241.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "古船の浜辺",
+          "水の国四",
+          "珊瑚の迷路",
+          "水の国七",
+          "水の国九",
+          "近森の集落",
+          "水の国十一",
+          "毒沼の密林二",
+          "珊瑚の野営地",
+          "水の国十六",
+          "水の国十七",
+          "悪霊の集落",
+          "巨岩の崖",
+          "イソギンチャク島"
+        ]
+      }
     },
     {
       "name": "カブト武士",
@@ -255,7 +437,16 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3436.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "海藻の森",
+          "イモリ海岸",
+          "カブト武士団",
+          "水の国八",
+          "城跡"
+        ]
+      }
     },
     {
       "name": "かまいたち",
@@ -266,7 +457,16 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3441.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "水の国九",
+          "近森の集落",
+          "悪霊の集落",
+          "巨岩の崖",
+          "奈落の井戸"
+        ]
+      }
     },
     {
       "name": "からくりサソリ",
@@ -276,7 +476,20 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3225.png",
       "mapCountries": [
         "山の国"
-      ]
+      ],
+      "mapAreas": {
+        "山の国": [
+          "山の国三",
+          "山の国四",
+          "石林の集落",
+          "山の国九",
+          "水源地",
+          "山の国十二",
+          "箱の丘",
+          "丘の守衛",
+          "山の国十六"
+        ]
+      }
     },
     {
       "name": "からくりロブスター",
@@ -286,7 +499,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3223.png",
       "mapCountries": [
         "山の国"
-      ]
+      ],
+      "mapAreas": {
+        "山の国": [
+          "山の国二",
+          "山の国六",
+          "山の国十二",
+          "箱の丘",
+          "丘の守衛",
+          "黒曜石の守衛"
+        ]
+      }
     },
     {
       "name": "からくり恐竜",
@@ -296,7 +519,19 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3422.png",
       "mapCountries": [
         "山の国"
-      ]
+      ],
+      "mapAreas": {
+        "山の国": [
+          "山の国二",
+          "石林の集落",
+          "山の国六",
+          "山の国九",
+          "山の国十二",
+          "山の国十五",
+          "山の国十七",
+          "避難の野営地"
+        ]
+      }
     },
     {
       "name": "からくり蛇",
@@ -306,7 +541,21 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3222.png",
       "mapCountries": [
         "山の国"
-      ]
+      ],
+      "mapAreas": {
+        "山の国": [
+          "山の国一",
+          "山の国三",
+          "山の国七",
+          "高塔の前哨地",
+          "山の国九",
+          "水源地",
+          "丘の守衛",
+          "山の国十六",
+          "山の国十七",
+          "避難の野営地"
+        ]
+      }
     },
     {
       "name": "からくり鷹",
@@ -316,7 +565,20 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3224.png",
       "mapCountries": [
         "山の国"
-      ]
+      ],
+      "mapAreas": {
+        "山の国": [
+          "山の国一",
+          "山の国二",
+          "山の国六",
+          "山の国七",
+          "高塔の前哨地",
+          "山の国十六",
+          "黒曜石の守衛",
+          "山の国十七",
+          "避難の野営地"
+        ]
+      }
     },
     {
       "name": "からくり魔力ドール",
@@ -326,7 +588,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3421.png",
       "mapCountries": [
         "山の国"
-      ]
+      ],
+      "mapAreas": {
+        "山の国": [
+          "山の国三",
+          "石林の集落",
+          "山の国九",
+          "水源地",
+          "山の国十二",
+          "丘の守衛",
+          "黒曜石の守衛"
+        ]
+      }
     },
     {
       "name": "ギョギョギョ",
@@ -337,7 +610,19 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3233.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "水の国二",
+          "水の国三",
+          "古船の浜辺",
+          "水の国五",
+          "沈没の山麓",
+          "珊瑚の森",
+          "珊瑚の集落",
+          "珊瑚の海岸"
+        ]
+      }
     },
     {
       "name": "キングエル",
@@ -348,7 +633,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3659.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "永霜の氷原"
+        ]
+      }
     },
     {
       "name": "キングタヴァ",
@@ -359,7 +649,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3655.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "赤焔の荒地"
+        ]
+      }
     },
     {
       "name": "クサ花",
@@ -369,7 +664,24 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3207.png",
       "mapCountries": [
         "森の国"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "始まりの島一",
+          "始まりの島四",
+          "森の国二",
+          "森の国三",
+          "密林の野営地",
+          "森の国四",
+          "トロールのアジト",
+          "森の国六",
+          "大樹のキャンプ",
+          "樹珀の峡谷",
+          "森の国十三",
+          "森の国十四",
+          "花の密林"
+        ]
+      }
     },
     {
       "name": "クワガタムシ",
@@ -381,7 +693,21 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3235.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "海藻の森",
+          "イモリ海岸",
+          "珊瑚の島",
+          "カブト武士団",
+          "水の国八",
+          "雨の集落",
+          "水の国十一",
+          "城跡",
+          "武道場",
+          "マングローブ島"
+        ]
+      }
     },
     {
       "name": "風玉獣",
@@ -393,7 +719,22 @@
       "image": "assets/monsters/3376.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ一",
+          "翡翠の哨所",
+          "エポルシ二",
+          "翡翠の渓谷",
+          "エポルシ四",
+          "風玉の聖所",
+          "緑羽の台",
+          "エポルシ五",
+          "紺碧の湖畔",
+          "翠嵐の丘",
+          "エポルシ十八"
+        ]
+      }
     },
     {
       "name": "ゲロガエル",
@@ -403,7 +744,15 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3230.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "水の国二",
+          "古船の浜辺",
+          "珊瑚の森",
+          "水の国十六"
+        ]
+      }
     },
     {
       "name": "コオリガメ",
@@ -413,7 +762,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3278.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "いてつく平原",
+          "龍の国十七",
+          "百丈氷原",
+          "極寒の地",
+          "玉壺山",
+          "肌刺す氷原",
+          "万丈の氷"
+        ]
+      }
     },
     {
       "name": "剛玉獣",
@@ -425,7 +785,20 @@
       "image": "assets/monsters/3378.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "緋火の峡谷",
+          "炎晶獣の巣",
+          "磐岩闘場",
+          "炎晶の丘",
+          "エポルシ十",
+          "エポルシ十二",
+          "火晶の段丘",
+          "曜光の石段",
+          "エポルシ十五"
+        ]
+      }
     },
     {
       "name": "潮汐の元霊",
@@ -437,7 +810,12 @@
       "image": "https://www.purrwikimania.com/assets/visage/m_3663.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "潮晶の深淵池"
+        ]
+      }
     },
     {
       "name": "シュンゲイ",
@@ -448,7 +826,19 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3242.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "明隠島",
+          "荒涼丘",
+          "龍の国十三",
+          "銅山鉄壁",
+          "龍の国十四",
+          "錬金平原",
+          "龍の国十五",
+          "浮煙の林"
+        ]
+      }
     },
     {
       "name": "スカベンジャー",
@@ -459,7 +849,21 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3315.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ四",
+          "怪奇の浅瀬",
+          "積み木の岩岸",
+          "ハーパディ五",
+          "頑迷の干潟",
+          "泡沫の湾",
+          "波呼ぶ砂城",
+          "要塞の湾",
+          "寝言の浜",
+          "ハーパディ九"
+        ]
+      }
     },
     {
       "name": "灼熱",
@@ -472,7 +876,13 @@
       "image": "https://www.purrwikimania.com/assets/visage/m_3664.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "炎晶獣の巣",
+          "炎核の地"
+        ]
+      }
     },
     {
       "name": "地殻の精霊",
@@ -484,7 +894,17 @@
       "image": "assets/monsters/3528.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ八",
+          "炎晶の丘",
+          "赤砂の坂",
+          "灼晶の深穴",
+          "燼火の荒野",
+          "曜光の石段"
+        ]
+      }
     },
     {
       "name": "セイウチ副長",
@@ -495,7 +915,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3632.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "セイウチの野営地"
+        ]
+      }
     },
     {
       "name": "ウィンドビーク",
@@ -509,7 +934,17 @@
       "image": "assets/monsters/3522.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "翠晶の丘",
+          "翡翠の渓谷",
+          "風玉の聖所",
+          "緑羽の台",
+          "紺碧の湖畔",
+          "翡翠の谷口"
+        ]
+      }
     },
     {
       "name": "稚風鳥",
@@ -523,7 +958,26 @@
       "image": "assets/monsters/3361.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ一",
+          "翠晶の丘",
+          "翡翠の哨所",
+          "エポルシ二",
+          "碧葉の丘",
+          "翡翠の渓谷",
+          "風晶獣の巣",
+          "翠光の森",
+          "エポルシ四",
+          "風玉の聖所",
+          "翡翠の断崖路",
+          "エポルシ五",
+          "翡翠の谷口",
+          "稜光晶原",
+          "エポルシ十八"
+        ]
+      }
     },
     {
       "name": "ゼンマイシャーク",
@@ -534,7 +988,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3317.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ四",
+          "積み木の岩岸",
+          "ハーパディ五",
+          "砂城の浅瀬",
+          "ハーパディ七",
+          "波呼ぶ砂城",
+          "要塞の湾"
+        ]
+      }
     },
     {
       "name": "ゼンマイの国王",
@@ -544,7 +1009,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3637.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ゼンマイの戦場"
+        ]
+      }
     },
     {
       "name": "水玉獣",
@@ -556,7 +1026,25 @@
       "image": "assets/monsters/3377.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ一",
+          "エポルシ二",
+          "エポルシ三",
+          "碧晶の回廊",
+          "エポルシ四",
+          "風玉の聖所",
+          "嵐晶の丘",
+          "エポルシ五",
+          "藍晶の浅瀬",
+          "紺碧の湖畔",
+          "潮晶の深淵池",
+          "エポルシ六",
+          "碧風の晶場",
+          "翠嵐の丘"
+        ]
+      }
     },
     {
       "name": "タコ船員",
@@ -567,7 +1055,22 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3333.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "怪奇の浅瀬",
+          "積み木の岩岸",
+          "ハーパディ五",
+          "頑迷の干潟",
+          "砂城の浅瀬",
+          "ハーパディ六",
+          "砂湾の楽園",
+          "ハーパディ七",
+          "波呼ぶ砂城",
+          "要塞の湾",
+          "寝言の浜"
+        ]
+      }
     },
     {
       "name": "デケイキング",
@@ -596,7 +1099,22 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3329.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "虹の庭",
+          "ハーパディ十四",
+          "歓楽の回廊",
+          "気球の雲島",
+          "ハーパディ十五",
+          "悪戯の回廊",
+          "空飛ぶ楽園",
+          "奇想の高台",
+          "飛雲の浄土",
+          "異想の浮島",
+          "歓宴の広場"
+        ]
+      }
     },
     {
       "name": "岩の精霊",
@@ -609,7 +1127,21 @@
       "image": "assets/monsters/3368.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "熔光の石道",
+          "エポルシ八",
+          "緋火の峡谷",
+          "赤砂の坂",
+          "エポルシ十",
+          "紅輝の石林",
+          "焔晶の岩岸",
+          "エポルシ十二",
+          "燼火の荒野",
+          "輝金の哨所"
+        ]
+      }
     },
     {
       "name": "トウコツ",
@@ -631,7 +1163,12 @@
       "image": "https://www.purrwikimania.com/assets/visage/m_3667.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "闇晶の淵"
+        ]
+      }
     },
     {
       "name": "暗晶の幼竜",
@@ -643,7 +1180,13 @@
       "image": "assets/monsters/3531.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "暗光の石浜",
+          "夜紫の峡谷"
+        ]
+      }
     },
     {
       "name": "暗晶の竜獣の卵",
@@ -655,7 +1198,16 @@
       "image": "assets/monsters/3371.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "暮晶の森",
+          "暗光の石浜",
+          "夜紫の峡谷",
+          "闇晶の淵",
+          "幽蝕深淵"
+        ]
+      }
     },
     {
       "name": "どろたぼう",
@@ -665,7 +1217,22 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3236.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "遺跡への桟橋",
+          "水の国十",
+          "毒沼の密林三",
+          "沼の大集落",
+          "沈没の通路",
+          "瞑想半島",
+          "蔓の密林",
+          "水の国十六",
+          "水の国十七",
+          "黄泉の川岸",
+          "イソギンチャク島"
+        ]
+      }
     },
     {
       "name": "霊喰い",
@@ -676,7 +1243,20 @@
       "image": "assets/monsters/3373.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ十七",
+          "稜光晶原",
+          "彩晶の坂",
+          "万晶の回廊",
+          "エポルシ十八",
+          "きらめきの戦場",
+          "虹輝台地",
+          "星彩谷",
+          "彩晶獣原"
+        ]
+      }
     },
     {
       "name": "霊喰い獣",
@@ -687,7 +1267,16 @@
       "image": "assets/monsters/3533.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ十七",
+          "万晶の回廊",
+          "きらめきの戦場",
+          "星彩谷",
+          "彩晶獣原"
+        ]
+      }
     },
     {
       "name": "ぬいコウモリ",
@@ -697,7 +1286,16 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3330.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ十七",
+          "星空の城",
+          "良き夢の浮島",
+          "哀楽の回廊",
+          "歓宴の広場"
+        ]
+      }
     },
     {
       "name": "火刃竜",
@@ -708,7 +1306,20 @@
       "image": "assets/monsters/3367.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ七",
+          "灼溶城",
+          "紅晶の熔原",
+          "エポルシ九",
+          "熔晶の回廊",
+          "エポルシ十一",
+          "炎玉の聖所",
+          "紅焔の小径",
+          "光耀の晶原"
+        ]
+      }
     },
     {
       "name": "バレットドッグ",
@@ -720,7 +1331,25 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3327.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ十三",
+          "笑い声の浮島",
+          "ハーパディ十四",
+          "気球の雲島",
+          "ハーパディ十五",
+          "悪戯の回廊",
+          "空飛ぶ楽園",
+          "ハーパディ十六",
+          "奇想の高台",
+          "飛雲の浄土",
+          "ミサイルの巣穴",
+          "異想の浮島",
+          "ハーパディ十八",
+          "歓宴の広場"
+        ]
+      }
     },
     {
       "name": "ヒネズミ",
@@ -730,7 +1359,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3248.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "龍の国三",
+          "鹿追平原",
+          "さびしき庭園",
+          "龍の国四",
+          "瑞雲の谷",
+          "竹の丘",
+          "清風平原"
+        ]
+      }
     },
     {
       "name": "宝玉クラゲ",
@@ -741,7 +1381,20 @@
       "image": "assets/monsters/3363.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ三",
+          "風化の晶原",
+          "碧晶の回廊",
+          "嵐晶の丘",
+          "藍晶の浅瀬",
+          "蒼浪の石浜",
+          "エポルシ六",
+          "碧風の晶場",
+          "緑輝の坂"
+        ]
+      }
     },
     {
       "name": "火玉獣",
@@ -752,7 +1405,20 @@
       "image": "assets/monsters/3379.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ七",
+          "緋晶の坂",
+          "炎紋の台地",
+          "エポルシ九",
+          "エポルシ十一",
+          "炎玉の聖所",
+          "エポルシ十四",
+          "琥珀の丘",
+          "光耀の晶原"
+        ]
+      }
     },
     {
       "name": "烈晶獣",
@@ -764,7 +1430,20 @@
       "image": "assets/monsters/3525.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "緋晶の坂",
+          "紅晶の熔原",
+          "熔晶の回廊",
+          "紅輝の石林",
+          "赤火晶の原",
+          "炎玉の聖所",
+          "紅焔の小径",
+          "琥珀の丘",
+          "光耀の晶原"
+        ]
+      }
     },
     {
       "name": "ボロボロのぬいぐるみ",
@@ -775,7 +1454,38 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3321.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ一",
+          "不思議な時計塔",
+          "ゼンマイ生産ライン",
+          "ハーパディ二",
+          "吉夢原野",
+          "人形の森",
+          "童話の谷",
+          "夢幻の地",
+          "ハーパディ三",
+          "遊びの回廊",
+          "憩いの地",
+          "ゼンマイ原野",
+          "ハーパディ八",
+          "夢遊の森",
+          "ハーパディ九",
+          "興醒めの回廊",
+          "遊楽の辺境",
+          "ハーパディ十",
+          "幻想の丘陵",
+          "幻想の境",
+          "ぬいぐるみ工房",
+          "ハーパディ十一",
+          "おもちゃ作業場",
+          "キューブ工場",
+          "ハーパディ十二",
+          "戯言の地",
+          "落書きの森"
+        ]
+      }
     },
     {
       "name": "ミサイルシャーク",
@@ -786,7 +1496,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3639.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ミサイルの巣穴"
+        ]
+      }
     },
     {
       "name": "ヨロイガエル",
@@ -796,7 +1511,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3279.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "龍の国五",
+          "龍の国六",
+          "葦の群落",
+          "あしはら",
+          "タカラガマの島",
+          "望海平原",
+          "ガマの森"
+        ]
+      }
     },
     {
       "name": "ヨロイリュウ",
@@ -806,7 +1532,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3280.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "龍の国一",
+          "青き山麓",
+          "龍の国二",
+          "龍の国三",
+          "鹿追平原",
+          "龍の国五",
+          "龍の国七"
+        ]
+      }
     },
     {
       "name": "ライウンシ",
@@ -816,7 +1553,21 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3277.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "緑山路",
+          "晴れ間の谷",
+          "霜ばしらの山道",
+          "龍の国十六",
+          "千里の雪原",
+          "結晶湖",
+          "極寒の地",
+          "龍の国十八",
+          "敷玉の庭",
+          "肌刺す氷原"
+        ]
+      }
     },
     {
       "name": "月輝クラゲ",
@@ -827,7 +1578,17 @@
       "image": "https://www.purrwikimania.com/assets/visage/m_3524.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "風化の晶原",
+          "碧晶の回廊",
+          "藍晶の浅瀬",
+          "潮晶の深淵池",
+          "碧風の晶場",
+          "緑輝の坂"
+        ]
+      }
     },
     {
       "name": "光玉獣",
@@ -840,7 +1601,22 @@
       "image": "assets/monsters/3380.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "緋晶の坂",
+          "紅輝の石林",
+          "燼火の荒野",
+          "火晶の段丘",
+          "エポルシ十三",
+          "金輝の花庭",
+          "エポルシ十四",
+          "金晶の荒野",
+          "琥珀の丘",
+          "エポルシ十五",
+          "エポルシ十六"
+        ]
+      }
     },
     {
       "name": "ロアー",
@@ -860,7 +1636,19 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3472.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "虹の庭",
+          "笑い声の浮島",
+          "歓楽の回廊",
+          "ハーパディ十五",
+          "悪戯の回廊",
+          "奇想の高台",
+          "飛雲の浄土",
+          "ハーパディ十八"
+        ]
+      }
     },
     {
       "name": "ワニの従者",
@@ -871,7 +1659,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3318.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "積み木の岩岸",
+          "ハーパディ六",
+          "泡沫の湾",
+          "砂湾の楽園",
+          "幽霊海域",
+          "ハーパディ七",
+          "寝言の浜"
+        ]
+      }
     },
     {
       "name": "悪魔の兵長",
@@ -882,7 +1681,24 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3506.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "日隕の穴",
+          "溶岩の荒野",
+          "焼きごて山脈",
+          "血踊る溶岩湖",
+          "焦土の荒野",
+          "焼入れの地",
+          "焼け跡の要地",
+          "灼熱の通り道",
+          "炎咆の峡谷",
+          "寂滅の回廊",
+          "囁きの回廊",
+          "転覆の道",
+          "果ての廃墟"
+        ]
+      }
     },
     {
       "name": "悪夢のぬいぐるみ",
@@ -892,7 +1708,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3331.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ十七",
+          "星空の城",
+          "良き夢の浮島",
+          "哀楽の回廊",
+          "奇妙な石像五",
+          "歓宴の広場",
+          "遊びの地"
+        ]
+      }
     },
     {
       "name": "偉大なるアクル",
@@ -925,7 +1752,16 @@
       "image": "assets/monsters/3372.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "暮晶の森",
+          "暗光の石浜",
+          "夜紫の峡谷",
+          "闇晶の淵",
+          "エポルシ十八"
+        ]
+      }
     },
     {
       "name": "永霜のマンモス",
@@ -936,7 +1772,15 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3514.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "沈黙の凍原 ",
+          "凛冬の目",
+          "真冬の要衝",
+          "北地の荒野"
+        ]
+      }
     },
     {
       "name": "英霊のエル",
@@ -948,7 +1792,13 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3517.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス二",
+          "寒刃の平原"
+        ]
+      }
     },
     {
       "name": "疫病神",
@@ -958,7 +1808,19 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3449.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "龍の国八",
+          "枯れツタの狭間",
+          "残陽壁",
+          "龍の国九",
+          "コロの谷",
+          "日暮れ荒野",
+          "荒れた蓮池",
+          "封印の塔"
+        ]
+      }
     },
     {
       "name": "炎獄長",
@@ -969,7 +1831,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3510.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス九",
+          "煉獄の前庭",
+          "暗流の淵",
+          "囁きの回廊",
+          "暗影の回廊",
+          "虚空の禁地"
+        ]
+      }
     },
     {
       "name": "火晶獣",
@@ -980,7 +1852,21 @@
       "image": "assets/monsters/3364.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ七",
+          "緋晶の坂",
+          "エポルシ八",
+          "エポルシ九",
+          "紅輝の石林",
+          "エポルシ十一",
+          "灼晶の哨所",
+          "赤火晶の原",
+          "紅焔の小径",
+          "琥珀の丘"
+        ]
+      }
     },
     {
       "name": "化けサボテン",
@@ -990,7 +1876,21 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3229.png",
       "mapCountries": [
         "山の国"
-      ]
+      ],
+      "mapAreas": {
+        "山の国": [
+          "日照原野",
+          "サボテンの崖",
+          "情熱の果樹園",
+          "果樹園の集落",
+          "山の国八",
+          "砂漠のオアシス",
+          "オアシスの王座",
+          "蔓の一角",
+          "山の国十八",
+          "方箱高地"
+        ]
+      }
     },
     {
       "name": "火雲の犬",
@@ -1000,7 +1900,16 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3268.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "龍の国三",
+          "龍の国四",
+          "竹の丘",
+          "清風平原",
+          "望海平原"
+        ]
+      }
     },
     {
       "name": "牙雷獣",
@@ -1011,7 +1920,22 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3303.png",
       "mapCountries": [
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "羽の国一",
+          "預言者の森",
+          "羽の国三",
+          "羽の国四",
+          "羽の国六",
+          "恐怖の森",
+          "水没遺跡",
+          "奥秘の回廊",
+          "彷徨いの地",
+          "福音の地",
+          "豊穣半島"
+        ]
+      }
     },
     {
       "name": "怪魚",
@@ -1029,7 +1953,20 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3435.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "水の国三",
+          "古船の浜辺",
+          "水の国五",
+          "沈没の山麓",
+          "珊瑚の森",
+          "珊瑚の迷路",
+          "雲の渦",
+          "珊瑚の海岸",
+          "水の国十六"
+        ]
+      }
     },
     {
       "name": "貝がらの妖精",
@@ -1041,7 +1978,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3237.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "水の国三",
+          "水の国五",
+          "沈没の山麓",
+          "珊瑚の迷路",
+          "珊瑚の集落",
+          "珊瑚の海岸"
+        ]
+      }
     },
     {
       "name": "巡回兵",
@@ -1052,7 +1999,15 @@
       "image": "assets/monsters/3534.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "稜光晶原",
+          "彩晶の坂",
+          "虹輝台地",
+          "星彩谷"
+        ]
+      }
     },
     {
       "name": "鎧武者",
@@ -1064,7 +2019,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3620.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "武道場"
+        ]
+      }
     },
     {
       "name": "角雷獣",
@@ -1075,7 +2035,20 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3503.png",
       "mapCountries": [
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "羽の国二",
+          "羽の国四",
+          "羽の国五",
+          "空想平原",
+          "恐怖の森",
+          "水没遺跡",
+          "彷徨いの地",
+          "廃棄された花園",
+          "福音の地"
+        ]
+      }
     },
     {
       "name": "鎌の傀儡",
@@ -1092,7 +2065,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3661.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "霜鱗の海岸"
+        ]
+      }
     },
     {
       "name": "寒鉄の魔力人形",
@@ -1102,7 +2080,15 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3520.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス十二",
+          "静雪の回廊",
+          "浄雪の谷",
+          "霜鱗の海岸"
+        ]
+      }
     },
     {
       "name": "寒冬の刃",
@@ -1113,7 +2099,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3658.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "永凍の湖心"
+        ]
+      }
     },
     {
       "name": "看守",
@@ -1123,7 +2114,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3340.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス九",
+          "炎獄の玉座",
+          "赤痕の回廊",
+          "煉獄の前庭",
+          "イグニス十",
+          "暗流の淵",
+          "暗影の回廊"
+        ]
+      }
     },
     {
       "name": "岩砕きの弓兵",
@@ -1133,7 +2135,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3344.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス十四",
+          "無秩序の鉱脈",
+          "異変の獣巣",
+          "イグニス十五",
+          "イグニス十七",
+          "イグニス十八"
+        ]
+      }
     },
     {
       "name": "岩砕きの工兵",
@@ -1143,7 +2155,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3342.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス十四",
+          "無秩序の鉱脈",
+          "異変の獣巣",
+          "イグニス十五",
+          "イグニス十七",
+          "イグニス十八"
+        ]
+      }
     },
     {
       "name": "岩盾のタヴァ",
@@ -1154,7 +2176,22 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3337.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "炎獄の大穴",
+          "溶岩の祭壇",
+          "イグニス五",
+          "黒岩の遺跡",
+          "爆炎の巣穴",
+          "イグニス六",
+          "焼きごて山脈",
+          "イグニス九",
+          "逆説の平原 ",
+          "イグニス十六",
+          "浄獄の地"
+        ]
+      }
     },
     {
       "name": "雁木",
@@ -1165,7 +2202,23 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3243.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "遺跡への桟橋",
+          "水の国十二",
+          "森の集落",
+          "毒沼の密林一",
+          "毒沼の密林二",
+          "毒沼のキャンプ",
+          "毒沼の密林三",
+          "沼の大集落",
+          "蔓の密林",
+          "硫黄半島",
+          "硫黄の集落",
+          "黄泉の川岸"
+        ]
+      }
     },
     {
       "name": "機関車",
@@ -1176,7 +2229,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3468.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ三",
+          "ゼンマイ原野",
+          "興醒めの回廊",
+          "幻想の丘陵",
+          "キューブ工場",
+          "落書きの森"
+        ]
+      }
     },
     {
       "name": "逆位守護巨像",
@@ -1187,7 +2250,15 @@
       "mapCountries": [
         "森の国",
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "守護巨像の谷"
+        ],
+        "羽の国": [
+          "永恒の廃墟"
+        ]
+      }
     },
     {
       "name": "泡大ガニ",
@@ -1198,7 +2269,18 @@
       "image": "assets/monsters/3523.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ三",
+          "碧晶の回廊",
+          "嵐晶の丘",
+          "蒼浪の石浜",
+          "潮晶の深淵池",
+          "碧風の晶場",
+          "翠嵐の丘"
+        ]
+      }
     },
     {
       "name": "窮奇",
@@ -1218,7 +2300,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3656.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "虚空の禁地"
+        ]
+      }
     },
     {
       "name": "巨大サボテン",
@@ -1228,7 +2315,19 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3426.png",
       "mapCountries": [
         "山の国"
-      ]
+      ],
+      "mapAreas": {
+        "山の国": [
+          "サボテンの崖",
+          "情熱の果樹園",
+          "果樹園の集落",
+          "山の国八",
+          "オアシスの王座",
+          "蔓の一角",
+          "山の国十八",
+          "方箱高地"
+        ]
+      }
     },
     {
       "name": "巨大ツノガマ",
@@ -1238,7 +2337,16 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3459.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "龍の国五",
+          "龍の国六",
+          "葦の群落",
+          "あしはら",
+          "タカラガマの島"
+        ]
+      }
     },
     {
       "name": "極寒の青牛",
@@ -1248,7 +2356,20 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3457.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "いてつく平原",
+          "晴れ間の谷",
+          "龍の国十七",
+          "百丈氷原",
+          "極寒の地",
+          "玉壺山",
+          "通天塔",
+          "万丈の氷",
+          "虎咆谷"
+        ]
+      }
     },
     {
       "name": "九尾の狐",
@@ -1259,7 +2380,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3618.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "葉桜の森の奥"
+        ]
+      }
     },
     {
       "name": "熊の戦士",
@@ -1269,7 +2395,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3411.png",
       "mapCountries": [
         "森の国"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "始まりの島三",
+          "狂花の海岸",
+          "森の国九",
+          "峡谷のキャンプ",
+          "森の国十三",
+          "森の国十四",
+          "蔓の集落"
+        ]
+      }
     },
     {
       "name": "月影の木",
@@ -1280,7 +2417,23 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3306.png",
       "mapCountries": [
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "羽の国二",
+          "祖霊の森",
+          "幽星の樹海",
+          "迷いの谷",
+          "羽の国五",
+          "彷徨う山地",
+          "空想平原",
+          "絶望の道",
+          "とどまりの地",
+          "廃棄された花園",
+          "治療院の廃墟",
+          "虚空の城"
+        ]
+      }
     },
     {
       "name": "剣獅",
@@ -1290,7 +2443,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3623.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "鋳剣閣"
+        ]
+      }
     },
     {
       "name": "護国の玄兵",
@@ -1313,7 +2471,19 @@
       "image": "assets/monsters/3369.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ十三",
+          "金輝の花庭",
+          "日晶の回廊",
+          "エポルシ十四",
+          "曜光の石段",
+          "エポルシ十五",
+          "エポルシ十六",
+          "光耀の迷路"
+        ]
+      }
     },
     {
       "name": "混沌シャーク",
@@ -1328,7 +2498,36 @@
         "羽の国",
         "ハーパディ",
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "結晶螺旋樹",
+          "失われた荒野",
+          "流砂の台地",
+          "真理の庭",
+          "羽の国十",
+          "忘却の道",
+          "狩猟の境",
+          "虚空の回廊",
+          "祭礼の宝庫",
+          "秩序の神殿",
+          "羽の国十四",
+          "羽の国十五",
+          "羽の国十六",
+          "隠滅の庭",
+          "壊滅の旧市街",
+          "君臨の巣窟"
+        ],
+        "ハーパディ": [
+          "楽遊の高台",
+          "ハーパディ十七",
+          "哀楽の回廊",
+          "迷幻の高台"
+        ],
+        "イグニス": [
+          "氷焔の墓所"
+        ]
+      }
     },
     {
       "name": "混沌シャドー",
@@ -1343,7 +2542,36 @@
         "羽の国",
         "ハーパディ",
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "結晶螺旋樹",
+          "流砂の台地",
+          "羽の国六",
+          "月蝕の魔骸",
+          "蒼穹神殿",
+          "羽の国十一",
+          "彷徨いの地",
+          "墜落の廃墟",
+          "羽の国十六",
+          "隠滅の庭",
+          "羽の国十七",
+          "幻覚の宮",
+          "羽の国十八",
+          "君臨の巣窟"
+        ],
+        "ハーパディ": [
+          "ハーパディ十六",
+          "ハーパディ十七",
+          "哀楽の回廊",
+          "異想の浮島",
+          "ハーパディ十八"
+        ],
+        "イグニス": [
+          "混沌の要衝",
+          "乱流の地"
+        ]
+      }
     },
     {
       "name": "混沌のスライム",
@@ -1357,7 +2585,32 @@
         "龍の国",
         "羽の国",
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "龍の国十二"
+        ],
+        "羽の国": [
+          "結晶螺旋樹",
+          "蒼穹神殿",
+          "羽の国十二",
+          "彷徨いの地",
+          "墜落の廃墟",
+          "羽の国十三",
+          "儀典の回廊",
+          "秩序の神殿",
+          "校舎の遺跡",
+          "羽の国十六",
+          "羽の国十七",
+          "誕生の道"
+        ],
+        "ハーパディ": [
+          "ハーパディ十六",
+          "ハーパディ十七",
+          "異想の浮島",
+          "ハーパディ十八"
+        ]
+      }
     },
     {
       "name": "混沌の弓兵",
@@ -1373,7 +2626,47 @@
         "龍の国",
         "羽の国",
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "始まりの島二",
+          "始まりの島三",
+          "森の国七"
+        ],
+        "龍の国": [
+          "龍の国三",
+          "龍の国四",
+          "龍の国十六",
+          "龍の国十八",
+          "肌刺す氷原",
+          "通天塔"
+        ],
+        "羽の国": [
+          "結晶螺旋樹",
+          "失われた荒野",
+          "冒涜の森",
+          "羽の国八",
+          "真理の庭",
+          "羽の国十",
+          "忘却の道",
+          "羽の国十二",
+          "狩猟の境",
+          "虚空の回廊",
+          "秩序の神殿",
+          "羽の国十四",
+          "羽の国十五",
+          "校舎の遺跡",
+          "壊滅の旧市街",
+          "羽の国十七",
+          "虚空聖堂"
+        ],
+        "ハーパディ": [
+          "ハーパディ十六",
+          "楽遊の高台",
+          "ハーパディ十七",
+          "迷幻の高台"
+        ]
+      }
     },
     {
       "name": "混沌の使い魔",
@@ -1389,7 +2682,42 @@
         "龍の国",
         "羽の国",
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "始まりの島二",
+          "始まりの島四",
+          "森の国五",
+          "森の国十四"
+        ],
+        "龍の国": [
+          "龍の国三",
+          "龍の国四",
+          "龍の国十六",
+          "龍の国十七",
+          "極寒の地",
+          "雪まみれの山道",
+          "通天塔"
+        ],
+        "羽の国": [
+          "天際の崖",
+          "霊能の鉱脈",
+          "白霧の森",
+          "忘却の道",
+          "羽の国十三",
+          "儀典の回廊",
+          "秩序の神殿",
+          "羽の国十五",
+          "校舎の遺跡",
+          "羽の国十六",
+          "誕生の道"
+        ],
+        "イグニス": [
+          "交錯の深谷",
+          "終末の峡谷",
+          "氷焔の墓所"
+        ]
+      }
     },
     {
       "name": "混沌の使者",
@@ -1419,7 +2747,47 @@
         "羽の国",
         "ハーパディ",
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "森の国十四"
+        ],
+        "龍の国": [
+          "龍の国四",
+          "通天塔"
+        ],
+        "羽の国": [
+          "天際の崖",
+          "流砂の台地",
+          "月蝕の魔骸",
+          "真理の庭",
+          "忘却の道",
+          "羽の国十一",
+          "羽の国十二",
+          "墜落の廃墟",
+          "儀典の回廊",
+          "羽の国十四",
+          "羽の国十五",
+          "羽の国十六",
+          "壊滅の旧市街",
+          "羽の国十七",
+          "幻覚の宮",
+          "虚空聖堂",
+          "誕生の道"
+        ],
+        "ハーパディ": [
+          "ハーパディ十七",
+          "異想の浮島"
+        ],
+        "イグニス": [
+          "隠滅の焦土",
+          "混沌の要衝",
+          "影裂の荒野",
+          "氷焔の墓所",
+          "混乱の回廊",
+          "乱流の地"
+        ]
+      }
     },
     {
       "name": "混沌の虫",
@@ -1430,7 +2798,18 @@
       "image": "assets/monsters/3287.webp",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス十三",
+          "イグニス十五",
+          "イグニス十七",
+          "歪みの要衝",
+          "イグニス十八",
+          "起源の門",
+          "混乱の回廊"
+        ]
+      }
     },
     {
       "name": "混沌の有毒植物",
@@ -1441,7 +2820,18 @@
       "image": "assets/monsters/3288.webp",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス十三",
+          "イグニス十五",
+          "イグニス十七",
+          "歪みの要衝",
+          "イグニス十八",
+          "起源の門",
+          "混乱の回廊"
+        ]
+      }
     },
     {
       "name": "混沌の歩哨",
@@ -1457,7 +2847,53 @@
         "羽の国",
         "ハーパディ",
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "始まりの島三",
+          "始まりの島四",
+          "森の国十一",
+          "森の国十二",
+          "森の国十四"
+        ],
+        "龍の国": [
+          "龍の国十七",
+          "百丈氷原",
+          "龍の国十八",
+          "通天塔"
+        ],
+        "羽の国": [
+          "天際の崖",
+          "流砂の台地",
+          "羽の国六",
+          "冒涜の森",
+          "月蝕の魔骸",
+          "忘却の道",
+          "羽の国十一",
+          "羽の国十二",
+          "秩序の神殿",
+          "校舎の遺跡",
+          "羽の国十七",
+          "幻覚の宮",
+          "虚空聖堂",
+          "羽の国十八",
+          "誕生の道",
+          "星宝の封域"
+        ],
+        "ハーパディ": [
+          "ハーパディ十六",
+          "哀楽の回廊"
+        ],
+        "イグニス": [
+          "交錯の深谷",
+          "隠滅の焦土",
+          "混沌の要衝",
+          "終末の峡谷",
+          "影裂の荒野",
+          "混乱の回廊",
+          "乱流の地"
+        ]
+      }
     },
     {
       "name": "混沌の暴君",
@@ -1478,7 +2914,15 @@
       "mapCountries": [
         "森の国",
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "森の国十四"
+        ],
+        "羽の国": [
+          "墜落の廃墟"
+        ]
+      }
     },
     {
       "name": "混沌魔兵",
@@ -1494,7 +2938,41 @@
         "羽の国",
         "ハーパディ",
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "失われた荒野",
+          "冒涜の森",
+          "真理の庭",
+          "羽の国十",
+          "忘却の道",
+          "羽の国十二",
+          "狩猟の境",
+          "虚空の回廊",
+          "儀典の回廊",
+          "羽の国十五",
+          "羽の国十六",
+          "隠滅の庭",
+          "羽の国十七",
+          "虚空聖堂",
+          "羽の国十八",
+          "誕生の道"
+        ],
+        "ハーパディ": [
+          "楽遊の高台",
+          "哀楽の回廊",
+          "異想の浮島",
+          "迷幻の高台"
+        ],
+        "イグニス": [
+          "交錯の深谷",
+          "隠滅の焦土",
+          "終末の峡谷",
+          "影裂の荒野",
+          "氷焔の墓所",
+          "混乱の回廊"
+        ]
+      }
     },
     {
       "name": "砕晶竜",
@@ -1515,7 +2993,20 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3276.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "いてつく平原",
+          "龍の国十七",
+          "百丈氷原",
+          "極寒の地",
+          "玉壺山",
+          "龍の国十八",
+          "雪まみれの山道",
+          "肌刺す氷原",
+          "万丈の氷"
+        ]
+      }
     },
     {
       "name": "山狼の巨盾勇者",
@@ -1525,7 +3016,19 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3428.png",
       "mapCountries": [
         "山の国"
-      ]
+      ],
+      "mapAreas": {
+        "山の国": [
+          "山の国四",
+          "崖のキャンプ",
+          "砂嵐の集落",
+          "ノールの峰",
+          "栗の崖",
+          "守備の谷",
+          "火山の前哨地",
+          "巨石平原"
+        ]
+      }
     },
     {
       "name": "山狼戦士",
@@ -1535,7 +3038,19 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3220.png",
       "mapCountries": [
         "山の国"
-      ]
+      ],
+      "mapAreas": {
+        "山の国": [
+          "大闘技場",
+          "山の国四",
+          "崖のキャンプ",
+          "栗山脈",
+          "栗の崖",
+          "山の国十四",
+          "火山の前哨地",
+          "巨石平原"
+        ]
+      }
     },
     {
       "name": "山狼投擲兵",
@@ -1545,7 +3060,20 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3221.png",
       "mapCountries": [
         "山の国"
-      ]
+      ],
+      "mapAreas": {
+        "山の国": [
+          "大闘技場",
+          "山の国四",
+          "崖のキャンプ",
+          "栗山脈",
+          "栗の崖",
+          "守備の谷",
+          "山の国十四",
+          "火山の前哨地",
+          "巨石平原"
+        ]
+      }
     },
     {
       "name": "炎尾",
@@ -1556,7 +3084,26 @@
       "image": "assets/monsters/3365.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ七",
+          "緋晶の坂",
+          "エポルシ八",
+          "紅晶の熔原",
+          "炎紋の台地",
+          "炎晶獣の巣",
+          "エポルシ九",
+          "熔晶の回廊",
+          "エポルシ十一",
+          "灼晶の哨所",
+          "赤火晶の原",
+          "炎玉の聖所",
+          "紅焔の小径",
+          "琥珀の丘",
+          "光耀の晶原"
+        ]
+      }
     },
     {
       "name": "四角石の魔力人形",
@@ -1566,7 +3113,13 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3355.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス十二",
+          "浄雪の谷"
+        ]
+      }
     },
     {
       "name": "子狐",
@@ -1577,7 +3130,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3232.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "葉桜の森",
+          "葉桜の森の奥",
+          "傷心の湖",
+          "硫黄半島",
+          "黄泉の谷",
+          "黄泉の谷の奥地",
+          "極楽の島"
+        ]
+      }
     },
     {
       "name": "時計の魔法使い",
@@ -1587,7 +3151,15 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3474.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ゼンマイ原野",
+          "幻想の境",
+          "極楽の庭園",
+          "ぬいぐるみ工房"
+        ]
+      }
     },
     {
       "name": "時計の霊",
@@ -1597,7 +3169,13 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3467.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "人形の森",
+          "遊びの回廊"
+        ]
+      }
     },
     {
       "name": "鹿頭の精霊",
@@ -1607,7 +3185,19 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3415.png",
       "mapCountries": [
         "森の国"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "トロールのアジト",
+          "狂花の海岸",
+          "梟の野営地",
+          "森の国七",
+          "大樹のキャンプ",
+          "樹珀の峡谷",
+          "森の国十六",
+          "岬の巣"
+        ]
+      }
     },
     {
       "name": "風トカゲ",
@@ -1621,7 +3211,22 @@
       "image": "assets/monsters/3360.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ一",
+          "翠晶の丘",
+          "エポルシ二",
+          "碧葉の丘",
+          "風晶獣の巣",
+          "翠光の森",
+          "エポルシ四",
+          "翡翠の断崖路",
+          "エポルシ五",
+          "翡翠の谷口",
+          "稜光晶原"
+        ]
+      }
     },
     {
       "name": "呪術のタヴァ",
@@ -1633,7 +3238,24 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3339.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "炎獄の大穴",
+          "焦土の平原",
+          "イグニス五",
+          "灰燼の墓場",
+          "イグニス六",
+          "灼熱の谷道",
+          "焼きごて山脈",
+          "イグニス九",
+          "イグニス十",
+          "炎熱の地",
+          "イグニス十三",
+          "イグニス十六",
+          "浄獄の地"
+        ]
+      }
     },
     {
       "name": "囚人",
@@ -1644,7 +3266,19 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3341.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス九",
+          "炎獄の玉座",
+          "赤痕の回廊",
+          "煉獄の前庭",
+          "イグニス十",
+          "暗流の淵",
+          "囁きの回廊",
+          "暗影の回廊"
+        ]
+      }
     },
     {
       "name": "重装甲のカニ兵",
@@ -1654,7 +3288,13 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3475.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "吉夢原野",
+          "おもちゃ作業場"
+        ]
+      }
     },
     {
       "name": "処刑者",
@@ -1665,7 +3305,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3509.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "赤痕の回廊",
+          "煉獄の前庭",
+          "灼熱の通り道",
+          "暗流の淵",
+          "果ての廃墟",
+          "虚空の禁地"
+        ]
+      }
     },
     {
       "name": "小悪魔",
@@ -1676,7 +3326,27 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3336.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス四",
+          "日隕の穴",
+          "溶岩の荒野",
+          "爆炎の巣穴",
+          "血踊る溶岩湖",
+          "焦土の荒野",
+          "焼入れの地",
+          "焼け跡の要地",
+          "灼熱の通り道",
+          "逆説の平原 ",
+          "異変の獣巣",
+          "イグニス十五",
+          "寂滅の回廊",
+          "転覆の道",
+          "果ての廃墟",
+          "死人の囁く秘境"
+        ]
+      }
     },
     {
       "name": "小型の開山巨像",
@@ -1686,7 +3356,16 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3451.png",
       "mapCountries": [
         "山の国"
-      ]
+      ],
+      "mapAreas": {
+        "山の国": [
+          "山の国五",
+          "山の国七",
+          "山の国九",
+          "山の国十",
+          "栗山脈"
+        ]
+      }
     },
     {
       "name": "宝石虫",
@@ -1698,7 +3377,22 @@
       "image": "assets/monsters/3366.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "熔光の石道",
+          "エポルシ八",
+          "緋火の峡谷",
+          "炎晶の丘",
+          "赤砂の坂",
+          "エポルシ十",
+          "紅輝の石林",
+          "焔晶の岩岸",
+          "赤火晶の原",
+          "エポルシ十二",
+          "輝金の哨所"
+        ]
+      }
     },
     {
       "name": "晶歯鼠",
@@ -1709,7 +3403,19 @@
       "image": "assets/monsters/3374.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ十七",
+          "稜光晶原",
+          "彩晶の坂",
+          "万晶の回廊",
+          "エポルシ十八",
+          "きらめきの戦場",
+          "星彩谷",
+          "彩晶獣原"
+        ]
+      }
     },
     {
       "name": "城の防衛軍",
@@ -1719,7 +3425,15 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3470.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "遊楽の辺境",
+          "ハーパディ十",
+          "極楽の庭園",
+          "ゼンマイの戦場"
+        ]
+      }
     },
     {
       "name": "蒸気機関車",
@@ -1730,7 +3444,23 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3322.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ一",
+          "不思議な時計塔",
+          "ハーパディ二",
+          "吉夢原野",
+          "人形の森",
+          "ハーパディ三",
+          "遊びの回廊",
+          "ゼンマイ原野",
+          "ハーパディ八",
+          "ハーパディ十",
+          "おもちゃ作業場",
+          "キューブ工場"
+        ]
+      }
     },
     {
       "name": "新人船員",
@@ -1740,7 +3470,15 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3332.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ六",
+          "闘技場プール",
+          "ハーパディ七",
+          "彩る星の砂浜"
+        ]
+      }
     },
     {
       "name": "森狼の巨盾勇者",
@@ -1750,7 +3488,13 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3403.png",
       "mapCountries": [
         "森の国"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "森の国二",
+          "ノールの谷"
+        ]
+      }
     },
     {
       "name": "森狼の司祭",
@@ -1760,7 +3504,16 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3404.png",
       "mapCountries": [
         "森の国"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "石窟半島",
+          "森の国八",
+          "湖畔のキャンプ",
+          "ノールの本拠地",
+          "沈没の森"
+        ]
+      }
     },
     {
       "name": "森狼の首領",
@@ -1770,7 +3523,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3602.png",
       "mapCountries": [
         "森の国"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "ノールの本拠地"
+        ]
+      }
     },
     {
       "name": "森狼戦士",
@@ -1780,7 +3538,24 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3204.png",
       "mapCountries": [
         "森の国"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "始まりの島四",
+          "森の国一",
+          "高地の森",
+          "森の国二",
+          "森の国四",
+          "森の国五",
+          "石窟半島",
+          "ノールの谷",
+          "森の国八",
+          "湖畔のキャンプ",
+          "森の国十",
+          "ノールの本拠地",
+          "沈没の森"
+        ]
+      }
     },
     {
       "name": "森狼投擲兵",
@@ -1790,7 +3565,23 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3205.png",
       "mapCountries": [
         "森の国"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "森の国一",
+          "高地の森",
+          "森の国二",
+          "森の国四",
+          "森の国五",
+          "石窟半島",
+          "ノールの谷",
+          "森の国八",
+          "湖畔のキャンプ",
+          "森の国十",
+          "ノールの本拠地",
+          "沈没の森"
+        ]
+      }
     },
     {
       "name": "深海の拳王",
@@ -1800,7 +3591,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3633.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "深水の演武台"
+        ]
+      }
     },
     {
       "name": "神鳥",
@@ -1810,7 +3606,16 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3448.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "さびしき庭園",
+          "龍の国四",
+          "瑞雲の谷",
+          "竹の丘",
+          "龍の国五"
+        ]
+      }
     },
     {
       "name": "親衛守護者",
@@ -1822,7 +3627,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3502.png",
       "mapCountries": [
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "聖堂遺跡",
+          "女神の神殿",
+          "祝福の道",
+          "祭星台",
+          "灰燼の廃墟",
+          "校舎の遺跡"
+        ]
+      }
     },
     {
       "name": "辛環",
@@ -1832,7 +3647,16 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3456.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "龍の国十八",
+          "敷玉の庭",
+          "雪まみれの山道",
+          "肌刺す氷原",
+          "通天塔"
+        ]
+      }
     },
     {
       "name": "水糸蜘蛛",
@@ -1842,7 +3666,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3215.png",
       "mapCountries": [
         "森の国"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "峡谷の奥",
+          "森の国十七",
+          "海辺の森",
+          "海辺の蜘蛛の巣",
+          "蜘蛛の女王の森",
+          "蜘蛛の女王の巣"
+        ]
+      }
     },
     {
       "name": "水糸蜘蛛の女王",
@@ -1852,7 +3686,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3607.png",
       "mapCountries": [
         "森の国"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "蜘蛛の女王の巣"
+        ]
+      }
     },
     {
       "name": "水提灯",
@@ -1863,7 +3702,22 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3231.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "水の国十",
+          "水の国十二",
+          "森の集落",
+          "毒沼の密林一",
+          "毒沼の密林二",
+          "毒沼のキャンプ",
+          "硫黄海岸",
+          "硫黄半島",
+          "硫黄の集落",
+          "水の国十七",
+          "水の国十八"
+        ]
+      }
     },
     {
       "name": "星空の悪竜",
@@ -1881,7 +3735,24 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3249.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "龍の国十",
+          "翼休めの中州",
+          "龍の国十一",
+          "龍の国十二",
+          "秋光平原",
+          "明隠島",
+          "古道",
+          "荒涼丘",
+          "龍の国十三",
+          "紫雲の山道",
+          "盤石崖",
+          "龍の国十五",
+          "古剣城"
+        ]
+      }
     },
     {
       "name": "青銅鏡",
@@ -1892,7 +3763,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3274.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "龍の国十三",
+          "銅山鉄壁",
+          "龍の国十四",
+          "錬金平原",
+          "龍の国十五",
+          "浮煙の林"
+        ]
+      }
     },
     {
       "name": "青銅剣の付喪神",
@@ -1903,7 +3784,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3440.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "龍の国十",
+          "龍の国十一",
+          "古道",
+          "荒涼丘",
+          "龍の国十五",
+          "鋳剣閣"
+        ]
+      }
     },
     {
       "name": "青銅剣魔",
@@ -1924,7 +3815,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3453.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "龍の国十一",
+          "龍の国十二",
+          "秋光平原",
+          "明隠島",
+          "荒涼丘",
+          "さえずり平原"
+        ]
+      }
     },
     {
       "name": "青銅炉",
@@ -1935,7 +3836,25 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3273.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "龍の国十",
+          "翼休めの中州",
+          "龍の国十一",
+          "霧赤き林",
+          "龍の国十二",
+          "秋光平原",
+          "明隠島",
+          "古道",
+          "荒涼丘",
+          "龍の国十三",
+          "盤石崖",
+          "さえずり平原",
+          "龍の国十五",
+          "古剣城"
+        ]
+      }
     },
     {
       "name": "青坊主",
@@ -1947,7 +3866,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3434.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "水の国二",
+          "古船の浜辺",
+          "水の国五",
+          "珊瑚の森",
+          "珊瑚の迷路",
+          "珊瑚の集落",
+          "珊瑚の海岸"
+        ]
+      }
     },
     {
       "name": "赤結晶の角竜",
@@ -1957,7 +3887,21 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3425.png",
       "mapCountries": [
         "山の国"
-      ]
+      ],
+      "mapAreas": {
+        "山の国": [
+          "高塔の前哨地",
+          "山の国十一",
+          "廃棄された鉱坑",
+          "巨獣の炭鉱",
+          "山の国十五",
+          "溶岩の拠点",
+          "山の国十六",
+          "谷間の川岸",
+          "巨石の半島",
+          "火山の深谷"
+        ]
+      }
     },
     {
       "name": "雪玉の魔力人形",
@@ -1967,7 +3911,13 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3356.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス十二",
+          "浄雪の谷"
+        ]
+      }
     },
     {
       "name": "千面丸",
@@ -1986,7 +3936,19 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3508.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "焦土の平原",
+          "イグニス五",
+          "爆炎の巣穴",
+          "灼熱の谷道",
+          "赤焔の荒地",
+          "炎熱の地",
+          "逆説の平原 ",
+          "イグニス十六"
+        ]
+      }
     },
     {
       "name": "戦車クマ",
@@ -1998,7 +3960,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3466.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ゼンマイ生産ライン",
+          "童話の谷",
+          "夢幻の地",
+          "憩いの地",
+          "夢遊の森",
+          "遊楽の辺境",
+          "歯車の森"
+        ]
+      }
     },
     {
       "name": "戦鎚のタヴァ",
@@ -2009,7 +3982,19 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3338.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "焦土の平原",
+          "イグニス五",
+          "黒岩の遺跡",
+          "灼熱の谷道",
+          "イグニス十",
+          "炎熱の地",
+          "イグニス十三",
+          "イグニス十六"
+        ]
+      }
     },
     {
       "name": "霜骨竜",
@@ -2021,7 +4006,25 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3353.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス一",
+          "霜語の回廊",
+          "イグニス二",
+          "雪葬の氷淵",
+          "寒風の峡谷",
+          "氷隙の迷宮",
+          "イグニス七",
+          "蒼き防壁",
+          "イグニス八",
+          "氷骸の深淵",
+          "イグニス十一",
+          "永久凍土",
+          "北地の荒野",
+          "雪語の道"
+        ]
+      }
     },
     {
       "name": "多面体の太陽",
@@ -2031,7 +4034,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3611.png",
       "mapCountries": [
         "山の国"
-      ]
+      ],
+      "mapAreas": {
+        "山の国": [
+          "邪日の祭壇"
+        ]
+      }
     },
     {
       "name": "堕落英雄",
@@ -2046,7 +4054,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3642.png",
       "mapCountries": [
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "湮滅聖堂"
+        ]
+      }
     },
     {
       "name": "大タヌキ",
@@ -2056,7 +4069,16 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3431.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "水の国四",
+          "水の国九",
+          "水の国十一",
+          "珊瑚の野営地",
+          "イソギンチャク島"
+        ]
+      }
     },
     {
       "name": "大鹿",
@@ -2066,7 +4088,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3442.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "青き山麓",
+          "龍の国二",
+          "龍の国三",
+          "鹿追平原",
+          "龍の国五",
+          "望海平原",
+          "ガマの森"
+        ]
+      }
     },
     {
       "name": "岩層の主",
@@ -2079,7 +4112,13 @@
       "image": "assets/monsters/3665.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "灼晶の深穴",
+          "炎核の地"
+        ]
+      }
     },
     {
       "name": "凋落女王",
@@ -2091,7 +4130,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3631.png",
       "mapCountries": [
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "迷いの谷"
+        ]
+      }
     },
     {
       "name": "潮狼の騎兵",
@@ -2102,7 +4146,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3430.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "避難民の集落",
+          "沈没の平野",
+          "潮狼の詰め所",
+          "水の国十四",
+          "港の集落",
+          "幽玄の沼"
+        ]
+      }
     },
     {
       "name": "潮狼の司祭",
@@ -2113,7 +4167,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3439.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "沈没の平野",
+          "水の国六",
+          "妖の前哨地",
+          "妖の拠点",
+          "水の国十五",
+          "ケンヒー島"
+        ]
+      }
     },
     {
       "name": "潮狼の盾兵士",
@@ -2124,7 +4188,16 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3261.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "避難民の集落",
+          "沈没の平野",
+          "水の国十四",
+          "妖の拠点",
+          "巨石の桜林"
+        ]
+      }
     },
     {
       "name": "潮狼の歩哨",
@@ -2134,7 +4207,16 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3262.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "避難民の集落",
+          "沈没の平野",
+          "水の国十四",
+          "妖の拠点",
+          "巨石の桜林"
+        ]
+      }
     },
     {
       "name": "潮狼戦士",
@@ -2144,7 +4226,24 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3239.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "水の国一",
+          "避難民の集落",
+          "水の国三",
+          "沈没の平野",
+          "水の国六",
+          "潮狼の詰め所",
+          "水の国十三",
+          "妖の前哨地",
+          "水の国十五",
+          "港の集落",
+          "蔓の森",
+          "ケンヒー島",
+          "幽玄の沼"
+        ]
+      }
     },
     {
       "name": "潮狼投擲兵",
@@ -2154,7 +4253,24 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3240.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "水の国一",
+          "水の国三",
+          "沈没の平野",
+          "水の国六",
+          "潮狼の詰め所",
+          "水の国十三",
+          "妖の前哨地",
+          "水の国十四",
+          "水の国十五",
+          "港の集落",
+          "蔓の森",
+          "ケンヒー島",
+          "幽玄の沼"
+        ]
+      }
     },
     {
       "name": "泥人形",
@@ -2165,7 +4281,19 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3271.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "幽冥の谷",
+          "鷲おどしの峰",
+          "遮光崖",
+          "丹青苑",
+          "かぐわしき庭",
+          "龍の国八",
+          "残陽壁",
+          "草木なき庭"
+        ]
+      }
     },
     {
       "name": "泥判官",
@@ -2175,7 +4303,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3627.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "草木なき庭"
+        ]
+      }
     },
     {
       "name": "金剛虫",
@@ -2188,7 +4321,21 @@
       "image": "https://www.purrwikimania.com/assets/visage/m_3527.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ二",
+          "熔光の石道",
+          "緋火の峡谷",
+          "赤砂の坂",
+          "エポルシ十",
+          "焔晶の岩岸",
+          "灼晶の深穴",
+          "エポルシ十二",
+          "火晶の段丘",
+          "輝金の哨所"
+        ]
+      }
     },
     {
       "name": "鉄砲オクトパス",
@@ -2199,7 +4346,22 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3462.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ四",
+          "積み木の岩岸",
+          "セイウチの野営地",
+          "砂城の浅瀬",
+          "闘技場プール",
+          "砂湾の楽園",
+          "彩る星の砂浜",
+          "波呼ぶ砂城",
+          "要塞の湾",
+          "寝言の浜",
+          "深水の演武台"
+        ]
+      }
     },
     {
       "name": "鉄砲のタヴァ",
@@ -2211,7 +4373,15 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3507.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "炎獄の大穴",
+          "焦土の平原",
+          "灰燼の墓場",
+          "赤焔の荒地"
+        ]
+      }
     },
     {
       "name": "天照の破片",
@@ -2231,7 +4401,16 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3316.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ六",
+          "闘技場プール",
+          "幽霊海域",
+          "ハーパディ七",
+          "彩る星の砂浜"
+        ]
+      }
     },
     {
       "name": "土偶",
@@ -2241,7 +4420,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3269.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "龍の国八",
+          "枯れツタの狭間",
+          "残陽壁",
+          "龍の国九",
+          "コロの谷",
+          "日暮れ荒野",
+          "荒れた蓮池"
+        ]
+      }
     },
     {
       "name": "独眼の開山巨像",
@@ -2251,7 +4441,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3613.png",
       "mapCountries": [
         "山の国"
-      ]
+      ],
+      "mapAreas": {
+        "山の国": [
+          "巨像の廃墟"
+        ]
+      }
     },
     {
       "name": "突撃機兵",
@@ -2261,7 +4456,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3469.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "夢遊の森",
+          "遊楽の辺境",
+          "歯車の森",
+          "ゼンマイの戦場",
+          "ハーパディ十一",
+          "戯言の地",
+          "驚きの森"
+        ]
+      }
     },
     {
       "name": "白猿",
@@ -2271,7 +4477,21 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3275.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "緑山路",
+          "晴れ間の谷",
+          "霜ばしらの山道",
+          "龍の国十六",
+          "千里の雪原",
+          "結晶湖",
+          "龍の国十八",
+          "敷玉の庭",
+          "雪まみれの山道",
+          "肌刺す氷原"
+        ]
+      }
     },
     {
       "name": "白虎",
@@ -2281,7 +4501,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3622.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "虎咆谷"
+        ]
+      }
     },
     {
       "name": "爆炎の飛竜",
@@ -2292,7 +4517,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3476.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "笑い声の浮島",
+          "ハーパディ十四",
+          "気球の雲島",
+          "積み木の高台",
+          "空飛ぶ楽園",
+          "飛雲の浄土",
+          "歓宴の広場"
+        ]
+      }
     },
     {
       "name": "爆炎拳",
@@ -2302,7 +4538,13 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3512.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "無秩序の鉱脈",
+          "隠滅の揺り籠"
+        ]
+      }
     },
     {
       "name": "爆岩刺",
@@ -2314,7 +4556,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3513.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス四",
+          "溶岩の荒野",
+          "血踊る溶岩湖",
+          "焼入れの地",
+          "炎咆の峡谷",
+          "イグニス十五",
+          "死人の囁く秘境"
+        ]
+      }
     },
     {
       "name": "爆弾小僧",
@@ -2324,7 +4577,26 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3323.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ八",
+          "不思議な小庭",
+          "夢遊の森",
+          "ハーパディ九",
+          "遊楽の辺境",
+          "ハーパディ十",
+          "極楽の庭園",
+          "歯車の森",
+          "ハーパディ十一",
+          "ゼンマイ要塞",
+          "ハーパディ十二",
+          "戯言の地",
+          "落書きの森",
+          "驚きの森",
+          "装甲陳列所"
+        ]
+      }
     },
     {
       "name": "爆鳴守護者",
@@ -2336,7 +4608,16 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3501.png",
       "mapCountries": [
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "霊能の鉱脈",
+          "祝福の道",
+          "灰燼の廃墟",
+          "校舎の遺跡",
+          "聖城の廃墟"
+        ]
+      }
     },
     {
       "name": "飛鎌カマキリ",
@@ -2346,7 +4627,21 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3217.png",
       "mapCountries": [
         "森の国"
-      ]
+      ],
+      "mapAreas": {
+        "森の国": [
+          "トロールのアジト",
+          "森の国六",
+          "大樹の回廊",
+          "森の国十一",
+          "峡谷のキャンプ",
+          "樹珀の峡谷",
+          "森の国十五",
+          "密林への入り口",
+          "森の国十七",
+          "海辺の森"
+        ]
+      }
     },
     {
       "name": "筆持ちの泥人形",
@@ -2357,7 +4652,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3272.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "幽冥の谷",
+          "鷲おどしの峰",
+          "遮光崖",
+          "丹青苑",
+          "かぐわしき庭",
+          "草木なき庭"
+        ]
+      }
     },
     {
       "name": "氷原の獅子",
@@ -2367,7 +4672,21 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3519.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "霜語の回廊",
+          "寒風の峡谷",
+          "氷隙の迷宮",
+          "イグニス三",
+          "氷棘の平原",
+          "蒼き防壁",
+          "氷骸の深淵",
+          "イグニス十一",
+          "北地の荒野",
+          "雪語の道"
+        ]
+      }
     },
     {
       "name": "氷原豹",
@@ -2378,7 +4697,20 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3352.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス一",
+          "霜語の回廊",
+          "イグニス二",
+          "寒風の峡谷",
+          "永霜の氷原",
+          "イグニス七",
+          "イグニス八",
+          "イグニス十一",
+          "雪語の道"
+        ]
+      }
     },
     {
       "name": "氷雪の悪霊",
@@ -2389,7 +4721,21 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3347.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス三",
+          "寒刃の平原",
+          "イグニス七",
+          "沈黙の凍原 ",
+          "イグニス八",
+          "永凍の湖心",
+          "イグニス十一",
+          "真冬の要衝",
+          "イグニス十二",
+          "静雪の回廊"
+        ]
+      }
     },
     {
       "name": "氷雪の妖精",
@@ -2400,7 +4746,22 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3346.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス三",
+          "寒刃の平原",
+          "イグニス七",
+          "沈黙の凍原 ",
+          "イグニス八",
+          "永凍の湖心",
+          "イグニス十一",
+          "真冬の要衝",
+          "イグニス十二",
+          "静雪の回廊",
+          "オーロラの氷崖"
+        ]
+      }
     },
     {
       "name": "氷柱の竜鳥",
@@ -2412,7 +4773,16 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3516.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "雪葬の氷淵",
+          "寒風の峡谷",
+          "氷棘の平原",
+          "凛冬の目",
+          "永久凍土"
+        ]
+      }
     },
     {
       "name": "氷柱雀",
@@ -2424,7 +4794,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3349.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス二",
+          "雪葬の氷淵",
+          "寒風の峡谷",
+          "氷棘の平原",
+          "イグニス八",
+          "イグニス十一",
+          "永久凍土"
+        ]
+      }
     },
     {
       "name": "浮遊砲",
@@ -2434,7 +4815,14 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3328.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ十五",
+          "積み木の高台",
+          "ミサイルの巣穴"
+        ]
+      }
     },
     {
       "name": "腐食の羽衛",
@@ -2448,7 +4836,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3483.png",
       "mapCountries": [
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "無色の荒野",
+          "羽の国八",
+          "縁の絶境",
+          "羽の国九",
+          "腐蝕の廃墟",
+          "英傑広場"
+        ]
+      }
     },
     {
       "name": "腐蝕戦士",
@@ -2459,7 +4857,22 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3308.png",
       "mapCountries": [
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "霊能の鉱脈",
+          "隕落の峡谷",
+          "羽の国七",
+          "無色の荒野",
+          "羽の国八",
+          "縁の絶境",
+          "羽の国九",
+          "腐蝕の廃墟",
+          "湮滅聖堂",
+          "羽の国十五",
+          "英傑広場"
+        ]
+      }
     },
     {
       "name": "腐蝕魔法使い",
@@ -2470,7 +4883,22 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3309.png",
       "mapCountries": [
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "霊能の鉱脈",
+          "隕落の峡谷",
+          "無色の荒野",
+          "羽の国八",
+          "縁の絶境",
+          "羽の国九",
+          "腐蝕の廃墟",
+          "湮滅聖堂",
+          "羽の国十五",
+          "炎陽の尖塔",
+          "英傑広場"
+        ]
+      }
     },
     {
       "name": "腐敗の斥候",
@@ -2484,7 +4912,15 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3484.png",
       "mapCountries": [
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "隕落の峡谷",
+          "羽の国八",
+          "縁の絶境",
+          "英傑広場"
+        ]
+      }
     },
     {
       "name": "風鈴草",
@@ -2495,7 +4931,25 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3305.png",
       "mapCountries": [
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "羽の国一",
+          "祖霊の森",
+          "預言者の森",
+          "羽の国三",
+          "迷いの谷",
+          "彷徨う山地",
+          "羽の国六",
+          "空想平原",
+          "水没遺跡",
+          "彷徨いの地",
+          "とどまりの地",
+          "廃棄された花園",
+          "治療院の廃墟",
+          "虚空の城"
+        ]
+      }
     },
     {
       "name": "宝集めの泥人形",
@@ -2506,7 +4960,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3450.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "幽冥の谷",
+          "鷲おどしの峰",
+          "遮光崖",
+          "丹青苑",
+          "かぐわしき庭",
+          "龍の国八",
+          "残陽壁"
+        ]
+      }
     },
     {
       "name": "崩壊の王",
@@ -2524,7 +4989,20 @@
       "image": "assets/monsters/3362.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "エポルシ三",
+          "風化の晶原",
+          "碧晶の回廊",
+          "嵐晶の丘",
+          "潮汐殿",
+          "藍晶の浅瀬",
+          "蒼浪の石浜",
+          "エポルシ六",
+          "緑輝の坂"
+        ]
+      }
     },
     {
       "name": "イーター",
@@ -2535,7 +5013,13 @@
       "image": "assets/monsters/3485.webp",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "歪みの要衝",
+          "イグニス十八"
+        ]
+      }
     },
     {
       "name": "魔羽",
@@ -2546,7 +5030,20 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3505.png",
       "mapCountries": [
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "預言者の森",
+          "幽星の樹海",
+          "羽の国六",
+          "恐怖の森",
+          "絶望の道",
+          "奥秘の回廊",
+          "彷徨いの地",
+          "とどまりの地",
+          "治療院の廃墟"
+        ]
+      }
     },
     {
       "name": "魔能の衛兵",
@@ -2558,7 +5055,22 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3301.png",
       "mapCountries": [
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "聖堂遺跡",
+          "霊能の鉱脈",
+          "女神の神殿",
+          "祝福の道",
+          "祭星台",
+          "羽の国八",
+          "消えゆく宝",
+          "羽の国十",
+          "灰燼の廃墟",
+          "校舎の遺跡",
+          "聖城の廃墟"
+        ]
+      }
     },
     {
       "name": "魔能の歩哨",
@@ -2570,7 +5082,23 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3307.png",
       "mapCountries": [
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "聖堂遺跡",
+          "霊能の鉱脈",
+          "女神の神殿",
+          "祝福の道",
+          "羽の国七",
+          "祭星台",
+          "羽の国八",
+          "消えゆく宝",
+          "羽の国十",
+          "灰燼の廃墟",
+          "校舎の遺跡",
+          "聖城の廃墟"
+        ]
+      }
     },
     {
       "name": "魔法使いのエル",
@@ -2581,7 +5109,18 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3350.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス一",
+          "氷柱の塔",
+          "イグニス二",
+          "永霜の氷原",
+          "寒刃の平原",
+          "イグニス八",
+          "イグニス十一"
+        ]
+      }
     },
     {
       "name": "万能修理者",
@@ -2600,7 +5139,22 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3234.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "水の国四",
+          "珊瑚の迷路",
+          "水の国七",
+          "水の国九",
+          "近森の集落",
+          "水の国十一",
+          "珊瑚の野営地",
+          "水の国十六",
+          "悪霊の集落",
+          "巨岩の崖",
+          "イソギンチャク島"
+        ]
+      }
     },
     {
       "name": "蔓の精",
@@ -2612,7 +5166,20 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3437.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "水の国十",
+          "水の国十二",
+          "毒沼の密林一",
+          "毒沼のキャンプ",
+          "毒沼の密林三",
+          "瞑想半島",
+          "蔓の密林",
+          "硫黄海岸",
+          "水の国十八"
+        ]
+      }
     },
     {
       "name": "未確認飛行物体-α",
@@ -2624,7 +5191,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3638.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "謎のサークル"
+        ]
+      }
     },
     {
       "name": "未確認飛行物体-β",
@@ -2636,7 +5208,15 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3471.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "カラフルな高台",
+          "雲上の浄土",
+          "良き夢の浮島",
+          "謎のサークル"
+        ]
+      }
     },
     {
       "name": "未確認飛行物体-γ",
@@ -2648,7 +5228,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3326.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ十三",
+          "虹の庭",
+          "ハーパディ十四",
+          "カラフルな高台",
+          "良き夢の浮島",
+          "ハーパディ十八"
+        ]
+      }
     },
     {
       "name": "未確認飛行物体-Σ",
@@ -2660,7 +5250,20 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3325.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ十三",
+          "天文観測所",
+          "ハーパディ十四",
+          "カラフルな高台",
+          "気球の雲島",
+          "雲上の浄土",
+          "積み木の高台",
+          "良き夢の浮島",
+          "ハーパディ十八"
+        ]
+      }
     },
     {
       "name": "夢のぬいぐるみ",
@@ -2670,7 +5273,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3473.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "遊びの地"
+        ]
+      }
     },
     {
       "name": "無敵の破壊クマ",
@@ -2689,7 +5297,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3454.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "荒涼丘",
+          "龍の国十四",
+          "錬金平原",
+          "龍の国十五",
+          "鋳剣閣",
+          "浮煙の林"
+        ]
+      }
     },
     {
       "name": "木霊",
@@ -2700,7 +5318,24 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3304.png",
       "mapCountries": [
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "羽の国一",
+          "羽の国二",
+          "幽星の樹海",
+          "羽の国四",
+          "羽の国五",
+          "彷徨う山地",
+          "恐怖の森",
+          "絶望の道",
+          "奥秘の回廊",
+          "とどまりの地",
+          "福音の地",
+          "豊穣半島",
+          "守衛の地"
+        ]
+      }
     },
     {
       "name": "溶岩の古の魔",
@@ -2710,7 +5345,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3657.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "隠滅の揺り籠"
+        ]
+      }
     },
     {
       "name": "溶岩山の悪魔",
@@ -2721,7 +5361,12 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3654.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "炎咆の峡谷"
+        ]
+      }
     },
     {
       "name": "溶岩刺",
@@ -2732,7 +5377,21 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3345.png",
       "mapCountries": [
         "イグニス"
-      ]
+      ],
+      "mapAreas": {
+        "イグニス": [
+          "イグニス四",
+          "日隕の穴",
+          "溶岩の荒野",
+          "灰燼の墓場",
+          "血踊る溶岩湖",
+          "焼入れの地",
+          "焼け跡の要地",
+          "イグニス十五",
+          "寂滅の回廊",
+          "死人の囁く秘境"
+        ]
+      }
     },
     {
       "name": "雷光虫",
@@ -2745,7 +5404,14 @@
       "image": "https://www.purrwikimania.com/assets/visage/m_3530.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "日晶の回廊",
+          "エポルシ十四",
+          "光耀の迷路"
+        ]
+      }
     },
     {
       "name": "落葉祖霊",
@@ -2756,7 +5422,19 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3504.png",
       "mapCountries": [
         "羽の国"
-      ]
+      ],
+      "mapAreas": {
+        "羽の国": [
+          "祖霊の森",
+          "羽の国三",
+          "迷いの谷",
+          "彷徨う山地",
+          "恐怖の森",
+          "奥秘の回廊",
+          "廃棄された花園",
+          "治療院の廃墟"
+        ]
+      }
     },
     {
       "name": "流星戦車",
@@ -2766,7 +5444,24 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3324.png",
       "mapCountries": [
         "ハーパディ"
-      ]
+      ],
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ八",
+          "不思議な小庭",
+          "夢遊の森",
+          "ハーパディ九",
+          "興醒めの回廊",
+          "幻想の丘陵",
+          "幻想の境",
+          "ぬいぐるみ工房",
+          "歯車の森",
+          "キューブ工場",
+          "ハーパディ十二",
+          "落書きの森",
+          "装甲陳列所"
+        ]
+      }
     },
     {
       "name": "輪入道",
@@ -2783,7 +5478,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3447.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "翼休めの中州",
+          "剣折の荒野",
+          "霧赤き林",
+          "紫雲の山道",
+          "さえずり平原",
+          "のろし台"
+        ]
+      }
     },
     {
       "name": "霊狼の盾兵士",
@@ -2793,7 +5498,13 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3263.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "紫雲の山道",
+          "さえずり平原"
+        ]
+      }
     },
     {
       "name": "霊狼の歩哨",
@@ -2803,7 +5514,13 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3264.png",
       "mapCountries": [
         "龍の国"
-      ]
+      ],
+      "mapAreas": {
+        "龍の国": [
+          "紫雲の山道",
+          "さえずり平原"
+        ]
+      }
     },
     {
       "name": "蓮魚",
@@ -2820,7 +5537,17 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3433.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "葉桜の森",
+          "葉桜の森の奥",
+          "傷心の湖",
+          "黄泉の谷",
+          "黄泉の谷の奥地",
+          "極楽の島"
+        ]
+      }
     },
     {
       "name": "蝕霊",
@@ -2831,7 +5558,12 @@
       "image": "assets/monsters/3668.webp",
       "mapCountries": [
         "エポルシ"
-      ]
+      ],
+      "mapAreas": {
+        "エポルシ": [
+          "彩晶獣原"
+        ]
+      }
     },
     {
       "name": "鴉天狗",
@@ -2842,7 +5574,16 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3432.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "海藻の森",
+          "珊瑚の島",
+          "カブト武士団",
+          "雨の集落",
+          "城跡"
+        ]
+      }
     },
     {
       "name": "鵺",
@@ -2852,7 +5593,21 @@
       "image": "https://tsueken.com/content/assets/season/kingdom-dungeons/monsters/G_3438.png",
       "mapCountries": [
         "水の国"
-      ]
+      ],
+      "mapAreas": {
+        "水の国": [
+          "水の国九",
+          "森の集落",
+          "毒沼の密林二",
+          "沼の大集落",
+          "沈没の通路",
+          "瞑想半島",
+          "硫黄海岸",
+          "硫黄の集落",
+          "水の国十七",
+          "黄泉の川岸"
+        ]
+      }
     },
     {
       "name": "爆裂の霊",
@@ -2876,7 +5631,15 @@
       "mapCountries": [
         "森の国"
       ],
-      "image": "assets/monsters/3201.webp"
+      "image": "assets/monsters/3201.webp",
+      "mapAreas": {
+        "森の国": [
+          "暴風の崖",
+          "よどんだ崖",
+          "願いの花海",
+          "風の集落"
+        ]
+      }
     },
     {
       "name": "火のスライム",
@@ -2888,7 +5651,18 @@
       "mapCountries": [
         "山の国"
       ],
-      "image": "assets/monsters/3202.webp"
+      "image": "assets/monsters/3202.webp",
+      "mapAreas": {
+        "山の国": [
+          "峡谷の守衛",
+          "魔能の峡谷",
+          "溶岩山脈",
+          "太陽の高地",
+          "炎の崖",
+          "海食柱群",
+          "蝕まれた孤島"
+        ]
+      }
     },
     {
       "name": "水のスライム",
@@ -2901,7 +5675,21 @@
         "森の国",
         "水の国"
       ],
-      "image": "assets/monsters/3203.webp"
+      "image": "assets/monsters/3203.webp",
+      "mapAreas": {
+        "森の国": [
+          "潮の崖",
+          "遺跡の集落"
+        ],
+        "水の国": [
+          "海辺の集落",
+          "沈没の野営地",
+          "水妖の群れ",
+          "水妖の集落",
+          "沈没地帯",
+          "潮騒半島"
+        ]
+      }
     },
     {
       "name": "光のスライム",
@@ -2914,7 +5702,18 @@
         "山の国",
         "羽の国"
       ],
-      "image": "assets/monsters/3208.webp"
+      "image": "assets/monsters/3208.webp",
+      "mapAreas": {
+        "山の国": [
+          "邪日の祭壇"
+        ],
+        "羽の国": [
+          "悲悼の海",
+          "哀歌の空島",
+          "白霧の森",
+          "混沌の深潭"
+        ]
+      }
     },
     {
       "name": "闇のスライム",
@@ -2927,7 +5726,17 @@
         "山の国",
         "羽の国"
       ],
-      "image": "assets/monsters/3209.webp"
+      "image": "assets/monsters/3209.webp",
+      "mapAreas": {
+        "山の国": [
+          "暗影の峡谷"
+        ],
+        "羽の国": [
+          "悲悼の海",
+          "哀歌の空島",
+          "白霧の森"
+        ]
+      }
     },
     {
       "name": "大型火のスライム",
@@ -2939,7 +5748,18 @@
       "mapCountries": [
         "山の国"
       ],
-      "image": "assets/monsters/3210.webp"
+      "image": "assets/monsters/3210.webp",
+      "mapAreas": {
+        "山の国": [
+          "峡谷の守衛",
+          "魔能の峡谷",
+          "溶岩山脈",
+          "太陽の高地",
+          "炎の崖",
+          "海食柱群",
+          "蝕まれた孤島"
+        ]
+      }
     },
     {
       "name": "大型水のスライム",
@@ -2952,7 +5772,21 @@
         "森の国",
         "水の国"
       ],
-      "image": "assets/monsters/3211.webp"
+      "image": "assets/monsters/3211.webp",
+      "mapAreas": {
+        "森の国": [
+          "潮の崖",
+          "遺跡の集落"
+        ],
+        "水の国": [
+          "海辺の集落",
+          "沈没の野営地",
+          "水妖の群れ",
+          "水妖の集落",
+          "沈没地帯",
+          "潮騒半島"
+        ]
+      }
     },
     {
       "name": "大型風のスライム",
@@ -2964,7 +5798,15 @@
       "mapCountries": [
         "森の国"
       ],
-      "image": "assets/monsters/3212.webp"
+      "image": "assets/monsters/3212.webp",
+      "mapAreas": {
+        "森の国": [
+          "暴風の崖",
+          "よどんだ崖",
+          "願いの花海",
+          "風の集落"
+        ]
+      }
     },
     {
       "name": "梟",
@@ -2976,7 +5818,28 @@
       "mapCountries": [
         "森の国"
       ],
-      "image": "assets/monsters/3218.webp"
+      "image": "assets/monsters/3218.webp",
+      "mapAreas": {
+        "森の国": [
+          "狂花の海岸",
+          "梟の野営地",
+          "森の国七",
+          "大樹の回廊",
+          "大樹のキャンプ",
+          "森の国九",
+          "森の国十一",
+          "峡谷のキャンプ",
+          "森の国十二",
+          "森の国十四",
+          "森の国十五",
+          "密林への入り口",
+          "森の国十六",
+          "岬の巣",
+          "遺跡の草原",
+          "蔓の半島",
+          "蔓の集落"
+        ]
+      }
     },
     {
       "name": "砂のカマキリ",
@@ -2988,7 +5851,20 @@
       "mapCountries": [
         "山の国"
       ],
-      "image": "assets/monsters/3219.webp"
+      "image": "assets/monsters/3219.webp",
+      "mapAreas": {
+        "山の国": [
+          "谷の集落",
+          "怪石の荒野",
+          "怪石の峡谷",
+          "山の国八",
+          "山の国十",
+          "崖下の石浜",
+          "遺跡の集落",
+          "夕暮れの荒野",
+          "平和島"
+        ]
+      }
     },
     {
       "name": "温泉ガニ",
@@ -3000,7 +5876,23 @@
       "mapCountries": [
         "山の国"
       ],
-      "image": "assets/monsters/3227.webp"
+      "image": "assets/monsters/3227.webp",
+      "mapAreas": {
+        "山の国": [
+          "日照原野",
+          "サボテンの崖",
+          "情熱の果樹園",
+          "果樹園の集落",
+          "秘密の守衛",
+          "蔓の一角",
+          "山の国十八",
+          "方箱高地",
+          "蔓の荒原",
+          "若雲島",
+          "夕暮島",
+          "ハゲワシの崖"
+        ]
+      }
     },
     {
       "name": "森狼の騎兵",
@@ -3013,7 +5905,16 @@
       "mapCountries": [
         "森の国"
       ],
-      "image": "assets/monsters/3401.webp"
+      "image": "assets/monsters/3401.webp",
+      "mapAreas": {
+        "森の国": [
+          "始まりの島四",
+          "高地の森",
+          "森の国四",
+          "森の国五",
+          "森の国八"
+        ]
+      }
     },
     {
       "name": "水のスライムキング",
@@ -3026,7 +5927,20 @@
         "森の国",
         "水の国"
       ],
-      "image": "assets/monsters/3402.webp"
+      "image": "assets/monsters/3402.webp",
+      "mapAreas": {
+        "森の国": [
+          "潮の崖",
+          "遺跡の集落"
+        ],
+        "水の国": [
+          "海辺の集落",
+          "沈没の野営地",
+          "水妖の群れ",
+          "水妖の集落",
+          "沈没地帯"
+        ]
+      }
     },
     {
       "name": "火のスライムキング",
@@ -3039,7 +5953,16 @@
       "mapCountries": [
         "山の国"
       ],
-      "image": "assets/monsters/3406.webp"
+      "image": "assets/monsters/3406.webp",
+      "mapAreas": {
+        "山の国": [
+          "峡谷の守衛",
+          "魔能の峡谷",
+          "太陽の高地",
+          "炎の崖",
+          "蝕まれた孤島"
+        ]
+      }
     },
     {
       "name": "風のスライムキング",
@@ -3051,7 +5974,13 @@
       "mapCountries": [
         "森の国"
       ],
-      "image": "assets/monsters/3407.webp"
+      "image": "assets/monsters/3407.webp",
+      "mapAreas": {
+        "森の国": [
+          "願いの花海",
+          "風の集落"
+        ]
+      }
     },
     {
       "name": "巨大水糸蜘蛛",
@@ -3063,7 +5992,16 @@
       "mapCountries": [
         "森の国"
       ],
-      "image": "assets/monsters/3410.webp"
+      "image": "assets/monsters/3410.webp",
+      "mapAreas": {
+        "森の国": [
+          "森の国十七",
+          "海辺の森",
+          "海辺の蜘蛛の巣",
+          "蜘蛛の女王の森",
+          "蜘蛛の女王の巣"
+        ]
+      }
     },
     {
       "name": "巨大クサ花",
@@ -3075,7 +6013,20 @@
       "mapCountries": [
         "森の国"
       ],
-      "image": "assets/monsters/3414.webp"
+      "image": "assets/monsters/3414.webp",
+      "mapAreas": {
+        "森の国": [
+          "森の国三",
+          "密林の野営地",
+          "大樹の回廊",
+          "大樹のキャンプ",
+          "森の国十一",
+          "森の国十三",
+          "花の密林",
+          "森の国十五",
+          "密林への入り口"
+        ]
+      }
     },
     {
       "name": "巨大な石像",
@@ -3088,7 +6039,19 @@
         "森の国",
         "羽の国"
       ],
-      "image": "assets/monsters/3423.webp"
+      "image": "assets/monsters/3423.webp",
+      "mapAreas": {
+        "森の国": [
+          "泡の湖",
+          "森の国十",
+          "森の国十二",
+          "森の国十六"
+        ],
+        "羽の国": [
+          "哲思の庭",
+          "永恒の廃墟"
+        ]
+      }
     },
     {
       "name": "砂漠オオトカゲ",
@@ -3100,7 +6063,26 @@
       "mapCountries": [
         "山の国"
       ],
-      "image": "assets/monsters/3424.webp"
+      "image": "assets/monsters/3424.webp",
+      "mapAreas": {
+        "山の国": [
+          "谷の集落",
+          "怪石の荒野",
+          "怪石の峡谷",
+          "遺跡の石谷",
+          "秘密の守衛",
+          "山の国十",
+          "休息の集落",
+          "崖下の石浜",
+          "遺跡の集落",
+          "方箱高地",
+          "蔓の荒原",
+          "若雲島",
+          "平和島",
+          "夕暮島",
+          "ハゲワシの崖"
+        ]
+      }
     },
     {
       "name": "山狼の騎兵",
@@ -3113,7 +6095,18 @@
       "mapCountries": [
         "山の国"
       ],
-      "image": "assets/monsters/3427.webp"
+      "image": "assets/monsters/3427.webp",
+      "mapAreas": {
+        "山の国": [
+          "崖のキャンプ",
+          "山の国五",
+          "砂嵐の谷",
+          "ノールの峰",
+          "栗の崖",
+          "守備の谷",
+          "山の国十四"
+        ]
+      }
     },
     {
       "name": "霊狼の騎兵",
@@ -3125,7 +6118,16 @@
       "mapCountries": [
         "龍の国"
       ],
-      "image": "assets/monsters/3446.webp"
+      "image": "assets/monsters/3446.webp",
+      "mapAreas": {
+        "龍の国": [
+          "征戦平原",
+          "翼休めの中州",
+          "霧赤き林",
+          "紫雲の山道",
+          "乱破山地"
+        ]
+      }
     },
     {
       "name": "獅子舞の泥人形",
@@ -3137,7 +6139,18 @@
       "mapCountries": [
         "龍の国"
       ],
-      "image": "assets/monsters/3452.webp"
+      "image": "assets/monsters/3452.webp",
+      "mapAreas": {
+        "龍の国": [
+          "幽冥の谷",
+          "鷲おどしの峰",
+          "遮光崖",
+          "かぐわしき庭",
+          "龍の国八",
+          "残陽壁",
+          "荒れた蓮池"
+        ]
+      }
     },
     {
       "name": "墨猿",
@@ -3149,7 +6162,18 @@
       "mapCountries": [
         "龍の国"
       ],
-      "image": "assets/monsters/3455.webp"
+      "image": "assets/monsters/3455.webp",
+      "mapAreas": {
+        "龍の国": [
+          "緑山路",
+          "晴れ間の谷",
+          "霜ばしらの山道",
+          "龍の国十六",
+          "千里の雪原",
+          "結晶湖",
+          "虎咆谷"
+        ]
+      }
     },
     {
       "name": "巨大クジライム",
@@ -3173,7 +6197,16 @@
       "mapCountries": [
         "ハーパディ"
       ],
-      "image": "assets/monsters/3465.webp"
+      "image": "assets/monsters/3465.webp",
+      "mapAreas": {
+        "ハーパディ": [
+          "ハーパディ二",
+          "童話の谷",
+          "夢幻の地",
+          "不思議な小庭",
+          "ハーパディ十二"
+        ]
+      }
     },
     {
       "name": "溶淵の鉄眼",
@@ -3185,7 +6218,14 @@
       "mapCountries": [
         "イグニス"
       ],
-      "image": "assets/monsters/3511.webp"
+      "image": "assets/monsters/3511.webp",
+      "mapAreas": {
+        "イグニス": [
+          "イグニス十四",
+          "異変の獣巣",
+          "隠滅の揺り籠"
+        ]
+      }
     },
     {
       "name": "守護巨像",
@@ -3210,7 +6250,12 @@
       "mapCountries": [
         "山の国"
       ],
-      "image": "assets/monsters/3612.webp"
+      "image": "assets/monsters/3612.webp",
+      "mapAreas": {
+        "山の国": [
+          "巨獣の炭鉱"
+        ]
+      }
     },
     {
       "name": "至高サボテン",
@@ -3222,7 +6267,12 @@
       "mapCountries": [
         "山の国"
       ],
-      "image": "assets/monsters/3615.webp"
+      "image": "assets/monsters/3615.webp",
+      "mapAreas": {
+        "山の国": [
+          "オアシスの王座"
+        ]
+      }
     },
     {
       "name": "巨大オクトパス",
@@ -3234,7 +6284,12 @@
       "mapCountries": [
         "水の国"
       ],
-      "image": "assets/monsters/3616.webp"
+      "image": "assets/monsters/3616.webp",
+      "mapAreas": {
+        "水の国": [
+          "古船の遺跡"
+        ]
+      }
     },
     {
       "name": "神秘の武装",
@@ -3246,7 +6301,12 @@
       "mapCountries": [
         "ハーパディ"
       ],
-      "image": "assets/monsters/3636.webp"
+      "image": "assets/monsters/3636.webp",
+      "mapAreas": {
+        "ハーパディ": [
+          "装甲陳列所"
+        ]
+      }
     },
     {
       "name": "幽霊海賊船",
@@ -3258,7 +6318,12 @@
       "mapCountries": [
         "ハーパディ"
       ],
-      "image": "assets/monsters/3640.webp"
+      "image": "assets/monsters/3640.webp",
+      "mapAreas": {
+        "ハーパディ": [
+          "幽霊海域"
+        ]
+      }
     },
     {
       "name": "カボチャゴースト",

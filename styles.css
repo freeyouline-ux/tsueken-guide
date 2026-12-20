@@ -548,6 +548,7 @@ main {
 #monster-detail { width: min(720px, calc(100% - 24px)); }
 .monster-locations ul { margin: 4px 0 0; padding-inline-start: 22px; }
 .monster-locations p { margin: 4px 0 0; }
+.monster-area-names { margin: 3px 0 8px; line-height: 1.65; overflow-wrap: anywhere; }
 #timeline-detail-backdrop { display: none; }
 @media screen and (max-width: 760px) {
   #timeline-page .detail.open { box-shadow: none; }

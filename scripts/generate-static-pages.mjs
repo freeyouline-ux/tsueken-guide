@@ -17,6 +17,7 @@ const powerText = v => typeof v === 'number'
 
 const timeline = JSON.parse(readFileSync(join(root, 'data', 'timeline.json'), 'utf8'));
 const itemIcons = JSON.parse(readFileSync(join(root, 'data', 'item-icons.json'), 'utf8'));
+const siteConfig = JSON.parse(readFileSync(join(root, 'data', 'site-config.json'), 'utf8'));
 const DUNGEON_ART = new Set([0,1,2,3,5,6,7,9,11,13,14,15,17,19,21,23,24,25,26,28,30,31,33,34,35,36,38,40,41,43,44,45,46,48,50,51,53,54,55,56,58,60,61,63,64]);
 const MAP_ART = new Set([4,8]);
 const BEAST_ART = new Set([12,20,251,252,253]);
@@ -38,10 +39,26 @@ function itemText(text) {
 const events = timeline.filter(e => e.name && e.season !== 'S7');
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo' }).format(new Date());
 
+function periodText(e) {
+  const fmt = v => { const [d, t] = v.slice(0, 16).split('T'); const [y, m, day] = d.split('-'); return `${y}年${Number(m)}月${Number(day)}日${Number(t.slice(0, 2))}:${t.slice(3)}`; };
+  return e.startAt && e.endAt ? `${fmt(e.startAt)}～${fmt(e.endAt)}` : '';
+}
+function displayDay(e) {
+  if (e.day) return e.day;
+  const start = siteConfig.starts?.[e.season];
+  if (e.fixedDate && start && e.fixedDate >= start) return Math.floor((Date.parse(e.fixedDate) - Date.parse(start)) / 86400000) + 1;
+  return null;
+}
+
 function description(e) {
-  const parts = [`『杖と剣の伝説』の${e.type}「${e.name}」の攻略情報。`];
-  parts.push(`${e.season}シーズン${e.day ? e.day + '日目' : ''}に登場。`);
-  if (e.level) parts.push(`キャラクターレベルLv${e.level}。`);
+  if (e.fixedDate && e.endAt) {
+    const parts = [`『杖と剣の伝説』の${e.type}「${e.name}」の開催期間と内容。${periodText(e)}開催。`];
+    if (e.note) parts.push(e.note.replace(/^開催期間：[^。]*。/, ''));
+    return parts.join('').slice(0, 160);
+  }
+  const parts = [`『杖と剣の伝説』の${e.type}「${e.name}」はいつ登場するか。`];
+  parts.push(`${e.season}シーズン${e.day ? e.day + '日目' : ''}に登場。解放条件・必要戦力などの攻略情報。`);
+  if (e.level) parts.push(`解放レベルLv${e.level}。`);
   if (e.note) parts.push(e.note);
   return parts.join('').slice(0, 160);
 }
@@ -73,18 +90,40 @@ function head(title, desc, url, image) {
 `;
 }
 
+function intro(e) {
+  const tail = 'サーバーごとの正確な日付は<a href="../">トップページのタイムライン</a>で確認できます。';
+  const when = `${esc(e.season)}シーズン${e.day ? esc(e.day) + '日目' : ''}`;
+  switch (e.type) {
+    case 'ダンジョン':
+      return `『杖と剣の伝説』のダンジョン「${esc(e.name)}」の攻略情報です。いつ解放されるか（${when}）、難易度別の必要戦力と探索アイテムをまとめています。${tail}`;
+    case '転職・解放':
+      return `『杖と剣の伝説』の「${esc(e.name)}」の解放条件と登場時期をまとめたページです。${tail}`;
+    case 'ガチャ':
+      return `『杖と剣の伝説』のガチャ「${esc(e.name)}」の登場時期と内容をまとめたページです。${tail}`;
+    case 'マップ':
+      return `『杖と剣の伝説』のマップ「${esc(e.name)}」の解放時期をまとめたページです。${tail}`;
+    case 'イベント':
+      return `『杖と剣の伝説』のイベント「${esc(e.name)}」の開催期間と内容をまとめたページです。${e.endAt ? '開催期間は' + esc(periodText(e)) + 'です。' : ''}${tail}`;
+    case '幻獣追加':
+      return `『杖と剣の伝説』の幻獣「${esc(e.name)}」の登場時期をまとめたページです。${tail}`;
+    default:
+      return `『杖と剣の伝説』の${esc(e.type)}「${esc(e.name)}」の登場時期と条件をまとめたページです。${tail}`;
+  }
+}
+
 function eventPage(e, related) {
   const title = `${e.name}｜杖剣攻略ガイド`;
   const url = `${SITE}/events/${e.id}.html`;
   const rows = [];
   rows.push(`<tr><th>種別</th><td>${esc(e.type)}</td></tr>`);
-  rows.push(`<tr><th>登場</th><td>${esc(e.season)}シーズン${e.day ? ' ' + e.day + '日目' : ''}</td></tr>`);
-  if (e.level) rows.push(`<tr><th>キャラクターレベル</th><td>Lv${e.level}</td></tr>`);
+  if (e.fixedDate && e.endAt) rows.push(`<tr><th>開催期間</th><td>${esc(periodText(e))}</td></tr>`);
+  else rows.push(`<tr><th>登場</th><td>${esc(e.season)}シーズン${e.day ? ' ' + e.day + '日目' : ''}</td></tr>`);
+  if (e.level) rows.push(`<tr><th>解放レベル</th><td>Lv${e.level}</td></tr>`);
   let powerTable = '';
   if (Array.isArray(e.power) && e.power.some(v => v != null)) {
     const trs = LABELS.map((label, i) => e.power[i] != null && e.power[i] !== 'X'
       ? `<tr><td>${label}</td><td>${esc(powerText(e.power[i]))}</td></tr>` : '').join('');
-    if (trs) powerTable = `<h2>難易度別の戦力条件</h2><table><tr><th>難易度</th><th>戦力条件</th></tr>${trs}</table>`;
+    if (trs) powerTable = `<h2>難易度別の必要戦力</h2><table><tr><th>難易度</th><th>必要戦力</th></tr>${trs}</table>`;
   }
   const note = e.note ? `<h2>備考</h2><p>${itemText(e.note)}</p>` : '';
   const art = artwork(e);
@@ -97,7 +136,7 @@ function eventPage(e, related) {
 <p class="crumbs"><a href="../">杖剣攻略ガイド</a> › <a href="index.html">イベント・ダンジョン一覧</a> › ${esc(e.name)}</p>
 <h1>${esc(e.name)}</h1>
 ${hero}
-<p>『杖と剣の伝説』の${esc(e.type)}「${esc(e.name)}」の登場時期と条件をまとめたページです。サーバーごとの正確な日付は<a href="../">トップページのタイムライン</a>で確認できます。</p>
+<p>${intro(e)}</p>
 <table>${rows.join('')}</table>
 ${powerTable}${note}${official}${rel}
 </main>${FOOTER}</body></html>
@@ -110,14 +149,14 @@ function indexPage() {
   const seasons = [...new Set(events.map(e => e.season))].sort();
   const body = seasons.map(s => {
     const items = events.filter(e => e.season === s)
-      .sort((a, b) => (a.day ?? 0) - (b.day ?? 0))
-      .map(e => `<li><a href="${e.id}.html">${esc(e.name)}</a>（${esc(e.type)}${e.day ? '・' + e.day + '日目' : ''}）</li>`).join('');
+      .sort((a, b) => (displayDay(a) ?? 0) - (displayDay(b) ?? 0))
+      .map(e => `<li><a href="${e.id}.html">${esc(e.name)}</a>（${esc(e.type)}${e.fixedDate && e.endAt ? '・' + esc(e.fixedDate.replaceAll('-', '/')) + '開始' : displayDay(e) ? '・' + displayDay(e) + '日目' : ''}）</li>`).join('');
     return `<h2>${esc(s)}シーズン</h2><ul>${items}</ul>`;
   }).join('');
   return head(title, desc, `${SITE}/events/`) + `<body>${HEADER}<main class="static-page">
 <p class="crumbs"><a href="../">杖剣攻略ガイド</a> › イベント・ダンジョン一覧</p>
 <h1>イベント・ダンジョン一覧</h1>
-<p>『杖と剣の伝説』のダンジョンやイベントなどをシーズンごとにまとめた一覧です。</p>
+<p>『杖と剣の伝説』のダンジョン、イベント、ガチャ、マップ、幻獣追加、転職・解放をシーズンごとにまとめた一覧です。各項目がサーバー開放日から何日目に登場するか、解放条件や必要戦力も個別ページで確認できます。</p>
 ${body}
 </main>${FOOTER}</body></html>
 `;
