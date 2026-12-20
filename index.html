@@ -11,7 +11,7 @@
 <link rel="canonical" href="https://freeyouline-ux.github.io/tsueken-guide/">
   <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon.png">
 <script>(function(){function apply(){var h=parseInt(new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tokyo',hour:'numeric',hourCycle:'h23'}).format(new Date()),10);document.documentElement.dataset.daypart=(h>=5&&h<18)?'morning':'night';}apply();setInterval(apply,60000);})();</script>
-<link rel="stylesheet" href="styles.css"><header class="site-header">
+<link rel="stylesheet" href="styles.css?v=20261220b"><header class="site-header">
   <div class="site-masthead"><div class="site-header-inner"><h1 id="site-brand" class="site-brand"><img class="site-header-bg site-title-morning" src="assets/site-header-morning.jpg" alt="" aria-hidden="true" width="1920" height="480"><img class="site-header-bg site-title-night" src="assets/site-header-night.jpg" alt="" aria-hidden="true" width="1920" height="480"><img class="site-title-character" src="assets/site-title-character.png" alt="杖剣攻略ガイド" width="1044" height="640"></h1><label class="site-server-picker"><span id="site-realm">第二十九界域</span><select id="site-server-select" aria-label="サーバー"><option value="" disabled selected>読み込み中…</option></select></label></div></div>
   <div class="site-menu-bar"><div class="main-navigation"><button type="button" class="main-menu-toggle" aria-haspopup="dialog" aria-controls="main-menu-drawer" aria-expanded="false" hidden><span id="main-menu-current">タイムライン</span><span class="main-menu-label"><span aria-hidden="true">☰</span> メニュー</span></button><nav class="main-tabs" aria-label="メイン画面"><button type="button" data-main-tab="timeline" aria-pressed="true" class="active">タイムライン</button><button type="button" data-main-tab="skills" aria-pressed="false">スキル</button><button type="button" data-main-tab="relic" aria-pressed="false">遺物</button><button type="button" data-main-tab="equipment" aria-pressed="false">装備</button><button type="button" data-main-tab="destiny" aria-pressed="false">運命探し</button><button type="button" data-main-tab="cooking" aria-pressed="false">料理</button><button type="button" data-main-tab="monster" aria-pressed="false">魔物</button><button type="button" data-main-tab="companions" aria-pressed="false">仲間</button><button type="button" data-main-tab="pets" aria-pressed="false">幻獣</button><button type="button" data-main-tab="notices" aria-pressed="false">サーバー内募集</button><button type="button" data-main-tab="official" aria-pressed="false">公式</button></nav><dialog id="main-menu-drawer" aria-labelledby="main-menu-title" data-close-on-backdrop><div class="main-menu-heading"><h2 id="main-menu-title">メニュー</h2><button type="button" id="main-menu-close" autofocus>閉じる</button></div></dialog></div></div>
 </header>
@@ -244,4 +244,15 @@
   </header>
   <div id="dungeon-drop-content"></div>
 </dialog>
-<script src="relics.js" defer></script><script src="skill-build-image.js" defer></script><script src="skill-build-editor.js" defer></script><script src="site-analytics.js" defer></script><script src="timeline-schedule.js" defer></script><script src="app.js" defer></script></html>
+<script src="relics.js" defer></script><script src="skill-build-image.js" defer></script><script src="skill-build-editor.js" defer></script><script src="site-analytics.js" defer></script><script src="timeline-schedule.js" defer></script><script src="app.js?v=20261220b" defer></script><script>
+document.addEventListener('click',function(e){
+ var b=e.target.closest&&e.target.closest('[data-pet-view]');if(!b)return;
+ var sim=b.dataset.petView==='sim';
+ document.querySelectorAll('[data-pet-view]').forEach(function(x){x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b));});
+ document.getElementById('pet-list-view').hidden=sim;
+ document.getElementById('pet-sim-view').hidden=!sim;
+ if(sim){var f=document.getElementById('pet-sim-frame');if(!f.src)f.src='synchro.html?embed=1';
+  var fit=function(){try{var h=f.contentDocument.documentElement.scrollHeight;if(h)f.style.height=h+'px';}catch(err){}};
+  f.onload=fit;setTimeout(fit,300);setTimeout(fit,1000);}
+});
+</script></html>
