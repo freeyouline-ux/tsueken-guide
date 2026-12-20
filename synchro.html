@@ -336,7 +336,8 @@ function renderPlan(){
   }
   lastPlan={plan:plan,slots:slots,spent:spent};
   var changed=names.filter(function(n){return plan[n]>(state.owned[n].tree||0)||slots[n]!==state.owned[n].slot;});
-  if(!changed.length){
+  var pageChanged=names.filter(function(n){return plan[n]>(state.owned[n].tree||0);});
+  if(!pageChanged.length){
     el.innerHTML='<b>'+stats.map(function(st){return statLabel[st];}).join(' → ')+'</b> を上げるツリー案：今の素材数では、次ページ完成に届く幻獣がいません（または上げる対象のツリーがありません）。';
     return;
   }

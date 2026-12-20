@@ -252,7 +252,7 @@ document.addEventListener('click',function(e){
  document.querySelectorAll('[data-pet-view]').forEach(function(x){x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b));});
  document.getElementById('pet-list-view').hidden=sim;
  document.getElementById('pet-sim-view').hidden=!sim;
- if(sim){var f=document.getElementById('pet-sim-frame');if(!f.src)f.src='synchro.html?embed=1&v=20261221b';
+ if(sim){var f=document.getElementById('pet-sim-frame');if(!f.src)f.src='synchro.html?embed=1&v=20261221c';
   var fit=function(){try{var h=f.contentDocument.documentElement.scrollHeight;if(h)f.style.height=h+'px';}catch(err){}};
   f.onload=fit;setTimeout(fit,300);setTimeout(fit,1000);}
 });
@@ -260,7 +260,7 @@ document.addEventListener('click',function(e){
 window.addEventListener('message',function(e){
  if(e.data&&e.data.type==='syn-open-detail'){
   var d=document.getElementById('pet-sim-dialog'),df=document.getElementById('pet-sim-detail-frame');
-  df.src='synchro.html?embed=1&detail=1&v=20261221b&name='+encodeURIComponent(e.data.name);
+  df.src='synchro.html?embed=1&detail=1&v=20261221c&name='+encodeURIComponent(e.data.name);
   if(typeof d.showModal==='function')d.showModal();else d.setAttribute('open','');
   return;
  }
