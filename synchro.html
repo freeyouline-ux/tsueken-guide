@@ -53,7 +53,7 @@ a.site-brand{display:block}body{margin:0;color:#25394a}
 .syn-formation figcaption{font-size:.8rem;line-height:1.4}
 .syn-formation .slot{font-weight:700;color:#1f6fb2}
 </style>
-<body><script>if(new URLSearchParams(location.search).get('embed'))document.documentElement.classList.add('embed');</script><style>.embed .site-header,.embed .site-footer,.embed .crumbs,.embed h1{display:none}.embed .static-page{margin:0;border:0;box-shadow:none;max-width:none}.embed .syn-modal-bg{position:absolute;left:0;right:0;height:600px;box-sizing:border-box}.embed .syn-detail{max-height:calc(100% - 8px)}</style><script>(function(){function apply(){var h=parseInt(new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tokyo',hour:'numeric',hourCycle:'h23'}).format(new Date()),10);document.documentElement.dataset.daypart=(h>=5&&h<18)?'morning':'night';}apply();setInterval(apply,60000);})();</script>
+<body><script>var q=new URLSearchParams(location.search);if(q.get('embed'))document.documentElement.classList.add('embed');if(q.get('detail'))document.documentElement.classList.add('detail-mode');</script><style>.embed .site-header,.embed .site-footer,.embed .crumbs,.embed h1{display:none}.embed .static-page{margin:0;border:0;box-shadow:none;max-width:none}.embed .syn-modal-bg{position:absolute;left:0;right:0;height:600px;box-sizing:border-box}.embed .syn-detail{max-height:calc(100% - 8px)}.detail-mode .static-page>*{display:none!important}.detail-mode #syn-modal{display:block!important}.detail-mode .syn-modal-bg{position:fixed;inset:0;height:auto!important;top:0!important}.detail-mode .syn-detail{max-height:calc(100% - 8px)}</style><script>(function(){function apply(){var h=parseInt(new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tokyo',hour:'numeric',hourCycle:'h23'}).format(new Date()),10);document.documentElement.dataset.daypart=(h>=5&&h<18)?'morning':'night';}apply();setInterval(apply,60000);})();</script>
 <header class="site-header"><div class="site-masthead"><div class="site-header-inner"><a href="./" class="site-brand" aria-label="杖剣攻略ガイド トップページ"><img class="site-header-bg site-title-morning" src="assets/site-header-morning.jpg" alt="" aria-hidden="true" width="1920" height="480"><img class="site-header-bg site-title-night" src="assets/site-header-night.jpg" alt="" aria-hidden="true" width="1920" height="480"><img class="site-title-character" src="assets/site-title-character.png" alt="杖剣攻略ガイド" width="1044" height="640"></a></div></div></header>
 <main class="static-page">
 <p class="crumbs"><a href="./">杖剣攻略ガイド</a> › 幻獣育成シミュレーター</p>
@@ -133,6 +133,8 @@ var state={owned:{},selected:null};
 try{var saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved&&saved.owned)state=saved;}catch(e){}
 state.selected=null;
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+var detailName=new URLSearchParams(location.search).get('name');
+if(detailName&&state.owned[detailName])state.selected=detailName;
 function levelOf(spent){if(spent<30)return 0;if(spent<=960)return Math.min(32,Math.floor(spent/30));return Math.min(40,32+Math.floor((spent-960)/60));}
 function calc(name){
   var p=state.owned[name],rarity=rarityOf[name],st=startIdx[rarity];
@@ -393,8 +395,13 @@ function render(){
       btn.className='syn-card'+(owned?' owned':'')+(state.selected===name?' sel':'');
       btn.innerHTML='<img src="assets/pets/'+petIconId[name]+'.webp" alt="" loading="lazy">'+name+'<span class="lv">'+(owned?(state.owned[name].synchro===false?'同調オフ':'同調 '+calc(name).lv+'/40'):'未所持')+'</span>';
       btn.addEventListener('click',function(){
-        if(!state.owned[name]){var st=startIdx[g.rarity];state.owned[name]={slot:'none',skills:[st,st,st],tree:0};state.selected=name;}
-        else state.selected=name;
+        if(!state.owned[name]){var st=startIdx[g.rarity];state.owned[name]={slot:'none',skills:[st,st,st],tree:0};}
+        if(document.documentElement.classList.contains('embed')&&!document.documentElement.classList.contains('detail-mode')){
+          state.selected=null;persist();render();
+          try{parent.postMessage({type:'syn-open-detail',name:name},'*');}catch(e){}
+          return;
+        }
+        state.selected=name;
         persist();render();
       });
       grid.appendChild(btn);
@@ -439,15 +446,31 @@ function render(){
         persist();render();
       });
     });
-    div.querySelector('.syn-off').addEventListener('click',function(){delete state.owned[name];state.selected=null;persist();render();});
-    function close(){state.selected=null;persist();render();}
+    div.querySelector('.syn-off').addEventListener('click',function(){delete state.owned[name];state.selected=null;persist();render();if(document.documentElement.classList.contains('detail-mode')){try{parent.postMessage({type:'syn-close-detail'},'*');}catch(e){}}});
+    function close(){state.selected=null;persist();render();if(document.documentElement.classList.contains('detail-mode')){try{parent.postMessage({type:'syn-close-detail'},'*');}catch(e){}}}
     div.querySelector('.syn-close').addEventListener('click',close);
     bg.addEventListener('click',function(e){if(e.target===bg)close();});
     bg.appendChild(div);
     modal.appendChild(bg);
     if(document.documentElement.classList.contains('embed')){
-      bg.style.top='0px';
-      try{parent.postMessage({type:'syn-modal-pos'},'*');}catch(e){}
+      var placeModal=function(){
+        try{
+          var fe=window.frameElement;if(!fe)return;
+          var rect=fe.getBoundingClientRect();
+          bg.style.top=Math.max(0,-rect.top)+'px';
+          bg.style.height=window.parent.innerHeight+'px';
+        }catch(e){}
+      };
+      window.__synPlaceModal=placeModal;
+      placeModal();
+      if(!window.__synModalScrollBound){
+        window.__synModalScrollBound=true;
+        try{
+          var onParentMove=function(){if(window.__synPlaceModal)window.__synPlaceModal();};
+          window.parent.addEventListener('scroll',onParentMove,{passive:true});
+          window.parent.addEventListener('resize',onParentMove);
+        }catch(e){}
+      }
     }
     lastModalName=name;
   }

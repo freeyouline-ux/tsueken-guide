@@ -91,6 +91,7 @@
   <nav class="equipment-nav" aria-label="幻獣の表示"><button type="button" data-pet-view="list" class="active" aria-pressed="true">一覧</button><button type="button" data-pet-view="sim" aria-pressed="false">育成シミュレーター</button></nav>
   <div id="pet-list-view"><ul id="pet-list" class="pet-list"></ul></div>
   <div id="pet-sim-view" hidden><iframe id="pet-sim-frame" title="幻獣育成シミュレーター" style="width:100%;border:0;display:block" height="1200"></iframe></div>
+<dialog id="pet-sim-dialog" style="border:0;border-radius:14px;padding:0;width:min(480px,94vw);height:min(640px,92dvh)"><iframe id="pet-sim-detail-frame" title="幻獣の詳細" style="width:100%;height:100%;border:0;display:block"></iframe></dialog>
   <dialog id="pet-detail" data-close-on-backdrop class="skill-build-dialog" aria-labelledby="pet-detail-name">
     <header class="companion-detail-header">
       <img id="pet-detail-image" class="companion-icon" alt="">
@@ -255,7 +256,20 @@ document.addEventListener('click',function(e){
   var fit=function(){try{var h=f.contentDocument.documentElement.scrollHeight;if(h)f.style.height=h+'px';}catch(err){}};
   f.onload=fit;setTimeout(fit,300);setTimeout(fit,1000);}
 });
+(function(){var d=document.getElementById('pet-sim-dialog');if(d){d.addEventListener('close',function(){var mf=document.getElementById('pet-sim-frame');if(mf&&mf.contentWindow)mf.contentWindow.postMessage({type:'syn-reload-state'},'*');});d.addEventListener('click',function(e){if(e.target===d)d.close();});}})();
 window.addEventListener('message',function(e){
+ if(e.data&&e.data.type==='syn-open-detail'){
+  var d=document.getElementById('pet-sim-dialog'),df=document.getElementById('pet-sim-detail-frame');
+  df.src='synchro.html?embed=1&detail=1&name='+encodeURIComponent(e.data.name);
+  if(typeof d.showModal==='function')d.showModal();else d.setAttribute('open','');
+  return;
+ }
+ if(e.data&&e.data.type==='syn-close-detail'){
+  var d2=document.getElementById('pet-sim-dialog');if(d2.open)d2.close();
+  var mf=document.getElementById('pet-sim-frame');
+  if(mf&&mf.contentWindow)mf.contentWindow.postMessage({type:'syn-reload-state'},'*');
+  return;
+ }
  if(!e.data||e.data.type!=='syn-modal-pos')return;
  var f=document.getElementById('pet-sim-frame');if(!f||!f.contentWindow)return;
  var rect=f.getBoundingClientRect();
