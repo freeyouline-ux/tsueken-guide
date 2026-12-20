@@ -259,6 +259,6 @@ window.addEventListener('message',function(e){
  if(!e.data||e.data.type!=='syn-modal-pos')return;
  var f=document.getElementById('pet-sim-frame');if(!f||!f.contentWindow)return;
  var rect=f.getBoundingClientRect();
- f.contentWindow.postMessage({type:'syn-modal-pos-result',top:-rect.top},'*');
+ f.contentWindow.postMessage({type:'syn-modal-pos-result',top:-rect.top,height:window.innerHeight},'*');
 });
 </script></html>
