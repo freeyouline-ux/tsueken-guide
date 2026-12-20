@@ -663,10 +663,11 @@ $('#companion-list').addEventListener('click',event=>{
  $('#companion-detail').showModal();
 });
 const visiblePets=files.pets.filter(pet=>pet.japanReleased!==false);
+const petTreeStats={'攻撃':'HP・ATK・DEF・SPD・精度・会心率・ダメージ増加（1ページ目のみ）','防御':'HP・ATK・DEF・SPD・ガード発動率・会心抵抗・ダメージ抵抗（1ページ目のみ）','補助':'HP・ATK・DEF・SPD・ダメージ抵抗・ダメージ増加'};
 $('#pet-list').innerHTML=visiblePets.map(pet=>
  '<li><button type="button" class="pet-card" data-pet-id="'+esc(pet.id)+'" aria-haspopup="dialog">'
  +'<img src="'+esc(pet.icon)+'" alt="" loading="lazy" decoding="async">'
- +'<strong>'+esc(pet.name)+'</strong><span class="tag">'+esc(pet.type)+'</span></button></li>'
+ +'<strong>'+esc(pet.name)+'</strong><span class="tag">'+esc(pet.type)+'</span><span class="pet-tree-stats">ツリー：'+esc(petTreeStats[pet.type]||'')+'</span></button></li>'
 ).join('');
 $('#pet-list').addEventListener('click',event=>{
  const button=event.target.closest('[data-pet-id]');
@@ -682,7 +683,7 @@ $('#pet-list').addEventListener('click',event=>{
  $('#pet-materialized-form').hidden=!pet.materializedPortrait;
  if(pet.materializedPortrait)materializedImage.src=pet.materializedPortrait;
  else materializedImage.removeAttribute('src');
- $('#pet-detail-description').textContent=pet.description;
+ $('#pet-detail-description').textContent=pet.description+'\n\n能力ツリーで上げれるステータス：'+(petTreeStats[pet.type]||'');
  $('#pet-detail').showModal();
 });
 const noticesPage = $('#server-notices-page');
