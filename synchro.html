@@ -241,17 +241,21 @@ function renderStatSearch(){
   var cands=[];
   rows.forEach(function(r){
     if(r.tree>=30)return;
-    var next=r.tree+1;
-    var gain=pageStat(r.role,next,stat)*rarityFactor[rarityOf[r.name]]*slotWeight[r.slot];
+    var next=r.tree+1,cost=0,gain=0;
+    for(var pg=next;pg<=30;pg++){
+      cost+=pageCost[pagePattern(pg)];
+      gain+=pageStat(r.role,pg,stat)*rarityFactor[rarityOf[r.name]]*slotWeight[r.slot];
+      next=pg;
+      if(gain>0)break;
+    }
     if(gain<=0)return;
-    var cost=pageCost[pagePattern(next)];
     cands.push({name:r.name,role:r.role,next:next,gain:gain,cost:cost,eff:gain/cost*1000});
   });
   cands.sort(function(a,b){return b.eff-a.eff;});
   if(cands.length){
     html+='<br><br>次に育てるツリー（素材効率順）：<ol style="margin:4px 0;padding-left:1.4em">';
     cands.slice(0,5).forEach(function(c){
-      html+='<li>'+c.name+'（'+roleName[c.role]+'）ページ'+c.next+'完成で '+statLabel[stat]+' +'+fmtStat(stat,c.gain)+'／素材 約'+num(c.cost)+'個分（'+matName[c.role]+'）</li>';
+      html+='<li>'+c.name+'（'+roleName[c.role]+'）ページ'+c.next+'まで完成で '+statLabel[stat]+' +'+fmtStat(stat,c.gain)+'／素材 約'+num(c.cost)+'個分（'+matName[c.role]+'）</li>';
     });
     html+='</ol>';
     var topRole=cands[0].role;
@@ -294,12 +298,17 @@ function renderPlan(){
         names.forEach(function(n){
           var role=roleOf[n],next=plan[n]+1;
           if(next>30)return;
-          var cost=pageCost[pagePattern(next)];
-          if(spent[role]+cost>budget[role])return;
-          var gain=pageStat(role,next,st)*rarityFactor[rarityOf[n]]*weights[n];
+          var cost=0,gain=0,target=next;
+          for(var pg=next;pg<=30;pg++){
+            cost+=pageCost[pagePattern(pg)];
+            gain+=pageStat(role,pg,st)*rarityFactor[rarityOf[n]]*weights[n];
+            target=pg;
+            if(gain>0)break;
+          }
           if(gain<=0)return;
+          if(spent[role]+cost>budget[role])return;
           var eff=gain/cost;
-          if(!best||eff>best.eff)best={name:n,role:role,next:next,cost:cost,gain:gain,eff:eff};
+          if(!best||eff>best.eff)best={name:n,role:role,next:target,cost:cost,gain:gain,eff:eff};
         });
         if(!best)break;
         plan[best.name]=best.next;spent[best.role]+=best.cost;
