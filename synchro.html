@@ -67,11 +67,18 @@ a.site-brand{display:block}body{margin:0;color:#25394a}
 </select></label></div>
 <h3 style="font-size:1rem;margin:14px 0 4px">今ある素材で一番高くなるツリー案</h3>
 <p class="syn-note">今持っている素材数を入れると、選んだステータスが一番高くなるように、所持幻獣のツリーをどこまで進めるかの案を出します。素材は同じランク4つで次のランク1つに統合できるものとして換算します。配置は現在の配置のまま計算します。</p>
-<div class="syn-row"><label>優先ステータスを追加<select id="syn-prio-add">
-<option value="HP">HP</option><option value="ATK">ATK</option><option value="DEF">DEF</option><option value="SPD">SPD</option>
-<option value="ACC">精度</option><option value="CRIT">会心率</option><option value="GUARD">ガード発動率</option><option value="CRITRES">会心抵抗</option>
-<option value="DMG">ダメージ増加</option><option value="DMGRES">ダメージ抵抗</option>
-</select></label><button type="button" class="syn-off" id="syn-prio-btn" style="align-self:flex-end">追加</button></div>
+<div class="syn-row" style="align-items:flex-end"><label>優先ステータスを複数選んで追加<span id="syn-prio-checks" style="display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.95rem;color:#25394a">
+<label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="HP" style="width:auto">HP</label>
+<label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="ATK" style="width:auto">ATK</label>
+<label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="DEF" style="width:auto">DEF</label>
+<label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="SPD" style="width:auto">SPD</label>
+<label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="ACC" style="width:auto">精度</label>
+<label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="CRIT" style="width:auto">会心率</label>
+<label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="GUARD" style="width:auto">ガード発動率</label>
+<label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="CRITRES" style="width:auto">会心抵抗</label>
+<label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="DMG" style="width:auto">ダメージ増加</label>
+<label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="DMGRES" style="width:auto">ダメージ抵抗</label>
+</span></label><button type="button" class="syn-off" id="syn-prio-btn" style="align-self:flex-end">まとめて追加</button></div>
 <div id="syn-prio-list" class="syn-res"></div>
 <div class="syn-row">
 <label>魔力の羊毛<input type="number" min="0" data-mat="DPS0" value="0"></label>
@@ -377,9 +384,12 @@ document.querySelectorAll('[data-mat]').forEach(function(inp){
 });
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&state.selected){state.selected=null;persist();render();}});
 document.getElementById('syn-prio-btn').addEventListener('click',function(){
-  var v=document.getElementById('syn-prio-add').value;
   state.statPriority=state.statPriority||[];
-  if(state.statPriority.indexOf(v)<0)state.statPriority.push(v);
+  document.querySelectorAll('[data-prio-check]:checked').forEach(function(cb){
+    var v=cb.getAttribute('data-prio-check');
+    if(state.statPriority.indexOf(v)<0)state.statPriority.push(v);
+    cb.checked=false;
+  });
   persist();renderPrioList();renderPlan();
 });
 renderPrioList();
