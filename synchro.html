@@ -338,6 +338,16 @@ function renderPlan(){
   var changed=names.filter(function(n){return plan[n]>(state.owned[n].tree||0)||slots[n]!==state.owned[n].slot;});
   var pageChanged=names.filter(function(n){return plan[n]>(state.owned[n].tree||0);});
   if(!pageChanged.length){
+    if(changed.length){
+      var fh='<b>'+stats.map(function(st){return statLabel[st];}).join(' → ')+'</b> を上げるには、今の素材数では次ページ完成に届く幻獣がいません。配置だけ変えると上がります：<ul style="margin:4px 0;padding-left:1.4em">';
+      changed.forEach(function(n){
+        fh+='<li>'+n+'：配置 '+slotName[state.owned[n].slot]+' → <b>'+slotName[slots[n]]+'</b></li>';
+      });
+      fh+='</ul><button type="button" class="syn-off" id="syn-apply-formation" style="background:#1f6fb2;color:#fff;border-color:#1f6fb2;font-weight:700">編成を適用（配置だけ反映します）</button>';
+      el.innerHTML=fh;
+      document.getElementById('syn-apply-formation').addEventListener('click',applyPlan);
+      return;
+    }
     el.innerHTML='<b>'+stats.map(function(st){return statLabel[st];}).join(' → ')+'</b> を上げるツリー案：今の素材数では、次ページ完成に届く幻獣がいません（または上げる対象のツリーがありません）。';
     return;
   }
