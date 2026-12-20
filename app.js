@@ -945,6 +945,15 @@ const cookingStats=new Set(files.cooking.recipes.flatMap(row=>row.permanentBonus
 for(const stat of cookingStats){
  cookingPermanent.add(new Option(stat,stat));
 }
+const cookingDecay=files.cooking.permanentBonusDecay||[];
+if(cookingDecay.length){
+ const tiers=cookingDecay.map((row,index)=>{
+  const next=cookingDecay[index+1];
+  const range=next?`${row.fromCount}〜${next.fromCount-1}個目`:`${row.fromCount}個目以降`;
+  return `${range} ${row.percentOfBase}%`;
+ });
+ $('#cooking-decay').textContent='永続ステータスは1個食べたときの基本値です。同じ料理を食べた回数に応じて、基本値に対する上昇量が減少します。'+tiers.join(' ／ ');
+}
 function renderCooking(){
  const query=normalizeJapaneseSearch($('#cooking-search').value.trim());
  const permanentFilter=cookingPermanent.value;
