@@ -66,7 +66,7 @@ a.site-brand{display:block}body{margin:0;color:#25394a}
 <option value="DMG">ダメージ増加</option><option value="DMGRES">ダメージ抵抗</option>
 </select></label></div>
 <h3 style="font-size:1rem;margin:14px 0 4px">今ある素材で一番高くなるツリー案</h3>
-<p class="syn-note">今持っている素材数を入れると、選んだステータスが一番高くなるように、所持幻獣のツリーをどこまで進めるかの案を出します。素材は同じランク4つで次のランク1つに統合できるものとして換算します。配置は現在の配置のまま計算します。</p>
+<p class="syn-note">今持っている素材数を入れると、選んだステータスが一番高くなるように、所持幻獣のツリーをどこまで進めるかの案を出します。素材は同じランク4つで次のランク1つに統合できるものとして換算します。配置も含めて理想を計算し、「理想を適用」で配置・ページ数を反映して素材を減らせます。</p>
 <div class="syn-row" style="align-items:flex-end"><label>優先ステータスを複数選んで追加<span id="syn-prio-checks" style="display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.95rem;color:#25394a">
 <label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="HP" style="width:auto">HP</label>
 <label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="ATK" style="width:auto">ATK</label>
@@ -175,6 +175,7 @@ function treeStatText(name){
   }).join('・');
 }
 var filterStat='';
+var lastPlan=null;
 function pageStat(role,page,stat){
   var row=treePages[role][pagePattern(page)];
   if(stat in statIndex)return row[statIndex[stat]];
@@ -266,26 +267,57 @@ function renderPlan(){
   ['DPS','TANK','SUP'].forEach(function(role){
     budget[role]=(+mats[role+'0']||0)+(+mats[role+'1']||0)*4+(+mats[role+'2']||0)*16;
   });
-  var plan={};names.forEach(function(n){plan[n]=state.owned[n].tree||0;});
-  var spent={DPS:0,TANK:0,SUP:0};
-  stats.forEach(function(st){
-    while(true){
-      var best=null;
-      names.forEach(function(n){
-        var role=roleOf[n],next=plan[n]+1;
-        if(next>30)return;
-        var cost=pageCost[pagePattern(next)];
-        if(spent[role]+cost>budget[role])return;
-        var gain=pageStat(role,next,st)*rarityFactor[rarityOf[n]]*slotWeight[state.owned[n].slot];
-        if(gain<=0)return;
-        var eff=gain/cost;
-        if(!best||eff>best.eff)best={name:n,role:role,next:next,cost:cost,gain:gain,eff:eff};
-      });
-      if(!best)break;
-      plan[best.name]=best.next;spent[best.role]+=best.cost;
-    }
-  });
-  var changed=names.filter(function(n){return plan[n]>(state.owned[n].tree||0);});
+  function greedy(weights){
+    var plan={};names.forEach(function(n){plan[n]=state.owned[n].tree||0;});
+    var spent={DPS:0,TANK:0,SUP:0};
+    stats.forEach(function(st){
+      while(true){
+        var best=null;
+        names.forEach(function(n){
+          var role=roleOf[n],next=plan[n]+1;
+          if(next>30)return;
+          var cost=pageCost[pagePattern(next)];
+          if(spent[role]+cost>budget[role])return;
+          var gain=pageStat(role,next,st)*rarityFactor[rarityOf[n]]*weights[n];
+          if(gain<=0)return;
+          var eff=gain/cost;
+          if(!best||eff>best.eff)best={name:n,role:role,next:next,cost:cost,gain:gain,eff:eff};
+        });
+        if(!best)break;
+        plan[best.name]=best.next;spent[best.role]+=best.cost;
+      }
+    });
+    return{plan:plan,spent:spent};
+  }
+  function planTotals(plan,st){
+    var t={};
+    names.forEach(function(n){
+      var sum=0;for(var pg=1;pg<=plan[n];pg++)sum+=pageStat(roleOf[n],pg,st);
+      t[n]=sum*rarityFactor[rarityOf[n]];
+    });
+    return t;
+  }
+  function idealSlots(plan){
+    var totals=stats.map(function(st){return planTotals(plan,st);});
+    var sorted=names.slice().sort(function(a,b){
+      for(var i=0;i<totals.length;i++){var d=totals[i][b]-totals[i][a];if(Math.abs(d)>0.001)return d;}
+      return 0;
+    });
+    var slots={};
+    sorted.forEach(function(n,i){slots[n]=i===0?'main':i<4?'sub':'none';});
+    return slots;
+  }
+  var weights={};names.forEach(function(n){weights[n]=slotWeight[state.owned[n].slot];});
+  var result=greedy(weights),plan=result.plan,spent=result.spent,slots=idealSlots(plan);
+  for(var iter=0;iter<3;iter++){
+    var w2={};names.forEach(function(n){w2[n]=slotWeight[slots[n]];});
+    var r2=greedy(w2),s2=idealSlots(r2.plan);
+    plan=r2.plan;spent=r2.spent;
+    if(JSON.stringify(s2)===JSON.stringify(slots)){slots=s2;break;}
+    slots=s2;
+  }
+  lastPlan={plan:plan,slots:slots,spent:spent};
+  var changed=names.filter(function(n){return plan[n]>(state.owned[n].tree||0)||slots[n]!==state.owned[n].slot;});
   if(!changed.length){
     el.innerHTML='<b>'+stats.map(function(st){return statLabel[st];}).join(' → ')+'</b> を上げるツリー案：今の素材数では、次ページ完成に届く幻獣がいません（または上げる対象のツリーがありません）。';
     return;
@@ -296,20 +328,41 @@ function renderPlan(){
       var w=slotWeight[state.owned[n].slot];
       before+=treeTotal(n,st)*w;
       var sum=0;for(var pg=1;pg<=plan[n];pg++)sum+=pageStat(roleOf[n],pg,st);
-      after+=sum*rarityFactor[rarityOf[n]]*w;
+      after+=sum*rarityFactor[rarityOf[n]]*slotWeight[slots[n]];
     });
     return{before:before,after:after};
   }
   var html='<b>'+stats.map(function(st){return statLabel[st];}).join(' → ')+'</b> の優先順で一番高くなるツリー案（上から優先し、素材効率の良い順に割り当て）：<ul style="margin:4px 0;padding-left:1.4em">';
   changed.sort(function(a,b){return plan[b]-plan[a];}).forEach(function(n){
-    html+='<li>'+n+'（'+roleName[roleOf[n]]+'）：'+(state.owned[n].tree||0)+'ページ → <b>'+plan[n]+'ページ</b></li>';
+    html+='<li>'+n+'（'+roleName[roleOf[n]]+'）：'+(state.owned[n].tree||0)+'ページ → <b>'+plan[n]+'ページ</b>／配置 '+slotName[state.owned[n].slot]+' → <b>'+slotName[slots[n]]+'</b></li>';
   });
   html+='</ul>使う素材（基本素材換算）：羊毛系 約'+num(spent.DPS)+'個分／卵系 約'+num(spent.TANK)+'個分／精油系 約'+num(spent.SUP)+'個分';
   stats.forEach(function(st){
     var t=totalsFor(st);
     html+='<br>'+statLabel[st]+' のツリー分は 現在 <b>'+fmtStat(st,t.before)+'</b> → 案の実行後 <b>'+fmtStat(st,t.after)+'</b>（+'+fmtStat(st,t.after-t.before)+'）';
   });
+  html+='<br><button type="button" class="syn-off" id="syn-apply-plan" style="background:#1f6fb2;color:#fff;border-color:#1f6fb2;font-weight:700">理想を適用（配置・ページ数を反映して素材を減らす）</button>';
   el.innerHTML=html;
+  document.getElementById('syn-apply-plan').addEventListener('click',applyPlan);
+}
+function applyPlan(){
+  if(!lastPlan)return;
+  var mats=state.materials||{};
+  ['DPS','TANK','SUP'].forEach(function(role){
+    var orig=[+mats[role+'0']||0,+mats[role+'1']||0,+mats[role+'2']||0];
+    var total=orig[0]+orig[1]*4+orig[2]*16;
+    var remain=Math.max(0,total-lastPlan.spent[role]);
+    var c=Math.min(orig[2],Math.floor(remain/16));remain-=c*16;
+    var b=Math.min(orig[1],Math.floor(remain/4));remain-=b*4;
+    mats[role+'0']=remain;mats[role+'1']=b;mats[role+'2']=c;
+  });
+  state.materials=mats;
+  Object.keys(lastPlan.plan).forEach(function(n){
+    if(state.owned[n]){state.owned[n].tree=lastPlan.plan[n];state.owned[n].slot=lastPlan.slots[n];}
+  });
+  persist();
+  document.querySelectorAll('[data-mat]').forEach(function(inp){inp.value=mats[inp.getAttribute('data-mat')]||0;});
+  render();
 }
 function render(){
   var list=document.getElementById('syn-list');list.innerHTML='';
