@@ -669,6 +669,18 @@ $('#pet-list').innerHTML=visiblePets.map(pet=>
  +'<img src="'+esc(pet.icon)+'" alt="" loading="lazy" decoding="async">'
  +'<strong>'+esc(pet.name)+'</strong><span class="tag">'+esc(pet.type)+'</span><span class="pet-tree-stats">ツリー：'+esc(petTreeStats[pet.type]||'')+'</span></button></li>'
 ).join('');
+document.querySelectorAll('[data-pet-view]').forEach(button=>button.addEventListener('click',()=>{
+ const sim=button.dataset.petView==='sim';
+ document.querySelectorAll('[data-pet-view]').forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-pressed',String(b===button));});
+ $('#pet-list-view').hidden=sim;
+ $('#pet-sim-view').hidden=!sim;
+ if(sim){
+  const frame=$('#pet-sim-frame');
+  if(!frame.src)frame.src='synchro.html?embed=1';
+  const fit=()=>{try{const h=frame.contentDocument.documentElement.scrollHeight;if(h)frame.style.height=h+'px';}catch(e){}};
+  frame.onload=fit;setTimeout(fit,300);setTimeout(fit,1000);
+ }
+}));
 $('#pet-list').addEventListener('click',event=>{
  const button=event.target.closest('[data-pet-id]');
  if(!button)return;

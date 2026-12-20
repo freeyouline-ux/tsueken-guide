@@ -88,7 +88,9 @@
   </dialog>
 </section>
 <section id="pets-page" class="equipment-page" hidden aria-label="幻獣">
-  <ul id="pet-list" class="pet-list"></ul>
+  <nav class="equipment-nav" aria-label="幻獣の表示"><button type="button" data-pet-view="list" class="active" aria-pressed="true">一覧</button><button type="button" data-pet-view="sim" aria-pressed="false">育成シミュレーター</button></nav>
+  <div id="pet-list-view"><ul id="pet-list" class="pet-list"></ul></div>
+  <div id="pet-sim-view" hidden><iframe id="pet-sim-frame" title="幻獣育成シミュレーター" style="width:100%;border:0;display:block" height="1200"></iframe></div>
   <dialog id="pet-detail" data-close-on-backdrop class="skill-build-dialog" aria-labelledby="pet-detail-name">
     <header class="companion-detail-header">
       <img id="pet-detail-image" class="companion-icon" alt="">
