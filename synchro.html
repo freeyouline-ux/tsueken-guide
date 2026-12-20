@@ -502,6 +502,12 @@ document.getElementById('syn-prio-btn').addEventListener('click',function(){
 });
 document.getElementById('syn-all-on').addEventListener('click',function(){Object.keys(state.owned).forEach(function(n){state.owned[n].synchro=true;});persist();render();});
 document.getElementById('syn-all-off').addEventListener('click',function(){Object.keys(state.owned).forEach(function(n){state.owned[n].synchro=false;});persist();render();});
+window.addEventListener('message',function(e){
+  if(e.data&&e.data.type==='syn-reload-state'){
+    try{var sv=JSON.parse(localStorage.getItem(KEY)||'null');if(sv&&sv.owned)state=sv;}catch(err){}
+    state.selected=null;render();
+  }
+});
 renderPrioList();
 render();
 })();
