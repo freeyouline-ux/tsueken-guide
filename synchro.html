@@ -20,7 +20,11 @@ a.site-brand{display:block}body{margin:0;color:#25394a}
 .syn-card.owned{background:#eaf4ff;color:#25394a;border-color:#4a90c4}
 .syn-card.owned .lv{color:#1f6fb2;font-weight:700}
 .syn-card.sel{outline:2px solid #4a90c4}
-.syn-detail{margin-top:14px;border:1px solid #c8d4de;border-radius:10px;padding:14px;background:#f7fbff}
+.syn-modal-bg{position:fixed;inset:0;background:rgba(20,35,50,.55);display:flex;align-items:center;justify-content:center;z-index:1000;padding:16px}
+.syn-detail{background:#fff;border-radius:14px;padding:18px;width:100%;max-width:460px;max-height:90vh;overflow:auto;box-shadow:0 12px 40px rgba(0,0,0,.3)}
+.syn-modal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.syn-modal-head h3{margin:0}
+.syn-close{border:none;background:#eef3f8;color:#5b7186;width:32px;height:32px;border-radius:50%;font-size:16px;cursor:pointer;line-height:1}
 .syn-detail h3{margin:0 0 10px;font-size:1.05rem}
 .syn-row{display:flex;gap:8px;flex-wrap:wrap}
 .syn-row label{font-size:.78rem;color:#5b7186;display:flex;flex-direction:column;gap:3px;flex:1;min-width:80px}
@@ -40,10 +44,18 @@ a.site-brand{display:block}body{margin:0;color:#25394a}
 <p>『杖と剣の伝説』の幻獣同調は、幻獣のスキル強化に使った幻獣のかけらの合計で同調レベル（最大40）が上がり、幻獣から継承するステータスの割合にボーナスが上乗せされる仕組みです。シーズン4のストーリーを見るか、ハーパディ14番目のエリアを100%探索すると開放されます。</p>
 <p>所持している幻獣をタップすると有効になり、配置とスキルランクを登録できます。現状の同調レベル・継承率と、同調最大までに必要なかけらが計算されます。登録内容はこのブラウザに保存されます。</p>
 <div id="syn-list"></div>
-<div id="syn-detail"></div>
+<div id="syn-modal"></div>
 <div class="syn-sum" id="syn-sum"></div>
+<h2>ステータス検索：理想配置とツリー育成</h2>
+<p>上げたいステータスを選ぶと、所持幻獣の能力ツリー到達ページ（子画面で登録）から、理想の配置と次に育てるべきツリー・優先素材を出します。精度・会心はDPSツリー、ガード発動率・会心抵抗はタンクツリー、ダメージ増加・抵抗はサポートツリーで上がります。</p>
+<div class="syn-row"><label>上げたいステータス<select id="syn-stat">
+<option value="HP">HP</option><option value="ATK">ATK</option><option value="DEF">DEF</option><option value="SPD">SPD</option>
+<option value="ACC">精度</option><option value="CRIT">会心</option><option value="GUARD">ガード発動率</option><option value="CRITRES">会心抵抗</option>
+<option value="DMG">ダメージ増加</option><option value="DMGRES">ダメージ抵抗</option>
+</select></label></div>
+<div class="syn-res" id="syn-stat-res"></div>
 <h2>計算の仕組み</h2>
-<p class="syn-note">同調レベルは、サポートスキルと成年期の戦闘スキル2つの強化に使ったかけらの合計で決まります（追加費用なし、開放前に使った分も含む）。Lv32まではかけら30個ごと、Lv33以降は60個ごとに1レベル上がり、合計1,440個で同調40（最大）です。ボーナスは同調1レベルにつきUR幻獣+3%・SSR幻獣+1.4%・SR幻獣+1%で、配置（メイン100%・サブ50%・未配置20%）に関係なく同じだけ上乗せされます。スキルをリセットするとかけらが返却され、同調は0に戻ります。</p>
+<p class="syn-note">同調レベルは、サポートスキルと成年期の戦闘スキル2つの強化に使ったかけらの合計で決まります（追加費用なし、開放前に使った分も含む）。Lv32まではかけら30個ごと、Lv33以降は60個ごとに1レベル上がり、合計1,440個で同調40（最大）です。ボーナスは同調1レベルにつきUR幻獣+3%・SSR幻獣+1.4%・SR幻獣+1%で、配置（メイン100%・サブ50%・未配置20%）に関係なく同じだけ上乗せされます。スキルをリセットするとかけらが返却され、同調は0に戻ります。継承されるのはHP・ATK・DEF・SPDの4つで、精度や会心は同調では上がりません。初期状態から同調最大にする場合、UR幻獣とSSR幻獣はスキル3つともERまで強化が必要で、SR幻獣はER×2＋LR×1で届きます。</p>
 </main>
 <footer class="site-footer">
   <p>当サイトは『杖と剣の伝説』の非公式ファンサイトです。ゲームの運営会社および関係各社とは提携しておらず、公式に運営・監修されたものではありません。</p>
@@ -67,6 +79,7 @@ var slotName={main:'メイン',sub:'サブ',none:'未配置'};
 var KEY='tsueken-synchro-pets-v1';
 var state={owned:{},selected:null};
 try{var saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved&&saved.owned)state=saved;}catch(e){}
+state.selected=null;
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
 function levelOf(spent){if(spent<30)return 0;if(spent<=960)return Math.min(32,Math.floor(spent/30));return Math.min(40,32+Math.floor((spent-960)/60));}
 function calc(name){
@@ -83,6 +96,102 @@ function calc(name){
   return{spent:spent,lv:lv,bonus:bonus,inherit:Math.round((slotBase[p.slot]+bonus)*10)/10,need:best?best.total-spent:0,combo:best?best.combo:null};
 }
 function num(n){return n.toLocaleString('ja-JP');}
+
+var roleOf={'闇夜の帝王':'DPS','紫雲':'DPS','ケルス':'DPS','ハヤブサ':'DPS',
+'曙光の天使':'TANK','岩飛龍':'TANK','重装ハービー':'TANK','ハクサイヌ':'TANK','千明霊駒':'TANK','イノシシ':'TANK',
+'竹林仙君':'SUP','虹彩の星霊':'SUP','森の妖精':'SUP','薬師カワウソ':'SUP','マンドラゴラ':'SUP','ちょむすけ':'SUP'};
+var roleName={DPS:'DPS',TANK:'タンク',SUP:'サポート'};
+var matName={DPS:'羊毛系（魔力の羊毛・輝銅の羊毛・白銀の羊毛）',TANK:'卵系（くすんだ茶色の卵・輝く銅の卵・輝く銀の卵）',SUP:'精油系（爽やか精油・集中精油・閃き精油）'};
+var rarityFactor={UR:1,SSR:0.92,SR:0.83};
+var slotWeight={main:1,sub:0.5,none:0.2};
+// ページパターン: 1-7, A=8/14/17/20/23/26/29, B=9/12/15/18/21/24/27/30, C=10/13/16/19/22/25/28, 11
+var pageCost=[570,2448,3536,4080,4692,5440,6256,6800,7344,7888,8432];
+function pagePattern(page){ // 1..30 -> 0..10
+  if(page<=7)return page-1;
+  if(page===11)return 10;
+  var r=page%3; // 8->2(A),9->0(B),10->1(C),12->0,13->1,14->2...
+  return r===2?7:(r===0?8:9);
+}
+// [HP,ATK,DEF,SPD,特殊1,特殊2] DPS:会心,精度 / TANK:ガード,会心抵抗 / SUP:ダメージ抵抗,ダメージ増加
+var treePages={
+DPS:[[7176,1488,1488,1104,0,0],[14760,3096,3024,2402,2,2],[18576,3440,3698,2814,2,2],[21168,4309,4208,3239,2,2],[21168,4309,4208,3239,2,2],[24768,4830,4830,3731,2,2],[24768,4945,4600,3822,2,2],[23616,4830,4945,3822,2,2],[24768,4830,4715,3822,2,2],[23040,4945,4830,3913,2,2],[23616,4945,4830,3822,2,2]],
+TANK:[[7176,1488,1488,1104,0,0],[14400,3096,3024,2460,2,2],[18576,3612,3526,2814,2,2],[20664,4309,4208,3318,2,2],[20664,4309,4208,3318,2,2],[24768,4830,4945,3640,2,2],[24768,4715,4830,3822,2,2],[24192,4715,4945,3822,2,2],[24768,4830,4945,3640,2,2],[24192,4830,4715,3913,2,2],[24192,4715,4945,3822,2,2]],
+SUP:[[7176,1488,1488,1104,0,1],[15120,3096,3024,2344,1,1],[18576,3526,3612,2814,1,1],[20160,4309,4208,3397,1,1],[20160,4309,4208,3397,1,1],[24768,4830,4715,3822,1,1],[24768,4830,4715,3822,1,1],[24768,4600,4945,3822,1,1],[24768,4715,4830,3822,1,1],[23616,4830,4830,3913,1,1],[24768,4600,4945,3822,1,1]]
+};
+// DPSページ1はダメージ増加+1%（特殊扱い）
+var statIndex={HP:0,ATK:1,DEF:2,SPD:3};
+var statRole={ACC:'DPS',CRIT:'DPS',GUARD:'TANK',CRITRES:'TANK',DMG:'SUP',DMGRES:'SUP'};
+var statLabel={HP:'HP',ATK:'ATK',DEF:'DEF',SPD:'SPD',ACC:'精度',CRIT:'会心',GUARD:'ガード発動率',CRITRES:'会心抵抗',DMG:'ダメージ増加',DMGRES:'ダメージ抵抗'};
+function pageStat(role,page,stat){
+  var row=treePages[role][pagePattern(page)];
+  if(stat in statIndex)return row[statIndex[stat]];
+  if(statRole[stat]!==role){
+    if(stat==='DMG'&&role==='DPS'&&page===1)return 1;
+    if(stat==='DMGRES'&&role==='TANK'&&page===1)return 1;
+    return 0;
+  }
+  if(role==='DPS')return stat==='CRIT'?row[4]:row[5];
+  if(role==='TANK')return stat==='GUARD'?row[4]:row[5];
+  return stat==='DMGRES'?row[4]:row[5];
+}
+function treeTotal(name,stat){
+  var p=state.owned[name],role=roleOf[name],pages=p.tree||0,sum=0;
+  for(var pg=1;pg<=pages;pg++)sum+=pageStat(role,pg,stat);
+  return sum*rarityFactor[rarityOf[name]];
+}
+function fmtStat(stat,v){
+  var pct=!(stat in statIndex);
+  var r=Math.round(v*10)/10;
+  return (pct?r.toFixed(1)+'%':num(Math.round(r)));
+}
+function renderStatSearch(){
+  var el=document.getElementById('syn-stat-res');
+  var stat=document.getElementById('syn-stat').value;
+  var names=Object.keys(state.owned);
+  if(!names.length){el.innerHTML='所持幻獣を登録すると、理想配置と育成優先度が出ます。';return;}
+  var rows=names.map(function(n){
+    var total=treeTotal(n,stat);
+    return{name:n,total:total,cur:total*slotWeight[state.owned[n].slot],slot:state.owned[n].slot,tree:state.owned[n].tree||0,role:roleOf[n]};
+  });
+  var curTotal=rows.reduce(function(a,r){return a+r.cur;},0);
+  var sorted=rows.slice().sort(function(a,b){return b.total-a.total;});
+  var weights=[1,0.5,0.5,0.5];
+  var idealTotal=0,assign=[];
+  sorted.forEach(function(r,i){
+    var w=i<weights.length?weights[i]:0.2;
+    idealTotal+=r.total*w;
+    assign.push(r.name+'（'+(i===0?'メイン':i<4?'サブ':'未配置')+'）');
+  });
+  var html='<b>'+statLabel[stat]+'</b> のツリー分：現在配置で <b>'+fmtStat(stat,curTotal)+'</b>／理想配置で <b>'+fmtStat(stat,idealTotal)+'</b>';
+  if(idealTotal>curTotal+0.05)html+='（配置を変えるだけで +'+fmtStat(stat,idealTotal-curTotal)+'）';
+  html+='<br>理想配置：'+assign.join('、');
+  // 次のツリーページ育成候補
+  var cands=[];
+  rows.forEach(function(r){
+    if(r.tree>=30)return;
+    var next=r.tree+1;
+    var gain=pageStat(r.role,next,stat)*rarityFactor[rarityOf[r.name]]*slotWeight[r.slot];
+    if(gain<=0)return;
+    var cost=pageCost[pagePattern(next)];
+    cands.push({name:r.name,role:r.role,next:next,gain:gain,cost:cost,eff:gain/cost*1000});
+  });
+  cands.sort(function(a,b){return b.eff-a.eff;});
+  if(cands.length){
+    html+='<br><br>次に育てるツリー（素材効率順）：<ol style="margin:4px 0;padding-left:1.4em">';
+    cands.slice(0,5).forEach(function(c){
+      html+='<li>'+c.name+'（'+roleName[c.role]+'）ページ'+c.next+'完成で +'+fmtStat(stat,c.gain)+'／素材 約'+num(c.cost)+'個分（'+matName[c.role]+'）</li>';
+    });
+    html+='</ol>';
+    var topRole=cands[0].role;
+    html+='優先すべき素材は <b>'+matName[topRole]+'</b> です。';
+  }else{
+    var needRole=statRole[stat];
+    html+='<br>'+(needRole?'このステータスは'+roleName[needRole]+'ツリーで上がります。所持の'+roleName[needRole]+'幻獣のツリーを進めるか、'+roleName[needRole]+'幻獣の入手が近道です。':'所持幻獣のツリーはすべて完成しています。');
+  }
+  html+='<br><span class="syn-note">ツリーの固定値・特殊ステータス分のみの計算です。HP・ATK・DEF・SPDの%ノード分と幻獣レベル分の基礎ステータスは含みません。素材個数は基本素材換算です。</span>';
+  el.innerHTML=html;
+}
+
 function render(){
   var list=document.getElementById('syn-list');list.innerHTML='';
   PETS.forEach(function(g){
@@ -94,38 +203,45 @@ function render(){
       btn.className='syn-card'+(owned?' owned':'')+(state.selected===name?' sel':'');
       btn.innerHTML=name+'<span class="lv">'+(owned?'同調 '+calc(name).lv+'/40':'未所持')+'</span>';
       btn.addEventListener('click',function(){
-        if(!state.owned[name]){var st=startIdx[g.rarity];state.owned[name]={slot:'none',skills:[st,st,st]};state.selected=name;}
-        else state.selected=state.selected===name?null:name;
+        if(!state.owned[name]){var st=startIdx[g.rarity];state.owned[name]={slot:'none',skills:[st,st,st],tree:0};state.selected=name;}
+        else state.selected=name;
         persist();render();
       });
       grid.appendChild(btn);
     });
     list.appendChild(grid);
   });
-  var detail=document.getElementById('syn-detail');detail.innerHTML='';
+  var modal=document.getElementById('syn-modal');modal.innerHTML='';
   var name=state.selected;
   if(name&&state.owned[name]){
     var p=state.owned[name],rarity=rarityOf[name],st=startIdx[rarity],r=calc(name);
     function skillOpts(sel){return ranks.map(function(n,j){return j>=st?'<option value="'+j+'"'+(j===sel?' selected':'')+'>'+n+'</option>':'';}).join('');}
+    var bg=document.createElement('div');bg.className='syn-modal-bg';
     var div=document.createElement('div');div.className='syn-detail';
-    div.innerHTML='<h3>'+name+'（'+rarity+'）の詳細</h3><div class="syn-row">'
+    div.innerHTML='<div class="syn-modal-head"><h3>'+name+'（'+rarity+'）の詳細</h3><button type="button" class="syn-close" aria-label="閉じる">×</button></div><div class="syn-row">'
       +'<label>配置<select data-f="slot">'+Object.keys(slotName).map(function(x){return '<option value="'+x+'"'+(x===p.slot?' selected':'')+'>'+slotName[x]+'</option>';}).join('')+'</select></label>'
       +'<label>サポートスキル<select data-f="s0">'+skillOpts(p.skills[0])+'</select></label>'
       +'<label>戦闘スキル1<select data-f="s1">'+skillOpts(p.skills[1])+'</select></label>'
-      +'<label>戦闘スキル2<select data-f="s2">'+skillOpts(p.skills[2])+'</select></label></div>'
+      +'<label>戦闘スキル2<select data-f="s2">'+skillOpts(p.skills[2])+'</select></label>'
+      +'<label>ツリー完成ページ<select data-f="tree">'+Array.from({length:31},function(_,i){return '<option value="'+i+'"'+(i===(p.tree||0)?' selected':'')+'>'+i+'ページ</option>';}).join('')+'</select></label></div>'
       +'<div class="syn-res">同調 <b>'+r.lv+'/40</b>（ボーナス +'+r.bonus+'%）／ 継承率 <b>'+r.inherit+'%</b>（'+slotName[p.slot]+' '+slotBase[p.slot]+'% + 同調）<br>'
+      +'上がるステータス：HP・ATK・DEF・SPD（すべて継承率 '+r.inherit+'%）<br>'
       +'使用済みかけら '+num(r.spent)+'個'
       +(r.lv>=40?' ／ <b>同調最大</b>':' ／ 最大まであと <b>'+num(r.need)+'個</b>（スキル '+r.combo.map(function(j){return ranks[j];}).join(' / ')+' まで強化）')
       +'</div><button type="button" class="syn-off">所持を解除</button>';
     div.querySelectorAll('[data-f]').forEach(function(el){
       el.addEventListener('change',function(){
         var f=el.getAttribute('data-f');
-        if(f==='slot')p.slot=el.value;else p.skills[+f[1]]=+el.value;
+        if(f==='slot')p.slot=el.value;else if(f==='tree')p.tree=+el.value;else p.skills[+f[1]]=+el.value;
         persist();render();
       });
     });
     div.querySelector('.syn-off').addEventListener('click',function(){delete state.owned[name];state.selected=null;persist();render();});
-    detail.appendChild(div);
+    function close(){state.selected=null;persist();render();}
+    div.querySelector('.syn-close').addEventListener('click',close);
+    bg.addEventListener('click',function(e){if(e.target===bg)close();});
+    bg.appendChild(div);
+    modal.appendChild(bg);
   }
   var names=Object.keys(state.owned);
   var totalSpent=0,totalNeed=0,maxed=0;
@@ -133,7 +249,10 @@ function render(){
   document.getElementById('syn-sum').innerHTML=names.length
     ?'所持 <b>'+names.length+'体</b>（同調最大 '+maxed+'体）／ 使用済みかけら合計 <b>'+num(totalSpent)+'個</b><br>所持全員を同調最大にするにはあと <b>'+num(totalNeed)+'個</b> のかけらが必要です。'
     :'所持している幻獣をタップして有効にしてください。';
+  renderStatSearch();
 }
+document.getElementById('syn-stat').addEventListener('change',renderStatSearch);
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&state.selected){state.selected=null;persist();render();}});
 render();
 })();
 </script>
