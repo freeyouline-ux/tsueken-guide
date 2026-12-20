@@ -42,6 +42,9 @@ a.site-brand{display:block}body{margin:0;color:#25394a}
 .syn-sum{margin-top:16px;border-top:1px solid #d7e1ea;padding-top:12px;line-height:1.8}
 .syn-sum b{color:#1f6fb2}
 .syn-note{font-size:.85rem;color:#5b7186}
+.syn-prio-box{border:1px solid #c8d4de;border-radius:10px;padding:12px;background:#f4f8fb;margin:10px 0}
+.syn-prio-box label{display:inline-flex;flex-direction:row;align-items:center;gap:4px}
+.syn-prio-row{display:flex;align-items:center;gap:8px;padding:4px 0;border-bottom:1px solid #e3ebf2}
 .syn-fold{margin:10px 0}.syn-fold>summary{cursor:pointer;font-weight:700;color:#1f6fb2;padding:6px 0}
 .syn-formation{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}
 .syn-formation figure{margin:0;text-align:center;border:1px solid #c8d4de;border-radius:10px;padding:8px 6px;background:#f4f8fb;min-width:76px}
@@ -50,7 +53,7 @@ a.site-brand{display:block}body{margin:0;color:#25394a}
 .syn-formation figcaption{font-size:.8rem;line-height:1.4}
 .syn-formation .slot{font-weight:700;color:#1f6fb2}
 </style>
-<body><script>if(new URLSearchParams(location.search).get('embed'))document.documentElement.classList.add('embed');</script><style>.embed .site-header,.embed .site-footer,.embed .crumbs,.embed h1{display:none}.embed .static-page{margin:0;border:0;box-shadow:none;max-width:none}</style><script>(function(){function apply(){var h=parseInt(new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tokyo',hour:'numeric',hourCycle:'h23'}).format(new Date()),10);document.documentElement.dataset.daypart=(h>=5&&h<18)?'morning':'night';}apply();setInterval(apply,60000);})();</script>
+<body><script>if(new URLSearchParams(location.search).get('embed'))document.documentElement.classList.add('embed');</script><style>.embed .site-header,.embed .site-footer,.embed .crumbs,.embed h1{display:none}.embed .static-page{margin:0;border:0;box-shadow:none;max-width:none}.embed .syn-modal-bg{position:static;background:none;padding:0;display:block}.embed .syn-detail{max-height:none;box-shadow:none;border:1px solid #c8d4de;margin:10px 0}</style><script>(function(){function apply(){var h=parseInt(new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tokyo',hour:'numeric',hourCycle:'h23'}).format(new Date()),10);document.documentElement.dataset.daypart=(h>=5&&h<18)?'morning':'night';}apply();setInterval(apply,60000);})();</script>
 <header class="site-header"><div class="site-masthead"><div class="site-header-inner"><a href="./" class="site-brand" aria-label="杖剣攻略ガイド トップページ"><img class="site-header-bg site-title-morning" src="assets/site-header-morning.jpg" alt="" aria-hidden="true" width="1920" height="480"><img class="site-header-bg site-title-night" src="assets/site-header-night.jpg" alt="" aria-hidden="true" width="1920" height="480"><img class="site-title-character" src="assets/site-title-character.png" alt="杖剣攻略ガイド" width="1044" height="640"></a></div></div></header>
 <main class="static-page">
 <p class="crumbs"><a href="./">杖剣攻略ガイド</a> › 幻獣育成シミュレーター</p>
@@ -68,15 +71,10 @@ a.site-brand{display:block}body{margin:0;color:#25394a}
 <div id="syn-modal"></div>
 <div class="syn-sum" id="syn-sum"></div>
 <h2>ステータス検索：理想配置とツリー育成</h2>
-<p>最優先ステータスを選ぶと、所持幻獣の能力ツリー到達ページ（子画面で登録）から、理想の配置と次に育てるべきツリー・優先素材を出します。精度・会心率はDPSツリー、ガード発動率・会心抵抗はタンクツリー、ダメージ増加・抵抗はサポートツリーで上がります。</p>
-<div class="syn-row"><label>最優先ステータス<select id="syn-stat">
-<option value="HP">HP</option><option value="ATK">ATK</option><option value="DEF">DEF</option><option value="SPD">SPD</option>
-<option value="ACC">精度</option><option value="CRIT">会心率</option><option value="GUARD">ガード発動率</option><option value="CRITRES">会心抵抗</option>
-<option value="DMG">ダメージ増加</option><option value="DMGRES">ダメージ抵抗</option>
-</select></label></div>
+<p>優先ステータスを追加すると、所持幻獣の能力ツリー到達ページ（子画面で登録）から、理想編成と次に育てるべきツリー・優先素材を出します。1番上の優先ステータスで理想編成を計算します。精度・会心率はDPSツリー、ガード発動率・会心抵抗はタンクツリー、ダメージ増加・抵抗はサポートツリーで上がります。</p>
 <h3 style="font-size:1rem;margin:14px 0 4px">今ある素材で一番高くなるツリー案</h3>
-<p class="syn-note">今持っている素材数を入れると、選んだステータスが一番高くなるように、所持幻獣のツリーをどこまで進めるかの案を出します。素材は同じランク4つで次のランク1つに統合できるものとして換算します。配置も含めて理想を計算し、「理想を適用」で配置・ページ数を反映して素材を減らせます。</p>
-<div class="syn-row" style="align-items:flex-end"><label>優先ステータスを複数選んで追加<span id="syn-prio-checks" style="display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.95rem;color:#25394a">
+<p class="syn-note">今持っている素材数を入れると、選んだステータスが一番高くなるように、所持幻獣のツリーをどこまで進めるかの案を出します。素材は同じランク4つで次のランク1つに統合できるものとして換算します。配置も含めて理想を計算し、「理想を適用」ボタンを押すと、配置・ページ数が反映され、使った分だけ現在の素材数も減少します。</p>
+<div class="syn-prio-box"><div style="font-size:.85rem;color:#5b7186;margin-bottom:6px">優先ステータスを複数選んで追加</div><div id="syn-prio-checks" style="display:flex;flex-wrap:wrap;gap:8px 14px;font-size:.95rem;color:#25394a">
 <label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="HP" style="width:auto">HP</label>
 <label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="ATK" style="width:auto">ATK</label>
 <label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="DEF" style="width:auto">DEF</label>
@@ -87,8 +85,9 @@ a.site-brand{display:block}body{margin:0;color:#25394a}
 <label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="CRITRES" style="width:auto">会心抵抗</label>
 <label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="DMG" style="width:auto">ダメージ増加</label>
 <label style="flex-direction:row;align-items:center;gap:4px"><input type="checkbox" data-prio-check="DMGRES" style="width:auto">ダメージ抵抗</label>
-</span></label><button type="button" class="syn-off" id="syn-prio-btn" style="align-self:flex-end">まとめて追加</button></div>
+</div><button type="button" class="syn-off" id="syn-prio-btn">まとめて追加</button></div>
 <div id="syn-prio-list" class="syn-res"></div>
+<h4 style="font-size:.95rem;margin:12px 0 4px">現在の素材数</h4>
 <div class="syn-row">
 <label>魔力の羊毛<input type="number" min="0" data-mat="DPS0" value="0"></label>
 <label>輝銅の羊毛<input type="number" min="0" data-mat="DPS1" value="0"></label>
@@ -185,6 +184,7 @@ function treeStatText(name){
 }
 var filterStat='';
 var lastPlan=null;
+var lastModalName=null;
 function pageStat(role,page,stat){
   var row=treePages[role][pagePattern(page)];
   if(stat in statIndex)return row[statIndex[stat]];
@@ -209,9 +209,10 @@ function fmtStat(stat,v){
 }
 function renderStatSearch(){
   var el=document.getElementById('syn-stat-res');
-  var stat=document.getElementById('syn-stat').value;
+  var stat=(state.statPriority&&state.statPriority[0])||null;
   var names=Object.keys(state.owned);
-  if(!names.length){el.innerHTML='所持幻獣を登録すると、理想配置と育成優先度が出ます。';return;}
+  if(!names.length){el.innerHTML='所持幻獣を登録すると、理想編成と育成優先度が出ます。';return;}
+  if(!stat){el.innerHTML='優先ステータスを追加すると、理想編成と育成優先度が出ます。';return;}
   var rows=names.map(function(n){
     var total=treeTotal(n,stat);
     return{name:n,total:total,cur:total*slotWeight[state.owned[n].slot],slot:state.owned[n].slot,tree:state.owned[n].tree||0,role:roleOf[n]};
@@ -264,19 +265,19 @@ function renderStatSearch(){
 function renderPrioList(){
   var el=document.getElementById('syn-prio-list');
   var list=state.statPriority||[];
-  if(!list.length){el.innerHTML='<span class="syn-note">優先ステータス未設定：上の「最優先ステータス」1つで案を出します。複数追加すると上から優先して上げていきます。</span>';return;}
-  el.innerHTML='優先順：'+list.map(function(st,i){
-    return (i+1)+'. '+statLabel[st]+' <button type="button" class="syn-off" data-prio-up="'+i+'" style="margin:0;padding:2px 8px">↑</button><button type="button" class="syn-off" data-prio-del="'+i+'" style="margin:0;padding:2px 8px">×</button>';
-  }).join('　');
-  el.querySelectorAll('[data-prio-del]').forEach(function(b){b.addEventListener('click',function(){state.statPriority.splice(+b.getAttribute('data-prio-del'),1);persist();renderPrioList();renderPlan();});});
-  el.querySelectorAll('[data-prio-up]').forEach(function(b){b.addEventListener('click',function(){var i=+b.getAttribute('data-prio-up');if(i>0){var t=state.statPriority[i-1];state.statPriority[i-1]=state.statPriority[i];state.statPriority[i]=t;persist();renderPrioList();renderPlan();}});});
+  if(!list.length){el.innerHTML='<span class="syn-note">優先ステータス未設定：上のボックスからステータスを追加してください。複数追加すると上から優先して上げていきます。</span>';return;}
+  el.innerHTML='<div style="font-weight:700;margin:8px 0 2px">優先順</div>'+list.map(function(st,i){
+    return '<div class="syn-prio-row"><span style="flex:1">'+(i+1)+'. '+statLabel[st]+'</span><button type="button" class="syn-off" data-prio-up="'+i+'" style="margin:0;padding:2px 10px">↑</button><button type="button" class="syn-off" data-prio-del="'+i+'" style="margin:0;padding:2px 10px">×</button></div>';
+  }).join('');
+  el.querySelectorAll('[data-prio-del]').forEach(function(b){b.addEventListener('click',function(){state.statPriority.splice(+b.getAttribute('data-prio-del'),1);persist();renderPrioList();renderStatSearch();renderPlan();});});
+  el.querySelectorAll('[data-prio-up]').forEach(function(b){b.addEventListener('click',function(){var i=+b.getAttribute('data-prio-up');if(i>0){var t=state.statPriority[i-1];state.statPriority[i-1]=state.statPriority[i];state.statPriority[i]=t;persist();renderPrioList();renderStatSearch();renderPlan();}});});
 }
 function renderPlan(){
   var el=document.getElementById('syn-plan-res');
-  var stats=(state.statPriority&&state.statPriority.length)?state.statPriority.slice():[document.getElementById('syn-stat').value];
+  var stats=(state.statPriority&&state.statPriority.length)?state.statPriority.slice():[];
   var stat=stats[0];
   var names=Object.keys(state.owned);
-  if(!names.length){el.innerHTML='';return;}
+  if(!names.length||!stats.length){el.innerHTML='';return;}
   var mats=state.materials||{};
   var budget={};
   ['DPS','TANK','SUP'].forEach(function(role){
@@ -356,7 +357,7 @@ function renderPlan(){
     var t=totalsFor(st);
     html+='<br>'+statLabel[st]+' のツリー分は 現在 <b>'+fmtStat(st,t.before)+'</b> → 案の実行後 <b>'+fmtStat(st,t.after)+'</b>（+'+fmtStat(st,t.after-t.before)+'）';
   });
-  html+='<br><button type="button" class="syn-off" id="syn-apply-plan" style="background:#1f6fb2;color:#fff;border-color:#1f6fb2;font-weight:700">理想を適用（配置・ページ数を反映して素材を減らす）</button>';
+  html+='<br><button type="button" class="syn-off" id="syn-apply-plan" style="background:#1f6fb2;color:#fff;border-color:#1f6fb2;font-weight:700">理想を適用（配置・ページ数を反映し、現在の素材数も減少します）</button>';
   el.innerHTML=html;
   document.getElementById('syn-apply-plan').addEventListener('click',applyPlan);
 }
@@ -402,6 +403,7 @@ function render(){
   });
   var modal=document.getElementById('syn-modal');modal.innerHTML='';
   var name=state.selected;
+  if(!name)lastModalName=null;
   if(name&&state.owned[name]){
     var p=state.owned[name],rarity=rarityOf[name],st=startIdx[rarity],r=calc(name);
     function skillOpts(sel){return ranks.map(function(n,j){return j>=st?'<option value="'+j+'"'+(j===sel?' selected':'')+'>'+n+'</option>':'';}).join('');}
@@ -423,7 +425,17 @@ function render(){
     div.querySelectorAll('[data-f]').forEach(function(el){
       el.addEventListener('change',function(){
         var f=el.getAttribute('data-f');
-        if(f==='slot')p.slot=el.value;else if(f==='tree')p.tree=+el.value;else if(f==='synchro')p.synchro=el.checked;else p.skills[+f[1]]=+el.value;
+        if(f==='slot'){
+          var prev=p.slot,next=el.value;
+          if(next==='main'&&prev!=='main'){
+            Object.keys(state.owned).forEach(function(n){if(n!==name&&state.owned[n].slot==='main')state.owned[n].slot=prev;});
+          }
+          p.slot=next;
+          if(next==='sub'){
+            var subs=Object.keys(state.owned).filter(function(n){return n!==name&&state.owned[n].slot==='sub';});
+            while(subs.length>=3){state.owned[subs.shift()].slot='none';}
+          }
+        }else if(f==='tree')p.tree=+el.value;else if(f==='synchro')p.synchro=el.checked;else p.skills[+f[1]]=+el.value;
         persist();render();
       });
     });
@@ -433,6 +445,8 @@ function render(){
     bg.addEventListener('click',function(e){if(e.target===bg)close();});
     bg.appendChild(div);
     modal.appendChild(bg);
+    if(document.documentElement.classList.contains('embed')&&lastModalName!==name)setTimeout(function(){div.scrollIntoView({behavior:'smooth',block:'start'});},50);
+    lastModalName=name;
   }
   var names=Object.keys(state.owned);
   var totalSpent=0,totalNeed=0,maxed=0;
@@ -442,9 +456,6 @@ function render(){
     :'所持している幻獣をタップして有効にしてください。';
   renderStatSearch();renderPlan();
 }
-var statSel=document.getElementById('syn-stat');
-if(state.topStat)statSel.value=state.topStat;
-statSel.addEventListener('change',function(){state.topStat=statSel.value;persist();renderStatSearch();renderPlan();});
 document.getElementById('syn-filter-stat').addEventListener('change',function(){filterStat=this.value;render();});
 document.querySelectorAll('[data-mat]').forEach(function(inp){
   var key=inp.getAttribute('data-mat');
@@ -461,7 +472,7 @@ document.getElementById('syn-prio-btn').addEventListener('click',function(){
     if(state.statPriority.indexOf(v)<0)state.statPriority.push(v);
     cb.checked=false;
   });
-  persist();renderPrioList();renderPlan();
+  persist();renderPrioList();renderStatSearch();renderPlan();
 });
 document.getElementById('syn-all-on').addEventListener('click',function(){Object.keys(state.owned).forEach(function(n){state.owned[n].synchro=true;});persist();render();});
 document.getElementById('syn-all-off').addEventListener('click',function(){Object.keys(state.owned).forEach(function(n){state.owned[n].synchro=false;});persist();render();});
