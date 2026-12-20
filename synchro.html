@@ -42,26 +42,34 @@ a.site-brand{display:block}body{margin:0;color:#25394a}
 .syn-sum{margin-top:16px;border-top:1px solid #d7e1ea;padding-top:12px;line-height:1.8}
 .syn-sum b{color:#1f6fb2}
 .syn-note{font-size:.85rem;color:#5b7186}
+.syn-fold{margin:10px 0}.syn-fold>summary{cursor:pointer;font-weight:700;color:#1f6fb2;padding:6px 0}
+.syn-formation{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}
+.syn-formation figure{margin:0;text-align:center;border:1px solid #c8d4de;border-radius:10px;padding:8px 6px;background:#f4f8fb;min-width:76px}
+.syn-formation figure.main{border-color:#1f6fb2;background:#eaf4ff}
+.syn-formation img{width:56px;height:56px;object-fit:contain;display:block;margin:0 auto}
+.syn-formation figcaption{font-size:.8rem;line-height:1.4}
+.syn-formation .slot{font-weight:700;color:#1f6fb2}
 </style>
 <body><script>if(new URLSearchParams(location.search).get('embed'))document.documentElement.classList.add('embed');</script><style>.embed .site-header,.embed .site-footer,.embed .crumbs,.embed h1{display:none}.embed .static-page{margin:0;border:0;box-shadow:none;max-width:none}</style><script>(function(){function apply(){var h=parseInt(new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tokyo',hour:'numeric',hourCycle:'h23'}).format(new Date()),10);document.documentElement.dataset.daypart=(h>=5&&h<18)?'morning':'night';}apply();setInterval(apply,60000);})();</script>
 <header class="site-header"><div class="site-masthead"><div class="site-header-inner"><a href="./" class="site-brand" aria-label="杖剣攻略ガイド トップページ"><img class="site-header-bg site-title-morning" src="assets/site-header-morning.jpg" alt="" aria-hidden="true" width="1920" height="480"><img class="site-header-bg site-title-night" src="assets/site-header-night.jpg" alt="" aria-hidden="true" width="1920" height="480"><img class="site-title-character" src="assets/site-title-character.png" alt="杖剣攻略ガイド" width="1044" height="640"></a></div></div></header>
 <main class="static-page">
 <p class="crumbs"><a href="./">杖剣攻略ガイド</a> › 幻獣育成シミュレーター</p>
 <h1>幻獣育成シミュレーター</h1>
-<p>『杖と剣の伝説』の幻獣同調は、幻獣のスキル強化に使った幻獣のかけらの合計で同調レベル（最大40）が上がり、幻獣から継承するステータスの割合にボーナスが上乗せされる仕組みです。シーズン4のストーリーを見るか、ハーパディ14番目のエリアを100%探索すると開放されます。</p>
-<p>所持している幻獣をタップすると有効になり、配置とスキルランクを登録できます。現状の同調レベル・継承率と、同調最大までに必要なかけらが計算されます。登録内容はこのブラウザに保存されます。</p>
+<details class="syn-fold"><summary>説明</summary><p>『杖と剣の伝説』の幻獣同調は、幻獣のスキル強化に使った幻獣のかけらの合計で同調レベル（最大40）が上がり、幻獣から継承するステータスの割合にボーナスが上乗せされる仕組みです。シーズン4のストーリーを見るか、ハーパディ14番目のエリアを100%探索すると開放されます。</p>
+<p>所持している幻獣をタップすると有効になり、配置とスキルランクを登録できます。現状の同調レベル・継承率と、同調最大までに必要なかけらが計算されます。登録内容はこのブラウザに保存されます。</p></details>
+<details class="syn-fold" open><summary>所持幻獣</summary>
 <div class="syn-filter"><label for="syn-filter-stat">ツリーで上げれるステータスで絞り込み</label><select id="syn-filter-stat">
 <option value="">すべて</option><option value="HP">HP</option><option value="ATK">ATK</option><option value="DEF">DEF</option><option value="SPD">SPD</option>
 <option value="ACC">精度</option><option value="CRIT">会心率</option><option value="GUARD">ガード発動率</option><option value="CRITRES">会心抵抗</option>
 <option value="DMG">ダメージ増加</option><option value="DMGRES">ダメージ抵抗</option>
 </select></div>
 <div class="syn-filter"><span style="font-size:.85rem;color:#5b7186">同調一括：</span><button type="button" class="syn-off" id="syn-all-on" style="margin:0">全員オン</button><button type="button" class="syn-off" id="syn-all-off" style="margin:0">全員オフ</button></div>
-<div id="syn-list"></div>
+<div id="syn-list"></div></details>
 <div id="syn-modal"></div>
 <div class="syn-sum" id="syn-sum"></div>
 <h2>ステータス検索：理想配置とツリー育成</h2>
-<p>上げたいステータスを選ぶと、所持幻獣の能力ツリー到達ページ（子画面で登録）から、理想の配置と次に育てるべきツリー・優先素材を出します。精度・会心率はDPSツリー、ガード発動率・会心抵抗はタンクツリー、ダメージ増加・抵抗はサポートツリーで上がります。</p>
-<div class="syn-row"><label>上げたいステータス<select id="syn-stat">
+<p>最優先ステータスを選ぶと、所持幻獣の能力ツリー到達ページ（子画面で登録）から、理想の配置と次に育てるべきツリー・優先素材を出します。精度・会心率はDPSツリー、ガード発動率・会心抵抗はタンクツリー、ダメージ増加・抵抗はサポートツリーで上がります。</p>
+<div class="syn-row"><label>最優先ステータス<select id="syn-stat">
 <option value="HP">HP</option><option value="ATK">ATK</option><option value="DEF">DEF</option><option value="SPD">SPD</option>
 <option value="ACC">精度</option><option value="CRIT">会心率</option><option value="GUARD">ガード発動率</option><option value="CRITRES">会心抵抗</option>
 <option value="DMG">ダメージ増加</option><option value="DMGRES">ダメージ抵抗</option>
@@ -215,11 +223,11 @@ function renderStatSearch(){
   sorted.forEach(function(r,i){
     var w=i<weights.length?weights[i]:0.2;
     idealTotal+=r.total*w;
-    if(i<4)assign.push(r.name+'（'+(i===0?'メイン':'サブ')+'）');
+    if(i<4)assign.push('<figure class="'+(i===0?'main':'')+'"><img src="assets/pets/'+petIconId[r.name]+'.webp" alt=""><figcaption><span class="slot">'+(i===0?'メイン':'サブ')+'</span><br>'+r.name+'</figcaption></figure>');
   });
   var html='<b>'+statLabel[stat]+'</b> のツリー分：現在配置で <b>'+fmtStat(stat,curTotal)+'</b>／理想配置で <b>'+fmtStat(stat,idealTotal)+'</b>';
   if(idealTotal>curTotal+0.05)html+='（配置を変えるだけで +'+fmtStat(stat,idealTotal-curTotal)+'）';
-  html+='<br>理想配置：'+assign.join('、');
+  html+='<br>理想編成：<div class="syn-formation">'+assign.join('')+'</div>';
   // 次のツリーページ育成候補
   var cands=[];
   rows.forEach(function(r){
@@ -250,7 +258,7 @@ function renderStatSearch(){
 function renderPrioList(){
   var el=document.getElementById('syn-prio-list');
   var list=state.statPriority||[];
-  if(!list.length){el.innerHTML='<span class="syn-note">優先ステータス未設定：上の「上げたいステータス」1つで案を出します。複数追加すると上から優先して上げていきます。</span>';return;}
+  if(!list.length){el.innerHTML='<span class="syn-note">優先ステータス未設定：上の「最優先ステータス」1つで案を出します。複数追加すると上から優先して上げていきます。</span>';return;}
   el.innerHTML='優先順：'+list.map(function(st,i){
     return (i+1)+'. '+statLabel[st]+' <button type="button" class="syn-off" data-prio-up="'+i+'" style="margin:0;padding:2px 8px">↑</button><button type="button" class="syn-off" data-prio-del="'+i+'" style="margin:0;padding:2px 8px">×</button>';
   }).join('　');
