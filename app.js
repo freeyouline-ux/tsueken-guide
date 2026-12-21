@@ -196,12 +196,13 @@ function openDungeonDrops(eventId,difficulty){
  const setIds=new Set(appearances.flatMap(row=>row.setIds));
  const ratingDrops=files.dungeonRatingDrops.dungeons;
  const grades=(ratingDrops[dungeonName]||ratingDrops[dungeonSetAliases[dungeonName]])?.[difficulty];
- const rewardItemIds=new Set(Object.values(grades||{}).flat().flatMap(draw=>draw.map(([itemId])=>itemId)));
- const sets=files.equipmentSets.filter(row=>setIds.has(String(row.id))||
-  row.ratingDrops?.some(drop=>names.includes(drop.dungeon)&&rewardItemIds.has(drop.itemId)));
+ const rewardItemIds=new Set(Object.values(grades||{}).flat().flatMap(draw=>draw.filter(([,quantity,chance])=>quantity>0&&chance>0).map(([itemId])=>itemId)));
+ const sets=files.equipmentSets.filter(row=>grades
+  ?row.ratingDrops?.some(drop=>names.includes(drop.dungeon)&&rewardItemIds.has(drop.itemId))
+  :setIds.has(String(row.id)));
  $('#dungeon-drop-title').textContent=event.name+' · '+labels[difficulty];
  $('#dungeon-drop-content').innerHTML=`${dungeonRatingRewards(grades)}${sets.length
-  ?'<h3>このダンジョンの装備セット</h3><ul>'+sets.map(set=>'<li><strong>'+esc(set.referenceEffects?.name||set.name)+'</strong><br>'+equipmentCell(set.referenceEffects?.two||set.two)+'<br>'+equipmentFourPieceEffect(set)+'</li>').join('')+'</ul>'
+  ?'<h3>この難易度の装備セット</h3><ul>'+sets.map(set=>'<li><strong>'+esc(set.referenceEffects?.name||set.name)+'</strong><br>'+equipmentCell(set.referenceEffects?.two||set.two)+'<br>'+equipmentFourPieceEffect(set)+'</li>').join('')+'</ul>'
   :''}`;
  dungeonDropDialog.showModal();
 }
@@ -830,7 +831,7 @@ function equipmentRender(){
  document.querySelector('#equipment-set-view').hidden=!isSet;document.querySelector('#equipment-sub-view').hidden=isSet;document.querySelector('#equipment-kind-label').hidden=isSet;document.querySelector('#equipment-quality-label').hidden=isSet;
  document.querySelectorAll('[data-equipment-view]').forEach(button=>{const on=button.dataset.equipmentView===equipmentView;button.classList.toggle('active',on);button.setAttribute('aria-pressed',String(on));});
  document.querySelector('#equipment-season option[value="unknown"]').textContent=isSet?'登場シーズン未確認':'解放国未確認';
- document.querySelector('#equipment-season-note').textContent=isSet?'':'シーズンを選ぶと、その国の単一ステータスと、その国で初めて解放されるオプションを表示します。';
+ document.querySelector('#equipment-season-note').textContent=isSet?'':'シーズンを選ぶと、その国の単一ステータスと、その国で初めて解放されるオプションを表示します。単一・複合・特殊の出現率は、ダンジョン装備の初回抽選の重みを基に算出した参考値です。単一ステータスは20能力を均等とし、範囲は抽選対象の装備間の差を示します。';
  const matchSeason=seasons=>season==='all'?(!seasons.length||seasons.some(seasonIsVisible)):season==='unknown'?!seasons.length:seasonIsVisible(season)&&seasons.includes(season);
  if(isSet){
  const appearances=EQUIPMENT.appearances.filter(a=>seasonIsVisible(a.season)&&(season==='all'||a.season===season));
@@ -841,9 +842,9 @@ function equipmentRender(){
    bySet.get(id).push(appearance);
   }
  }
- const rows=EQUIPMENT.sets.filter(s=>matchSeason(s.seasons)&&(!query||[s.name,s.original,s.two,s.four,s.triggeredEffect?.description,s.referenceEffects?.name,s.referenceEffects?.two,s.referenceEffects?.four,s.referenceEffects?.triggeredEffect?.description,...(s.ratingDrops||[]).map(drop=>drop.dungeon),...(bySet.get(s.id)||[]).map(a=>a.name)].join(' ').toLowerCase().includes(query)));
+ const rows=EQUIPMENT.sets.filter(s=>matchSeason(s.seasons)&&(!query||[s.name,s.officialName,s.original,s.two,s.four,s.triggeredEffect?.description,s.referenceEffects?.name,s.referenceEffects?.two,s.referenceEffects?.four,s.referenceEffects?.triggeredEffect?.description,...(s.ratingDrops||[]).map(drop=>drop.dungeon),...(bySet.get(s.id)||[]).map(a=>a.name)].join(' ').toLowerCase().includes(query)));
   document.querySelector('#equipment-count').textContent=rows.length+'セット';
-  document.querySelector('#equipment-set-body').innerHTML=rows.map(s=>'<tr><th>'+equipmentAppearanceButton(s.referenceEffects?.name||s.name,bySet.get(s.id)||[])+'</th><td>'+equipmentCell(s.seasons.join('・')||'未確認')+(s.levels.length?'<small>装備Lv '+s.levels.join(' / ')+'</small>':'')+(s.ratingDrops?.length?'<small>'+esc(s.ratingDrops.map(drop=>drop.dungeon).join('・'))+'</small>':'')+'</td><td>'+equipmentCell(s.referenceEffects?.two||s.two)+(s.referenceEffects?'<small>公式告知の値</small>':'')+'</td><td>'+equipmentFourPieceEffect(s)+'</td></tr>').join('')||'<tr><td colspan="4">該当するセット装備はありません。</td></tr>';
+  document.querySelector('#equipment-set-body').innerHTML=rows.map(s=>'<tr><th>'+equipmentAppearanceButton(s.referenceEffects?.name||s.name,bySet.get(s.id)||[])+(s.officialName?'<small>旧告知名：'+esc(s.officialName)+'</small>':'')+'</th><td>'+equipmentCell(s.seasons.join('・')||'未確認')+(s.levels.length?'<small>装備Lv '+s.levels.join(' / ')+'</small>':'')+(s.ratingDrops?.length?'<small>'+esc(s.ratingDrops.map(drop=>drop.dungeon).join('・'))+'</small>':'')+'</td><td>'+equipmentCell(s.referenceEffects?.two||s.two)+(s.referenceEffects?'<small>公式告知の値</small>':'')+'</td><td>'+equipmentFourPieceEffect(s)+'</td></tr>').join('')||'<tr><td colspan="4">該当するセット装備はありません。</td></tr>';
   const ids=new Set(rows.map(s=>s.id));
   const gallery=appearances.filter(a=>!query||a.name.toLowerCase().includes(query)||a.setIds.some(id=>ids.has(id)));
   document.querySelector('#equipment-appearance-gallery').innerHTML=gallery.map(a=>equipmentAppearanceButton(a.season+' '+a.name,[a])).join('')||'<p>該当する装備画像はありません。</p>';

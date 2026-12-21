@@ -204,7 +204,7 @@ function pageStat(role,page,stat){
 function treeTotal(name,stat){
   var p=state.owned[name],role=roleOf[name],pages=p.tree||0,sum=0;
   for(var pg=1;pg<=pages;pg++)sum+=pageStat(role,pg,stat);
-  return sum*rarityFactor[rarityOf[name]];
+  return sum*rarityFactor[rarityOf[name]]*(1+calc(name).bonus/100);
 }
 function fmtStat(stat,v){
   var pct=!(stat in statIndex);
@@ -240,13 +240,15 @@ function renderStatSearch(){
   if(idealTotal>curTotal+0.05)html+='（配置を変えるだけで +'+fmtStat(stat,idealTotal-curTotal)+'）';
   html+='<br>理想編成：<div class="syn-formation">'+assign.join('')+'</div>';
   // 次のツリーページ育成候補
+  var idealWeight={};
+  sorted.forEach(function(r,i){idealWeight[r.name]=i<weights.length?weights[i]:0.2;});
   var cands=[];
   rows.forEach(function(r){
     if(r.tree>=30)return;
     var next=r.tree+1,cost=0,gain=0;
     for(var pg=next;pg<=30;pg++){
       cost+=pageCost[pagePattern(pg)];
-      gain+=pageStat(r.role,pg,stat)*rarityFactor[rarityOf[r.name]]*slotWeight[r.slot];
+      gain+=pageStat(r.role,pg,stat)*rarityFactor[rarityOf[r.name]]*(1+calc(r.name).bonus/100)*idealWeight[r.name];
       next=pg;
       if(gain>0)break;
     }
@@ -303,7 +305,7 @@ function renderPlan(){
           var cost=0,gain=0,target=next;
           for(var pg=next;pg<=30;pg++){
             cost+=pageCost[pagePattern(pg)];
-            gain+=pageStat(role,pg,st)*rarityFactor[rarityOf[n]]*weights[n];
+            gain+=pageStat(role,pg,st)*rarityFactor[rarityOf[n]]*(1+calc(n).bonus/100)*weights[n];
             target=pg;
             if(gain>0)break;
           }
@@ -322,7 +324,7 @@ function renderPlan(){
     var t={};
     names.forEach(function(n){
       var sum=0;for(var pg=1;pg<=plan[n];pg++)sum+=pageStat(roleOf[n],pg,st);
-      t[n]=sum*rarityFactor[rarityOf[n]];
+      t[n]=sum*rarityFactor[rarityOf[n]]*(1+calc(n).bonus/100);
     });
     return t;
   }
@@ -368,7 +370,7 @@ function renderPlan(){
       var w=slotWeight[state.owned[n].slot];
       before+=treeTotal(n,st)*w;
       var sum=0;for(var pg=1;pg<=plan[n];pg++)sum+=pageStat(roleOf[n],pg,st);
-      after+=sum*rarityFactor[rarityOf[n]]*slotWeight[slots[n]];
+      after+=sum*rarityFactor[rarityOf[n]]*(1+calc(n).bonus/100)*slotWeight[slots[n]];
     });
     return{before:before,after:after};
   }
