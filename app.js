@@ -787,7 +787,7 @@ document.querySelector('#skill-nav').addEventListener('click',event=>{
  if(button)setMainTab(button.dataset.skillView);
 });
 document.querySelector('#detail').addEventListener('click',e=>{const button=e.target.closest('[data-open-combat]');if(button)openCombatFromTimeline(button.dataset.openCombat,button.dataset.combatTier);});
-setMainTab(new URLSearchParams(location.search).get('view') === 'notices' ? 'notices' : 'timeline');
+(function(){var v=new URLSearchParams(location.search).get('view');var valid=['timeline','skills','relic','equipment','destiny','cooking','monster','companions','pets','notices','official'];setMainTab(valid.indexOf(v)>=0?v:'timeline');})();
 
 const EQUIPMENT={...files.equipmentOptions,sets:files.equipmentSets,appearances:files.equipmentAppearances};
 let equipmentView='sub';
@@ -944,15 +944,6 @@ for(const rarity of ['N','R','SR','SSR','UR','LR'].filter(rarity=>cookingRaritie
 const cookingStats=new Set(files.cooking.recipes.flatMap(row=>row.permanentBonuses?.map(bonus=>bonus.stat)||[]));
 for(const stat of cookingStats){
  cookingPermanent.add(new Option(stat,stat));
-}
-const cookingDecay=files.cooking.permanentBonusDecay||[];
-if(cookingDecay.length){
- const tiers=cookingDecay.map((row,index)=>{
-  const next=cookingDecay[index+1];
-  const range=next?`${row.fromCount}〜${next.fromCount-1}個目`:`${row.fromCount}個目以降`;
-  return `${range} ${row.percentOfBase}%`;
- });
- $('#cooking-decay').textContent='永続ステータスは1個食べたときの基本値です。同じ料理を食べた回数に応じて、基本値に対する上昇量が減少します。'+tiers.join(' ／ ');
 }
 function renderCooking(){
  const query=normalizeJapaneseSearch($('#cooking-search').value.trim());
