@@ -73,7 +73,7 @@ a.site-brand{display:block}body{margin:0;color:#25394a}
 <div id="syn-modal"></div>
 <div class="syn-sum" id="syn-sum"></div>
 <h2>ステータス検索：理想配置とツリー育成</h2>
-<p>優先ステータスを追加すると、所持幻獣の能力ツリー到達ページ（子画面で登録）から、理想編成と次に育てるべきツリー・優先素材を出します。1番上の優先ステータスで理想編成を計算します。精度・会心率はDPSツリー、ガード発動率・会心抵抗はタンクツリー、ダメージ増加・抵抗はサポートツリーで上がります。</p>
+<p>優先ステータスを追加すると、所持幻獣の能力ツリー到達ページ（子画面で登録）から、理想編成と次に育てるべきツリー・優先素材を出します。理想編成は優先ステータスの上から順に比べて計算します（ツリー案の配置と同じ基準です）。精度・会心率はDPSツリー、ガード発動率・会心抵抗はタンクツリー、ダメージ増加・抵抗はサポートツリーで上がります。</p>
 <h3 style="font-size:1rem;margin:14px 0 4px">今ある素材で一番高くなるツリー案</h3>
 <p class="syn-note">今持っている素材数を入れると、選んだステータスが一番高くなるように、所持幻獣のツリーをどこまで進めるかの案を出します。素材は同じランク4つで次のランク1つに統合できるものとして換算します。配置も含めて理想を計算し、「理想を適用」ボタンを押すと、配置・ページ数が反映され、使った分だけ現在の素材数も減少します。</p>
 <div class="syn-prio-box"><div style="font-size:.85rem;color:#5b7186;margin-bottom:6px">優先ステータスを複数選んで追加</div><div id="syn-prio-checks" style="display:flex;flex-wrap:wrap;gap:8px 14px;font-size:.95rem;color:#25394a">
@@ -217,12 +217,16 @@ function renderStatSearch(){
   var names=Object.keys(state.owned);
   if(!names.length){el.innerHTML='所持幻獣を登録すると、理想編成と育成優先度が出ます。';return;}
   if(!stat){el.innerHTML='優先ステータスを追加すると、理想編成と育成優先度が出ます。';return;}
+  var prioStats=(state.statPriority&&state.statPriority.length)?state.statPriority.slice():[stat];
   var rows=names.map(function(n){
     var total=treeTotal(n,stat);
-    return{name:n,total:total,cur:total*slotWeight[state.owned[n].slot],slot:state.owned[n].slot,tree:state.owned[n].tree||0,role:roleOf[n]};
+    return{name:n,total:total,totals:prioStats.map(function(st){return treeTotal(n,st);}),cur:total*slotWeight[state.owned[n].slot],slot:state.owned[n].slot,tree:state.owned[n].tree||0,role:roleOf[n]};
   });
   var curTotal=rows.reduce(function(a,r){return a+r.cur;},0);
-  var sorted=rows.slice().sort(function(a,b){return b.total-a.total;});
+  var sorted=rows.slice().sort(function(a,b){
+    for(var i=0;i<prioStats.length;i++){var d=b.totals[i]-a.totals[i];if(Math.abs(d)>0.001)return d;}
+    return 0;
+  });
   var weights=[1,0.5,0.5,0.5];
   var idealTotal=0,assign=[];
   sorted.forEach(function(r,i){
@@ -267,6 +271,41 @@ function renderStatSearch(){
   }else{
     var needRole=statRole[stat];
     html+='<br>'+(needRole?'このステータスは'+roleName[needRole]+'ツリーで上がります。所持の'+roleName[needRole]+'幻獣のツリーを進めるか、'+roleName[needRole]+'幻獣の入手が近道です。':'所持幻獣のツリーはすべて完成しています。');
+  }
+  // 余った素材の使い道：1番目の優先ステータスを上げる役割以外の素材系統ごとに候補を出す
+  var firstRole=statRole[stat];
+  if(firstRole){
+    var matsX=state.materials||{};
+    var extraHtml='';
+    ['DPS','TANK','SUP'].forEach(function(role){
+      if(role===firstRole)return;
+      var best=null;
+      rows.forEach(function(r){
+        if(r.role!==role||r.tree>=30)return;
+        for(var si=0;si<prioStats.length;si++){
+          var st2=prioStats[si],cost2=0,gain2=0,target2=0;
+          for(var pg=r.tree+1;pg<=30;pg++){
+            cost2+=pageCost[pagePattern(pg)];
+            gain2+=pageStat(role,pg,st2)*rarityFactor[rarityOf[r.name]]*(1+calc(r.name).bonus/100)*idealWeight[r.name];
+            target2=pg;
+            if(gain2>0)break;
+          }
+          if(gain2<=0)continue;
+          var cand={name:r.name,from:r.tree,statIdx:si,next:target2,cost:cost2,eff:gain2/cost2};
+          if(!best||cand.statIdx<best.statIdx||(cand.statIdx===best.statIdx&&cand.eff>best.eff))best=cand;
+          break;
+        }
+      });
+      if(!best)return;
+      var stockX=(+matsX[role+'0']||0)+(+matsX[role+'1']||0)*4+(+matsX[role+'2']||0)*16;
+      var gainsTxt=prioStats.map(function(st3){
+        var g=0;for(var pg2=best.from+1;pg2<=best.next;pg2++)g+=pageStat(role,pg2,st3);
+        g*=rarityFactor[rarityOf[best.name]]*(1+calc(best.name).bonus/100)*idealWeight[best.name];
+        return g>0.05?statLabel[st3]+' +'+fmtStat(st3,g):null;
+      }).filter(Boolean).join('／');
+      extraHtml+='<li>'+matName[role]+'：'+best.name+'（'+roleName[role]+'）ページ'+best.next+'まで完成で '+gainsTxt+'／素材 約'+num(best.cost)+'個分（在庫 約'+num(stockX)+'個分・'+(stockX>=best.cost?'今の素材で完成できます':'あと約'+num(best.cost-stockX)+'個分')+'）</li>';
+    });
+    if(extraHtml)html+='<br><br>余った素材の使い道（素材別・優先ステータスが上がる候補）：<ul style="margin:4px 0;padding-left:1.4em">'+extraHtml+'</ul>';
   }
   html+='<br><span class="syn-note">ツリーの固定値・特殊ステータス分のみの計算です。HP・ATK・DEF・SPDの%ノード分と幻獣レベル分の基礎ステータスは含みません。素材個数は基本素材換算です。</span>';
   el.innerHTML=html;
