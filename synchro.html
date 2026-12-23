@@ -61,14 +61,14 @@ a.site-brand{display:block}body{margin:0;color:#25394a}
 <p class="crumbs"><a href="./">杖剣攻略ガイド</a> › 幻獣育成シミュレーター</p>
 <h1>幻獣育成シミュレーター</h1>
 <details class="syn-fold"><summary>説明</summary><p>『杖と剣の伝説』の幻獣同調は、幻獣のスキル強化に使った幻獣のかけらの合計で同調レベル（最大40）が上がり、幻獣から継承するステータスの割合にボーナスが上乗せされる仕組みです。シーズン4のストーリーを見るか、ハーパディ14番目のエリアを100%探索すると開放されます。</p>
-<p>所持している幻獣をタップすると有効になり、配置とスキルランクを登録できます。現状の同調レベル・継承率と、同調最大までに必要なかけらが計算されます。登録内容はこのブラウザに保存されます。詳細画面では、ツリーのリセット（使った素材を現在の素材数に戻す）と、配置の固定（理想編成・ツリー案でその幻獣の配置を変えない）ができます。</p></details>
+<p>所持している幻獣をタップすると有効になり、配置とスキルランクを登録できます。現状の同調レベル・継承率と、同調最大までに必要なかけらが計算されます。登録内容はこのブラウザに保存されます。詳細画面ではツリーのリセット（使った素材を現在の素材数に戻す）ができ、「編成固定」をオンにすると編成全体の配置が理想編成・ツリー案で変わらなくなります。</p></details>
 <details class="syn-fold" open><summary>所持幻獣</summary>
 <div class="syn-filter"><label for="syn-filter-stat">ツリーで上げれるステータスで絞り込み</label><select id="syn-filter-stat">
 <option value="">すべて</option><option value="HP">HP</option><option value="ATK">ATK</option><option value="DEF">DEF</option><option value="SPD">SPD</option>
 <option value="ACC">精度</option><option value="CRIT">会心率</option><option value="GUARD">ガード発動率</option><option value="CRITRES">会心抵抗</option>
 <option value="DMG">ダメージ増加</option><option value="DMGRES">ダメージ抵抗</option>
 </select></div>
-<div class="syn-filter"><span style="font-size:.85rem;color:#5b7186">同調一括：</span><button type="button" class="syn-off" id="syn-all-on" style="margin:0">全員オン</button><button type="button" class="syn-off" id="syn-all-off" style="margin:0">全員オフ</button><span style="font-size:.85rem;color:#5b7186">レベル一括：</span><input type="number" id="syn-level-all" min="1" max="200" value="200" style="width:4.5em"><button type="button" class="syn-off" id="syn-level-apply" style="margin:0">全員に適用</button></div>
+<div class="syn-filter"><span style="font-size:.85rem;color:#5b7186">同調一括：</span><button type="button" class="syn-off" id="syn-all-on" style="margin:0">全員オン</button><button type="button" class="syn-off" id="syn-all-off" style="margin:0">全員オフ</button><span style="font-size:.85rem;color:#5b7186">レベル一括：</span><input type="number" id="syn-level-all" min="1" max="200" value="200" style="width:4.5em"><button type="button" class="syn-off" id="syn-level-apply" style="margin:0">全員に適用</button><span style="font-size:.85rem;color:#5b7186">編成固定：</span><button type="button" class="syn-off" id="syn-formation-lock" style="margin:0">オフ</button></div>
 <div id="syn-list"></div></details>
 <div id="syn-modal"></div>
 <div class="syn-sum" id="syn-sum"></div>
@@ -403,16 +403,11 @@ function renderPlan(){
       return 0;
     });
     var slots={};
-    var mainUsed=false,subCount=0;
-    names.forEach(function(n){
-      if(state.owned[n].lock){slots[n]=state.owned[n].slot;if(slots[n]==='main')mainUsed=true;if(slots[n]==='sub')subCount++;}
-    });
-    sorted.forEach(function(n){
-      if(slots[n])return;
-      if(!mainUsed){slots[n]='main';mainUsed=true;}
-      else if(subCount<3){slots[n]='sub';subCount++;}
-      else slots[n]='none';
-    });
+    if(state.formationLock){
+      names.forEach(function(n){slots[n]=state.owned[n].slot;});
+      return slots;
+    }
+    sorted.forEach(function(n,i){slots[n]=i===0?'main':i<4?'sub':'none';});
     return slots;
   }
   var weights={};names.forEach(function(n){weights[n]=effRate(n,state.owned[n].slot);});
@@ -492,7 +487,7 @@ function render(){
       var owned=!!state.owned[name];
       var btn=document.createElement('button');btn.type='button';
       btn.className='syn-card'+(owned?' owned':'')+(state.selected===name?' sel':'');
-      btn.innerHTML='<img src="assets/pets/'+petIconId[name]+'.webp" alt="" loading="lazy">'+name+'<span class="lv">'+(owned?((state.owned[name].lock?'配置固定／':'')+(state.owned[name].synchro===false?'同調オフ':'同調 '+calc(name).lv+'/40')):'未所持')+'</span>';
+      btn.innerHTML='<img src="assets/pets/'+petIconId[name]+'.webp" alt="" loading="lazy">'+name+'<span class="lv">'+(owned?(state.owned[name].synchro===false?'同調オフ':'同調 '+calc(name).lv+'/40'):'未所持')+'</span>';
       btn.addEventListener('click',function(){
         if(!state.owned[name]){var st=startIdx[g.rarity];state.owned[name]={slot:'none',skills:[st,st,st],tree:0};}
         if(document.documentElement.classList.contains('embed')&&!document.documentElement.classList.contains('detail-mode')){
@@ -516,14 +511,14 @@ function render(){
     var bg=document.createElement('div');bg.className='syn-modal-bg';
     var div=document.createElement('div');div.className='syn-detail';
     div.innerHTML='<div class="syn-modal-head"><h3><img class="syn-detail-img" src="assets/pets/'+petIconId[name]+'.webp" alt="">'+name+'（'+rarity+'）の詳細</h3><button type="button" class="syn-close" aria-label="閉じる">×</button></div><div class="syn-row">'
-      +'<label>配置<select data-f="slot"'+(p.lock?' disabled':'')+'>'+Object.keys(slotName).map(function(x){return '<option value="'+x+'"'+(x===p.slot?' selected':'')+'>'+slotName[x]+'</option>';}).join('')+'</select></label>'
+      +'<label>配置<select data-f="slot"'+(state.formationLock?' disabled':'')+'>'+Object.keys(slotName).map(function(x){return '<option value="'+x+'"'+(x===p.slot?' selected':'')+'>'+slotName[x]+'</option>';}).join('')+'</select></label>'
       +'<label>サポートスキル<select data-f="s0">'+skillOpts(p.skills[0])+'</select></label>'
       +'<label>戦闘スキル1<select data-f="s1">'+skillOpts(p.skills[1])+'</select></label>'
       +'<label>戦闘スキル2<select data-f="s2">'+skillOpts(p.skills[2])+'</select></label>'
       +'<label>レベル<input type="number" data-f="level" min="1" max="200" value="'+(p.level||200)+'"></label>'
       +'<label>ツリー完成ページ<select data-f="tree">'+Array.from({length:31},function(_,i){return '<option value="'+i+'"'+(i===(p.tree||0)?' selected':'')+'>'+i+'ページ</option>';}).join('')+'</select></label></div>'
       +'<div class="syn-row" style="margin-top:10px"><label style="flex-direction:row;align-items:center;gap:6px;font-size:.95rem;color:#25394a"><input type="checkbox" data-f="synchro" style="width:auto"'+(p.synchro===false?'':' checked')+'>同調オン</label>'
-      +'<label style="flex-direction:row;align-items:center;gap:6px;font-size:.95rem;color:#25394a"><input type="checkbox" data-f="lock" style="width:auto"'+(p.lock?' checked':'')+'>配置を固定（理想編成・ツリー案で配置を変えない）</label></div>'
+      +(state.formationLock?'<span style="font-size:.85rem;color:#a33">編成固定中（配置は変更できません）</span>':'')+'</div>'
       +'<div class="syn-res">同調 <b>'+r.lv+'/40</b>'+(p.synchro===false?'（オフ中：ボーナスなし）':'')+'（ボーナス +'+r.bonus+'%）／ 継承率 <b>'+r.inherit+'%</b>（'+slotName[p.slot]+' '+slotBase[p.slot]+'% + 同調）<br>'
       +'上がるステータス：HP・ATK・DEF・SPD（すべて継承率 '+r.inherit+'%）<br>'
       +'基礎＋ツリー（継承前の幻獣のステータス）：HP '+num(Math.round(statTotal(name,'HP')))+'／ATK '+num(Math.round(statTotal(name,'ATK')))+'／DEF '+num(Math.round(statTotal(name,'DEF')))+'／SPD '+num(Math.round(statTotal(name,'SPD')))+'<br>'
@@ -531,30 +526,22 @@ function render(){
       +'使用済みかけら '+num(r.spent)+'個'
       +(r.lv>=40?' ／ <b>同調最大</b>':' ／ 最大まであと <b>'+num(r.need)+'個</b>（スキル '+r.combo.map(function(j){return ranks[j];}).join(' / ')+' まで強化）')
       +'</div><div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="syn-off syn-remove">所持を解除</button>'
-      +((p.tree||0)>0?'<button type="button" class="syn-off syn-reset">ツリーをリセット（素材を戻す）</button>':'')
+      +'<button type="button" class="syn-off syn-reset"'+((p.tree||0)>0?'':' disabled style="opacity:.5"')+'>ツリーをリセット（素材を戻す）</button>'
       +'</div>';
     div.querySelectorAll('[data-f]').forEach(function(el){
       el.addEventListener('change',function(){
         var f=el.getAttribute('data-f');
         if(f==='slot'){
-          if(p.lock){render();return;}
           var prev=p.slot,next=el.value;
           if(next==='main'&&prev!=='main'){
-            var lockedMain=Object.keys(state.owned).some(function(n){return n!==name&&state.owned[n].slot==='main'&&state.owned[n].lock;});
-            if(lockedMain){alert('メインの幻獣が配置固定中のため変更できません。先に固定を解除してください。');render();return;}
             Object.keys(state.owned).forEach(function(n){if(n!==name&&state.owned[n].slot==='main')state.owned[n].slot=prev;});
           }
           p.slot=next;
           if(next==='sub'){
             var subs=Object.keys(state.owned).filter(function(n){return n!==name&&state.owned[n].slot==='sub';});
-            while(subs.length>=3){
-              var cand=null;
-              for(var si=0;si<subs.length;si++){if(!state.owned[subs[si]].lock){cand=subs[si];break;}}
-              if(!cand){alert('サブ枠の幻獣がすべて配置固定中のため変更できません。先に固定を解除してください。');p.slot=prev;render();return;}
-              state.owned[cand].slot='none';subs.splice(subs.indexOf(cand),1);
-            }
+            while(subs.length>=3){state.owned[subs.shift()].slot='none';}
           }
-        }else if(f==='tree')p.tree=+el.value;else if(f==='level')p.level=Math.min(200,Math.max(1,+el.value||200));else if(f==='synchro')p.synchro=el.checked;else if(f==='lock')p.lock=el.checked;else p.skills[+f[1]]=+el.value;
+        }else if(f==='tree')p.tree=+el.value;else if(f==='level')p.level=Math.min(200,Math.max(1,+el.value||200));else if(f==='synchro')p.synchro=el.checked;else p.skills[+f[1]]=+el.value;
         persist();render();
       });
     });
@@ -627,12 +614,15 @@ document.getElementById('syn-prio-btn').addEventListener('click',function(){
 document.getElementById('syn-all-on').addEventListener('click',function(){Object.keys(state.owned).forEach(function(n){state.owned[n].synchro=true;});persist();render();});
 document.getElementById('syn-all-off').addEventListener('click',function(){Object.keys(state.owned).forEach(function(n){state.owned[n].synchro=false;});persist();render();});
 document.getElementById('syn-level-apply').addEventListener('click',function(){var lv=Math.min(200,Math.max(1,+document.getElementById('syn-level-all').value||200));Object.keys(state.owned).forEach(function(n){state.owned[n].level=lv;});persist();render();});
+function renderFormationLockBtn(){var b=document.getElementById('syn-formation-lock');if(!b)return;var on=!!state.formationLock;b.textContent=on?'オン（配置は変わりません）':'オフ';b.style.background=on?'#a33':'';b.style.color=on?'#fff':'';b.style.borderColor=on?'#a33':'';}
+document.getElementById('syn-formation-lock').addEventListener('click',function(){state.formationLock=!state.formationLock;persist();renderFormationLockBtn();render();});
 window.addEventListener('message',function(e){
   if(e.data&&e.data.type==='syn-reload-state'){
     try{var sv=JSON.parse(localStorage.getItem(KEY)||'null');if(sv&&sv.owned)state=sv;}catch(err){}
     state.selected=null;render();
   }
 });
+renderFormationLockBtn();
 renderPrioList();
 render();
 })();
