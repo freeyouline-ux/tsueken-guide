@@ -347,7 +347,7 @@ main {
 .site-footer p { margin: 0 0 8px; color: var(--ink); }
 .site-footer p:last-child { margin-bottom: 0; }
 .site-about { margin-bottom: 12px; }
-.site-about h2 { margin: 0 0 8px; font-size: 15px; color: var(--ink); }
+.site-about .site-about-title { margin: 0 0 8px; font-size: 15px; font-weight: 700; color: var(--ink); }
 
 .card[data-timeline-art], .cardtop[data-timeline-art], .cover[data-timeline-art] {
  background: var(--sky-soft);
