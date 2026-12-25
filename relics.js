@@ -136,7 +136,14 @@ const loadRelicCatalogue = (() => {
           }));
           methods.push(...(areas.length ? new Set(areas) : ['運命の実']));
         }
-        if (sources.some(source => /イベント|秘宝大作戦/.test(source))) methods.push('イベント');
+        if (detail.eventSources?.length) {
+          methods.push(...new Set(detail.eventSources));
+        }
+        if (sources.some(source => source.startsWith('秘宝大作戦'))) {
+          methods.push('秘宝大作戦');
+        } else if (!detail.eventSources?.length && sources.some(source => source.includes('イベント'))) {
+          methods.push('イベント');
+        }
         if (!methods.length && sources.includes('入手方法未確認')) methods.push('入手方法未確認');
         detailSection('入手方法', methods);
       }
