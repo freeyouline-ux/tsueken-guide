@@ -611,6 +611,9 @@ function renderCompanion(){
  const format=companionNumberFormat;
  summary.innerHTML=[companion.collaboration||companion.eventName||companionCountryName(companion.kingdom),companion.job].filter(Boolean)
   .map(label=>'<span class="tag">'+esc(label)+'</span>').join('');
+ const acquisition=companion.acquisition||'';
+ $('#companion-acquisition').textContent=acquisition;
+ $('#companion-acquisition-section').hidden=!acquisition;
  const liked=companionGiftGroups[companion.giftGroup];
  const multiplier=companion.giftMultiplier;
  const dedicated=companion.dedicatedGift;
