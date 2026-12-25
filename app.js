@@ -372,6 +372,7 @@ function openCombatFromTimeline(mode,tier){
  document.querySelector('#combat-page').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
 }
 function combatOptions(){document.querySelector('#combat-tier').innerHTML='<option value="0">すべて</option>'+Array.from({length:9},(_,i)=>'<option value="'+(i+1)+'">'+(i+1)+'次職</option>').join('');$('#combat-lineage').innerHTML='<option value="all">すべて</option>'+Object.entries(combatClasses).filter(([,c])=>c.tier===2).map(([id,c])=>'<option value="'+esc(id)+'">'+esc(c.name)+'</option>').join('');refillCombatClasses();document.querySelector('#combat-rank').innerHTML=Object.entries(COMBAT.ranks).map(([id,n])=>'<option value="'+id+'">'+esc(n.replace(/Rare|Epic|Legendary|Mythic|Divine|Immortal/g,x=>rankText[x]))+'</option>').join('');document.querySelector('#change-tier').innerHTML=Array.from({length:9},(_,i)=>'<option>'+ (i+1)+'</option>').join('');document.querySelector('#change-tier').value='4';}
+function ownSkillIds(id){const c=combatClasses[id];return c?[...new Set(c.groups.flatMap(([,ids])=>ids))]:[];}
 function classSkillIds(id){const out=[];for(let n=0;id&&combatClasses[id]&&n<10;n++){const c=combatClasses[id];for(const [g,ids] of c.groups)out.push(...ids);id=c.pre;}return [...new Set(out)];}
 const combatDecimal=new Intl.NumberFormat("ja-JP",{maximumFractionDigits:1,roundingMode:"trunc"});
 function combatNumber(n,percent=false){
@@ -449,9 +450,9 @@ function combatSkills(){
  const kind=document.querySelector('#combat-kind').value;
  const rarity=$('#combat-rarity').value;
  let skillIds;
- if(id!=='all')skillIds=classSkillIds(id);
+ if(id!=='all')skillIds=ownSkillIds(id);
  else if($('#combat-tier').value==='0'&&$('#combat-lineage').value==='all')skillIds=COMBAT.skills.map(skill=>skill.id);
- else skillIds=filteredCombatClasses().flatMap(([key])=>classSkillIds(key));
+ else skillIds=filteredCombatClasses().flatMap(([key])=>ownSkillIds(key));
  const list=skillAppearanceIds(skillIds).map(id=>skillById[id]).filter(s=>s
   && (kind==='all'||s.kind===kind)
   && (rarity==='all'||s.initialRarity===rarity)
