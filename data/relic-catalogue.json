@@ -107,7 +107,7 @@
     {
       "key": "other",
       "name": "その他",
-      "count": 49,
+      "count": 54,
       "url": "https://tsueken.com/content/data/relic_kb_tiers/other.json",
       "sourceCount": 278
     }
@@ -8585,7 +8585,9 @@
       "effect": "速度",
       "set": "謎解きゲーム",
       "detailPath": "content/data/relic_kb_details/74619.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ8"
+      ],
       "setId": "69223"
     },
     {
@@ -8598,7 +8600,9 @@
       "effect": "速度",
       "set": "フィーリングコントロール",
       "detailPath": "content/data/relic_kb_details/74819.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ15"
+      ],
       "setId": "69224"
     },
     {
@@ -8624,7 +8628,9 @@
       "effect": "速度",
       "set": "光のデコイ",
       "detailPath": "content/data/relic_kb_details/74018.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ2"
+      ],
       "setId": "69220"
     },
     {
@@ -8637,7 +8643,9 @@
       "effect": "攻撃力",
       "set": "光のデコイ",
       "detailPath": "content/data/relic_kb_details/74019.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ17"
+      ],
       "setId": "69220"
     },
     {
@@ -8650,7 +8658,9 @@
       "effect": "防御力",
       "set": "成熟と偽って",
       "detailPath": "content/data/relic_kb_details/74217.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ18"
+      ],
       "setId": "69221"
     },
     {
@@ -8663,7 +8673,9 @@
       "effect": "攻撃力",
       "set": "謎解きゲーム",
       "detailPath": "content/data/relic_kb_details/74617.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ13"
+      ],
       "setId": "69223"
     },
     {
@@ -8676,7 +8688,9 @@
       "effect": "体力",
       "set": "光のデコイ",
       "detailPath": "content/data/relic_kb_details/74016.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ12"
+      ],
       "setId": "69220"
     },
     {
@@ -8689,7 +8703,9 @@
       "effect": "速度",
       "set": "滑稽なジョーク",
       "detailPath": "content/data/relic_kb_details/74418.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ16"
+      ],
       "setId": "69222"
     },
     {
@@ -8702,7 +8718,9 @@
       "effect": "体力",
       "set": "フィーリングコントロール",
       "detailPath": "content/data/relic_kb_details/74818.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ5"
+      ],
       "setId": "69224"
     },
     {
@@ -8715,7 +8733,9 @@
       "effect": "体力",
       "set": "滑稽なジョーク",
       "detailPath": "content/data/relic_kb_details/74416.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ11"
+      ],
       "setId": "69222"
     },
     {
@@ -8728,7 +8748,9 @@
       "effect": "速度",
       "set": "成熟と偽って",
       "detailPath": "content/data/relic_kb_details/74216.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ9"
+      ],
       "setId": "69221"
     },
     {
@@ -8754,7 +8776,9 @@
       "effect": "防御力",
       "set": "謎解きゲーム",
       "detailPath": "content/data/relic_kb_details/74616.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ3"
+      ],
       "setId": "69223"
     },
     {
@@ -8767,7 +8791,9 @@
       "effect": "攻撃力",
       "set": "フィーリングコントロール",
       "detailPath": "content/data/relic_kb_details/74817.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ10"
+      ],
       "setId": "69224"
     },
     {
@@ -8780,7 +8806,9 @@
       "effect": "攻撃力",
       "set": "成熟と偽って",
       "detailPath": "content/data/relic_kb_details/74219.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ4"
+      ],
       "setId": "69221"
     },
     {
@@ -8793,7 +8821,9 @@
       "effect": "防御力",
       "set": "光のデコイ",
       "detailPath": "content/data/relic_kb_details/74017.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ7"
+      ],
       "setId": "69220"
     },
     {
@@ -8806,7 +8836,9 @@
       "effect": "攻撃力",
       "set": "滑稽なジョーク",
       "detailPath": "content/data/relic_kb_details/74419.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ6"
+      ],
       "setId": "69222"
     },
     {
@@ -8819,7 +8851,9 @@
       "effect": "防御力",
       "set": "滑稽なジョーク",
       "detailPath": "content/data/relic_kb_details/74417.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ1"
+      ],
       "setId": "69222"
     },
     {
@@ -8832,7 +8866,9 @@
       "effect": "体力",
       "set": "成熟と偽って",
       "detailPath": "content/data/relic_kb_details/74218.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ14"
+      ],
       "setId": "69221"
     },
     {
@@ -8845,7 +8881,9 @@
       "effect": "体力",
       "set": "水に沈む思い",
       "detailPath": "content/data/relic_kb_details/73617.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ10"
+      ],
       "setId": "68923"
     },
     {
@@ -8858,7 +8896,9 @@
       "effect": "速度(%)",
       "set": "記録された物語",
       "detailPath": "content/data/relic_kb_details/73016.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ14"
+      ],
       "setId": "68920"
     },
     {
@@ -8871,7 +8911,9 @@
       "effect": "攻撃力",
       "set": "退屈凌ぎにもの探し",
       "detailPath": "content/data/relic_kb_details/73217.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ1"
+      ],
       "setId": "68921"
     },
     {
@@ -8884,7 +8926,9 @@
       "effect": "攻撃力",
       "set": "誰かの視線",
       "detailPath": "content/data/relic_kb_details/73417.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ3"
+      ],
       "setId": "68922"
     },
     {
@@ -8897,7 +8941,9 @@
       "effect": "防御力",
       "set": "誰かの視線",
       "detailPath": "content/data/relic_kb_details/73419.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ13"
+      ],
       "setId": "68922"
     },
     {
@@ -8910,7 +8956,9 @@
       "effect": "速度",
       "set": "感情の花火",
       "detailPath": "content/data/relic_kb_details/73818.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ17"
+      ],
       "setId": "68924"
     },
     {
@@ -8936,7 +8984,9 @@
       "effect": "速度",
       "set": "水に沈む思い",
       "detailPath": "content/data/relic_kb_details/73616.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ5"
+      ],
       "setId": "68923"
     },
     {
@@ -8949,7 +8999,9 @@
       "effect": "物理熟知",
       "set": "感情の花火",
       "detailPath": "content/data/relic_kb_details/73816.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ7"
+      ],
       "setId": "68924"
     },
     {
@@ -8962,7 +9014,9 @@
       "effect": "ダメージ増加(%)",
       "set": "退屈凌ぎにもの探し",
       "detailPath": "content/data/relic_kb_details/73218.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ16"
+      ],
       "setId": "68921"
     },
     {
@@ -8975,7 +9029,9 @@
       "effect": "物理耐性",
       "set": "誰かの視線",
       "detailPath": "content/data/relic_kb_details/73416.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ8"
+      ],
       "setId": "68922"
     },
     {
@@ -8988,7 +9044,9 @@
       "effect": "防御力",
       "set": "感情の花火",
       "detailPath": "content/data/relic_kb_details/73817.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ12"
+      ],
       "setId": "68924"
     },
     {
@@ -9001,7 +9059,9 @@
       "effect": "攻撃力",
       "set": "記録された物語",
       "detailPath": "content/data/relic_kb_details/73017.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ9"
+      ],
       "setId": "68920"
     },
     {
@@ -9014,7 +9074,9 @@
       "effect": "体力",
       "set": "誰かの視線",
       "detailPath": "content/data/relic_kb_details/73418.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ18"
+      ],
       "setId": "68922"
     },
     {
@@ -9027,7 +9089,9 @@
       "effect": "体力",
       "set": "水に沈む思い",
       "detailPath": "content/data/relic_kb_details/73619.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ15"
+      ],
       "setId": "68923"
     },
     {
@@ -9040,7 +9104,9 @@
       "effect": "防御力",
       "set": "退屈凌ぎにもの探し",
       "detailPath": "content/data/relic_kb_details/73219.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ6"
+      ],
       "setId": "68921"
     },
     {
@@ -9053,7 +9119,9 @@
       "effect": "体力",
       "set": "記録された物語",
       "detailPath": "content/data/relic_kb_details/73018.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ4"
+      ],
       "setId": "68920"
     },
     {
@@ -9079,7 +9147,9 @@
       "effect": "速度",
       "set": "退屈凌ぎにもの探し",
       "detailPath": "content/data/relic_kb_details/73216.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ11"
+      ],
       "setId": "68921"
     },
     {
@@ -9092,7 +9162,9 @@
       "effect": "体力(%)",
       "set": "感情の花火",
       "detailPath": "content/data/relic_kb_details/73819.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ2"
+      ],
       "setId": "68924"
     },
     {
@@ -9105,7 +9177,9 @@
       "effect": "ダメージ増加(%)",
       "set": "雲を縁取る逆光",
       "detailPath": "content/data/relic_kb_details/687587.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ11"
+      ],
       "setId": "68620"
     },
     {
@@ -9118,7 +9192,9 @@
       "effect": "ダメージ抵抗(%)",
       "set": "初花火のように",
       "detailPath": "content/data/relic_kb_details/687605.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ14"
+      ],
       "setId": "68624"
     },
     {
@@ -9131,7 +9207,9 @@
       "effect": "ダメージ増加(%)",
       "set": "疾風の旅立つ",
       "detailPath": "content/data/relic_kb_details/687596.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ15"
+      ],
       "setId": "68622"
     },
     {
@@ -9159,7 +9237,9 @@
       "effect": "効果抵抗",
       "set": "初花火のように",
       "detailPath": "content/data/relic_kb_details/687603.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ4"
+      ],
       "setId": "68624"
     },
     {
@@ -9187,7 +9267,9 @@
       "effect": "効果命中",
       "set": "幽夜に溺れて",
       "detailPath": "content/data/relic_kb_details/687591.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ8"
+      ],
       "setId": "68621"
     },
     {
@@ -9200,7 +9282,9 @@
       "effect": "ダメージ抵抗(%)",
       "set": "雲を縁取る逆光",
       "detailPath": "content/data/relic_kb_details/687588.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ16"
+      ],
       "setId": "68620"
     },
     {
@@ -9213,7 +9297,9 @@
       "effect": "属性耐性",
       "set": "雲を縁取る逆光",
       "detailPath": "content/data/relic_kb_details/687589.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ6"
+      ],
       "setId": "68620"
     },
     {
@@ -9226,7 +9312,9 @@
       "effect": "攻撃力",
       "set": "幽夜に溺れて",
       "detailPath": "content/data/relic_kb_details/687590.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ18"
+      ],
       "setId": "68621"
     },
     {
@@ -9239,7 +9327,9 @@
       "effect": "属性熟知",
       "set": "幽夜に溺れて",
       "detailPath": "content/data/relic_kb_details/687592.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ13"
+      ],
       "setId": "68621"
     },
     {
@@ -9265,7 +9355,9 @@
       "effect": "効果命中",
       "set": "海の収集",
       "detailPath": "content/data/relic_kb_details/687598.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ12"
+      ],
       "setId": "68623"
     },
     {
@@ -9278,7 +9370,9 @@
       "effect": "属性熟知",
       "set": "疾風の旅立つ",
       "detailPath": "content/data/relic_kb_details/687597.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ5"
+      ],
       "setId": "68622"
     },
     {
@@ -9291,7 +9385,9 @@
       "effect": "防御力(%)",
       "set": "疾風の旅立つ",
       "detailPath": "content/data/relic_kb_details/687595.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ10"
+      ],
       "setId": "68622"
     },
     {
@@ -9304,7 +9400,9 @@
       "effect": "体力",
       "set": "初花火のように",
       "detailPath": "content/data/relic_kb_details/687602.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ9"
+      ],
       "setId": "68624"
     },
     {
@@ -9317,7 +9415,9 @@
       "effect": "属性熟知",
       "set": "海の収集",
       "detailPath": "content/data/relic_kb_details/687600.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ7"
+      ],
       "setId": "68623"
     },
     {
@@ -9330,7 +9430,9 @@
       "effect": "物理熟知",
       "set": "海の収集",
       "detailPath": "content/data/relic_kb_details/687601.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "ハーパディ17"
+      ],
       "setId": "68623"
     },
     {
@@ -11711,7 +11813,9 @@
       "effect": "攻撃力",
       "set": "魔女見習いの必需品",
       "detailPath": "content/data/relic_kb_details/74630.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス14"
+      ],
       "setId": "69238"
     },
     {
@@ -11724,7 +11828,9 @@
       "effect": "速度",
       "set": "魔女見習いの必需品",
       "detailPath": "content/data/relic_kb_details/74629.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス9"
+      ],
       "setId": "69238"
     },
     {
@@ -11737,7 +11843,9 @@
       "effect": "体力",
       "set": "花咲く季節のように",
       "detailPath": "content/data/relic_kb_details/74431.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス18"
+      ],
       "setId": "69237"
     },
     {
@@ -11750,7 +11858,9 @@
       "effect": "体力",
       "set": "獄中作業",
       "detailPath": "content/data/relic_kb_details/74228.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス2"
+      ],
       "setId": "69236"
     },
     {
@@ -11763,7 +11873,9 @@
       "effect": "攻撃力",
       "set": "酒場の主人のとっておき",
       "detailPath": "content/data/relic_kb_details/74029.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス6"
+      ],
       "setId": "69235"
     },
     {
@@ -11776,7 +11888,9 @@
       "effect": "防御力",
       "set": "魔女見習いの必需品",
       "detailPath": "content/data/relic_kb_details/74631.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス1"
+      ],
       "setId": "69238"
     },
     {
@@ -11789,7 +11903,9 @@
       "effect": "速度",
       "set": "小さな火に託す願い",
       "detailPath": "content/data/relic_kb_details/74830.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス15"
+      ],
       "setId": "69239"
     },
     {
@@ -11802,7 +11918,9 @@
       "effect": "体力",
       "set": "小さな火に託す願い",
       "detailPath": "content/data/relic_kb_details/74831.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス4"
+      ],
       "setId": "69239"
     },
     {
@@ -11828,7 +11946,9 @@
       "effect": "体力",
       "set": "酒場の主人のとっておき",
       "detailPath": "content/data/relic_kb_details/74028.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス10"
+      ],
       "setId": "69235"
     },
     {
@@ -11841,7 +11961,9 @@
       "effect": "体力",
       "set": "獄中作業",
       "detailPath": "content/data/relic_kb_details/74231.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス17"
+      ],
       "setId": "69236"
     },
     {
@@ -11854,7 +11976,9 @@
       "effect": "防御力",
       "set": "花咲く季節のように",
       "detailPath": "content/data/relic_kb_details/74429.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス8"
+      ],
       "setId": "69237"
     },
     {
@@ -11867,7 +11991,9 @@
       "effect": "防御力",
       "set": "獄中作業",
       "detailPath": "content/data/relic_kb_details/74229.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス7"
+      ],
       "setId": "69236"
     },
     {
@@ -11880,7 +12006,9 @@
       "effect": "速度",
       "set": "酒場の主人のとっておき",
       "detailPath": "content/data/relic_kb_details/74030.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス11"
+      ],
       "setId": "69235"
     },
     {
@@ -11893,7 +12021,9 @@
       "effect": "防御力",
       "set": "酒場の主人のとっておき",
       "detailPath": "content/data/relic_kb_details/74031.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス16"
+      ],
       "setId": "69235"
     },
     {
@@ -11906,7 +12036,9 @@
       "effect": "速度",
       "set": "獄中作業",
       "detailPath": "content/data/relic_kb_details/74230.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス12"
+      ],
       "setId": "69236"
     },
     {
@@ -11932,7 +12064,9 @@
       "effect": "攻撃力",
       "set": "花咲く季節のように",
       "detailPath": "content/data/relic_kb_details/74430.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス13"
+      ],
       "setId": "69237"
     },
     {
@@ -11945,7 +12079,9 @@
       "effect": "速度",
       "set": "花咲く季節のように",
       "detailPath": "content/data/relic_kb_details/74428.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス3"
+      ],
       "setId": "69237"
     },
     {
@@ -11958,7 +12094,9 @@
       "effect": "攻撃力",
       "set": "小さな火に託す願い",
       "detailPath": "content/data/relic_kb_details/74828.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス5"
+      ],
       "setId": "69239"
     },
     {
@@ -11971,7 +12109,9 @@
       "effect": "攻撃力",
       "set": "極寒の悲しみ",
       "detailPath": "content/data/relic_kb_details/73629.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス8"
+      ],
       "setId": "68938"
     },
     {
@@ -11984,7 +12124,9 @@
       "effect": "速度",
       "set": "極寒の悲しみ",
       "detailPath": "content/data/relic_kb_details/73630.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス13"
+      ],
       "setId": "68938"
     },
     {
@@ -11997,7 +12139,9 @@
       "effect": "物理熟知",
       "set": "懲戒の苦しみ",
       "detailPath": "content/data/relic_kb_details/73229.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス6"
+      ],
       "setId": "68936"
     },
     {
@@ -12010,7 +12154,9 @@
       "effect": "攻撃力",
       "set": "信仰の喜び",
       "detailPath": "content/data/relic_kb_details/73030.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス10"
+      ],
       "setId": "68935"
     },
     {
@@ -12023,7 +12169,9 @@
       "effect": "攻撃力",
       "set": "懲戒の苦しみ",
       "detailPath": "content/data/relic_kb_details/73228.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス1"
+      ],
       "setId": "68936"
     },
     {
@@ -12049,7 +12197,9 @@
       "effect": "防御力",
       "set": "軽やかな喜び",
       "detailPath": "content/data/relic_kb_details/73429.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス7"
+      ],
       "setId": "68937"
     },
     {
@@ -12062,7 +12212,9 @@
       "effect": "防御力",
       "set": "懲戒の苦しみ",
       "detailPath": "content/data/relic_kb_details/73230.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス11"
+      ],
       "setId": "68936"
     },
     {
@@ -12075,7 +12227,9 @@
       "effect": "速度",
       "set": "極寒の悲しみ",
       "detailPath": "content/data/relic_kb_details/73631.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス18"
+      ],
       "setId": "68938"
     },
     {
@@ -12088,7 +12242,9 @@
       "effect": "体力",
       "set": "燃え盛る想い",
       "detailPath": "content/data/relic_kb_details/73828.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス4"
+      ],
       "setId": "68939"
     },
     {
@@ -12101,7 +12257,9 @@
       "effect": "防御力",
       "set": "燃え盛る想い",
       "detailPath": "content/data/relic_kb_details/73829.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス9"
+      ],
       "setId": "68939"
     },
     {
@@ -12127,7 +12285,9 @@
       "effect": "速度",
       "set": "信仰の喜び",
       "detailPath": "content/data/relic_kb_details/73029.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス5"
+      ],
       "setId": "68935"
     },
     {
@@ -12140,7 +12300,9 @@
       "effect": "体力",
       "set": "軽やかな喜び",
       "detailPath": "content/data/relic_kb_details/73431.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス17"
+      ],
       "setId": "68937"
     },
     {
@@ -12153,7 +12315,9 @@
       "effect": "速度",
       "set": "信仰の喜び",
       "detailPath": "content/data/relic_kb_details/73031.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス15"
+      ],
       "setId": "68935"
     },
     {
@@ -12166,7 +12330,9 @@
       "effect": "攻撃力",
       "set": "懲戒の苦しみ",
       "detailPath": "content/data/relic_kb_details/73231.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス16"
+      ],
       "setId": "68936"
     },
     {
@@ -12179,7 +12345,9 @@
       "effect": "ダメージ増加(%)",
       "set": "軽やかな喜び",
       "detailPath": "content/data/relic_kb_details/73428.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス2"
+      ],
       "setId": "68937"
     },
     {
@@ -12192,7 +12360,9 @@
       "effect": "速度",
       "set": "燃え盛る想い",
       "detailPath": "content/data/relic_kb_details/73830.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス14"
+      ],
       "setId": "68939"
     },
     {
@@ -12205,7 +12375,9 @@
       "effect": "攻撃力",
       "set": "極寒の悲しみ",
       "detailPath": "content/data/relic_kb_details/73628.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス3"
+      ],
       "setId": "68938"
     },
     {
@@ -12218,7 +12390,9 @@
       "effect": "攻撃力",
       "set": "軽やかな喜び",
       "detailPath": "content/data/relic_kb_details/73430.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス12"
+      ],
       "setId": "68937"
     },
     {
@@ -12231,7 +12405,9 @@
       "effect": "攻撃力",
       "set": "凍てつく海流",
       "detailPath": "content/data/relic_kb_details/72629.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス7"
+      ],
       "setId": "68638"
     },
     {
@@ -12245,7 +12421,9 @@
       "effectProvisional": true,
       "set": "神の加護を願う祈り",
       "detailPath": "content/data/relic_kb_details/72029.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス4"
+      ],
       "setId": "68635"
     },
     {
@@ -12258,7 +12436,9 @@
       "effect": "会心抵抗(%)",
       "set": "王の末路",
       "detailPath": "content/data/relic_kb_details/72229.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス5"
+      ],
       "setId": "68636"
     },
     {
@@ -12271,7 +12451,9 @@
       "effect": "ダメージ増加(%)",
       "set": "新生への願い",
       "detailPath": "content/data/relic_kb_details/72428.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス1"
+      ],
       "setId": "68637"
     },
     {
@@ -12284,7 +12466,9 @@
       "effect": "物理耐性",
       "set": "凍てつく海流",
       "detailPath": "content/data/relic_kb_details/72631.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス17"
+      ],
       "setId": "68638"
     },
     {
@@ -12297,7 +12481,9 @@
       "effect": "ガード率(%)",
       "set": "王の末路",
       "detailPath": "content/data/relic_kb_details/72231.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス15"
+      ],
       "setId": "68636"
     },
     {
@@ -12310,7 +12496,9 @@
       "effect": "効果抵抗",
       "set": "王の末路",
       "detailPath": "content/data/relic_kb_details/72228.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス8"
+      ],
       "setId": "68636"
     },
     {
@@ -12323,7 +12511,9 @@
       "effect": "速度",
       "set": "王の末路",
       "detailPath": "content/data/relic_kb_details/72230.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス10"
+      ],
       "setId": "68636"
     },
     {
@@ -12336,7 +12526,9 @@
       "effect": "効果命中",
       "set": "響く槌の音",
       "detailPath": "content/data/relic_kb_details/72831.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス18"
+      ],
       "setId": "68639"
     },
     {
@@ -12349,7 +12541,9 @@
       "effect": "攻撃力",
       "set": "響く槌の音",
       "detailPath": "content/data/relic_kb_details/72830.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス13"
+      ],
       "setId": "68639"
     },
     {
@@ -12375,7 +12569,9 @@
       "effect": "会心抵抗(%)",
       "set": "新生への願い",
       "detailPath": "content/data/relic_kb_details/72431.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス16"
+      ],
       "setId": "68637"
     },
     {
@@ -12401,7 +12597,9 @@
       "effect": "速度",
       "set": "新生への願い",
       "detailPath": "content/data/relic_kb_details/72430.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス11"
+      ],
       "setId": "68637"
     },
     {
@@ -12414,7 +12612,9 @@
       "effect": "物理耐性",
       "set": "神の加護を願う祈り",
       "detailPath": "content/data/relic_kb_details/72030.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス9"
+      ],
       "setId": "68635"
     },
     {
@@ -12427,7 +12627,9 @@
       "effect": "体力",
       "set": "新生への願い",
       "detailPath": "content/data/relic_kb_details/72429.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス6"
+      ],
       "setId": "68637"
     },
     {
@@ -12440,7 +12642,9 @@
       "effect": "属性熟知",
       "set": "神の加護を願う祈り",
       "detailPath": "content/data/relic_kb_details/72031.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス14"
+      ],
       "setId": "68635"
     },
     {
@@ -12453,7 +12657,9 @@
       "effect": "属性耐性",
       "set": "凍てつく海流",
       "detailPath": "content/data/relic_kb_details/72628.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス2"
+      ],
       "setId": "68638"
     },
     {
@@ -12466,7 +12672,9 @@
       "effect": "会心抵抗(%)",
       "set": "神の加護を願う祈り",
       "detailPath": "content/data/relic_kb_details/72028.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス3"
+      ],
       "setId": "68635"
     },
     {
@@ -12479,7 +12687,9 @@
       "effect": "効果抵抗",
       "set": "凍てつく海流",
       "detailPath": "content/data/relic_kb_details/72630.json",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "イグニス12"
+      ],
       "setId": "68638"
     },
     {
@@ -15101,7 +15311,9 @@
       "element": "光親和性",
       "effect": "攻撃力",
       "set": "神匠の輝き",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ4"
+      ],
       "setId": "68650"
     },
     {
@@ -15113,7 +15325,9 @@
       "element": "光親和性",
       "effect": "会心率(%)",
       "set": "神匠の輝き",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ8"
+      ],
       "setId": "68650"
     },
     {
@@ -15125,7 +15339,9 @@
       "element": "光親和性",
       "effect": "効果命中",
       "set": "神匠の輝き",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ13"
+      ],
       "setId": "68650"
     },
     {
@@ -15137,7 +15353,9 @@
       "element": "光親和性",
       "effect": "属性熟知",
       "set": "神匠の輝き",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ17"
+      ],
       "setId": "68650"
     },
     {
@@ -15149,7 +15367,9 @@
       "element": "闇親和性",
       "effect": "基礎防御力(%)",
       "set": "静寂に逝く命",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ5"
+      ],
       "setId": "68651"
     },
     {
@@ -15161,7 +15381,9 @@
       "element": "闇親和性",
       "effect": "ダメージ増加(%)",
       "set": "静寂に逝く命",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ9"
+      ],
       "setId": "68651"
     },
     {
@@ -15173,7 +15395,9 @@
       "element": "闇親和性",
       "effect": "効果命中",
       "set": "静寂に逝く命",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ14"
+      ],
       "setId": "68651"
     },
     {
@@ -15185,7 +15409,9 @@
       "element": "闇親和性",
       "effect": "属性熟知",
       "set": "静寂に逝く命",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ18"
+      ],
       "setId": "68651"
     },
     {
@@ -15197,7 +15423,9 @@
       "element": "風親和性",
       "effect": "ガード率(%)",
       "set": "夢渡りの風",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ1"
+      ],
       "setId": "68652"
     },
     {
@@ -15209,7 +15437,9 @@
       "element": "風親和性",
       "effect": "ダメージ抵抗(%)",
       "set": "夢渡りの風",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ6"
+      ],
       "setId": "68652"
     },
     {
@@ -15221,7 +15451,9 @@
       "element": "風親和性",
       "effect": "防御力",
       "set": "夢渡りの風",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ10"
+      ],
       "setId": "68652"
     },
     {
@@ -15233,7 +15465,9 @@
       "element": "風親和性",
       "effect": "会心抵抗(%)",
       "set": "夢渡りの風",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ15"
+      ],
       "setId": "68652"
     },
     {
@@ -15245,7 +15479,9 @@
       "element": "水親和性",
       "effect": "属性耐性",
       "set": "七海の主",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ2"
+      ],
       "setId": "68653"
     },
     {
@@ -15257,7 +15493,9 @@
       "element": "水親和性",
       "effect": "基礎攻撃力(%)",
       "set": "七海の主",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ7"
+      ],
       "setId": "68653"
     },
     {
@@ -15269,7 +15507,9 @@
       "element": "水親和性",
       "effect": "効果抵抗",
       "set": "七海の主",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ11"
+      ],
       "setId": "68653"
     },
     {
@@ -15281,7 +15521,9 @@
       "element": "水親和性",
       "effect": "基礎体力(%)",
       "set": "七海の主",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ16"
+      ],
       "setId": "68653"
     },
     {
@@ -15293,7 +15535,9 @@
       "element": "火親和性",
       "effect": "速度",
       "set": "火の信仰",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ3"
+      ],
       "setId": "68654"
     },
     {
@@ -15305,7 +15549,9 @@
       "element": "火親和性",
       "effect": "物理熟知",
       "set": "火の信仰",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ12"
+      ],
       "setId": "68654"
     },
     {
@@ -15341,7 +15587,9 @@
       "element": "光親和性",
       "effect": "防御力",
       "set": "慧眼の選定",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ5"
+      ],
       "setId": "68950"
     },
     {
@@ -15353,7 +15601,9 @@
       "element": "光親和性",
       "effect": "体力",
       "set": "慧眼の選定",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ9"
+      ],
       "setId": "68950"
     },
     {
@@ -15365,7 +15615,9 @@
       "element": "光親和性",
       "effect": "物理熟知",
       "set": "慧眼の選定",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ14"
+      ],
       "setId": "68950"
     },
     {
@@ -15377,7 +15629,9 @@
       "element": "光親和性",
       "effect": "速度",
       "set": "慧眼の選定",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ18"
+      ],
       "setId": "68950"
     },
     {
@@ -15389,7 +15643,9 @@
       "element": "闇親和性",
       "effect": "攻撃力",
       "set": "闇の刃",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ1"
+      ],
       "setId": "68951"
     },
     {
@@ -15401,7 +15657,9 @@
       "element": "闇親和性",
       "effect": "体力",
       "set": "闇の刃",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ6"
+      ],
       "setId": "68951"
     },
     {
@@ -15413,7 +15671,9 @@
       "element": "闇親和性",
       "effect": "属性耐性",
       "set": "闇の刃",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ10"
+      ],
       "setId": "68951"
     },
     {
@@ -15425,7 +15685,9 @@
       "element": "闇親和性",
       "effect": "速度",
       "set": "闇の刃",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ15"
+      ],
       "setId": "68951"
     },
     {
@@ -15437,7 +15699,9 @@
       "element": "風親和性",
       "effect": "防御力",
       "set": "森族の風",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ2"
+      ],
       "setId": "68952"
     },
     {
@@ -15449,7 +15713,9 @@
       "element": "風親和性",
       "effect": "速度",
       "set": "森族の風",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ7"
+      ],
       "setId": "68952"
     },
     {
@@ -15461,7 +15727,9 @@
       "element": "風親和性",
       "effect": "攻撃力",
       "set": "森族の風",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ11"
+      ],
       "setId": "68952"
     },
     {
@@ -15473,7 +15741,9 @@
       "element": "風親和性",
       "effect": "体力",
       "set": "森族の風",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ16"
+      ],
       "setId": "68952"
     },
     {
@@ -15485,7 +15755,9 @@
       "element": "水親和性",
       "effect": "防御力",
       "set": "深海の工芸",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ3"
+      ],
       "setId": "68953"
     },
     {
@@ -15497,7 +15769,9 @@
       "element": "水親和性",
       "effect": "基礎速度(%)",
       "set": "深海の工芸",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ8"
+      ],
       "setId": "68953"
     },
     {
@@ -15509,7 +15783,9 @@
       "element": "水親和性",
       "effect": "ダメージ増加(%)",
       "set": "深海の工芸",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ12"
+      ],
       "setId": "68953"
     },
     {
@@ -15521,7 +15797,9 @@
       "element": "水親和性",
       "effect": "効果命中",
       "set": "深海の工芸",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ17"
+      ],
       "setId": "68953"
     },
     {
@@ -15533,7 +15811,9 @@
       "element": "火親和性",
       "effect": "属性熟知",
       "set": "灼熱の鉱夫",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ4"
+      ],
       "setId": "68954"
     },
     {
@@ -15545,7 +15825,9 @@
       "element": "火親和性",
       "effect": "攻撃力",
       "set": "灼熱の鉱夫",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ13"
+      ],
       "setId": "68954"
     },
     {
@@ -15581,7 +15863,9 @@
       "element": "光親和性",
       "effect": "体力",
       "set": "黄金の加護",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ1"
+      ],
       "setId": "69250"
     },
     {
@@ -15593,7 +15877,9 @@
       "element": "光親和性",
       "effect": "攻撃力",
       "set": "黄金の加護",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ6"
+      ],
       "setId": "69250"
     },
     {
@@ -15605,7 +15891,9 @@
       "element": "光親和性",
       "effect": "速度",
       "set": "黄金の加護",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ10"
+      ],
       "setId": "69250"
     },
     {
@@ -15617,7 +15905,9 @@
       "element": "光親和性",
       "effect": "防御力",
       "set": "黄金の加護",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ15"
+      ],
       "setId": "69250"
     },
     {
@@ -15629,7 +15919,9 @@
       "element": "闇親和性",
       "effect": "攻撃力",
       "set": "魔法使いの遺産",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ2"
+      ],
       "setId": "69251"
     },
     {
@@ -15641,7 +15933,9 @@
       "element": "闇親和性",
       "effect": "速度",
       "set": "魔法使いの遺産",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ7"
+      ],
       "setId": "69251"
     },
     {
@@ -15653,7 +15947,9 @@
       "element": "闇親和性",
       "effect": "防御力",
       "set": "魔法使いの遺産",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ11"
+      ],
       "setId": "69251"
     },
     {
@@ -15665,7 +15961,9 @@
       "element": "闇親和性",
       "effect": "体力",
       "set": "魔法使いの遺産",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ16"
+      ],
       "setId": "69251"
     },
     {
@@ -15677,7 +15975,9 @@
       "element": "風親和性",
       "effect": "速度",
       "set": "自然の恵み",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ3"
+      ],
       "setId": "69252"
     },
     {
@@ -15689,7 +15989,9 @@
       "element": "風親和性",
       "effect": "防御力",
       "set": "自然の恵み",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ8"
+      ],
       "setId": "69252"
     },
     {
@@ -15701,7 +16003,9 @@
       "element": "風親和性",
       "effect": "攻撃力",
       "set": "自然の恵み",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ12"
+      ],
       "setId": "69252"
     },
     {
@@ -15713,7 +16017,9 @@
       "element": "風親和性",
       "effect": "体力",
       "set": "自然の恵み",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ17"
+      ],
       "setId": "69252"
     },
     {
@@ -15725,7 +16031,9 @@
       "element": "水親和性",
       "effect": "防御力",
       "set": "命の痕跡",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ4"
+      ],
       "setId": "69253"
     },
     {
@@ -15737,7 +16045,9 @@
       "element": "水親和性",
       "effect": "体力",
       "set": "命の痕跡",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ9"
+      ],
       "setId": "69253"
     },
     {
@@ -15749,7 +16059,9 @@
       "element": "水親和性",
       "effect": "攻撃力",
       "set": "命の痕跡",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ13"
+      ],
       "setId": "69253"
     },
     {
@@ -15761,7 +16073,9 @@
       "element": "水親和性",
       "effect": "速度",
       "set": "命の痕跡",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ18"
+      ],
       "setId": "69253"
     },
     {
@@ -15773,7 +16087,9 @@
       "element": "火親和性",
       "effect": "攻撃力",
       "set": "温もりのテーブル",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ5"
+      ],
       "setId": "69254"
     },
     {
@@ -15785,7 +16101,9 @@
       "element": "火親和性",
       "effect": "防御力",
       "set": "温もりのテーブル",
-      "acquisitionAreas": [],
+      "acquisitionAreas": [
+        "エポルシ14"
+      ],
       "setId": "69254"
     },
     {
@@ -18334,6 +18652,64 @@
       "rarity": "SR",
       "element": "水親和性",
       "effect": "体力",
+      "set": "",
+      "acquisitionAreas": []
+    },
+    {
+      "id": "61026",
+      "name": "リモコン",
+      "sourceName": "遥控器",
+      "category": "other",
+      "rarity": "UR",
+      "element": "光親和性",
+      "effect": "攻撃力(%)",
+      "set": "",
+      "acquisitionAreas": [],
+      "collaboration": "とある科学の超電磁砲T"
+    },
+    {
+      "id": "61027",
+      "name": "ゲコ太キーホルダー",
+      "sourceName": "呱太挂件",
+      "category": "other",
+      "rarity": "UR",
+      "element": "光親和性",
+      "effect": "速度",
+      "set": "",
+      "acquisitionAreas": [],
+      "collaboration": "とある科学の超電磁砲T"
+    },
+    {
+      "id": "62217",
+      "name": "風紀委員の腕章",
+      "sourceName": "风纪委员臂章",
+      "category": "other",
+      "rarity": "SR",
+      "element": "風親和性",
+      "effect": "速度",
+      "set": "",
+      "acquisitionAreas": [],
+      "collaboration": "とある科学の超電磁砲T"
+    },
+    {
+      "id": "61120",
+      "name": "紫桜のかんざし",
+      "sourceName": "紫樱花饰",
+      "category": "other",
+      "rarity": "UR",
+      "element": "闇親和性",
+      "effect": "体力(%)",
+      "set": "",
+      "acquisitionAreas": []
+    },
+    {
+      "id": "61224",
+      "name": "落桜コーヒーマシン",
+      "sourceName": "落樱咖啡机",
+      "category": "other",
+      "rarity": "UR",
+      "element": "風親和性",
+      "effect": "会心抵抗",
       "set": "",
       "acquisitionAreas": []
     }

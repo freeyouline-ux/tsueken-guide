@@ -72,6 +72,7 @@ const loadRelicCatalogue = (() => {
       item.categoryName + ' ／ ' + item.rarity + ' ／ ' + item.element,
       '主効果：' + item.effect + (item.effectProvisional ? ' ※参考訳' : ''),
       ...(item.set ? ['セット：' + item.set] : []),
+      ...(item.collaboration ? ['コラボ：' + item.collaboration] : []),
     ]);
     info.textContent = '詳細を読み込んでいます…';
     if (!dialog.open) {
@@ -88,7 +89,8 @@ const loadRelicCatalogue = (() => {
       if (!detail) {
         info.textContent = '詳細情報は未掲載です。';
       } else {
-        info.textContent = detail.fromSupplement && detail.effects?.length && !detail.effectsAreCandidates && item.id !== '61419' ? '効果の数値はレベル1・★0です。' : '';
+        const hasInitialValues = detail.levelOneUnstarred || (detail.fromSupplement && detail.effects?.length && !detail.effectsAreCandidates && item.id !== '61419');
+        info.textContent = hasInitialValues ? '効果の数値はレベル1・★0です。' : '';
         detailSection('効果と数値', detail.effectUnidentified ? ['効果未特定'] : detail.effects);
         detailSection('セット効果', detail.setEffects);
         detailSection('セットの遺物', detail.memberIds, (line, id) => {
@@ -570,7 +572,7 @@ const loadRelicCatalogue = (() => {
         ...item,
         categoryName: categories.get(item.category),
         acquisitionAreas: item.acquisitionAreas || [],
-        search: normalize([item.id, item.name, item.sourceName, item.effect, item.set].join(' ')),
+        search: normalize([item.id, item.name, item.sourceName, item.effect, item.set, item.collaboration].join(' ')),
       }));
       addOptions(category, categories);
       addOptions(country, [...countryNames.values()].map(name => [name, name]));
