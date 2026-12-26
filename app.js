@@ -117,6 +117,7 @@ const recurringArtworkByName = new Map([
  ['ラッキースクラッチ', 'lucky-scratch'],
 ]);
 function recurringArtwork(e){
+ if(e.id===261)return 'railgun';
  return e.type==='秘宝'?'treasure':recurringArtworkByName.get(e.name)||'';
 }
 function timelineArtworkAttribute(e){

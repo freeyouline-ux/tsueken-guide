@@ -22,6 +22,7 @@ const DUNGEON_ART = new Set([0,1,2,3,5,6,7,9,11,13,14,15,17,19,21,23,24,25,26,28
 const MAP_ART = new Set([4,8]);
 const BEAST_ART = new Set([12,20,251,252,253]);
 function artwork(e) {
+  if (e.id === 261) return 'assets/events/railgun.png';
   const folder = e.type === 'ダンジョン' && DUNGEON_ART.has(e.id) ? 'dungeons'
     : e.type === 'マップ' && MAP_ART.has(e.id) ? 'maps'
     : e.type === '幻獣追加' && BEAST_ART.has(e.id) ? 'beasts' : '';
@@ -127,9 +128,11 @@ function eventPage(e, related) {
   }
   const note = e.note ? `<h2>備考</h2><p>${itemText(e.note)}</p>` : '';
   const art = artwork(e);
-  const hero = art ? `<img class="hero" src="../${art}" alt="${esc(e.name)}">` : '';
+  const hero = art ? `<img class="hero" src="../${art}" alt="${esc(e.name)}"${e.id === 261 ? ' width="567" height="166"' : ''}>` : '';
   const official = e.officialPostId
     ? `<p><a href="https://x.com/tsueken_JP/status/${esc(e.officialPostId)}" rel="noopener">公式Xの投稿を見る</a></p>` : '';
+  const special = e.specialPage
+    ? `<p><a href="../${esc(e.specialPage)}">${esc(e.specialPageTitle || '特集ページ')}を見る</a></p>` : '';
   const rel = related.length
     ? `<h2>同じシーズンの項目</h2><ul>${related.map(r => `<li><a href="${r.id}.html">${esc(r.name)}</a>（${esc(r.type)}）</li>`).join('')}</ul>` : '';
   return head(title, description(e), url, art ? `${SITE}/${art}` : '') + `<body>${HEADER}<main class="static-page">
@@ -138,7 +141,7 @@ function eventPage(e, related) {
 ${hero}
 <p>${intro(e)}</p>
 <table>${rows.join('')}</table>
-${powerTable}${note}${official}${rel}
+${powerTable}${note}${official}${special}${rel}
 </main>${FOOTER}</body></html>
 `;
 }
@@ -172,7 +175,7 @@ for (const e of events) {
 }
 writeFileSync(join(outDir, 'index.html'), indexPage());
 
-const urls = [`${SITE}/`, `${SITE}/events/`, `${SITE}/updates.html`, `${SITE}/synchro.html`, `${SITE}/pets.html`, `${SITE}/skills.html`, `${SITE}/relic.html`, `${SITE}/equipment.html`, `${SITE}/companions.html`, `${SITE}/monster.html`, `${SITE}/cooking.html`, `${SITE}/destiny.html`, ...events.map(e => `${SITE}/events/${e.id}.html`)];
+const urls = [`${SITE}/`, `${SITE}/events/`, `${SITE}/updates.html`, `${SITE}/synchro.html`, `${SITE}/pets.html`, `${SITE}/skills.html`, `${SITE}/relic.html`, `${SITE}/equipment.html`, `${SITE}/companions.html`, `${SITE}/monster.html`, `${SITE}/cooking.html`, `${SITE}/destiny.html`, `${SITE}/collab.html`, ...events.map(e => `${SITE}/events/${e.id}.html`)];
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`
   + urls.map(u => `  <url><loc>${u}</loc><lastmod>${today}</lastmod></url>`).join('\n')
   + `\n</urlset>\n`;

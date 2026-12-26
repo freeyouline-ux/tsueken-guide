@@ -746,3 +746,11 @@ main {
 .server-notice-dialog h3, .server-notice-dialog p { margin: 0; }
 .server-notice-dialog label { display: grid; gap: 4px; }
 .server-notice-dialog textarea { resize: vertical; }
+.official-collab { margin-top: 20px; }
+.official-collab h2 { font-size: 1.1rem; margin: 0 0 10px; }
+.official-collab-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.official-collab-list li { display: flex; align-items: center; gap: 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); padding: 6px 10px; }
+.official-collab-list img { width: 120px; height: auto; border-radius: 6px; flex: none; }
+.official-collab-list img.logo-thumb { background: #3a3f4a; padding: 4px; box-sizing: border-box; }
+.official-collab-list .oc-meta { display: grid; flex: 1; }
+.official-collab-list .oc-meta span { font-size: .85rem; opacity: .8; }
