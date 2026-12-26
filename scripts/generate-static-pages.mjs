@@ -151,7 +151,7 @@ function indexPage() {
   const desc = '『杖と剣の伝説』のダンジョン、イベント、ガチャ、マップ、幻獣追加、転職・解放の一覧。各項目の登場シーズンと条件を確認できます。';
   const seasons = [...new Set(events.map(e => e.season))].sort();
   const body = seasons.map(s => {
-    const items = events.filter(e => e.season === s)
+    const items = events.filter(e => e.season === s && !e.excludeFromIndex)
       .sort((a, b) => (displayDay(a) ?? 0) - (displayDay(b) ?? 0))
       .map(e => `<li><a href="${e.id}.html">${esc(e.name)}</a>（${esc(e.type)}${e.fixedDate && e.endAt ? '・' + esc(e.fixedDate.replaceAll('-', '/')) + '開始' : displayDay(e) ? '・' + displayDay(e) + '日目' : ''}）</li>`).join('');
     return `<h2>${esc(s)}シーズン</h2><ul>${items}</ul>`;
