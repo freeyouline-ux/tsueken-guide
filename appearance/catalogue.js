@@ -33,7 +33,7 @@ function imageCard(image, name, info) {
 }
 
 async function main() {
-  const files = ["catalogue.json?v=wardrobe-1", "looks.json?v=wardrobe-1",
+  const files = ["catalogue.json?v=clothing-names-1", "looks.json?v=wardrobe-1",
     "equipped-looks.json?v=wardrobe-1", "part-samples.json?v=wardrobe-1"];
   const responses = await Promise.all(files.map(file => fetch(file)));
   if (responses.some(response=>!response.ok)) throw new Error("一覧を読み込めませんでした。");
@@ -88,12 +88,13 @@ async function main() {
     }
   }
   const outfitCard = (look, job) => {
+    const clothing = catalogue.items[look.body]?.name;
     if (!look.job) {
-      return imageCard(look.file, `${gender[look.sex]}の着用例`,
-        look.singleItem ? "衣装のみ" : look.missing.length ? "一部のパーツはアイコンで掲載" : job ? "衣装のみ" : "");
+      const note = look.singleItem || job ? "衣装のみ" : look.missing.length ? "一部のパーツはアイコンで掲載" : "";
+      return imageCard(look.file, `${gender[look.sex]}の着用例`, [clothing,note].filter(Boolean).join(" · "));
     }
-    const labels = [look.main,look.sub].filter(Boolean)
-      .map(id=>catalogue.items[id]).map(item=>item.name ?? item.part);
+    const labels = [clothing,...[look.main,look.sub].filter(Boolean)
+      .map(id=>catalogue.items[id]).map(item=>item.name ?? item.part)].filter(Boolean);
     if (look.missingMain || look.missingSub) labels.push("一部の武器は描画素材未取得");
     if (look.baseClothing) labels.push("標準衣装");
     return imageCard(look.file,`${gender[look.sex]} · ${professions[look.job]}`,labels.join(" · "));
