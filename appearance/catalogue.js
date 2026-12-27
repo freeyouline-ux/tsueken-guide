@@ -32,8 +32,8 @@ function imageCard(image, name, info) {
 }
 
 async function main() {
-  const files = ["catalogue.json?v=champion-1", "looks.json?v=series-outfits-1",
-    "equipped-looks.json?v=series-outfits-1", "part-samples.json?v=champion-1"];
+  const files = ["catalogue.json?v=hair-order-1", "looks.json?v=series-outfits-1",
+    "equipped-looks.json?v=series-outfits-1", "part-samples.json?v=hair-order-1"];
   const responses = await Promise.all(files.map(file => fetch(file)));
   if (responses.some(response=>!response.ok)) throw new Error("一覧を読み込めませんでした。");
   const [catalogue,looks,equipped,partSamples] = await Promise.all(responses.map(response=>response.json()));
@@ -65,7 +65,7 @@ async function main() {
     if (!mixer.open) mixer.showModal();
     mixStatus.textContent = "着せ替え用の素材を読み込み中…";
     try {
-      initializeMix ??= import("./mix-preview.js?v=champion-1").then(module=>module.createMixPreview(catalogue));
+      initializeMix ??= import("./mix-preview.js?v=hair-order-1").then(module=>module.createMixPreview(catalogue));
       const select = await initializeMix;
       if (mixer.open && request===opening) select({
         key,
@@ -154,7 +154,7 @@ async function main() {
             preview.addEventListener("click", () => {
               document.querySelector("#part-sample-title").textContent = name;
               sampleGallery.replaceChildren(...samples.map(([sampleSex, file]) =>
-                imageCard(part.part === "背飾り" ? file + "?v=back-2" : file,
+                imageCard(part.part === "背飾り" ? file + "?v=back-fitting-1" : file,
                   gender[sampleSex], part.part === "背飾り" && part.image ? "パーツ画像を使った着用イメージ" : "")));
               sampleDialog.showModal();
             });
