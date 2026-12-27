@@ -3,6 +3,7 @@ const seriesList = document.querySelector("#series");
 const filter = document.querySelector("#filters");
 const gender = { 0: "男性", 1: "女性" };
 const professions = {knight:"騎士",fighter:"剣闘士",sorcerer:"ソーサラー",sage:"賢者"};
+const weaponParts = new Set(["剣","杖","盾","バトルグローブ","法書","魔導水晶"]);
 
 function element(tag, text, className) {
   const node = document.createElement(tag);
@@ -32,8 +33,8 @@ function imageCard(image, name, info) {
 }
 
 async function main() {
-  const files = ["catalogue.json?v=related-sets-1", "looks.json?v=related-sets-1",
-    "equipped-looks.json?v=related-sets-1", "part-samples.json?v=related-sets-1"];
+  const files = ["catalogue.json?v=event-sets-1", "looks.json?v=event-sets-1",
+    "equipped-looks.json?v=event-sets-1", "part-samples.json?v=event-sets-1"];
   const responses = await Promise.all(files.map(file => fetch(file)));
   if (responses.some(response=>!response.ok)) throw new Error("一覧を読み込めませんでした。");
   const [catalogue,looks,equipped,partSamples] = await Promise.all(responses.map(response=>response.json()));
@@ -47,7 +48,7 @@ async function main() {
       ids:visibleItems.map(item=>item.id).filter(id=>!classified.has(id)),
     }],
   };
-  const sectionOrder = ["ガチャ","イベント","界域ショップ","コラボ"];
+  const sectionOrder = ["ガチャ","イベント","界域ショップ","コラボ","配布"];
   const sectionRank = section => {
     const index = sectionOrder.indexOf(section.title.replace(/[【】]/g, ""));
     return index < 0 ? sectionOrder.length : index;
@@ -67,15 +68,15 @@ async function main() {
   const mixStatus = document.querySelector("#mix-status");
   let initializeMix;
   let opening = 0;
-  async function openMix(key = null) {
+  async function openMix(ids = null) {
     const request = ++opening;
     if (!mixer.open) mixer.showModal();
     mixStatus.textContent = "着せ替え用の素材を読み込み中…";
     try {
-      initializeMix ??= import("./mix-preview.js?v=related-sets-1").then(module=>module.createMixPreview(catalogue));
+      initializeMix ??= import("./mix-preview.js?v=event-sets-1").then(module=>module.createMixPreview(catalogue));
       const select = await initializeMix;
       if (mixer.open && request===opening) select({
-        key,
+        ids,
         sex:document.querySelector("#sex").value,
         job:document.querySelector("#job").value,
       });
@@ -103,12 +104,13 @@ async function main() {
     const result = document.createDocumentFragment();
     let seriesCount = 0;
     function renderSeries(series, cards, groupName = "") {
-      const seriesMatches = [series.title,groupName].some(name=>name.normalize("NFKC").toLowerCase().includes(term));
+      const seriesMatches = [series.title,groupName]
+        .some(name=>name.normalize("NFKC").toLowerCase().includes(term));
       const containsOutfit = series.ids.some(id=>catalogue.items[id].part==="衣装");
       const parts = series.ids.map(id => catalogue.items[id]).filter(item =>
         (!sex || item.sexes.includes(Number(sex)))
         && (!job || (item.jobs.length ? item.jobs.includes(job) : item.part !== "部位未照合"))
-        && (seriesMatches || [item.name, item.part, item.sourceName, item.dropMonster, String(item.id)].some(value =>
+        && (seriesMatches || [item.name, item.part, item.sourceName, item.dropMonster, String(item.id), ...(item.distribution ?? [])].some(value =>
           value?.normalize("NFKC").toLowerCase().includes(term))));
       if (!parts.length) return;
       seriesCount += 1;
@@ -165,6 +167,9 @@ async function main() {
             figure.querySelector("figcaption").append(element("small",amount));
             if (vip) figure.querySelector("figcaption").append(element("small","VIP冒険者限定"));
           }
+          for (const label of part.distribution ?? []) {
+            figure.querySelector("figcaption").append(element("small",label));
+          }
           figure.dataset.partId = part.id;
           const samples = Object.entries(record?.samples ?? {}).filter(([sampleSex]) => !sex || sampleSex === sex);
           if (samples.length) {
@@ -200,10 +205,10 @@ async function main() {
         detail.addEventListener("toggle", () => { if (detail.open) addParts(); });
       }
       card.append(detail);
-      if (series.key && series.title !== "シリーズ未照合") {
+      if (series.title !== "シリーズ未照合") {
         const button = element("button","このシリーズで着せ替え");
         button.type = "button";
-        button.addEventListener("click",()=>openMix(series.key));
+        button.addEventListener("click",()=>openMix(series.ids));
         card.append(button);
       }
       cards.append(card);
@@ -215,16 +220,29 @@ async function main() {
       for (const group of section.groups) {
         const cards = element("div",null,"source-cards");
         const remaining = new Set(group.ids);
+        const members = [];
         for (const series of catalogue.series) {
           if (series.title === "シリーズ未照合" && section!==other) continue;
           const ids = series.ids.filter(id=>remaining.has(id));
           if (!ids.length) continue;
           ids.forEach(id=>remaining.delete(id));
-          renderSeries({...series,ids},cards,group.title);
+          members.push({...series,ids});
         }
         if (section!==other && remaining.size) {
-          renderSeries({title:group.title,ids:[...remaining]},cards);
+          members.push({title:group.title,ids:[...remaining]});
         }
+        if (section.title==="【イベント】" && members.length===2) {
+          const outfit = members.find(member=>member.ids.some(id=>catalogue.items[id].part==="衣装"));
+          const weapons = members.find(member=>member.ids.every(id=>weaponParts.has(catalogue.items[id].part)));
+          if (outfit && weapons) {
+            members.splice(0, members.length, {
+              ...outfit,
+              title:`${outfit.title} / ${weapons.title}`,
+              ids:[...outfit.ids,...weapons.ids],
+            });
+          }
+        }
+        for (const member of members) renderSeries(member,cards,group.title);
         if (!cards.childElementCount) continue;
         if (group.title && (cards.childElementCount>1 || cards.querySelector("h2")?.textContent!==group.title)) {
           sectionNode.append(element("h3",group.title,"source-subheading"));

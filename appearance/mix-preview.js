@@ -8,7 +8,7 @@ const weapons = {
 };
 
 export async function createMixPreview(catalogue) {
-  const response = await fetch("layers.json?v=related-sets-1");
+  const response = await fetch("layers.json?v=event-sets-1");
   if (!response.ok) throw Error("着せ替え画像を読み込めませんでした。");
   const layers = await response.json();
   const dialog = document.querySelector("#mix");
@@ -46,7 +46,7 @@ export async function createMixPreview(catalogue) {
         for (const id of series.ids) {
           const item = catalogue.items[id];
           if (item.part !== expected || !layers.items[id]?.[sex.value]) continue;
-          if (series.key === preferred && !preset) preset = String(id);
+          if (preferred?.has(id) && !preset) preset = String(id);
           if (added.has(id)) continue;
           const label = item.name ?? (item.part + " " + id);
           group.append(new Option(label,id));
@@ -98,16 +98,15 @@ export async function createMixPreview(catalogue) {
     refresh();
   });
   dialog.addEventListener("click",event=>{if (event.target === dialog) dialog.close();});
-  return ({sex:gender,job:profession,key})=>{
+  return ({sex:gender,job:profession,ids})=>{
     if (gender !== "") {
       sex.value = String(gender);
-    } else if (key) {
-      const series = catalogue.series.find(row=>row.key === key);
-      const sexes = new Set(series?.ids.flatMap(id=>catalogue.items[id].part === "衣装" ? catalogue.items[id].sexes : []));
+    } else if (ids) {
+      const sexes = new Set(ids.flatMap(id=>catalogue.items[id].part === "衣装" ? catalogue.items[id].sexes : []));
       if (sexes.size === 1) sex.value = String([...sexes][0]);
     }
     if (profession) job.value = profession;
-    populate(key);
+    populate(ids ? new Set(ids) : null);
     refresh();
   };
 }
