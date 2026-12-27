@@ -1,3 +1,5 @@
+import { createPartPicker } from "./part-picker.js?v=part-picker-1";
+
 const fields = [
   ["body","衣装"], ["hair","髪型"], ["head","髪飾り"], ["face","顔飾り"],
   ["back","背飾り"], ["tail","尻尾"], ["main","メイン武器"], ["sub","サブ武器"],
@@ -7,7 +9,7 @@ const weapons = {
   sorcerer:["杖","魔導水晶"], sage:["杖","法書"],
 };
 
-export async function createMixPreview(catalogue) {
+export async function createMixPreview(catalogue, partSamples) {
   const response = await fetch("layers.json?v=wardrobe-1");
   if (!response.ok) throw Error("着せ替え画像を読み込めませんでした。");
   const layers = await response.json();
@@ -25,6 +27,12 @@ export async function createMixPreview(catalogue) {
   canvas.setAttribute("aria-label","選んだ幻装の着用プレビュー");
   stage.replaceChildren(canvas);
   const context = canvas.getContext("2d");
+  const partPicker = createPartPicker((id,key)=>{
+    if (!id) return {body:layers.base[sex.value].body,hair:layers.base[sex.value].hairFront}[key];
+    const layer = layers.items[id]?.[sex.value];
+    return catalogue.items[id].image || partSamples[id]?.images?.[sex.value]
+      || (typeof layer === "string" ? layer : layer?.front);
+  });
   let newest = 0;
 
   function populate(preferred) {
@@ -33,8 +41,6 @@ export async function createMixPreview(catalogue) {
     const [main,sub] = weapons[job.value];
     for (const [key,label] of fields) {
       const expected = key === "main" ? main : key === "sub" ? sub : label;
-      const name = document.createElement("label");
-      name.textContent = label;
       const select = document.createElement("select");
       select.name = key;
       select.append(new Option(key === "body" || key === "hair" ? "標準" : "なし",""));
@@ -57,8 +63,7 @@ export async function createMixPreview(catalogue) {
       select.value = preferred ? preset : current.get(key) ?? "";
       if (select.selectedIndex < 0) select.selectedIndex = 0;
       select.disabled = added.size === 0;
-      name.append(select);
-      fragment.append(name);
+      fragment.append(partPicker(select,label));
     }
     selectors.replaceChildren(fragment);
   }

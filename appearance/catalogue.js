@@ -41,8 +41,8 @@ async function main() {
   const seriesX = await fetch("series-x.json?v=x-links-1")
     .then(response => response.ok ? response.json() : {}).catch(() => ({}));
   const visibleItems = Object.values(catalogue.items).filter(item=>!item.hideFromCatalogue);
-  const bySource = catalogue.sourceGroups;
-  const classified = new Set(bySource.flatMap(section=>section.groups.flatMap(group=>group.ids)));
+  const bySource = catalogue.sourceGroups.filter(section=>!['【ダンジョン】','【闘技】'].includes(section.title));
+  const classified = new Set(catalogue.sourceGroups.flatMap(section=>section.groups.flatMap(group=>group.ids)));
   const other = {
     title:"ガチャ",
     groups:[{
@@ -75,7 +75,7 @@ async function main() {
     if (!mixer.open) mixer.showModal();
     mixStatus.textContent = "着せ替え用の素材を読み込み中…";
     try {
-      initializeMix ??= import("./mix-preview.js?v=wardrobe-1").then(module=>module.createMixPreview(catalogue));
+      initializeMix ??= import("./mix-preview.js?v=part-picker-1").then(module=>module.createMixPreview(catalogue,partSamples));
       const select = await initializeMix;
       if (mixer.open && request===opening) select({
         ids,
