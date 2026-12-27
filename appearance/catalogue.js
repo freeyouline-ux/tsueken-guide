@@ -32,18 +32,19 @@ function imageCard(image, name, info) {
 }
 
 async function main() {
-  const files = ["catalogue.json?v=charge-center-1", "looks.json?v=charge-center-1",
-    "equipped-looks.json?v=charge-center-1", "part-samples.json?v=preview-coverage-1"];
+  const files = ["catalogue.json?v=related-sets-1", "looks.json?v=related-sets-1",
+    "equipped-looks.json?v=related-sets-1", "part-samples.json?v=related-sets-1"];
   const responses = await Promise.all(files.map(file => fetch(file)));
   if (responses.some(response=>!response.ok)) throw new Error("一覧を読み込めませんでした。");
   const [catalogue,looks,equipped,partSamples] = await Promise.all(responses.map(response=>response.json()));
+  const visibleItems = Object.values(catalogue.items).filter(item=>!item.hideFromCatalogue);
   const bySource = catalogue.sourceGroups;
   const classified = new Set(bySource.flatMap(section=>section.groups.flatMap(group=>group.ids)));
   const other = {
     title:"ガチャ",
     groups:[{
       title:"",
-      ids:Object.values(catalogue.items).map(item=>item.id).filter(id=>!classified.has(id)),
+      ids:visibleItems.map(item=>item.id).filter(id=>!classified.has(id)),
     }],
   };
   const sectionOrder = ["ガチャ","イベント","界域ショップ","コラボ"];
@@ -54,7 +55,7 @@ async function main() {
   const sections = [...bySource, other].sort((a, b) => sectionRank(a) - sectionRank(b));
   const sourceFilter = document.querySelector("#source");
   for (const section of sections) sourceFilter.append(new Option(section.title,section.title));
-  const allImages = Object.values(catalogue.items).filter(item =>
+  const allImages = visibleItems.filter(item =>
     item.image || Object.keys(partSamples[item.id]?.images ?? {}).length).length;
   const sampleDialog = document.querySelector("#part-sample");
   const sampleGallery = document.querySelector("#part-sample-gallery");
@@ -71,7 +72,7 @@ async function main() {
     if (!mixer.open) mixer.showModal();
     mixStatus.textContent = "着せ替え用の素材を読み込み中…";
     try {
-      initializeMix ??= import("./mix-preview.js?v=preview-coverage-1").then(module=>module.createMixPreview(catalogue));
+      initializeMix ??= import("./mix-preview.js?v=related-sets-1").then(module=>module.createMixPreview(catalogue));
       const select = await initializeMix;
       if (mixer.open && request===opening) select({
         key,
@@ -236,7 +237,7 @@ async function main() {
       }
       result.append(sectionNode);
     }
-    statuses.textContent = `幻装${Object.keys(catalogue.items).length.toLocaleString()}点中 ${allImages.toLocaleString()}点の画像を収録`;
+    statuses.textContent = `幻装${visibleItems.length.toLocaleString()}点中 ${allImages.toLocaleString()}点の画像を収録`;
     if (!seriesCount && !result.childElementCount) result.append(element("p", "条件に一致する幻装はありません。"));
     seriesList.replaceChildren(result);
   }
