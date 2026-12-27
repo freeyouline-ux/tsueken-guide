@@ -32,8 +32,8 @@ function imageCard(image, name, info) {
 }
 
 async function main() {
-  const files = ["catalogue.json?v=rewards-1", "looks.json?v=series-outfits-1",
-    "equipped-looks.json?v=series-outfits-1", "part-samples.json?v=back-2"];
+  const files = ["catalogue.json?v=champion-1", "looks.json?v=series-outfits-1",
+    "equipped-looks.json?v=series-outfits-1", "part-samples.json?v=champion-1"];
   const responses = await Promise.all(files.map(file => fetch(file)));
   if (responses.some(response=>!response.ok)) throw new Error("一覧を読み込めませんでした。");
   const [catalogue,looks,equipped,partSamples] = await Promise.all(responses.map(response=>response.json()));
@@ -65,7 +65,7 @@ async function main() {
     if (!mixer.open) mixer.showModal();
     mixStatus.textContent = "着せ替え用の素材を読み込み中…";
     try {
-      initializeMix ??= import("./mix-preview.js?v=back-2").then(module=>module.createMixPreview(catalogue));
+      initializeMix ??= import("./mix-preview.js?v=champion-1").then(module=>module.createMixPreview(catalogue));
       const select = await initializeMix;
       if (mixer.open && request===opening) select({
         key,
@@ -141,6 +141,10 @@ async function main() {
             [part.image ? "アイコン" : recovered ? "パーツ外観" : "", part.sexes.length === 1 ? gender[part.sexes[0]] : "",
               part.dropMonster]
               .filter(Boolean).join(" · "));
+          if (part.exchange) {
+            figure.querySelector("figcaption").append(element("small",
+              `${part.exchange.currency} ${part.exchange.price.toLocaleString("ja-JP")}`));
+          }
           figure.dataset.partId = part.id;
           const samples = Object.entries(record?.samples ?? {}).filter(([sampleSex]) => !sex || sampleSex === sex);
           if (samples.length) {
