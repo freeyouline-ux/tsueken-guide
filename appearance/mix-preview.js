@@ -8,7 +8,7 @@ const weapons = {
 };
 
 export async function createMixPreview(catalogue) {
-  const response = await fetch("layers.json?v=event-sets-1");
+  const response = await fetch("layers.json?v=wardrobe-1");
   if (!response.ok) throw Error("着せ替え画像を読み込めませんでした。");
   const layers = await response.json();
   const dialog = document.querySelector("#mix");

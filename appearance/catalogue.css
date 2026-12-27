@@ -17,6 +17,7 @@ button{cursor:pointer}
 .series{padding:12px;background:#fff;border:1px solid #c9e1e9;border-radius:10px;min-width:0}
 .series header{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:9px}
 .series header span{white-space:nowrap;font-size:.8rem;color:#385a67}
+.series header a{white-space:nowrap;font-size:.8rem;color:#16596b}
 .images,.parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
 figure{margin:0;padding:5px;background:#f1f7f9;border-radius:6px;text-align:center;min-width:0}
 .images img{height:154px}

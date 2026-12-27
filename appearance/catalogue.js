@@ -33,11 +33,13 @@ function imageCard(image, name, info) {
 }
 
 async function main() {
-  const files = ["catalogue.json?v=event-sets-1", "looks.json?v=event-sets-1",
-    "equipped-looks.json?v=event-sets-1", "part-samples.json?v=event-sets-1"];
+  const files = ["catalogue.json?v=wardrobe-1", "looks.json?v=wardrobe-1",
+    "equipped-looks.json?v=wardrobe-1", "part-samples.json?v=wardrobe-1"];
   const responses = await Promise.all(files.map(file => fetch(file)));
   if (responses.some(response=>!response.ok)) throw new Error("一覧を読み込めませんでした。");
   const [catalogue,looks,equipped,partSamples] = await Promise.all(responses.map(response=>response.json()));
+  const seriesX = await fetch("series-x.json?v=x-links-1")
+    .then(response => response.ok ? response.json() : {}).catch(() => ({}));
   const visibleItems = Object.values(catalogue.items).filter(item=>!item.hideFromCatalogue);
   const bySource = catalogue.sourceGroups;
   const classified = new Set(bySource.flatMap(section=>section.groups.flatMap(group=>group.ids)));
@@ -73,7 +75,7 @@ async function main() {
     if (!mixer.open) mixer.showModal();
     mixStatus.textContent = "着せ替え用の素材を読み込み中…";
     try {
-      initializeMix ??= import("./mix-preview.js?v=event-sets-1").then(module=>module.createMixPreview(catalogue));
+      initializeMix ??= import("./mix-preview.js?v=wardrobe-1").then(module=>module.createMixPreview(catalogue));
       const select = await initializeMix;
       if (mixer.open && request===opening) select({
         ids,
@@ -117,6 +119,13 @@ async function main() {
       const card = element("section", null, "series");
       const heading = element("header");
       heading.append(element("h2", series.title), element("span", `${parts.length}点`));
+      if (seriesX[series.key]) {
+        const xLink = element("a", "公式X");
+        xLink.href = seriesX[series.key];
+        xLink.target = "_blank";
+        xLink.rel = "noopener";
+        heading.append(xLink);
+      }
       card.append(heading);
       const matchLook = look => (!sex || String(look.sex) === sex)
         && (!look.body || series.ids.includes(look.body))
