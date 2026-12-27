@@ -8,7 +8,7 @@ const weapons = {
 };
 
 export async function createMixPreview(catalogue) {
-  const response = await fetch("layers.json?v=hair-order-1");
+  const response = await fetch("layers.json?v=preview-coverage-1");
   if (!response.ok) throw Error("着せ替え画像を読み込めませんでした。");
   const layers = await response.json();
   const dialog = document.querySelector("#mix");
@@ -72,7 +72,7 @@ export async function createMixPreview(catalogue) {
     const files = [
       selected("back") && selected("back") + "?v=back-fitting-1", hair?.back ?? base.hairBack,
       selected("tail"), selected("sub"),
-      selected("body") ?? base.body, base.face, hair?.front ?? base.hairFront,
+      selected("body") ?? base.body + "?v=starter-1", base.face, hair?.front ?? base.hairFront,
       selected("face"), selected("head"), selected("main"),
     ].filter(Boolean);
     status.textContent = "着用画像を読み込み中…";

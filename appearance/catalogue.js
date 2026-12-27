@@ -32,8 +32,8 @@ function imageCard(image, name, info) {
 }
 
 async function main() {
-  const files = ["catalogue.json?v=hair-order-1", "looks.json?v=series-outfits-1",
-    "equipped-looks.json?v=series-outfits-1", "part-samples.json?v=hair-order-1"];
+  const files = ["catalogue.json?v=preview-coverage-1", "looks.json?v=preview-coverage-1",
+    "equipped-looks.json?v=preview-coverage-1", "part-samples.json?v=preview-coverage-1"];
   const responses = await Promise.all(files.map(file => fetch(file)));
   if (responses.some(response=>!response.ok)) throw new Error("一覧を読み込めませんでした。");
   const [catalogue,looks,equipped,partSamples] = await Promise.all(responses.map(response=>response.json()));
@@ -65,7 +65,7 @@ async function main() {
     if (!mixer.open) mixer.showModal();
     mixStatus.textContent = "着せ替え用の素材を読み込み中…";
     try {
-      initializeMix ??= import("./mix-preview.js?v=hair-order-1").then(module=>module.createMixPreview(catalogue));
+      initializeMix ??= import("./mix-preview.js?v=preview-coverage-1").then(module=>module.createMixPreview(catalogue));
       const select = await initializeMix;
       if (mixer.open && request===opening) select({
         key,
@@ -80,7 +80,7 @@ async function main() {
   const outfitCard = (look, job) => {
     if (!look.job) {
       return imageCard(look.file, `${gender[look.sex]}の着用例`,
-        look.missing.length ? "一部のパーツはアイコンで掲載" : job ? "衣装のみ" : "");
+        look.singleItem ? "衣装のみ" : look.missing.length ? "一部のパーツはアイコンで掲載" : job ? "衣装のみ" : "");
     }
     const labels = [look.main,look.sub].filter(Boolean)
       .map(id=>catalogue.items[id]).map(item=>item.name ?? item.part);
@@ -123,7 +123,17 @@ async function main() {
         return equippedLook ?? look;
       });
       lookItems.push(...replacement.values());
-      if (lookItems.length && series.key && series.title !== "シリーズ未照合") {
+      if (series.title !== "シリーズ未照合" || term) {
+        const represented = new Set(lookItems.map(look=>`${look.sex}/${look.body}`));
+        for (const item of parts.filter(item=>item.part==="衣装")) {
+          for (const [sampleSex,file] of Object.entries(partSamples[item.id]?.samples ?? {})) {
+            if ((!sex || sampleSex===sex) && !represented.has(`${sampleSex}/${item.id}`)) {
+              lookItems.push({file,body:item.id,sex:Number(sampleSex),missing:[],singleItem:true});
+            }
+          }
+        }
+      }
+      if (lookItems.length && (series.title !== "シリーズ未照合" || term)) {
         const gallery = element("div", null, "images");
         for (const look of lookItems) gallery.append(outfitCard(look,job));
         card.append(gallery);
@@ -159,12 +169,21 @@ async function main() {
               sampleDialog.showModal();
             });
             figure.append(preview);
+          } else if (part.referenceImage) {
+            const preview = element("button","公式画像","part-sample-button");
+            preview.type = "button";
+            preview.addEventListener("click",()=>{
+              document.querySelector("#part-sample-title").textContent = name;
+              sampleGallery.replaceChildren(imageCard(part.referenceImage,name,"公式告知画像 · 着せ替え用の素材は未取得"));
+              sampleDialog.showModal();
+            });
+            figure.append(preview);
           }
           gallery.append(figure);
         }
         detail.append(gallery);
       };
-      if (term || ((job || !lookItems.length) && series.title !== "シリーズ未照合" && parts.length <= 40)) {
+      if (term || ((selectedSource || job || !lookItems.length) && series.title !== "シリーズ未照合" && parts.length <= 40)) {
         detail.open = true;
         addParts();
       } else {
