@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>幻装一覧</title>
+<link rel="stylesheet" href="catalogue.css?v=sources-1">
+<main>
+  <h1>幻装一覧</h1>
+  <form class="filters" id="filters">
+    <label>シリーズ・幻装名 <input id="search" type="search"></label>
+    <label>職業 <select id="job">
+      <option value="">すべて</option><option value="knight">騎士</option><option value="fighter">剣闘士</option>
+      <option value="sorcerer">ソーサラー</option><option value="sage">賢者</option>
+    </select></label>
+    <label>性別 <select id="sex"><option value="">すべて</option><option value="0">男性</option><option value="1">女性</option></select></label>
+    <label>入手先 <select id="source"><option value="">すべて</option></select></label>
+  </form>
+  <p><button type="button" id="open-mix">部位を組み合わせる</button></p>
+  <p id="status" role="status">幻装を読み込み中…</p>
+  <div id="series"></div>
+</main>
+<dialog id="mix" aria-labelledby="mix-title">
+  <div class="dialog-heading"><h2 id="mix-title">幻装の組み合わせ</h2><form method="dialog"><button>閉じる</button></form></div>
+  <div class="mix-layout">
+    <div class="mix-image">
+      <div id="mix-stage"></div>
+      <p id="mix-status" role="status"></p>
+    </div>
+    <form id="mix-options" class="mix-options">
+      <label>職業 <select id="mix-job">
+        <option value="knight">騎士</option><option value="fighter">剣闘士</option>
+        <option value="sorcerer">ソーサラー</option><option value="sage">賢者</option>
+      </select></label>
+      <label>性別 <select id="mix-sex"><option value="0">男性</option><option value="1">女性</option></select></label>
+      <div id="mix-parts"></div>
+    </form>
+  </div>
+</dialog>
+<dialog id="part-sample" aria-labelledby="part-sample-title">
+  <div class="dialog-heading"><h2 id="part-sample-title"></h2><form method="dialog"><button>閉じる</button></form></div>
+  <div class="images" id="part-sample-gallery"></div>
+</dialog>
+<script src="catalogue.js?v=back-1" defer></script>
+</html>

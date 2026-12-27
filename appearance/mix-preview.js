@@ -1,0 +1,111 @@
+const fields = [
+  ["body","衣装"], ["hair","髪型"], ["head","髪飾り"], ["face","顔飾り"],
+  ["back","背飾り"], ["tail","尻尾"], ["main","メイン武器"], ["sub","サブ武器"],
+];
+const weapons = {
+  knight:["剣","盾"], fighter:["剣","バトルグローブ"],
+  sorcerer:["杖","魔導水晶"], sage:["杖","法書"],
+};
+
+export async function createMixPreview(catalogue) {
+  const response = await fetch("layers.json");
+  if (!response.ok) throw Error("着せ替え画像を読み込めませんでした。");
+  const layers = await response.json();
+  const dialog = document.querySelector("#mix");
+  const form = document.querySelector("#mix-options");
+  const stage = document.querySelector("#mix-stage");
+  const status = document.querySelector("#mix-status");
+  const sex = document.querySelector("#mix-sex");
+  const job = document.querySelector("#mix-job");
+  const selectors = document.querySelector("#mix-parts");
+  const canvas = document.createElement("canvas");
+  canvas.width = 330;
+  canvas.height = 370;
+  canvas.setAttribute("role","img");
+  canvas.setAttribute("aria-label","選んだ幻装の着用プレビュー");
+  stage.replaceChildren(canvas);
+  const context = canvas.getContext("2d");
+  let newest = 0;
+
+  function populate(preferred) {
+    const current = new FormData(form);
+    const fragment = document.createDocumentFragment();
+    const [main,sub] = weapons[job.value];
+    for (const [key,label] of fields) {
+      const expected = key === "main" ? main : key === "sub" ? sub : label;
+      const name = document.createElement("label");
+      name.textContent = label;
+      const select = document.createElement("select");
+      select.name = key;
+      select.append(new Option(key === "body" || key === "hair" ? "標準" : "なし",""));
+      const added = new Set();
+      let preset = "";
+      for (const series of catalogue.series) {
+        const group = document.createElement("optgroup");
+        group.label = series.title;
+        for (const id of series.ids) {
+          const item = catalogue.items[id];
+          if (item.part !== expected || !layers.items[id]?.[sex.value]) continue;
+          if (series.key === preferred && !preset) preset = String(id);
+          if (added.has(id)) continue;
+          const label = item.name ?? (item.part + " " + id);
+          group.append(new Option(label,id));
+          added.add(id);
+        }
+        if (group.childElementCount) select.append(group);
+      }
+      select.value = preferred ? preset : current.get(key) ?? "";
+      if (select.selectedIndex < 0) select.selectedIndex = 0;
+      select.disabled = added.size === 0;
+      name.append(select);
+      fragment.append(name);
+    }
+    selectors.replaceChildren(fragment);
+  }
+
+  async function refresh() {
+    const ticket = ++newest;
+    const choices = new FormData(form);
+    const base = layers.base[sex.value];
+    const selected = key => layers.items[choices.get(key)]?.[sex.value];
+    const files = [
+      selected("back"), selected("tail"), selected("sub"),
+      selected("body") ?? base.body, base.face, selected("hair") ?? base.hair,
+      selected("face"), selected("head"), selected("main"),
+    ].filter(Boolean);
+    status.textContent = "着用画像を読み込み中…";
+    try {
+      const images = await Promise.all(files.map(async file => {
+        const image = new Image();
+        image.src = file;
+        await image.decode();
+        return image;
+      }));
+      if (ticket !== newest) return;
+      context.clearRect(0,0,canvas.width,canvas.height);
+      for (const image of images) context.drawImage(image,0,0);
+      status.textContent = "パーツ画像を重ねた着用イメージです。";
+    } catch {
+      if (ticket === newest) status.textContent = "着用画像を読み込めませんでした。";
+    }
+  }
+
+  form.addEventListener("submit",event=>event.preventDefault());
+  form.addEventListener("change",event=>{
+    if (event.target === sex || event.target === job) populate();
+    refresh();
+  });
+  dialog.addEventListener("click",event=>{if (event.target === dialog) dialog.close();});
+  return ({sex:gender,job:profession,key})=>{
+    if (gender !== "") {
+      sex.value = String(gender);
+    } else if (key) {
+      const series = catalogue.series.find(row=>row.key === key);
+      const sexes = new Set(series?.ids.flatMap(id=>catalogue.items[id].part === "衣装" ? catalogue.items[id].sexes : []));
+      if (sexes.size === 1) sex.value = String([...sexes][0]);
+    }
+    if (profession) job.value = profession;
+    populate(key);
+    refresh();
+  };
+}
