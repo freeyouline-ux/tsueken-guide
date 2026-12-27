@@ -40,14 +40,20 @@ async function main() {
   const bySource = catalogue.sourceGroups;
   const classified = new Set(bySource.flatMap(section=>section.groups.flatMap(group=>group.ids)));
   const other = {
-    title:"その他",
+    title:"ガチャ",
     groups:[{
       title:"",
       ids:Object.values(catalogue.items).map(item=>item.id).filter(id=>!classified.has(id)),
     }],
   };
+  const sectionOrder = ["ガチャ","イベント","界域ショップ","コラボ"];
+  const sectionRank = section => {
+    const index = sectionOrder.indexOf(section.title.replace(/[【】]/g, ""));
+    return index < 0 ? sectionOrder.length : index;
+  };
+  const sections = [...bySource, other].sort((a, b) => sectionRank(a) - sectionRank(b));
   const sourceFilter = document.querySelector("#source");
-  for (const section of [...bySource,other]) sourceFilter.append(new Option(section.title,section.title));
+  for (const section of sections) sourceFilter.append(new Option(section.title,section.title));
   const allImages = Object.values(catalogue.items).filter(item =>
     item.image || Object.keys(partSamples[item.id]?.images ?? {}).length).length;
   const sampleDialog = document.querySelector("#part-sample");
@@ -198,7 +204,7 @@ async function main() {
       }
       cards.append(card);
     }
-    for (const section of [...bySource,other]) {
+    for (const section of sections) {
       if (selectedSource && section.title!==selectedSource) continue;
       const sectionNode = element("section", null, "source-section");
       sectionNode.append(element("h2",section.title,"source-heading"));

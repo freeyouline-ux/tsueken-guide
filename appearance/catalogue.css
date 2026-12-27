@@ -40,5 +40,6 @@ small{display:block;color:#385a67}
 .mix-options label{display:grid;gap:3px;font-size:.85rem;min-width:0}
 .mix-options select{width:100%}
 .series button{font-size:.8rem;margin-top:8px}
+@media(min-width:641px){.source-cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}.images{grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr))}.parts{grid-template-columns:repeat(auto-fill,minmax(min(100%,110px),1fr))}.images img{height:190px}}
 @media(max-width:460px){main{padding:12px}.filters label:first-child{width:100%}}
 @media(max-width:640px){.mix-layout{grid-template-columns:1fr}.mix-image{position:sticky;top:0;background:white}#mix-stage canvas{max-height:33dvh}}
