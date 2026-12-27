@@ -1,7 +1,19 @@
-param([int]$Port = 8765, [switch]$NoBrowser)
+﻿param([int]$Port = 8765, [switch]$NoBrowser, [string]$AppearanceRoot)
 $ErrorActionPreference = 'Stop'
 $siteRoot = [System.IO.Path]::GetFullPath($PSScriptRoot)
 $sitePrefix = $siteRoot + [System.IO.Path]::DirectorySeparatorChar
+if (-not $AppearanceRoot) {
+    $AppearanceRoot = Join-Path (Split-Path $siteRoot -Parent) '解析/gourmet-appearance-parts/render/catalogue'
+}
+$appearancePrefix = [System.IO.Path]::GetFullPath($AppearanceRoot).TrimEnd([char[]]@('/', '\')) + [System.IO.Path]::DirectorySeparatorChar
+$appearanceRoute = '/admin/appearance/'
+$appearanceFiles = @(
+    'index\.html|catalogue\.(?:css|js|json)|(?:part-samples|looks|equipped-looks)\.json|(?:equipped-renderer|mix-preview)\.js'
+    '(?:icons|looks|equipped|part-images|part-samples)/[a-z0-9-]+\.webp'
+    'render-assets/(?:spine-webgl\.js|plan\.json|SPINE-LICENSE\.txt)'
+    'render-assets/(?:female|male|primary|secondary)/(?:[a-z0-9_]+\.png|character\.(?:atlas|skel))'
+)
+$appearancePattern = '\A(?:' + ($appearanceFiles -join '|') + ')\z'
 $listener = New-Object System.Net.Sockets.TcpListener([System.Net.IPAddress]::Loopback, $Port)
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 try {
@@ -22,14 +34,25 @@ try {
             $parts = $request.Split(' ')
             $method = $parts[0]
             $route = [System.Uri]::UnescapeDataString(($parts[1] -split '\?')[0])
-            $relative = $route.TrimStart('/').Replace('/', [System.IO.Path]::DirectorySeparatorChar)
+            $root = $sitePrefix
+            $relative = $route.TrimStart('/')
+            $allowed = $true
+            if ($route.StartsWith($appearanceRoute, [System.StringComparison]::OrdinalIgnoreCase)) {
+                $root = $appearancePrefix
+                $relative = $route.Substring($appearanceRoute.Length)
+                if (-not $relative) { $relative = 'index.html' }
+                $allowed = $relative -match $appearancePattern
+            }
+            $relative = $relative.Replace('/', [System.IO.Path]::DirectorySeparatorChar)
             if (-not $relative) { $relative = 'index.html' }
-            $target = [System.IO.Path]::GetFullPath([System.IO.Path]::Combine($siteRoot, $relative))
+            $target = if ($allowed) { [System.IO.Path]::GetFullPath([System.IO.Path]::Combine($root, $relative)) }
             $status = '200 OK'
             $mime = 'application/octet-stream'
             if ($method -ne 'GET' -and $method -ne 'HEAD') {
                 $status = '405 Method Not Allowed'; $bytes = $utf8.GetBytes('Method not allowed')
-            } elseif (-not $target.StartsWith($sitePrefix, [System.StringComparison]::OrdinalIgnoreCase)) {
+            } elseif (-not $allowed) {
+                $status = '404 Not Found'; $bytes = $utf8.GetBytes('Not found')
+            } elseif (-not $target.StartsWith($root, [System.StringComparison]::OrdinalIgnoreCase)) {
                 $status = '403 Forbidden'; $bytes = $utf8.GetBytes('Forbidden')
             } elseif (-not [System.IO.File]::Exists($target)) {
                 $status = '404 Not Found'; $bytes = $utf8.GetBytes('Not found')
@@ -41,6 +64,9 @@ try {
                     '.json' { $mime = 'application/json; charset=utf-8' }
                     '.css'  { $mime = 'text/css; charset=utf-8' }
                     '.md'   { $mime = 'text/plain; charset=utf-8' }
+                    '.txt'  { $mime = 'text/plain; charset=utf-8' }
+                    '.png'  { $mime = 'image/png' }
+                    '.webp' { $mime = 'image/webp' }
                 }
             }
             $headers = "HTTP/1.1 $status`r`nContent-Type: $mime`r`nContent-Length: $($bytes.Length)`r`nCache-Control: no-store`r`nX-Content-Type-Options: nosniff`r`nConnection: close`r`n`r`n"

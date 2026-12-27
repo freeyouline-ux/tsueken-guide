@@ -23,6 +23,7 @@ async function reviewAnnouncements() {
     status.textContent = '管理画面はローカルプレビューで開いてください。';
     return;
   }
+  document.querySelector('#appearance-admin-link').hidden = false;
   const [timeline, config, recurring] = await Promise.all([
     read('../data/timeline.json'),
     read('../data/site-config.json'),
