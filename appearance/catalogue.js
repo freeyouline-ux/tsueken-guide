@@ -32,8 +32,8 @@ function imageCard(image, name, info) {
 }
 
 async function main() {
-  const files = ["catalogue.json?v=preview-coverage-1", "looks.json?v=preview-coverage-1",
-    "equipped-looks.json?v=preview-coverage-1", "part-samples.json?v=preview-coverage-1"];
+  const files = ["catalogue.json?v=charge-center-1", "looks.json?v=charge-center-1",
+    "equipped-looks.json?v=charge-center-1", "part-samples.json?v=preview-coverage-1"];
   const responses = await Promise.all(files.map(file => fetch(file)));
   if (responses.some(response=>!response.ok)) throw new Error("一覧を読み込めませんでした。");
   const [catalogue,looks,equipped,partSamples] = await Promise.all(responses.map(response=>response.json()));
@@ -158,8 +158,11 @@ async function main() {
               part.dropMonster]
               .filter(Boolean).join(" · "));
           if (part.exchange) {
-            figure.querySelector("figcaption").append(element("small",
-              `${part.exchange.currency} ${part.exchange.price.toLocaleString("ja-JP")}`));
+            const {pack,currency,price,vip} = part.exchange;
+            const points = price.toLocaleString("ja-JP");
+            const amount = pack ? `${pack} ${points}${currency}` : `${currency} ${points}`;
+            figure.querySelector("figcaption").append(element("small",amount));
+            if (vip) figure.querySelector("figcaption").append(element("small","VIP冒険者限定"));
           }
           figure.dataset.partId = part.id;
           const samples = Object.entries(record?.samples ?? {}).filter(([sampleSex]) => !sex || sampleSex === sex);
