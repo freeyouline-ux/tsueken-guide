@@ -131,7 +131,7 @@ async function main() {
     if (!mixer.open) mixer.showModal();
     mixStatus.textContent = "着せ替え用の素材を読み込み中…";
     try {
-      initializeMix ??= import("./mix-preview.js?v=gekota-2").then(module=>module.createMixPreview(catalogue, partSamples));
+      initializeMix ??= import("./mix-preview.js?v=gekota-4").then(module=>module.createMixPreview(catalogue, partSamples));
       const select = await initializeMix;
       if (mixer.open && request===opening) select({
         key,
