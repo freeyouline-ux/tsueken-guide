@@ -3,7 +3,6 @@ const seriesList = document.querySelector("#series");
 const filter = document.querySelector("#filters");
 const gender = { 0: "男性", 1: "女性" };
 const professions = {knight:"騎士",fighter:"剣闘士",sorcerer:"ソーサラー",sage:"賢者"};
-const weaponParts = new Set(["剣","杖","盾","バトルグローブ","法書","魔導水晶"]);
 
 function element(tag, text, className) {
   const node = document.createElement(tag);
@@ -12,14 +11,25 @@ function element(tag, text, className) {
   return node;
 }
 
+const viewer = document.querySelector("#viewer");
+const viewerImg = document.querySelector("#viewer-img");
+const viewerTitle = document.querySelector("#viewer-title");
+const viewerCaption = document.querySelector("#viewer-caption");
+viewer.addEventListener("click", event => {
+  if (event.target === viewer) viewer.close();
+});
+viewer.addEventListener("close", () => { viewerImg.removeAttribute("src"); });
+function openViewer(image, name, info) {
+  viewerImg.src = image;
+  viewerImg.alt = name;
+  viewerTitle.textContent = name;
+  viewerCaption.textContent = info ?? "";
+  if (!viewer.open) viewer.showModal();
+}
+
 function imageCard(image, name, info) {
   const figure = element("figure");
   if (image) {
-    if (image.startsWith("part-samples/") || image.startsWith("looks/")) {
-      const url = new URL(image,document.baseURI);
-      url.searchParams.set("v","series-headwear-1");
-      image = url.href;
-    }
     const link = element("a");
     link.href = image;
     const picture = element("img");
@@ -27,6 +37,11 @@ function imageCard(image, name, info) {
     picture.alt = name;
     picture.loading = "lazy";
     link.append(picture);
+    link.addEventListener("click", event => {
+      event.preventDefault();
+      event.stopPropagation();
+      openViewer(image, name, info);
+    });
     figure.append(link);
   } else {
     figure.append(element("div", "画像未取得", "missing"));
@@ -38,24 +53,23 @@ function imageCard(image, name, info) {
 }
 
 async function main() {
-  const files = ["catalogue.json?v=duck-headwear-1", "looks.json?v=duck-headwear-1",
-    "equipped-looks.json?v=duck-headwear-1", "part-samples.json?v=duck-headwear-1"];
+  const files = ["catalogue.json?v=preview-coverage-1", "looks.json?v=preview-coverage-1",
+    "equipped-looks.json?v=preview-coverage-1", "part-samples.json?v=preview-coverage-1"];
   const responses = await Promise.all(files.map(file => fetch(file)));
   if (responses.some(response=>!response.ok)) throw new Error("一覧を読み込めませんでした。");
   const [catalogue,looks,equipped,partSamples] = await Promise.all(responses.map(response=>response.json()));
   const seriesX = await fetch("series-x.json?v=x-links-1")
     .then(response => response.ok ? response.json() : {}).catch(() => ({}));
-  const visibleItems = Object.values(catalogue.items).filter(item=>!item.hideFromCatalogue);
-  const bySource = catalogue.sourceGroups.filter(section=>!['【ダンジョン】','【闘技】'].includes(section.title));
-  const classified = new Set(catalogue.sourceGroups.flatMap(section=>section.groups.flatMap(group=>group.ids)));
+  const bySource = catalogue.sourceGroups;
+  const classified = new Set(bySource.flatMap(section=>section.groups.flatMap(group=>group.ids)));
   const other = {
     title:"ガチャ",
     groups:[{
       title:"",
-      ids:visibleItems.map(item=>item.id).filter(id=>!classified.has(id)),
+      ids:Object.values(catalogue.items).map(item=>item.id).filter(id=>!classified.has(id)),
     }],
   };
-  const sectionOrder = ["ガチャ","イベント","界域ショップ","コラボ","配布"];
+  const sectionOrder = ["ガチャ","イベント","界域ショップ","コラボ"];
   const sectionRank = section => {
     const index = sectionOrder.indexOf(section.title.replace(/[【】]/g, ""));
     return index < 0 ? sectionOrder.length : index;
@@ -63,7 +77,7 @@ async function main() {
   const sections = [...bySource, other].sort((a, b) => sectionRank(a) - sectionRank(b));
   const sourceFilter = document.querySelector("#source");
   for (const section of sections) sourceFilter.append(new Option(section.title,section.title));
-  const allImages = visibleItems.filter(item =>
+  const allImages = Object.values(catalogue.items).filter(item =>
     item.image || Object.keys(partSamples[item.id]?.images ?? {}).length).length;
   const sampleDialog = document.querySelector("#part-sample");
   const sampleGallery = document.querySelector("#part-sample-gallery");
@@ -75,15 +89,15 @@ async function main() {
   const mixStatus = document.querySelector("#mix-status");
   let initializeMix;
   let opening = 0;
-  async function openMix(ids = null) {
+  async function openMix(key = null) {
     const request = ++opening;
     if (!mixer.open) mixer.showModal();
     mixStatus.textContent = "着せ替え用の素材を読み込み中…";
     try {
-      initializeMix ??= import("./mix-preview.js?v=duck-headwear-1").then(module=>module.createMixPreview(catalogue,partSamples));
+      initializeMix ??= import("./mix-preview.js?v=preview-coverage-1").then(module=>module.createMixPreview(catalogue));
       const select = await initializeMix;
       if (mixer.open && request===opening) select({
-        ids,
+        key,
         sex:document.querySelector("#sex").value,
         job:document.querySelector("#job").value,
       });
@@ -93,16 +107,12 @@ async function main() {
     }
   }
   const outfitCard = (look, job) => {
-    const clothing = catalogue.items[look.body]?.name;
     if (!look.job) {
-      const fitted = partSamples[look.body]?.fittedHeads?.[look.sex];
-      const note = fitted ? "頭装備付き"
-        : look.singleItem || (job && look.items?.length === 1) ? "衣装のみ"
-        : look.missing.length ? "一部のパーツはアイコンで掲載" : "";
-      return imageCard(look.file, `${gender[look.sex]}の着用例`, [clothing,note].filter(Boolean).join(" · "));
+      return imageCard(look.file, `${gender[look.sex]}の着用例`,
+        look.singleItem ? "衣装のみ" : look.missing.length ? "一部のパーツはアイコンで掲載" : job ? "衣装のみ" : "");
     }
-    const labels = [clothing,...[look.main,look.sub].filter(Boolean)
-      .map(id=>catalogue.items[id]).map(item=>item.name ?? item.part)].filter(Boolean);
+    const labels = [look.main,look.sub].filter(Boolean)
+      .map(id=>catalogue.items[id]).map(item=>item.name ?? item.part);
     if (look.missingMain || look.missingSub) labels.push("一部の武器は描画素材未取得");
     if (look.baseClothing) labels.push("標準衣装");
     return imageCard(look.file,`${gender[look.sex]} · ${professions[look.job]}`,labels.join(" · "));
@@ -115,13 +125,12 @@ async function main() {
     const result = document.createDocumentFragment();
     let seriesCount = 0;
     function renderSeries(series, cards, groupName = "") {
-      const seriesMatches = [series.title,groupName]
-        .some(name=>name.normalize("NFKC").toLowerCase().includes(term));
+      const seriesMatches = [series.title,groupName].some(name=>name.normalize("NFKC").toLowerCase().includes(term));
       const containsOutfit = series.ids.some(id=>catalogue.items[id].part==="衣装");
       const parts = series.ids.map(id => catalogue.items[id]).filter(item =>
         (!sex || item.sexes.includes(Number(sex)))
         && (!job || (item.jobs.length ? item.jobs.includes(job) : item.part !== "部位未照合"))
-        && (seriesMatches || [item.name, item.part, item.sourceName, item.dropMonster, String(item.id), ...(item.distribution ?? []), ...(item.acquisition ?? [])].some(value =>
+        && (seriesMatches || [item.name, item.part, item.sourceName, item.dropMonster, String(item.id)].some(value =>
           value?.normalize("NFKC").toLowerCase().includes(term))));
       if (!parts.length) return;
       seriesCount += 1;
@@ -179,41 +188,43 @@ async function main() {
               part.dropMonster]
               .filter(Boolean).join(" · "));
           if (part.exchange) {
-            const {pack,currency,price,vip} = part.exchange;
-            const points = price.toLocaleString("ja-JP");
-            const amount = pack ? `${pack} ${points}${currency}` : `${currency} ${points}`;
-            figure.querySelector("figcaption").append(element("small",amount));
-            if (vip) figure.querySelector("figcaption").append(element("small","VIP冒険者限定"));
-          }
-          const acquisition = part.acquisition ?? [];
-          const distribution = (part.distribution ?? []).filter(label=>!acquisition.some(route=>route.includes(label)));
-          for (const label of [...acquisition,...distribution]) {
-            figure.querySelector("figcaption").append(element("small",label));
+            figure.querySelector("figcaption").append(element("small",
+              `${part.exchange.currency} ${part.exchange.price.toLocaleString("ja-JP")}`));
           }
           figure.dataset.partId = part.id;
           const samples = Object.entries(record?.samples ?? {}).filter(([sampleSex]) => !sex || sampleSex === sex);
+          const openPart = () => {
+            document.querySelector("#part-sample-title").textContent = name;
+            const cards = [imageCard(part.image || recovered, name,
+              [part.image ? "アイコン" : recovered ? "パーツ外観" : "", part.sexes.length === 1 ? gender[part.sexes[0]] : "",
+                part.dropMonster, part.exchange ? `${part.exchange.currency} ${part.exchange.price.toLocaleString("ja-JP")}` : ""]
+                .filter(Boolean).join(" · "))];
+            for (const [sampleSex, file] of samples) {
+              cards.push(imageCard(part.part === "背飾り" ? file + "?v=back-fitting-1" : file,
+                `${name} · ${gender[sampleSex]}の着用見本`, part.part === "背飾り" && part.image ? "パーツ画像を使った着用イメージ" : ""));
+            }
+            if (part.referenceImage) {
+              cards.push(imageCard(part.referenceImage, name, "公式告知画像 · 着せ替え用の素材は未取得"));
+            }
+            sampleGallery.replaceChildren(...cards);
+            sampleDialog.showModal();
+          };
           if (samples.length) {
             const preview = element("button", "着用見本", "part-sample-button");
             preview.type = "button";
             preview.setAttribute("aria-label", `${name}の着用見本`);
-            preview.addEventListener("click", () => {
-              document.querySelector("#part-sample-title").textContent = name;
-              sampleGallery.replaceChildren(...samples.map(([sampleSex, file]) =>
-                imageCard(part.part === "背飾り" ? file + "?v=back-fitting-1" : file,
-                  gender[sampleSex], part.part === "背飾り" && part.image ? "パーツ画像を使った着用イメージ" : "")));
-              sampleDialog.showModal();
-            });
+            preview.addEventListener("click", openPart);
             figure.append(preview);
           } else if (part.referenceImage) {
             const preview = element("button","公式画像","part-sample-button");
             preview.type = "button";
-            preview.addEventListener("click",()=>{
-              document.querySelector("#part-sample-title").textContent = name;
-              sampleGallery.replaceChildren(imageCard(part.referenceImage,name,"公式告知画像 · 着せ替え用の素材は未取得"));
-              sampleDialog.showModal();
-            });
+            preview.addEventListener("click", openPart);
             figure.append(preview);
           }
+          figure.addEventListener("click", event => {
+            if (event.target.closest("button") || event.target.closest("a")) return;
+            openPart();
+          });
           gallery.append(figure);
         }
         detail.append(gallery);
@@ -225,10 +236,10 @@ async function main() {
         detail.addEventListener("toggle", () => { if (detail.open) addParts(); });
       }
       card.append(detail);
-      if (series.title !== "シリーズ未照合") {
+      if (series.key && series.title !== "シリーズ未照合") {
         const button = element("button","このシリーズで着せ替え");
         button.type = "button";
-        button.addEventListener("click",()=>openMix(series.ids));
+        button.addEventListener("click",()=>openMix(series.key));
         card.append(button);
       }
       cards.append(card);
@@ -240,29 +251,16 @@ async function main() {
       for (const group of section.groups) {
         const cards = element("div",null,"source-cards");
         const remaining = new Set(group.ids);
-        const members = [];
         for (const series of catalogue.series) {
           if (series.title === "シリーズ未照合" && section!==other) continue;
           const ids = series.ids.filter(id=>remaining.has(id));
           if (!ids.length) continue;
           ids.forEach(id=>remaining.delete(id));
-          members.push({...series,ids});
+          renderSeries({...series,ids},cards,group.title);
         }
         if (section!==other && remaining.size) {
-          members.push({title:group.title,ids:[...remaining]});
+          renderSeries({title:group.title,ids:[...remaining]},cards);
         }
-        if (section.title==="【イベント】" && members.length===2) {
-          const outfit = members.find(member=>member.ids.some(id=>catalogue.items[id].part==="衣装"));
-          const weapons = members.find(member=>member.ids.every(id=>weaponParts.has(catalogue.items[id].part)));
-          if (outfit && weapons) {
-            members.splice(0, members.length, {
-              ...outfit,
-              title:`${outfit.title} / ${weapons.title}`,
-              ids:[...outfit.ids,...weapons.ids],
-            });
-          }
-        }
-        for (const member of members) renderSeries(member,cards,group.title);
         if (!cards.childElementCount) continue;
         if (group.title && (cards.childElementCount>1 || cards.querySelector("h2")?.textContent!==group.title)) {
           sectionNode.append(element("h3",group.title,"source-subheading"));
@@ -275,7 +273,7 @@ async function main() {
       }
       result.append(sectionNode);
     }
-    statuses.textContent = `幻装${visibleItems.length.toLocaleString()}点中 ${allImages.toLocaleString()}点の画像を収録`;
+    statuses.textContent = `幻装${Object.keys(catalogue.items).length.toLocaleString()}点中 ${allImages.toLocaleString()}点の画像を収録`;
     if (!seriesCount && !result.childElementCount) result.append(element("p", "条件に一致する幻装はありません。"));
     seriesList.replaceChildren(result);
   }

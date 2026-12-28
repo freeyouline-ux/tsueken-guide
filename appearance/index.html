@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>幻装一覧</title>
-<link rel="stylesheet" href="catalogue.css?v=part-picker-1">
+<link rel="stylesheet" href="catalogue.css?v=sources-5">
 <main>
   <h1>幻装一覧</h1>
   <form class="filters" id="filters">
@@ -41,5 +41,9 @@
   <div class="dialog-heading"><h2 id="part-sample-title"></h2><form method="dialog"><button>閉じる</button></form></div>
   <div class="images" id="part-sample-gallery"></div>
 </dialog>
-<script src="catalogue.js?v=duck-headwear-1" defer></script>
+<dialog id="viewer" aria-labelledby="viewer-title">
+  <div class="dialog-heading"><h2 id="viewer-title"></h2><form method="dialog"><button>閉じる</button></form></div>
+  <figure><img id="viewer-img" alt=""><figcaption id="viewer-caption"></figcaption></figure>
+</dialog>
+<script src="catalogue.js?v=modal-1" defer></script>
 </html>
