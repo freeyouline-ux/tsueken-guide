@@ -53,7 +53,7 @@ function imageCard(image, name, info) {
 }
 
 async function main() {
-  const files = ["catalogue.json?v=catalogue-20261228", "looks.json?v=catalogue-20261228",
+  const files = ["catalogue.json?v=catalogue-20261228-gacha", "looks.json?v=catalogue-20261228",
     "equipped-looks.json?v=catalogue-20261228", "part-samples.json?v=catalogue-20261228"];
   const responses = await Promise.all(files.map(file => fetch(file)));
   if (responses.some(response=>!response.ok)) throw new Error("一覧を読み込めませんでした。");
@@ -70,14 +70,16 @@ async function main() {
     ...section,
     groups: section.groups.map(group => ({ ...group, ids: group.ids.filter(id => !paidIds.has(id) && !gachaIds.has(id)) })),
   }));
-  const classified = new Set(bySource.flatMap(section=>section.groups.flatMap(group=>group.ids)));
+  const hiddenTitles = ["【ダンジョン】","【闘技】"];
+  const displaySource = bySource.filter(section => !hiddenTitles.includes(section.title));
+  const classified = new Set(displaySource.flatMap(section=>section.groups.flatMap(group=>group.ids)));
   for (const id of gachaIds) if (catalogue.items[id]) classified.add(id);
   const gachaSection = {
     title: "【幻想ガチャ】",
     groups: [{ title: "", ids: [...gachaIds].filter(id => catalogue.items[id]) }],
   };
   const other = {
-    title:"ガチャ",
+    title:"【幻想パック】",
     groups:[{
       title:"",
       ids:Object.values(catalogue.items).map(item=>item.id).filter(id=>!classified.has(id)),
@@ -86,7 +88,7 @@ async function main() {
   const mergeTitles = ["【イベント】","【配布】"];
   const mergedGroups = [];
   for (const title of mergeTitles) {
-    const section = bySource.find(entry => entry.title === title);
+    const section = displaySource.find(entry => entry.title === title);
     if (section) for (const group of section.groups) mergedGroups.push({ ...group, origin: title.replace(/[【】]/g, "") });
   }
   const titleCounts = {};
@@ -96,8 +98,8 @@ async function main() {
     delete group.origin;
   }
   const eventSection = { title: "【イベント交換・配布】", groups: mergedGroups };
-  const keptSections = bySource.filter(section => !mergeTitles.includes(section.title));
-  const sectionOrder = ["ガチャ","幻想ガチャ","イベント交換・配布","界域ショップ","コラボ"];
+  const keptSections = displaySource.filter(section => !mergeTitles.includes(section.title));
+  const sectionOrder = ["幻想パック","幻想ガチャ","イベント交換・配布","界域ショップ","コラボ"];
   const sectionRank = section => {
     const index = sectionOrder.indexOf(section.title.replace(/[【】]/g, ""));
     return index < 0 ? sectionOrder.length : index;
