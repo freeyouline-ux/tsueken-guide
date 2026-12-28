@@ -11,7 +11,7 @@ const weapons = {
 };
 
 export async function createMixPreview(catalogue, partSamples) {
-  const response = await fetch("layers.json?v=gekota-1");
+  const response = await fetch("layers.json?v=right-hand-1");
   if (!response.ok) throw Error("着せ替え画像を読み込めませんでした。");
   const layers = await response.json();
   const dialog = document.querySelector("#mix");
@@ -29,7 +29,10 @@ export async function createMixPreview(catalogue, partSamples) {
   stage.replaceChildren(canvas);
   const context = canvas.getContext("2d");
   const partPicker = createPartPicker((id,key)=>{
-    if (!id) return {body:layers.base[sex.value].body,hair:layers.base[sex.value].hairFront}[key];
+    if (!id) {
+      const base = layers.base[sex.value];
+      return {body:base.bodyIcon ?? base.body,hair:base.hairFront}[key];
+    }
     const layer = layers.items[id]?.[sex.value];
     return catalogue.items[id].image || partSamples[id]?.images?.[sex.value]
       || (typeof layer === "string" ? layer : layer?.front);
@@ -82,17 +85,22 @@ export async function createMixPreview(catalogue, partSamples) {
     const choices = new FormData(form);
     const base = layers.base[sex.value];
     const selected = key => layers.items[choices.get(key)]?.[sex.value];
-    const head = fittedHead(choices.get("body"),sex.value);
+    const body = choices.get("body");
+    const head = fittedHead(body,sex.value);
     const hood = head ? layers.items[head.id]?.[sex.value] : null;
-    const ornament = fittedOrnament(choices.get("body"),sex.value,choices.get("hair"));
+    const ornament = fittedOrnament(body,sex.value,choices.get("hair"));
     const matchingOrnament = ornament ? layers.items[ornament.id]?.[sex.value] : null;
-    const hair = selected("hair") ?? hood ?? layers.bodyHair?.[choices.get("body")]?.[sex.value];
+    const hair = selected("hair") ?? hood ?? layers.bodyHair?.[body]?.[sex.value];
+    const mainFile = selected("main");
+    const rightHands = layers.rightHands;
+    const hand = mainFile && (body ? rightHands?.items[body]?.[sex.value] : rightHands?.base[sex.value]);
+    const handFile = hand && rightHands.atlas;
     const subFile = selected("sub");
     const subOverBody = catalogue.items[choices.get("sub")]?.part === "バトルグローブ";
     const files = [
       selected("back") && selected("back") + "?v=back-fitting-1", hair?.back ?? base.hairBack,
       !subOverBody && subFile,
-      selected("body") ?? base.body + "?v=starter-1", selected("main"),
+      selected("body") ?? base.body + "?v=starter-1", mainFile, handFile,
       subOverBody && subFile,
       base.face, hair?.front ?? base.hairFront,
       selected("face") ?? hair?.face, selected("head") ?? hair?.ornament ?? matchingOrnament,
@@ -107,7 +115,14 @@ export async function createMixPreview(catalogue, partSamples) {
       }));
       if (ticket !== newest) return;
       context.clearRect(0,0,canvas.width,canvas.height);
-      for (const image of images) context.drawImage(image,0,0);
+      for (const [index,image] of images.entries()) {
+        if (files[index] === handFile) {
+          const [sourceX,sourceY,width,height,x,y] = hand;
+          context.drawImage(image,sourceX,sourceY,width,height,x,y,width,height);
+        } else {
+          context.drawImage(image,0,0);
+        }
+      }
       status.textContent = "パーツ画像を重ねた着用イメージです。";
     } catch {
       if (ticket === newest) status.textContent = "着用画像を読み込めませんでした。";
