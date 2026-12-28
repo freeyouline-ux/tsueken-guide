@@ -14,16 +14,17 @@
 <link rel="canonical" href="https://freeyouline-ux.github.io/tsueken-guide/appearance/">
 <link rel="icon" type="image/png" sizes="96x96" href="../assets/favicon.png">
 <link rel="stylesheet" href="../styles.css">
-<link rel="stylesheet" href="catalogue.css?v=sources-7">
-<style>a.site-brand{display:block}.landing-tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:4px;padding:3px;background:#fff;border-bottom:1px solid #d7e1ea}.landing-tabs a{flex:1 0 auto;min-height:42px;display:flex;align-items:center;justify-content:center;padding:7px 14px;white-space:nowrap;text-decoration:none;color:#25394a;font-weight:700;border-radius:9px}.landing-tabs a:hover{background:#e8f3e2}.landing-tabs a[aria-current="page"]{background:#177e86;color:#fff}</style>
+<link rel="stylesheet" href="catalogue.css?v=sources-8">
+<style>a.site-brand{display:block}</style>
 </head>
 <body>
 <script>(function(){function apply(){var h=parseInt(new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tokyo',hour:'numeric',hourCycle:'h23'}).format(new Date()),10);document.documentElement.dataset.daypart=(h>=5&&h<18)?'morning':'night';}apply();setInterval(apply,60000);})();</script>
-<header class="site-header"><div class="site-masthead"><div class="site-header-inner"><a href="../" class="site-brand" aria-label="杖剣攻略ガイド トップページ"><img class="site-header-bg site-title-morning" src="../assets/site-header-morning.jpg" alt="" aria-hidden="true" width="1920" height="480"><img class="site-header-bg site-title-night" src="../assets/site-header-night.jpg" alt="" aria-hidden="true" width="1920" height="480"><img class="site-title-character" src="../assets/site-title-character.png" alt="杖剣攻略ガイド" width="1044" height="640"></a></div></div></header>
-<nav class="landing-tabs" aria-label="メイン画面"><a href="../?view=timeline">タイムライン</a><a href="../?view=skills">スキル</a><a href="../?view=relic">遺物</a><a href="../?view=equipment">装備</a><a href="./" aria-current="page">幻装</a><a href="../?view=destiny">運命探し</a><a href="../?view=cooking">料理</a><a href="../?view=monster">魔物</a><a href="../?view=companions">仲間</a><a href="../?view=pets">幻獣</a><a href="../?view=notices">ご意見フォーム</a><a href="../?view=official">公式</a></nav>
+<header class="site-header"><div class="site-masthead"><div class="site-header-inner"><a href="../" class="site-brand" aria-label="杖剣攻略ガイド トップページ"><img class="site-header-bg site-title-morning" src="../assets/site-header-morning.jpg" alt="" aria-hidden="true" width="1920" height="480"><img class="site-header-bg site-title-night" src="../assets/site-header-night.jpg" alt="" aria-hidden="true" width="1920" height="480"><img class="site-title-character" src="../assets/site-title-character.png" alt="杖剣攻略ガイド" width="1044" height="640"></a></div></div>
+<div class="site-menu-bar"><div class="main-navigation"><button type="button" class="main-menu-toggle" aria-haspopup="dialog" aria-controls="main-menu-drawer" aria-expanded="false" hidden><span id="main-menu-current">幻装</span><span class="main-menu-label"><span aria-hidden="true">☰</span> メニュー</span></button><nav class="main-tabs" aria-label="メイン画面"><a href="../?view=timeline">タイムライン</a><a href="../?view=skills">スキル</a><a href="../?view=relic">遺物</a><a href="../?view=equipment">装備</a><a href="./" class="active" aria-current="page">幻装</a><a href="../?view=destiny">運命探し</a><a href="../?view=cooking">料理</a><a href="../?view=monster">魔物</a><a href="../?view=companions">仲間</a><a href="../?view=pets">幻獣</a><a href="../?view=notices">ご意見フォーム</a><a href="../?view=official">公式</a></nav><dialog id="main-menu-drawer" aria-labelledby="main-menu-title"><div class="main-menu-heading"><h2 id="main-menu-title">メニュー</h2><button type="button" id="main-menu-close" autofocus>閉じる</button></div></dialog></div></div>
+</header>
 <main>
-  <p><a href="../">杖剣攻略ガイド</a> › 幻装</p>
   <h1>幻装一覧</h1>
+  <button type="button" id="filters-toggle" aria-expanded="false" hidden>絞り込み <span aria-hidden="true">▼</span></button>
   <form class="filters" id="filters">
     <label>シリーズ・幻装名 <input id="search" type="search"></label>
     <label>職業 <select id="job">
@@ -72,6 +73,37 @@
   <p>当サイトで使用しているゲーム画像、名称、ロゴ、キャラクター等の著作権・商標その他の権利は、各権利者に帰属します。ゲーム画像は、運営窓口に非商用での利用が可能であることを確認したうえで、情報紹介・解説のために使用しています。</p>
   <p>掲載情報は、アップデートなどによりゲーム内の内容と異なる場合があります。</p>
 </footer>
+<script>
+(function(){
+  var navigation=document.querySelector('.main-navigation');
+  var tabs=document.querySelector('.main-tabs');
+  var toggle=document.querySelector('.main-menu-toggle');
+  var drawer=document.querySelector('#main-menu-drawer');
+  var mobile=matchMedia('(max-width: 760px)');
+  function updateNavigation(){
+    if(mobile.matches){ drawer.append(tabs); }
+    else{ drawer.close(); navigation.insertBefore(tabs,drawer); }
+    toggle.hidden=!mobile.matches;
+  }
+  mobile.addEventListener('change',updateNavigation);
+  updateNavigation();
+  toggle.addEventListener('click',function(){ drawer.showModal(); toggle.setAttribute('aria-expanded','true'); });
+  document.querySelector('#main-menu-close').addEventListener('click',function(){ drawer.close(); });
+  drawer.addEventListener('close',function(){ toggle.setAttribute('aria-expanded',String(drawer.open)); });
+  var filters=document.querySelector('#filters');
+  var filtersToggle=document.querySelector('#filters-toggle');
+  function updateFilters(){
+    if(mobile.matches){ filtersToggle.hidden=false; filters.hidden=true; filtersToggle.setAttribute('aria-expanded','false'); }
+    else{ filtersToggle.hidden=true; filters.hidden=false; }
+  }
+  mobile.addEventListener('change',updateFilters);
+  updateFilters();
+  filtersToggle.addEventListener('click',function(){
+    filters.hidden=!filters.hidden;
+    filtersToggle.setAttribute('aria-expanded',String(!filters.hidden));
+  });
+})();
+</script>
 <script src="catalogue.js?v=group-8" defer></script>
 </body>
 </html>
