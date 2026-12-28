@@ -86,9 +86,9 @@ export async function createMixPreview(catalogue, partSamples) {
     const hair = selected("hair") ?? hood ?? layers.bodyHair?.[choices.get("body")]?.[sex.value];
     const files = [
       selected("back") && selected("back") + "?v=back-fitting-1", hair?.back ?? base.hairBack,
-      selected("sub"),
+      selected("sub"), selected("main"),
       selected("body") ?? base.body + "?v=starter-1", base.face, hair?.front ?? base.hairFront,
-      selected("face") ?? hair?.face, selected("head") ?? hair?.ornament ?? matchingOrnament, selected("main"),
+      selected("face") ?? hair?.face, selected("head") ?? hair?.ornament ?? matchingOrnament,
     ].filter(Boolean);
     status.textContent = "着用画像を読み込み中…";
     try {
