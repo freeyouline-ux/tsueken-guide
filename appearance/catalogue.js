@@ -85,6 +85,13 @@ async function main() {
     if (event.target === sampleDialog) sampleDialog.close();
   });
   sampleDialog.addEventListener("close", () => sampleGallery.replaceChildren());
+  const partsDialog = document.querySelector("#parts-dialog");
+  const partsGallery = document.querySelector("#parts-gallery");
+  const partsTitle = document.querySelector("#parts-title");
+  partsDialog.addEventListener("click", event => {
+    if (event.target === partsDialog) partsDialog.close();
+  });
+  partsDialog.addEventListener("close", () => partsGallery.replaceChildren());
   const mixer = document.querySelector("#mix");
   const mixStatus = document.querySelector("#mix-status");
   let initializeMix;
@@ -174,10 +181,8 @@ async function main() {
         for (const look of lookItems) gallery.append(outfitCard(look,job));
         card.append(gallery);
       }
-      const detail = element("details");
-      detail.append(element("summary", "幻装パーツ"));
-      const addParts = () => {
-        if (detail.childElementCount > 1) return;
+      const openParts = () => {
+        partsTitle.textContent = `${series.title}の幻装パーツ`;
         const gallery = element("div", null, "parts");
         for (const part of parts) {
           const record = partSamples[part.id];
@@ -227,15 +232,13 @@ async function main() {
           });
           gallery.append(figure);
         }
-        detail.append(gallery);
+        partsGallery.replaceChildren(gallery);
+        if (!partsDialog.open) partsDialog.showModal();
       };
-      if (term || ((selectedSource || job || !lookItems.length) && series.title !== "シリーズ未照合" && parts.length <= 40)) {
-        detail.open = true;
-        addParts();
-      } else {
-        detail.addEventListener("toggle", () => { if (detail.open) addParts(); });
-      }
-      card.append(detail);
+      const partsButton = element("button", "幻装パーツ");
+      partsButton.type = "button";
+      partsButton.addEventListener("click", openParts);
+      card.append(partsButton);
       if (series.key && series.title !== "シリーズ未照合") {
         const button = element("button","このシリーズで着せ替え");
         button.type = "button";
