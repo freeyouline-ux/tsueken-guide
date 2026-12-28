@@ -53,8 +53,8 @@ function imageCard(image, name, info) {
 }
 
 async function main() {
-  const files = ["catalogue.json?v=preview-coverage-1", "looks.json?v=preview-coverage-1",
-    "equipped-looks.json?v=preview-coverage-1", "part-samples.json?v=preview-coverage-1"];
+  const files = ["catalogue.json?v=catalogue-20261228", "looks.json?v=catalogue-20261228",
+    "equipped-looks.json?v=catalogue-20261228", "part-samples.json?v=catalogue-20261228"];
   const responses = await Promise.all(files.map(file => fetch(file)));
   if (responses.some(response=>!response.ok)) throw new Error("一覧を読み込めませんでした。");
   const [catalogue,looks,equipped,partSamples] = await Promise.all(responses.map(response=>response.json()));
@@ -64,11 +64,18 @@ async function main() {
     .then(response => response.ok ? response.json() : []).catch(() => []);
   const paidIds = new Set(catalogue.series.filter(series => paidKeys.includes(series.key))
     .flatMap(series => series.ids));
+  const gachaIds = new Set(await fetch("gacha-items.json?v=gacha-1")
+    .then(response => response.ok ? response.json() : []).catch(() => []));
   const bySource = catalogue.sourceGroups.map(section => ({
     ...section,
-    groups: section.groups.map(group => ({ ...group, ids: group.ids.filter(id => !paidIds.has(id)) })),
+    groups: section.groups.map(group => ({ ...group, ids: group.ids.filter(id => !paidIds.has(id) && !gachaIds.has(id)) })),
   }));
   const classified = new Set(bySource.flatMap(section=>section.groups.flatMap(group=>group.ids)));
+  for (const id of gachaIds) if (catalogue.items[id]) classified.add(id);
+  const gachaSection = {
+    title: "【幻想ガチャ】",
+    groups: [{ title: "", ids: [...gachaIds].filter(id => catalogue.items[id]) }],
+  };
   const other = {
     title:"ガチャ",
     groups:[{
@@ -90,12 +97,12 @@ async function main() {
   }
   const eventSection = { title: "【イベント交換・配布】", groups: mergedGroups };
   const keptSections = bySource.filter(section => !mergeTitles.includes(section.title));
-  const sectionOrder = ["ガチャ","イベント交換・配布","界域ショップ","コラボ"];
+  const sectionOrder = ["ガチャ","幻想ガチャ","イベント交換・配布","界域ショップ","コラボ"];
   const sectionRank = section => {
     const index = sectionOrder.indexOf(section.title.replace(/[【】]/g, ""));
     return index < 0 ? sectionOrder.length : index;
   };
-  const sections = [...keptSections, eventSection, other].sort((a, b) => sectionRank(a) - sectionRank(b));
+  const sections = [...keptSections, eventSection, gachaSection, other].sort((a, b) => sectionRank(a) - sectionRank(b));
   const sourceFilter = document.querySelector("#source");
   for (const section of sections) sourceFilter.append(new Option(section.title,section.title));
   const allImages = Object.values(catalogue.items).filter(item =>
