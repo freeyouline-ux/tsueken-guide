@@ -131,7 +131,7 @@ async function main() {
     if (!mixer.open) mixer.showModal();
     mixStatus.textContent = "着せ替え用の素材を読み込み中…";
     try {
-      initializeMix ??= import("./mix-preview.js?v=standard-hair-1").then(module=>module.createMixPreview(catalogue, partSamples));
+      initializeMix ??= import("./mix-preview.js?v=independent-parts-1").then(module=>module.createMixPreview(catalogue, partSamples));
       const select = await initializeMix;
       if (mixer.open && request===opening) select({
         key,

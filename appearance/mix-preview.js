@@ -1,5 +1,5 @@
 import { createPartPicker } from "./part-picker.js?v=part-picker-1";
-import { fittedHead, fittedOrnament, bodyLinkedHair } from "./costume-heads.js?v=6";
+import { fittedHead, fittedOrnament } from "./costume-heads.js?v=6";
 
 const fields = [
   ["body","衣装"], ["hair","髪型"], ["head","髪飾り"], ["face","顔飾り"],
@@ -28,13 +28,16 @@ export async function createMixPreview(catalogue, partSamples) {
   canvas.setAttribute("aria-label","選んだ幻装の着用プレビュー");
   stage.replaceChildren(canvas);
   const context = canvas.getContext("2d");
+  const layerFor = id => id?.startsWith("body-hair:")
+    ? layers.bodyHair?.[id.slice("body-hair:".length)]?.[sex.value]
+    : layers.items[id]?.[sex.value];
   const partPicker = createPartPicker((id,key)=>{
     if (!id) {
       const base = layers.base[sex.value];
       return {body:base.bodyIcon ?? base.body,hair:base.hairIcon ?? base.hairFront}[key];
     }
-    const layer = layers.items[id]?.[sex.value];
-    return catalogue.items[id].image || partSamples[id]?.images?.[sex.value]
+    const layer = layerFor(id);
+    return catalogue.items[id]?.image || partSamples[id]?.images?.[sex.value]
       || (typeof layer === "string" ? layer : layer?.front);
   });
   let newest = 0;
@@ -45,6 +48,7 @@ export async function createMixPreview(catalogue, partSamples) {
     const fragment = document.createDocumentFragment();
     const [main,sub] = weapons[job.value];
     let body = "";
+    let bodyOptions;
     for (const [key,label] of fields) {
       const expected = key === "main" ? main : key === "sub" ? sub : label;
       const select = document.createElement("select");
@@ -58,22 +62,42 @@ export async function createMixPreview(catalogue, partSamples) {
         for (const id of series.ids) {
           const item = catalogue.items[id];
           if (item.part !== expected || !layers.items[id]?.[sex.value]) continue;
-          if (preferred?.has(id) && !preset) preset = String(id);
-          if (added.has(id)) continue;
+          const value = String(id);
+          if (preferred?.has(id) && !preset) preset = value;
+          if (added.has(value)) continue;
           const label = item.name ?? (item.part + " " + id);
-          group.append(new Option(label,id));
-          added.add(id);
+          group.append(new Option(label,value));
+          added.add(value);
         }
         if (group.childElementCount) select.append(group);
       }
-      const head = preferred && (key === "hair" ? fittedHead(body,sex.value)
-        : key === "head" ? fittedOrnament(body,sex.value) : null);
-      const defaultLinkedHair = preferred && key === "hair" && bodyLinkedHair(body,sex.value);
-      const preferredValue = head ? String(head.id) : defaultLinkedHair ? "" : preset;
+      if (key === "hair" || key === "head") {
+        for (const option of bodyOptions) {
+          const bodyId = option.value;
+          if (!bodyId) continue;
+          const fitted = key === "hair" ? fittedHead(bodyId,sex.value) : fittedOrnament(bodyId,sex.value);
+          const id = fitted ? String(fitted.id) : key === "hair" ? `body-hair:${bodyId}` : "";
+          if (!id || added.has(id) || !layerFor(id)) continue;
+          select.append(new Option(catalogue.items[id]?.name ?? `${option.text}の${label}`,id));
+          added.add(id);
+        }
+      }
+      if (preferred && key === "hair") {
+        const fitted = fittedHead(body,sex.value);
+        const linked = fitted ? String(fitted.id) : `body-hair:${body}`;
+        if (added.has(linked)) preset = linked;
+      }
+      if (preferred && key === "head") {
+        const fitted = fittedOrnament(body,sex.value);
+        if (fitted && added.has(String(fitted.id))) preset = String(fitted.id);
+      }
       if (keepCurrent || !preferred) select.value = current.get(key) ?? "";
-      if (preferred && (!keepCurrent || select.selectedIndex < 0)) select.value = preferredValue;
+      if (preferred && (!keepCurrent || select.selectedIndex < 0)) select.value = preset;
       if (select.selectedIndex < 0) select.selectedIndex = 0;
-      if (key === "body") body = select.value;
+      if (key === "body") {
+        body = select.value;
+        bodyOptions = select.options;
+      }
       select.disabled = added.size === 0;
       fragment.append(partPicker(select,label));
     }
@@ -84,13 +108,9 @@ export async function createMixPreview(catalogue, partSamples) {
     const ticket = ++newest;
     const choices = new FormData(form);
     const base = layers.base[sex.value];
-    const selected = key => layers.items[choices.get(key)]?.[sex.value];
+    const selected = key => layerFor(choices.get(key));
     const body = choices.get("body");
-    const head = fittedHead(body,sex.value);
-    const hood = head ? layers.items[head.id]?.[sex.value] : null;
-    const ornament = fittedOrnament(body,sex.value,choices.get("hair"));
-    const matchingOrnament = ornament ? layers.items[ornament.id]?.[sex.value] : null;
-    const hair = selected("hair") ?? hood ?? layers.bodyHair?.[body]?.[sex.value];
+    const hair = selected("hair");
     const mainFile = selected("main");
     const rightHands = layers.rightHands;
     const hand = mainFile && (body ? rightHands?.items[body]?.[sex.value] : rightHands?.base[sex.value]);
@@ -103,7 +123,7 @@ export async function createMixPreview(catalogue, partSamples) {
       selected("body") ?? base.body + "?v=starter-1", mainFile, handFile,
       subOverBody && subFile,
       base.face, hair?.front ?? base.hairFront,
-      selected("face") ?? hair?.face, selected("head") ?? hair?.ornament ?? matchingOrnament,
+      selected("face") ?? hair?.face, selected("head") ?? hair?.ornament,
     ].filter(Boolean);
     status.textContent = "着用画像を読み込み中…";
     try {

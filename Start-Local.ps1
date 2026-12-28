@@ -16,9 +16,25 @@ $appearanceFiles = @(
 $appearancePattern = '\A(?:' + ($appearanceFiles -join '|') + ')\z'
 $listener = New-Object System.Net.Sockets.TcpListener([System.Net.IPAddress]::Loopback, $Port)
 $utf8 = New-Object System.Text.UTF8Encoding($false)
+$address = "http://127.0.0.1:$Port/"
 try {
-    $listener.Start()
-    $address = "http://127.0.0.1:$Port/"
+    try {
+        $listener.Start()
+    } catch [System.Net.Sockets.SocketException] {
+        if ($_.Exception.SocketErrorCode -ne [System.Net.Sockets.SocketError]::AddressAlreadyInUse) { throw }
+        $siteAlreadyRunning = $false
+        try {
+            $existing = Invoke-WebRequest -Uri $address -UseBasicParsing -TimeoutSec 2
+            $homepage = [System.IO.File]::ReadAllText((Join-Path $siteRoot 'index.html'), $utf8)
+            $siteAlreadyRunning = $existing.StatusCode -eq 200 -and $existing.Content -ceq $homepage
+        } catch {
+            Write-Verbose $_.Exception.Message
+        }
+        if (-not $siteAlreadyRunning) { throw }
+        Write-Host "Hanataba is already running: $address"
+        if (-not $NoBrowser) { Start-Process $address }
+        return
+    }
     Write-Host "Hanataba: $address"
     Write-Host 'Keep this window open. Press Ctrl+C to stop.'
     if (-not $NoBrowser) { Start-Process $address }
@@ -43,8 +59,8 @@ try {
                 if (-not $relative) { $relative = 'index.html' }
                 $allowed = $relative -match $appearancePattern
             }
+            if ($root -eq $sitePrefix -and $route.EndsWith('/')) { $relative += 'index.html' }
             $relative = $relative.Replace('/', [System.IO.Path]::DirectorySeparatorChar)
-            if (-not $relative) { $relative = 'index.html' }
             $target = if ($allowed) { [System.IO.Path]::GetFullPath([System.IO.Path]::Combine($root, $relative)) }
             $status = '200 OK'
             $mime = 'application/octet-stream'
