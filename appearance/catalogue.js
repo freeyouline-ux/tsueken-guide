@@ -69,12 +69,26 @@ async function main() {
       ids:Object.values(catalogue.items).map(item=>item.id).filter(id=>!classified.has(id)),
     }],
   };
-  const sectionOrder = ["ガチャ","イベント","界域ショップ","コラボ"];
+  const mergeTitles = ["【イベント】","【界域ショップ】","【配布】"];
+  const mergedGroups = [];
+  for (const title of mergeTitles) {
+    const section = bySource.find(entry => entry.title === title);
+    if (section) for (const group of section.groups) mergedGroups.push({ ...group, origin: title.replace(/[【】]/g, "") });
+  }
+  const titleCounts = {};
+  for (const group of mergedGroups) titleCounts[group.title] = (titleCounts[group.title] ?? 0) + 1;
+  for (const group of mergedGroups) {
+    if (titleCounts[group.title] > 1) group.title = `${group.title}（${group.origin}）`;
+    delete group.origin;
+  }
+  const eventSection = { title: "【イベント交換・配布】", groups: mergedGroups };
+  const keptSections = bySource.filter(section => !mergeTitles.includes(section.title));
+  const sectionOrder = ["ガチャ","イベント交換・配布","コラボ"];
   const sectionRank = section => {
     const index = sectionOrder.indexOf(section.title.replace(/[【】]/g, ""));
     return index < 0 ? sectionOrder.length : index;
   };
-  const sections = [...bySource, other].sort((a, b) => sectionRank(a) - sectionRank(b));
+  const sections = [...keptSections, eventSection, other].sort((a, b) => sectionRank(a) - sectionRank(b));
   const sourceFilter = document.querySelector("#source");
   for (const section of sections) sourceFilter.append(new Option(section.title,section.title));
   const allImages = Object.values(catalogue.items).filter(item =>
