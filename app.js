@@ -705,15 +705,14 @@ $('#pet-list').addEventListener('click',event=>{
  $('#pet-detail').showModal();
 });
 const noticesPage = $('#server-notices-page');
-let noticeBoard;
-async function loadServerNotices(){
+let feedbackForm;
+async function loadFeedback(){
  try {
-  noticeBoard ??= import('./server-notices.js').then(({initServerNotices})=>initServerNotices(noticesPage))
-   .catch(error=>{ noticeBoard=undefined; throw error; });
-  const showServer = await noticeBoard;
-  if (!noticesPage.hidden) await showServer(currentServer);
+  feedbackForm ??= import('./feedback.js').then(({initFeedback})=>initFeedback(noticesPage))
+   .catch(error=>{ feedbackForm=undefined; throw error; });
+  await feedbackForm;
  } catch (error) {
-  noticesPage.querySelector('[data-notice-status]').textContent = error.message || 'お知らせを読み込めませんでした。';
+  noticesPage.querySelector('[data-feedback-status]').textContent = error.message || 'フォームを読み込めませんでした。';
  }
 }
 let analyticsPage;
@@ -748,7 +747,7 @@ function setMainTab(mode){
  analyticsPage=mode;
  if(analyticsReady&&mode!=='notices')window.recordGuidePageView?.(mode);
  noticesPage.hidden=mode!=='notices';
- if(mode==='notices')loadServerNotices();
+ if(mode==='notices')loadFeedback();
  $('#pets-page').hidden=mode!=='pets';
  $('#cooking-page').hidden=mode!=='cooking';
  if(mode==='cooking')renderCooking();
@@ -782,6 +781,7 @@ function setMainTab(mode){
 mainTabs.addEventListener('click',event=>{
  const button=event.target.closest('[data-main-tab]');
  if(!button)return;
+ if(button.dataset.mainTab==='appearance'){ location.href='appearance/'; return; }
  const mobile=mainMenuDrawer.open;
  const scrollToStart=!button.classList.contains('active')&&mainNavigation.getBoundingClientRect().top<=1;
  setMainTab(button.dataset.mainTab);
@@ -1019,7 +1019,7 @@ serverSelect.addEventListener('change', () => {
   const next = servers.get(serverSelect.value);
   if (!next || next === currentServer) return;
   currentServer = next;
-  if (!noticesPage.hidden) loadServerNotices();
+  if (!noticesPage.hidden) loadFeedback();
   try {
     localStorage.setItem(serverStorageKey, next.id);
     $('#server-selection-status').textContent = '';

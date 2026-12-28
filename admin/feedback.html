@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ご意見フォームの受信一覧</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="equipment-page">
+  <p><a href="index.html">タイムライン管理へ戻る</a></p>
+  <h1>ご意見フォームの受信一覧</h1>
+  <form id="feedback-login" hidden>
+    <p><label>メールアドレス <input name="email" type="email" autocomplete="username" required></label></p>
+    <p><label>パスワード <input name="password" type="password" autocomplete="current-password" required></label></p>
+    <button type="submit">ログイン</button>
+  </form>
+  <p id="feedback-status" role="status">読み込み中…</p>
+  <button type="button" id="feedback-logout" hidden>ログアウト</button>
+  <section id="feedback-report" hidden aria-label="受信したご意見">
+    <label>区分
+      <select id="feedback-category">
+        <option value="">すべて</option>
+        <option value="realm">界域追加</option>
+        <option value="bug">不具合報告</option>
+        <option value="info">情報提供</option>
+        <option value="other">その他</option>
+      </select>
+    </label>
+    <p id="feedback-counts"></p>
+    <div id="feedback-list" class="server-notice-list"></div>
+    <p><button type="button" id="feedback-more" hidden>もっと見る</button></p>
+  </section>
+</main>
+<script type="module" src="feedback.js"></script>
+</body>
+</html>
