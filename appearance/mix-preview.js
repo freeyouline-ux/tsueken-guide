@@ -35,8 +35,9 @@ export async function createMixPreview(catalogue, partSamples) {
       || (typeof layer === "string" ? layer : layer?.front);
   });
   let newest = 0;
+  let activeSeries;
 
-  function populate(preferred) {
+  function populate(preferred, keepCurrent = false) {
     const current = new FormData(form);
     const fragment = document.createDocumentFragment();
     const [main,sub] = weapons[job.value];
@@ -65,7 +66,9 @@ export async function createMixPreview(catalogue, partSamples) {
       const head = preferred && (key === "hair" ? fittedHead(body,sex.value)
         : key === "head" ? fittedOrnament(body,sex.value) : null);
       const defaultLinkedHair = preferred && key === "hair" && bodyLinkedHair(body,sex.value);
-      select.value = head ? String(head.id) : defaultLinkedHair ? "" : preferred ? preset : current.get(key) ?? "";
+      const preferredValue = head ? String(head.id) : defaultLinkedHair ? "" : preset;
+      if (keepCurrent || !preferred) select.value = current.get(key) ?? "";
+      if (preferred && (!keepCurrent || select.selectedIndex < 0)) select.value = preferredValue;
       if (select.selectedIndex < 0) select.selectedIndex = 0;
       if (key === "body") body = select.value;
       select.disabled = added.size === 0;
@@ -84,10 +87,14 @@ export async function createMixPreview(catalogue, partSamples) {
     const ornament = fittedOrnament(choices.get("body"),sex.value,choices.get("hair"));
     const matchingOrnament = ornament ? layers.items[ornament.id]?.[sex.value] : null;
     const hair = selected("hair") ?? hood ?? layers.bodyHair?.[choices.get("body")]?.[sex.value];
+    const subFile = selected("sub");
+    const subOverBody = catalogue.items[choices.get("sub")]?.part === "バトルグローブ";
     const files = [
       selected("back") && selected("back") + "?v=back-fitting-1", hair?.back ?? base.hairBack,
-      selected("sub"), selected("main"),
-      selected("body") ?? base.body + "?v=starter-1", base.face, hair?.front ?? base.hairFront,
+      !subOverBody && subFile,
+      selected("body") ?? base.body + "?v=starter-1", selected("main"),
+      subOverBody && subFile,
+      base.face, hair?.front ?? base.hairFront,
       selected("face") ?? hair?.face, selected("head") ?? hair?.ornament ?? matchingOrnament,
     ].filter(Boolean);
     status.textContent = "着用画像を読み込み中…";
@@ -109,19 +116,21 @@ export async function createMixPreview(catalogue, partSamples) {
 
   form.addEventListener("submit",event=>event.preventDefault());
   form.addEventListener("change",event=>{
-    if (event.target === sex || event.target === job) populate();
+    if (event.target === sex || event.target === job) populate(activeSeries, true);
     refresh();
   });
   dialog.addEventListener("click",event=>{if (event.target === dialog) dialog.close();});
-  return ({sex:gender,job:profession,ids})=>{
+  return ({key,sex:gender,job:profession,ids})=>{
+    const seriesIds = ids ?? (key ? catalogue.series.find(series => series.key === key)?.ids : null);
     if (gender !== "") {
       sex.value = String(gender);
-    } else if (ids) {
-      const sexes = new Set(ids.flatMap(id=>catalogue.items[id].part === "衣装" ? catalogue.items[id].sexes : []));
+    } else if (seriesIds) {
+      const sexes = new Set(seriesIds.flatMap(id=>catalogue.items[id].part === "衣装" ? catalogue.items[id].sexes : []));
       if (sexes.size === 1) sex.value = String([...sexes][0]);
     }
     if (profession) job.value = profession;
-    populate(ids ? new Set(ids) : null);
+    activeSeries = seriesIds ? new Set(seriesIds) : null;
+    populate(activeSeries);
     refresh();
   };
 }
