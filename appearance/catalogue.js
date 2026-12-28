@@ -15,6 +15,11 @@ function element(tag, text, className) {
 function imageCard(image, name, info) {
   const figure = element("figure");
   if (image) {
+    if (image.startsWith("part-samples/") || image.startsWith("looks/")) {
+      const url = new URL(image,document.baseURI);
+      url.searchParams.set("v","series-headwear-1");
+      image = url.href;
+    }
     const link = element("a");
     link.href = image;
     const picture = element("img");
@@ -33,8 +38,8 @@ function imageCard(image, name, info) {
 }
 
 async function main() {
-  const files = ["catalogue.json?v=clothing-names-1", "looks.json?v=wardrobe-1",
-    "equipped-looks.json?v=wardrobe-1", "part-samples.json?v=wardrobe-1"];
+  const files = ["catalogue.json?v=duck-headwear-1", "looks.json?v=duck-headwear-1",
+    "equipped-looks.json?v=duck-headwear-1", "part-samples.json?v=duck-headwear-1"];
   const responses = await Promise.all(files.map(file => fetch(file)));
   if (responses.some(response=>!response.ok)) throw new Error("一覧を読み込めませんでした。");
   const [catalogue,looks,equipped,partSamples] = await Promise.all(responses.map(response=>response.json()));
@@ -75,7 +80,7 @@ async function main() {
     if (!mixer.open) mixer.showModal();
     mixStatus.textContent = "着せ替え用の素材を読み込み中…";
     try {
-      initializeMix ??= import("./mix-preview.js?v=part-picker-1").then(module=>module.createMixPreview(catalogue,partSamples));
+      initializeMix ??= import("./mix-preview.js?v=duck-headwear-1").then(module=>module.createMixPreview(catalogue,partSamples));
       const select = await initializeMix;
       if (mixer.open && request===opening) select({
         ids,
@@ -90,7 +95,10 @@ async function main() {
   const outfitCard = (look, job) => {
     const clothing = catalogue.items[look.body]?.name;
     if (!look.job) {
-      const note = look.singleItem || job ? "衣装のみ" : look.missing.length ? "一部のパーツはアイコンで掲載" : "";
+      const fitted = partSamples[look.body]?.fittedHeads?.[look.sex];
+      const note = fitted ? "頭装備付き"
+        : look.singleItem || (job && look.items?.length === 1) ? "衣装のみ"
+        : look.missing.length ? "一部のパーツはアイコンで掲載" : "";
       return imageCard(look.file, `${gender[look.sex]}の着用例`, [clothing,note].filter(Boolean).join(" · "));
     }
     const labels = [clothing,...[look.main,look.sub].filter(Boolean)
@@ -113,7 +121,7 @@ async function main() {
       const parts = series.ids.map(id => catalogue.items[id]).filter(item =>
         (!sex || item.sexes.includes(Number(sex)))
         && (!job || (item.jobs.length ? item.jobs.includes(job) : item.part !== "部位未照合"))
-        && (seriesMatches || [item.name, item.part, item.sourceName, item.dropMonster, String(item.id), ...(item.distribution ?? [])].some(value =>
+        && (seriesMatches || [item.name, item.part, item.sourceName, item.dropMonster, String(item.id), ...(item.distribution ?? []), ...(item.acquisition ?? [])].some(value =>
           value?.normalize("NFKC").toLowerCase().includes(term))));
       if (!parts.length) return;
       seriesCount += 1;
@@ -177,7 +185,9 @@ async function main() {
             figure.querySelector("figcaption").append(element("small",amount));
             if (vip) figure.querySelector("figcaption").append(element("small","VIP冒険者限定"));
           }
-          for (const label of part.distribution ?? []) {
+          const acquisition = part.acquisition ?? [];
+          const distribution = (part.distribution ?? []).filter(label=>!acquisition.some(route=>route.includes(label)));
+          for (const label of [...acquisition,...distribution]) {
             figure.querySelector("figcaption").append(element("small",label));
           }
           figure.dataset.partId = part.id;

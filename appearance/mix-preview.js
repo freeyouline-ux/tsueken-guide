@@ -1,8 +1,9 @@
 import { createPartPicker } from "./part-picker.js?v=part-picker-1";
+import { fittedHead, fittedOrnament } from "./costume-heads.js?v=5";
 
 const fields = [
   ["body","衣装"], ["hair","髪型"], ["head","髪飾り"], ["face","顔飾り"],
-  ["back","背飾り"], ["tail","尻尾"], ["main","メイン武器"], ["sub","サブ武器"],
+  ["back","背飾り"], ["main","メイン武器"], ["sub","サブ武器"],
 ];
 const weapons = {
   knight:["剣","盾"], fighter:["剣","バトルグローブ"],
@@ -10,7 +11,7 @@ const weapons = {
 };
 
 export async function createMixPreview(catalogue, partSamples) {
-  const response = await fetch("layers.json?v=wardrobe-1");
+  const response = await fetch("layers.json?v=duck-headwear-1");
   if (!response.ok) throw Error("着せ替え画像を読み込めませんでした。");
   const layers = await response.json();
   const dialog = document.querySelector("#mix");
@@ -39,6 +40,7 @@ export async function createMixPreview(catalogue, partSamples) {
     const current = new FormData(form);
     const fragment = document.createDocumentFragment();
     const [main,sub] = weapons[job.value];
+    let body = "";
     for (const [key,label] of fields) {
       const expected = key === "main" ? main : key === "sub" ? sub : label;
       const select = document.createElement("select");
@@ -60,8 +62,11 @@ export async function createMixPreview(catalogue, partSamples) {
         }
         if (group.childElementCount) select.append(group);
       }
-      select.value = preferred ? preset : current.get(key) ?? "";
+      const head = preferred && (key === "hair" ? fittedHead(body,sex.value)
+        : key === "head" ? fittedOrnament(body,sex.value) : null);
+      select.value = head ? String(head.id) : preferred ? preset : current.get(key) ?? "";
       if (select.selectedIndex < 0) select.selectedIndex = 0;
+      if (key === "body") body = select.value;
       select.disabled = added.size === 0;
       fragment.append(partPicker(select,label));
     }
@@ -73,12 +78,16 @@ export async function createMixPreview(catalogue, partSamples) {
     const choices = new FormData(form);
     const base = layers.base[sex.value];
     const selected = key => layers.items[choices.get(key)]?.[sex.value];
-    const hair = selected("hair");
+    const head = fittedHead(choices.get("body"),sex.value);
+    const hood = head ? layers.items[head.id]?.[sex.value] : null;
+    const ornament = fittedOrnament(choices.get("body"),sex.value,choices.get("hair"));
+    const matchingOrnament = ornament ? layers.items[ornament.id]?.[sex.value] : null;
+    const hair = selected("hair") ?? hood;
     const files = [
       selected("back") && selected("back") + "?v=back-fitting-1", hair?.back ?? base.hairBack,
-      selected("tail"), selected("sub"),
+      selected("sub"),
       selected("body") ?? base.body + "?v=starter-1", base.face, hair?.front ?? base.hairFront,
-      selected("face"), selected("head"), selected("main"),
+      selected("face"), selected("head") ?? hair?.ornament ?? matchingOrnament, selected("main"),
     ].filter(Boolean);
     status.textContent = "着用画像を読み込み中…";
     try {
