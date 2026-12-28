@@ -323,7 +323,7 @@ async function main() {
       }
       result.prepend(nav);
     }
-    statuses.textContent = `幻装${Object.keys(catalogue.items).length.toLocaleString()}点中 ${allImages.toLocaleString()}点の画像を収録`;
+    statuses.textContent = "";
     if (!seriesCount && !result.childElementCount) result.append(element("p", "条件に一致する幻装はありません。"));
     seriesList.replaceChildren(result);
   }
