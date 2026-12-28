@@ -1,6 +1,18 @@
 :root{color-scheme:light;background:#eff7fa;color:#163341;font:16px/1.55 system-ui,sans-serif}
 body{margin:0}
-main{max-width:1120px;margin:auto;padding:18px}
+main{margin:auto;padding:18px}
+@media screen and (min-width: 761px) {
+  main {
+    max-width: var(--site-max-width);
+    padding-inline: var(--site-gutter);
+  }
+  .appearance-panel {
+    padding: 24px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+}
 h1{margin:0 0 16px;font-size:1.65rem}
 h2{margin:0;font-size:1.14rem}
 .filters{display:flex;align-items:end;flex-wrap:wrap;gap:10px;background:#fff;padding:12px;border:1px solid #c9e1e9;border-radius:10px}

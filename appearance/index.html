@@ -14,7 +14,7 @@
 <link rel="canonical" href="https://freeyouline-ux.github.io/tsueken-guide/appearance/">
 <link rel="icon" type="image/png" sizes="96x96" href="../assets/favicon.png">
 <link rel="stylesheet" href="../styles.css">
-<link rel="stylesheet" href="catalogue.css?v=sources-9">
+<link rel="stylesheet" href="catalogue.css?v=wide-layout-1">
 <style>a.site-brand{display:block}</style>
 </head>
 <body>
@@ -23,21 +23,23 @@
 <div class="site-menu-bar"><div class="main-navigation"><button type="button" class="main-menu-toggle" aria-haspopup="dialog" aria-controls="main-menu-drawer" aria-expanded="false" hidden><span id="main-menu-current">幻装</span><span class="main-menu-label"><span aria-hidden="true">☰</span> メニュー</span></button><nav class="main-tabs" aria-label="メイン画面"><a href="../?view=timeline">タイムライン</a><a href="../?view=skills">スキル</a><a href="../?view=relic">遺物</a><a href="../?view=equipment">装備</a><a href="./" class="active" aria-current="page">幻装</a><a href="../?view=destiny">運命探し</a><a href="../?view=cooking">料理</a><a href="../?view=monster">魔物</a><a href="../?view=companions">仲間</a><a href="../?view=pets">幻獣</a><a href="../?view=notices">ご意見フォーム</a><a href="../?view=official">公式</a></nav><dialog id="main-menu-drawer" aria-labelledby="main-menu-title"><div class="main-menu-heading"><h2 id="main-menu-title">メニュー</h2><button type="button" id="main-menu-close" autofocus>閉じる</button></div></dialog></div></div>
 </header>
 <main>
-  <h1>幻装一覧</h1>
-  <button type="button" id="filters-toggle" aria-expanded="false" hidden>絞り込み <span aria-hidden="true">▼</span></button>
-  <form class="filters" id="filters">
-    <label>シリーズ・幻装名 <input id="search" type="search"></label>
-    <label>職業 <select id="job">
-      <option value="">すべて</option><option value="knight">騎士</option><option value="fighter">剣闘士</option>
-      <option value="sorcerer">ソーサラー</option><option value="sage">賢者</option>
-    </select></label>
-    <label>性別 <select id="sex"><option value="">すべて</option><option value="0">男性</option><option value="1">女性</option></select></label>
-    <label>入手先 <select id="source"><option value="">すべて</option></select></label>
-  </form>
-  <p><button type="button" id="open-mix">部位を組み合わせる</button></p>
-  <p id="status" role="status">幻装を読み込み中…</p>
-  <div id="series"></div>
-  <p><a href="../">← トップへ戻る</a>／<a href="../updates.html">更新履歴</a>／<a href="../events/">イベント・ダンジョン一覧</a></p>
+  <div class="appearance-panel">
+    <h1>幻装一覧</h1>
+    <button type="button" id="filters-toggle" aria-expanded="false" hidden>絞り込み <span aria-hidden="true">▼</span></button>
+    <form class="filters" id="filters">
+      <label>シリーズ・幻装名 <input id="search" type="search"></label>
+      <label>職業 <select id="job">
+        <option value="">すべて</option><option value="knight">騎士</option><option value="fighter">剣闘士</option>
+        <option value="sorcerer">ソーサラー</option><option value="sage">賢者</option>
+      </select></label>
+      <label>性別 <select id="sex"><option value="">すべて</option><option value="0">男性</option><option value="1">女性</option></select></label>
+      <label>入手先 <select id="source"><option value="">すべて</option></select></label>
+    </form>
+    <p><button type="button" id="open-mix">部位を組み合わせる</button></p>
+    <p id="status" role="status">幻装を読み込み中…</p>
+    <div id="series"></div>
+    <p><a href="../">← トップへ戻る</a>／<a href="../updates.html">更新履歴</a>／<a href="../events/">イベント・ダンジョン一覧</a></p>
+  </div>
 </main>
 <dialog id="mix" aria-labelledby="mix-title">
   <div class="dialog-heading"><h2 id="mix-title">幻装の組み合わせ</h2><form method="dialog"><button>閉じる</button></form></div>
@@ -104,6 +106,6 @@
   });
 })();
 </script>
-<script src="catalogue.js?v=right-hand-1" defer></script>
+<script src="catalogue.js?v=standard-hair-1" defer></script>
 </body>
 </html>

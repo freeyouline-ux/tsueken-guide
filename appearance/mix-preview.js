@@ -11,7 +11,7 @@ const weapons = {
 };
 
 export async function createMixPreview(catalogue, partSamples) {
-  const response = await fetch("layers.json?v=right-hand-1");
+  const response = await fetch("layers.json?v=standard-hair-1");
   if (!response.ok) throw Error("着せ替え画像を読み込めませんでした。");
   const layers = await response.json();
   const dialog = document.querySelector("#mix");
@@ -31,7 +31,7 @@ export async function createMixPreview(catalogue, partSamples) {
   const partPicker = createPartPicker((id,key)=>{
     if (!id) {
       const base = layers.base[sex.value];
-      return {body:base.bodyIcon ?? base.body,hair:base.hairFront}[key];
+      return {body:base.bodyIcon ?? base.body,hair:base.hairIcon ?? base.hairFront}[key];
     }
     const layer = layers.items[id]?.[sex.value];
     return catalogue.items[id].image || partSamples[id]?.images?.[sex.value]
