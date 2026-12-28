@@ -53,8 +53,8 @@ function imageCard(image, name, info) {
 }
 
 async function main() {
-  const files = ["catalogue.json?v=catalogue-20261228-gacha", "looks.json?v=catalogue-20261228",
-    "equipped-looks.json?v=catalogue-20261228", "part-samples.json?v=catalogue-20261228"];
+  const files = ["catalogue.json?v=series-review-1", "looks.json?v=series-review-1",
+    "equipped-looks.json?v=series-review-1", "part-samples.json?v=catalogue-20261228"];
   const responses = await Promise.all(files.map(file => fetch(file)));
   if (responses.some(response=>!response.ok)) throw new Error("一覧を読み込めませんでした。");
   const [catalogue,looks,equipped,partSamples] = await Promise.all(responses.map(response=>response.json()));
@@ -206,13 +206,13 @@ async function main() {
           }
         }
       }
-      if (lookItems.length && (series.title !== "シリーズ未照合" || term)) {
+      const lookGalleryShown = lookItems.length && (series.title !== "シリーズ未照合" || term);
+      if (lookGalleryShown) {
         const gallery = element("div", null, "images");
         for (const look of lookItems) gallery.append(outfitCard(look,job));
         card.append(gallery);
       }
-      const openParts = () => {
-        partsTitle.textContent = `${series.title}の幻装パーツ`;
+      const buildPartsGallery = () => {
         const gallery = element("div", null, "parts");
         for (const part of parts) {
           const record = partSamples[part.id];
@@ -262,14 +262,19 @@ async function main() {
           });
           gallery.append(figure);
         }
-        partsGallery.replaceChildren(gallery);
+        return gallery;
+      };
+      if (!lookGalleryShown && parts.length) card.append(buildPartsGallery());
+      const openParts = () => {
+        partsTitle.textContent = `${series.title}の幻装パーツ`;
+        partsGallery.replaceChildren(buildPartsGallery());
         if (!partsDialog.open) partsDialog.showModal();
       };
       const partsButton = element("button", "幻装パーツ");
       partsButton.type = "button";
       partsButton.addEventListener("click", openParts);
       card.append(partsButton);
-      if (series.key && series.title !== "シリーズ未照合") {
+      if (series.key && !series.displayOnly && series.title !== "シリーズ未照合") {
         const button = element("button","このシリーズで着せ替え");
         button.type = "button";
         button.addEventListener("click",()=>openMix(series.key));
