@@ -282,9 +282,11 @@ async function main() {
       }
       cards.append(card);
     }
+    const renderedSections = [];
     for (const section of sections) {
       if (selectedSource && section.title!==selectedSource) continue;
       const sectionNode = element("section", null, "source-section");
+      sectionNode.id = "src-" + section.title.replace(/[【】・]/g, "");
       sectionNode.append(element("h2",section.title,"source-heading"));
       for (const group of section.groups) {
         const cards = element("div",null,"source-cards");
@@ -309,7 +311,17 @@ async function main() {
         if (section.groups.some(group=>group.ids.length) || term || sex || job) continue;
         sectionNode.append(element("p","入手できる幻装は未確認です。","source-empty"));
       }
+      renderedSections.push(section.title);
       result.append(sectionNode);
+    }
+    if (!selectedSource && renderedSections.length > 1) {
+      const nav = element("nav", null, "source-nav");
+      for (const title of renderedSections) {
+        const a = element("a", title);
+        a.href = "#src-" + title.replace(/[【】・]/g, "");
+        nav.append(a);
+      }
+      result.prepend(nav);
     }
     statuses.textContent = `幻装${Object.keys(catalogue.items).length.toLocaleString()}点中 ${allImages.toLocaleString()}点の画像を収録`;
     if (!seriesCount && !result.childElementCount) result.append(element("p", "条件に一致する幻装はありません。"));
