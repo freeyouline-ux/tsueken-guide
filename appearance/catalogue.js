@@ -60,7 +60,14 @@ async function main() {
   const [catalogue,looks,equipped,partSamples] = await Promise.all(responses.map(response=>response.json()));
   const seriesX = await fetch("series-x.json?v=x-links-1")
     .then(response => response.ok ? response.json() : {}).catch(() => ({}));
-  const bySource = catalogue.sourceGroups;
+  const paidKeys = await fetch("paid-series.json?v=paid-1")
+    .then(response => response.ok ? response.json() : []).catch(() => []);
+  const paidIds = new Set(catalogue.series.filter(series => paidKeys.includes(series.key))
+    .flatMap(series => series.ids));
+  const bySource = catalogue.sourceGroups.map(section => ({
+    ...section,
+    groups: section.groups.map(group => ({ ...group, ids: group.ids.filter(id => !paidIds.has(id)) })),
+  }));
   const classified = new Set(bySource.flatMap(section=>section.groups.flatMap(group=>group.ids)));
   const other = {
     title:"ガチャ",
@@ -69,7 +76,7 @@ async function main() {
       ids:Object.values(catalogue.items).map(item=>item.id).filter(id=>!classified.has(id)),
     }],
   };
-  const mergeTitles = ["【イベント】","【界域ショップ】","【配布】"];
+  const mergeTitles = ["【イベント】","【配布】"];
   const mergedGroups = [];
   for (const title of mergeTitles) {
     const section = bySource.find(entry => entry.title === title);
@@ -83,7 +90,7 @@ async function main() {
   }
   const eventSection = { title: "【イベント交換・配布】", groups: mergedGroups };
   const keptSections = bySource.filter(section => !mergeTitles.includes(section.title));
-  const sectionOrder = ["ガチャ","イベント交換・配布","コラボ"];
+  const sectionOrder = ["ガチャ","イベント交換・配布","界域ショップ","コラボ"];
   const sectionRank = section => {
     const index = sectionOrder.indexOf(section.title.replace(/[【】]/g, ""));
     return index < 0 ? sectionOrder.length : index;

@@ -122,9 +122,17 @@ export function fittedOrnament(bodyId, sex, hairId) {
   return skin ? {id:pair.id,part:"髪飾り",skin} : seriesHeadwear[bodyId]?.[sex]?.ornament ?? null;
 }
 
-export function hairOrnament(hairId, sex) {
-  // Extra skins marked as B.Duck headwear in spine_skin.g for the two hairstyles.
-  if (Number(hairId) === 35966 && Number(sex) === 0) return "headOrnament_1_M_009";
-  if (Number(hairId) === 35967 && Number(sex) === 1) return "headOrnament_2_F_014";
-  return null;
-}
+// Additional render skins referenced by the appearance's Spine variant.
+const hairOrnaments = {
+  35966:["headOrnament_1_M_009",null], 35967:[null,"headOrnament_2_F_014"],
+  36827:["headOrnament_1_M_005",null], 36848:["headOrnament_1_M_012",null],
+  36927:[null,"headOrnament_1_F_004"], 36933:[null,"headOrnament_2_F_011"],
+  36944:[null,"headOrnament_1_F_011"], 36948:[null,"headOrnament_2_F_019"],
+  36950:[null,"headOrnament_2_F_021"], 39840:["headOrnament_1_M_011",null],
+};
+const hairFaces = {39866:["faceDecoration_1_M_013",null]};
+const bodyHair = {35961:["hair_M_74",null],35963:[null,"hair_F_73"]};
+
+export const hairOrnament = (id,sex) => hairOrnaments[id]?.[sex] ?? null;
+export const hairFace = (id,sex) => hairFaces[id]?.[sex] ?? null;
+export const bodyLinkedHair = (id,sex) => bodyHair[id]?.[sex] ?? null;

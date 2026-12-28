@@ -1,5 +1,5 @@
 import { createPartPicker } from "./part-picker.js?v=part-picker-1";
-import { fittedHead, fittedOrnament } from "./costume-heads.js?v=5";
+import { fittedHead, fittedOrnament, bodyLinkedHair } from "./costume-heads.js?v=6";
 
 const fields = [
   ["body","衣装"], ["hair","髪型"], ["head","髪飾り"], ["face","顔飾り"],
@@ -11,7 +11,7 @@ const weapons = {
 };
 
 export async function createMixPreview(catalogue, partSamples) {
-  const response = await fetch("layers.json?v=duck-headwear-1");
+  const response = await fetch("layers.json?v=linked-appearance-1");
   if (!response.ok) throw Error("着せ替え画像を読み込めませんでした。");
   const layers = await response.json();
   const dialog = document.querySelector("#mix");
@@ -64,7 +64,8 @@ export async function createMixPreview(catalogue, partSamples) {
       }
       const head = preferred && (key === "hair" ? fittedHead(body,sex.value)
         : key === "head" ? fittedOrnament(body,sex.value) : null);
-      select.value = head ? String(head.id) : preferred ? preset : current.get(key) ?? "";
+      const defaultLinkedHair = preferred && key === "hair" && bodyLinkedHair(body,sex.value);
+      select.value = head ? String(head.id) : defaultLinkedHair ? "" : preferred ? preset : current.get(key) ?? "";
       if (select.selectedIndex < 0) select.selectedIndex = 0;
       if (key === "body") body = select.value;
       select.disabled = added.size === 0;
@@ -82,12 +83,12 @@ export async function createMixPreview(catalogue, partSamples) {
     const hood = head ? layers.items[head.id]?.[sex.value] : null;
     const ornament = fittedOrnament(choices.get("body"),sex.value,choices.get("hair"));
     const matchingOrnament = ornament ? layers.items[ornament.id]?.[sex.value] : null;
-    const hair = selected("hair") ?? hood;
+    const hair = selected("hair") ?? hood ?? layers.bodyHair?.[choices.get("body")]?.[sex.value];
     const files = [
       selected("back") && selected("back") + "?v=back-fitting-1", hair?.back ?? base.hairBack,
       selected("sub"),
       selected("body") ?? base.body + "?v=starter-1", base.face, hair?.front ?? base.hairFront,
-      selected("face"), selected("head") ?? hair?.ornament ?? matchingOrnament, selected("main"),
+      selected("face") ?? hair?.face, selected("head") ?? hair?.ornament ?? matchingOrnament, selected("main"),
     ].filter(Boolean);
     status.textContent = "着用画像を読み込み中…";
     try {
