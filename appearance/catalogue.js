@@ -53,8 +53,8 @@ function imageCard(image, name, info) {
 }
 
 async function main() {
-  const files = ["catalogue.json?v=series-review-1", "looks.json?v=series-review-1",
-    "equipped-looks.json?v=series-review-1", "part-samples.json?v=catalogue-20261228"];
+  const files = ["catalogue.json?v=gekota-1", "looks.json?v=series-review-1",
+    "equipped-looks.json?v=series-review-1", "part-samples.json?v=gekota-1"];
   const responses = await Promise.all(files.map(file => fetch(file)));
   if (responses.some(response=>!response.ok)) throw new Error("一覧を読み込めませんでした。");
   const [catalogue,looks,equipped,partSamples] = await Promise.all(responses.map(response=>response.json()));
@@ -131,7 +131,7 @@ async function main() {
     if (!mixer.open) mixer.showModal();
     mixStatus.textContent = "着せ替え用の素材を読み込み中…";
     try {
-      initializeMix ??= import("./mix-preview.js?v=preview-coverage-1").then(module=>module.createMixPreview(catalogue));
+      initializeMix ??= import("./mix-preview.js?v=gekota-1").then(module=>module.createMixPreview(catalogue));
       const select = await initializeMix;
       if (mixer.open && request===opening) select({
         key,

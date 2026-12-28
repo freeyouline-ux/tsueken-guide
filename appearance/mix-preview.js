@@ -11,7 +11,7 @@ const weapons = {
 };
 
 export async function createMixPreview(catalogue, partSamples) {
-  const response = await fetch("layers.json?v=linked-appearance-1");
+  const response = await fetch("layers.json?v=gekota-1");
   if (!response.ok) throw Error("着せ替え画像を読み込めませんでした。");
   const layers = await response.json();
   const dialog = document.querySelector("#mix");
