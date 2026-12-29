@@ -9,6 +9,23 @@ const labels = {
   timeline: 'タイムライン', skills: 'スキル一覧', change: '職業変更',
   posts: 'みんなのスキル', relic: '遺物', equipment: '装備', destiny: '運命探し',
   monster: '魔物', companions: '仲間', pets: '幻獣', official: '公式',
+  'cooking': '料理',
+  'notices': 'ご意見フォーム',
+  'appearance': '幻装',
+  'synchro': '幻獣育成シミュレーター',
+  'collab': 'コラボイベント',
+  'collab-railgun': '超電磁砲Tコラボ',
+  'updates': '更新履歴',
+  'skills-guide': 'スキルの案内ページ',
+  'relic-guide': '遺物の案内ページ',
+  'equipment-guide': '装備の案内ページ',
+  'destiny-guide': '運命探しの案内ページ',
+  'cooking-guide': '料理の案内ページ',
+  'monster-guide': '魔物の案内ページ',
+  'companions-guide': '仲間の案内ページ',
+  'pets-guide': '幻獣の案内ページ',
+  'events': 'イベント・ダンジョン一覧',
+  'event-detail': 'イベント・ダンジョン詳細',
 };
 const formatCount = new Intl.NumberFormat('ja-JP');
 // 日付は日本時間で計算する
@@ -59,7 +76,7 @@ async function startAnalytics() {
     }
     const daily = period.value !== 'all';
     const days = daily ? [...new Set(data.map(entry => entry.day))].sort() : [] ;
-    const pages = [...new Set(data.map(entry => entry.page))];
+    const pages = [...new Set([...Object.keys(labels), ...data.map(entry => entry.page)])];
     const byKey = new Map();
     for (const entry of data) { const key = entry.day + '|' + entry.page; byKey.set(key, (byKey.get(key) ?? 0n) + BigInt(entry.views)); }
     const pageTotal = page => data.filter(e => e.page === page).reduce((sum, e) => sum + BigInt(e.views), 0n);

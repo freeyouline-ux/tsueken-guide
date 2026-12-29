@@ -1,13 +1,15 @@
 (() => {
   if (location.protocol !== 'https:' || ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) return;
 
+  const script = document.currentScript;
+  const configUrl = new URL('data/skill-posts-config.json', script.src);
   let configRequest;
   let lastPage;
   window.recordGuidePageView = async page => {
     if (page === lastPage) return;
     lastPage = page;
     try {
-      configRequest ??= fetch('data/skill-posts-config.json').then(async response => {
+      configRequest ??= fetch(configUrl).then(async response => {
         if (!response.ok) return null;
         return response.json();
       });
@@ -23,4 +25,5 @@
       // Counters must never interrupt navigation.
     }
   };
+  if (script.dataset.guidePage) window.recordGuidePageView(script.dataset.guidePage);
 })();

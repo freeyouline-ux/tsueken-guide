@@ -73,7 +73,7 @@ const FOOTER = `<footer class="site-footer">
   <p>当サイトで使用しているゲーム画像、名称、ロゴ、キャラクター等の著作権・商標その他の権利は、各権利者に帰属します。ゲーム画像は、運営窓口に非商用での利用が可能であることを確認したうえで、情報紹介・解説のために使用しています。</p>
   <p>掲載情報は、アップデートなどによりゲーム内の内容と異なる場合があります。</p>
 </footer>`;
-function head(title, desc, url, image) {
+function head(title, desc, url, analyticsPage, image) {
   return `<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
@@ -87,6 +87,7 @@ function head(title, desc, url, image) {
 <link rel="canonical" href="${url}">
 <link rel="icon" type="image/png" sizes="96x96" href="../assets/favicon.png">
 <link rel="stylesheet" href="../styles.css">
+<script defer src="../site-analytics.js?v=expanded-pages-1" data-guide-page="${analyticsPage}"></script>
 <style>a.site-brand{display:block}body{margin:0;color:#25394a}.static-page{max-width:880px;margin:24px auto;padding:24px 20px 48px;line-height:1.7;background:#fff;border:1px solid #d7e1ea;border-radius:12px;box-shadow:0 2px 10px rgba(37,57,74,.08)}.static-page .hero{width:100%;height:auto;border-radius:8px;display:block;margin:12px 0}.static-page .inline-item img{width:1.4em;height:1.4em;object-fit:contain;vertical-align:-.35em;margin-right:.15em}.static-page h1{font-size:1.6rem;margin:.4em 0}.static-page table{border-collapse:collapse;margin:8px 0}.static-page th,.static-page td{border:1px solid #c8d4de;padding:6px 14px;text-align:left}.static-page .crumbs{font-size:.9rem}.static-page ul{padding-left:1.2em}</style>
 `;
 }
@@ -135,7 +136,7 @@ function eventPage(e, related) {
     ? `<p><a href="../${esc(e.specialPage)}">${esc(e.specialPageTitle || '特集ページ')}を見る</a></p>` : '';
   const rel = related.length
     ? `<h2>同じシーズンの項目</h2><ul>${related.map(r => `<li><a href="${r.id}.html">${esc(r.name)}</a>（${esc(r.type)}）</li>`).join('')}</ul>` : '';
-  return head(title, description(e), url, art ? `${SITE}/${art}` : '') + `<body>${HEADER}<main class="static-page">
+  return head(title, description(e), url, 'event-detail', art ? `${SITE}/${art}` : '') + `<body>${HEADER}<main class="static-page">
 <p class="crumbs"><a href="../">杖剣攻略ガイド</a> › <a href="index.html">イベント・ダンジョン一覧</a> › ${esc(e.name)}</p>
 <h1>${esc(e.name)}</h1>
 ${hero}
@@ -156,7 +157,7 @@ function indexPage() {
       .map(e => `<li><a href="${e.id}.html">${esc(e.name)}</a>（${esc(e.type)}${e.fixedDate && e.endAt ? '・' + esc(e.fixedDate.replaceAll('-', '/')) + '開始' : displayDay(e) ? '・' + displayDay(e) + '日目' : ''}）</li>`).join('');
     return `<h2>${esc(s)}シーズン</h2><ul>${items}</ul>`;
   }).join('');
-  return head(title, desc, `${SITE}/events/`) + `<body>${HEADER}<main class="static-page">
+  return head(title, desc, `${SITE}/events/`, 'events') + `<body>${HEADER}<main class="static-page">
 <p class="crumbs"><a href="../">杖剣攻略ガイド</a> › イベント・ダンジョン一覧</p>
 <h1>イベント・ダンジョン一覧</h1>
 <p>『杖と剣の伝説』のダンジョン、イベント、ガチャ、マップ、幻獣追加、転職・解放をシーズンごとにまとめた一覧です。各項目がサーバー開放日から何日目に登場するか、解放条件や必要戦力も個別ページで確認できます。</p>

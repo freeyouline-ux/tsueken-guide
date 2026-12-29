@@ -27,7 +27,11 @@ as $function$
   insert into guide_analytics.daily_views as daily (day, page, views)
   select (now() at time zone 'Asia/Tokyo')::date, p_page, 1
   where p_page in ('timeline', 'skills', 'change', 'posts', 'relic', 'equipment',
-                   'destiny', 'monster', 'companions', 'pets', 'official')
+                   'destiny', 'monster', 'companions', 'pets', 'official',
+                   'cooking', 'notices', 'appearance', 'synchro', 'collab',
+                   'collab-railgun', 'updates', 'skills-guide', 'relic-guide', 'equipment-guide',
+                   'destiny-guide', 'cooking-guide', 'monster-guide', 'companions-guide', 'pets-guide',
+                   'events', 'event-detail')
   on conflict (day, page) do update set views = daily.views + 1;
 $function$;
 

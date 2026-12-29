@@ -745,7 +745,7 @@ mainMenuDrawer.addEventListener('close',()=>{
 });
 function setMainTab(mode){
  analyticsPage=mode;
- if(analyticsReady&&mode!=='notices')window.recordGuidePageView?.(mode);
+ if(analyticsReady)window.recordGuidePageView?.(mode);
  noticesPage.hidden=mode!=='notices';
  if(mode==='notices')loadFeedback();
  $('#pets-page').hidden=mode!=='pets';
