@@ -55,10 +55,39 @@ async function startFeedbackAdmin() {
         del.disabled = false;
         return;
       }
+      const paths = Array.isArray(row.image_paths) ? row.image_paths : [];
+      if (paths.length) {
+        await db.storage.from('feedback-images').remove(paths).catch(() => {});
+      }
       card.remove();
       await loadCounts();
     });
-    card.append(meta, heading, body, del);
+    card.append(meta, heading, body);
+    const paths = Array.isArray(row.image_paths) ? row.image_paths : [];
+    for (const path of paths) {
+      const figure = document.createElement('p');
+      figure.className = 'feedback-admin-image';
+      figure.textContent = '写真を読み込み中…';
+      card.append(figure);
+      db.storage.from('feedback-images').createSignedUrl(path, 3600)
+        .then(({ data, error }) => {
+          if (error || !data?.signedUrl) {
+            figure.textContent = '写真を読み込めませんでした。';
+            return;
+          }
+          const link = document.createElement('a');
+          link.href = data.signedUrl;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          const img = document.createElement('img');
+          img.src = data.signedUrl;
+          img.alt = '添付写真';
+          link.append(img);
+          figure.replaceChildren(link);
+        })
+        .catch(() => { figure.textContent = '写真を読み込めませんでした。'; });
+    }
+    card.append(del);
     return card;
   }
 
