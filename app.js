@@ -31,7 +31,7 @@ async function startHanataba(){
 
 const DATA={...files.config,events:files.timeline}, $=s=>document.querySelector(s);
 const {MS, defaultServerId, stamp, add, jstDate, labels, power, seasonIsVisible, scheduleLabel,
- hasPowerRequirement, serverSchedule, buildEvents, weeklyName, weeklySchedule}=guideTimeline;
+ hasPowerRequirement, serverSchedule, buildEvents, weeklyName, weeklySchedule, eventReward}=guideTimeline;
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const itemIcons=files.itemIcons;
 const itemNamePattern=new RegExp('('+Object.keys(itemIcons).sort((a,b)=>b.length-a.length)
@@ -99,7 +99,7 @@ function rebuild(){
   ? {...event,note:formatUnlockRequirements(event.note)} : event);
 }
 function timelineEventName(e){return e.period?weeklyName(e):e.name;}
-function timelineEventReward(e){return e.reward||(e.period&&e.type==='イベント'?CYCLE_REWARDS[e.name]:'');}
+function timelineEventReward(e){return eventReward(e,CYCLE_REWARDS);}
 function tags(e){return `<span class="tag">${esc(e.type)}</span>${scheduleLabel(e)?'<span class="tag gold">'+scheduleLabel(e)+'</span>':''}`;}
 const showEventNoteHeading=e=>!['ダンジョン','マップ','ガチャ'].includes(e.type);
 function eventDisplayNote(value){return String(value||'').replace(/[（(]原文[^）)]*[）)]/g,'').split('。').filter(s=>s&&!/Excel|Web掲載|資料間|仮定|予測|仮計算|推定|先行|海外版|正式日程待ち|原文で/.test(s)).join('。');}

@@ -16,7 +16,7 @@ const guideTimeline = (() => {
       : value >= 1e3 ? +(value / 1e3).toFixed(3) + 'K' : String(value))
     : value === 'X' ? '対象外' : value === '－' ? '制限なし' : value ?? '未記載';
   const seasonIsVisible = season => season !== 'S7';
-  const scheduleLabel = event => event.provisional && Number(event.season.slice(1)) < 6 ? '仮' : '';
+  const scheduleLabel = event => event.provisional && (event.clientScheduled || Number(event.season.slice(1)) < 6) ? '仮' : '';
   const hasPowerRequirement = value => value != null && value !== 'X';
 
   function serverSchedule(config, server, referenceServer) {
@@ -36,10 +36,10 @@ const guideTimeline = (() => {
     }
     const phaseStarts = {...starts, S1: id === defaultServerId ? add(starts.S1, 11) : seasonStarts.S1};
     const phaseAt = date => Object.keys(phaseStarts).filter(season => phaseStarts[season] <= date).at(-1) || 'S0';
-    return {starts, phaseAt};
+    return {starts, phaseStarts, phaseAt};
   }
 
-  function buildEvents(timeline, recurring, {starts, phaseAt}) {
+  function buildEvents(timeline, recurring, {starts, phaseStarts, phaseAt}) {
     const scheduled = timeline.filter(event => !event.limited && (!event.fixedDate || event.fixedDate >= starts.S0)).map(event => {
       const season = event.fixedDate ? phaseAt(event.fixedDate) : event.season;
       const seasonDate = event.day ? add(starts[season], event.day - 1) : null;
@@ -48,26 +48,33 @@ const guideTimeline = (() => {
         ? Math.floor((stamp(date) - stamp(starts[season])) / MS) + 1 : event.day;
       return {...event, season, day, date};
     });
-    const {schedule, definitions, events} = recurring;
-    const base = schedule.anchorDate || add(starts[schedule.anchorSeason], schedule.anchorDay - 1);
-    const repeated = events.filter(event => !event.weekly).map(event => ({
-      ...event, date: event.day ? add(starts[event.season], event.day - 1) : null,
-    }));
-    const {sequence, anchorPeriod} = definitions.cycle;
-    for (let period = schedule.firstPeriod; period <= schedule.lastPeriod; period++) {
-      const date = add(base, (period - schedule.firstPeriod) * schedule.intervalDays);
-      const season = phaseAt(date);
-      const day = Math.round((stamp(date) - stamp(starts[season])) / MS) + 1;
-      const known = events.filter(event => event.weekly && event.period === period);
-      const position = ((period - anchorPeriod) % sequence.length + sequence.length) % sequence.length;
-      const treasure = known.find(event => event.type === '秘宝') ||
-        {name: definitions.treasure.name + ' 第' + period + '期', type: '秘宝', period, reward: '未設定', provisional: true};
-      const cycle = known.find(event => event.type === 'イベント') ||
-        {name: sequence[position], type: 'イベント', period, provisional: true};
-      repeated.push({...treasure, date, season, day}, {...cycle, date, season, day});
+    const recurringEvents = [];
+    for (const series of recurring.schedule.series) {
+      for (const [period] of series.slots) {
+        if (period === 3000) continue; // No server-opening offset for the one-off activity.
+        const date = add(starts.S0, series.openingOffset + (period - 1) * series.intervalDays);
+        const season = phaseAt(date);
+        if (!seasonIsVisible(season)) continue;
+        const day = Math.round((stamp(date) - stamp(starts[season])) / MS) + 1;
+        const reward = series.type === '秘宝'
+          ? treasureReward(recurring.definitions.treasureExchangeRules, series.rewardGroupByPeriod[period], season,
+            (stamp(date) - stamp(phaseStarts[season])) / MS)
+          : series.rewardByPeriod?.[period] || series.reward;
+        recurringEvents.push({
+          id: 2000000 + series.group * 10000 + period,
+          name: series.name, type: series.type, period, season, day, date, reward,
+          clientScheduled: true, provisional: true,
+        });
+      }
     }
-    const recurringEvents = repeated.map(event => ({...event, id: 2000000 + event.period * 2 + Number(event.type === 'イベント')}));
     return [...scheduled, ...recurringEvents].filter(event => seasonIsVisible(event.season));
+  }
+
+  function treasureReward(rules, group, season, elapsedDays) {
+    const seasonIndex = Number(season.slice(1));
+    const seasonKey = seasonIndex === 0 ? 0 : seasonIndex + 3;
+    return rules[group]?.find(rule => seasonKey > rule.seasonKey
+      || (seasonKey === rule.seasonKey && elapsedDays >= rule.elapsedDays))?.reward;
   }
 
   const weeklyNames = {
@@ -77,6 +84,7 @@ const guideTimeline = (() => {
   function weeklyName(event) {
     const {type, name, period} = event;
     if (type === '秘宝') return '秘宝大作戦-第' + period + '期';
+    if (event.clientScheduled) return name + '-第' + period + '期';
     if (type === 'イベント' && period <= 32) {
       const rotation = name === 'フィネックの謎かけ' ? period - 1 : name === 'ビンゴ抽選会' ? period + 1 : period;
       return name + '-第' + Math.round(rotation / 3) + '期';
@@ -84,9 +92,16 @@ const guideTimeline = (() => {
     return weeklyNames[name] || name;
   }
 
+  function eventReward(event, rewards) {
+    return event.reward || (event.period && event.type === 'イベント' ? rewards[event.name] : '');
+  }
+
   function weeklyInfo(event, rewards) {
-    if (event.type === '秘宝') return '秘宝：' + (event.reward || '未記載');
-    if (event.type === 'イベント') return rewards[event.name] ? '報酬：' + rewards[event.name] : '';
+    if (event.type === '秘宝') return '秘宝交換：' + (eventReward(event, rewards) || '未記載');
+    if (event.type === 'イベント') {
+      const reward = eventReward(event, rewards);
+      return reward ? '報酬：' + reward : '';
+    }
     if (event.type === 'ダンジョン' && event.power) {
       return '戦力条件：' + event.power.flatMap((value, index) =>
         hasPowerRequirement(value) ? [labels[index] + ' ' + power(value)] : []).join('／');
@@ -110,7 +125,7 @@ const guideTimeline = (() => {
   }
 
   return {MS, defaultServerId, stamp, add, jstDate, labels, power, seasonIsVisible, scheduleLabel, hasPowerRequirement,
-    serverSchedule, buildEvents, weeklyName, weeklySchedule};
+    serverSchedule, buildEvents, weeklyName, weeklySchedule, eventReward};
 })();
 
 if (typeof module === 'object' && module.exports) module.exports = guideTimeline;

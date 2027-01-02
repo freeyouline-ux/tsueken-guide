@@ -12,5 +12,31 @@ if(growth&&(!growth.levelMap||!growth.curves))errors.push('skill-growth.json: le
 if(shapes&&!Array.isArray(shapes))errors.push('skill-range-shapes.json: 配列が必要です');
 if(options)unique(options.options,'id','equipment-options.json');if(sets)unique(sets,'id','equipment-sets.json');if(destiny){unique(destiny.tables,'id','destiny.json');for(const t of destiny.tables||[])if(!Array.isArray(t.headers)||!Array.isArray(t.rows))errors.push('destiny.json: 表のheaders / rowsを確認 '+t.id);}
 const recurring=read('recurring-events.json');
-if(recurring){unique(recurring.events,'id','recurring-events.json');if(Array.isArray(events))unique([...events,...recurring.events],'id','予定全体');const s=recurring.schedule;if(!s||!Number.isInteger(s.intervalDays)||s.intervalDays<1||!Number.isInteger(s.firstPeriod)||!Number.isInteger(s.lastPeriod)||s.lastPeriod<s.firstPeriod)errors.push('recurring-events.json: scheduleを確認');if(!recurring.definitions?.cycle?.sequence?.length)errors.push('recurring-events.json: 巡回順序が未設定');}
+if (recurring) {
+  unique(recurring.events, 'id', 'recurring-events.json');
+  if (Array.isArray(events)) unique([...events, ...recurring.events], 'id', '予定全体');
+  const series = recurring.schedule?.series;
+  if (!Array.isArray(series) || !series.length) errors.push('recurring-events.json: 開催設定が未記載');
+  else {
+    unique(series, 'group', '定期イベント分類');
+    for (const group of series) {
+      if (!group.name || !Array.isArray(group.slots) || !group.slots.length) {
+        errors.push('recurring-events.json: 開催行が未記載 ' + group.group);
+        continue;
+      }
+      if (!Number.isInteger(group.openingOffset) || group.openingOffset < 0
+          || !Number.isInteger(group.intervalDays) || group.intervalDays < 1) {
+        errors.push('recurring-events.json: 開設日起点を確認 ' + group.group);
+      }
+      const periods = new Set();
+      for (const [period, season, offset, openAfter] of group.slots) {
+        if (!Number.isInteger(period) || period < 1 || periods.has(period) || !config?.starts?.[season]
+            || ![offset, openAfter].every(days => Number.isInteger(days) && days >= 0)) {
+          errors.push('recurring-events.json: 開催行を確認 ' + group.group + '/' + period);
+        }
+        periods.add(period);
+      }
+    }
+  }
+}
 if(errors.length){console.error(errors.join('\n'));process.exitCode=1;}else console.log('データ確認OK：予定 '+events.length+'件 / スキル '+skills.skills.length+'件 / セット '+sets.length+'件 / 運命探し '+destiny.tables.length+'表');
