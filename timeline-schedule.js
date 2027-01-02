@@ -63,7 +63,7 @@ const guideTimeline = (() => {
         recurringEvents.push({
           id: 2000000 + series.group * 10000 + period,
           name: series.name, type: series.type, period, season, day, date, reward,
-          clientScheduled: true, provisional: true,
+          clientScheduled: true,
         });
       }
     }
